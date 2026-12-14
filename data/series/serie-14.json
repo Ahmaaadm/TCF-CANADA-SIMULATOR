@@ -39,7 +39,7 @@
       "level": "A1",
       "points": 3,
       "text": "L’école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau.",
-      "textHtml": "<div class=\"text-left\"><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/icone-langue-q2-serie14-nobg-UUb1lYECPfrefUbXEMFL1naomFgblY.png\" alt=\"Apprenez une langue étrangère sans aller en classe\" class=\"w-full mb-4\"><p class=\"leading-relaxed\" style=\"text-align: justify;\">L’école <span class=\"font-bold italic\">Lingua Mobile</span> vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau.</p></div>",
+      "textHtml": "<div class=\"text-left\"><img src=\"/media/serie-14/q2-img1.png\" alt=\"Apprenez une langue étrangère sans aller en classe\" class=\"w-full mb-4\"><p class=\"leading-relaxed\" style=\"text-align: justify;\">L’école <span class=\"font-bold italic\">Lingua Mobile</span> vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau.</p></div>",
       "images": [
         "media/serie-14/q2.png"
       ],

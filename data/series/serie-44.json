@@ -14,7 +14,9 @@
       "points": 3,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q1.png"
+      ],
       "question": "Pourquoi est-ce que Laura écrit ?",
       "options": {
         "A": "Pour proposer une promenade en bateau",
@@ -36,7 +38,9 @@
       "points": 3,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q2.png"
+      ],
       "question": "Qu’est-ce que les parents doivent donner aux enfants ?",
       "options": {
         "A": "Quelque chose à boire",
@@ -58,7 +62,9 @@
       "points": 3,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q3.png"
+      ],
       "question": "Combien coûte la formule avec boisson ?",
       "options": {
         "A": "9 euros",
@@ -80,7 +86,9 @@
       "points": 3,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q4.png"
+      ],
       "question": "Qu’est-ce que ce site Internet propose ?",
       "options": {
         "A": "Des adresses d’artisans",
@@ -102,7 +110,9 @@
       "points": 9,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q5.png"
+      ],
       "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
       "options": {
         "A": "Découvrir la nourriture locale",
@@ -124,7 +134,9 @@
       "points": 9,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q6.png"
+      ],
       "question": "Que demande Cannelle à son amie ?",
       "options": {
         "A": "D’écrire aux invités",
@@ -146,7 +158,9 @@
       "points": 9,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q7.png"
+      ],
       "question": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
       "options": {
         "A": "Pour changer un horaire",
@@ -168,7 +182,9 @@
       "points": 9,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q8.png"
+      ],
       "question": "Que doit faire madame Chanmont ?",
       "options": {
         "A": "Écrire un message",
@@ -190,7 +206,9 @@
       "points": 9,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q9.png"
+      ],
       "question": "Pourquoi cette ville est-elle particulière ?",
       "options": {
         "A": "C’est la destination préférée des touristes français",
@@ -212,7 +230,9 @@
       "points": 9,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q10.png"
+      ],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "De donner des cours",
@@ -234,7 +254,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q11.png"
+      ],
       "question": "À quoi sert cette application ?",
       "options": {
         "A": "À acheter sur Internet",
@@ -256,7 +278,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q12.png"
+      ],
       "question": "Qu’est-ce qu’on fête ?",
       "options": {
         "A": "L’anniversaire d’un magasin",
@@ -278,7 +302,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q13.png"
+      ],
       "question": "Quel est l’objectif de cet article ?",
       "options": {
         "A": "Annoncer la sortie d’un roman",
@@ -300,7 +326,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q14.png"
+      ],
       "question": "Que propose cette émission ?",
       "options": {
         "A": "Une familiarisation avec les codes socio-professionnels français",
@@ -322,7 +350,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q15.png"
+      ],
       "question": "Quel est l’objet de ce courrier ?",
       "options": {
         "A": "Demander des informations sur des produits",
@@ -344,7 +374,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q16.png"
+      ],
       "question": "Qu’est-ce que les donateurs peuvent espérer ?",
       "options": {
         "A": "Un rendez-vous avec le sportif",
@@ -366,7 +398,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q17.png"
+      ],
       "question": "Quel est le conseil de cet organisateur avant de participer au marathon ?",
       "options": {
         "A": "Avoir comme seul objectif de terminer l’épreuve",
@@ -388,7 +422,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q18.png"
+      ],
       "question": "Que peut-on acheter au marché des saveurs ?",
       "options": {
         "A": "Des objets d’art",
@@ -410,7 +446,9 @@
       "points": 15,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q19.png"
+      ],
       "question": "Quelle est la conclusion de cette étude ?",
       "options": {
         "A": "L’anxiété en avion diminue la sensation de faim",
@@ -432,7 +470,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q20.png"
+      ],
       "question": "Quel est le but de cette expérience ?",
       "options": {
         "A": "Apprendre à gérer une entrevue importante avec un banquier",
@@ -454,7 +494,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q21.png"
+      ],
       "question": "Quel est l’objet de la lettre de monsieur Cellier ?",
       "options": {
         "A": "Le remboursement de son article",
@@ -476,7 +518,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q22.png"
+      ],
       "question": "Quelle idée défend le voyageur John Muir ?",
       "options": {
         "A": "Il faut interdire les zones préservées à l’homme",
@@ -498,7 +542,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q23.png"
+      ],
       "question": "D’après l’article, à quoi les internautes sont-ils encouragés ?",
       "options": {
         "A": "À aider à la rénovation en travaillant au château",
@@ -520,7 +566,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q24.png"
+      ],
       "question": "Selon cet article, quel type d’action faudrait-il poursuivre ?",
       "options": {
         "A": "De nouvelles pratiques de vente",
@@ -542,7 +590,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q25.png"
+      ],
       "question": "Quel objectif de la loi est souligné par l’ex-ministre ?",
       "options": {
         "A": "Défendre les petits distributeurs",
@@ -564,7 +614,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q26.png"
+      ],
       "question": "Quelle position l’auteur adopte-t-il par rapport aux cyclistes ?",
       "options": {
         "A": "Il désapprouve leur attitude désinvolte",
@@ -586,7 +638,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q27.png"
+      ],
       "question": "D’après l’article, qu’est-ce qui caractérise les aventures policières du commissaire Maigret ?",
       "options": {
         "A": "Il intimide les suspects avec son revolver",
@@ -608,7 +662,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q28.png"
+      ],
       "question": "Que met en avant cet article sur Benjamin ?",
       "options": {
         "A": "La qualité gustative de ses plats",
@@ -630,7 +686,9 @@
       "points": 21,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q29.png"
+      ],
       "question": "Que peut-on faire grâce à ce site Internet ?",
       "options": {
         "A": "Échanger des produits rares sur le marché",
@@ -652,7 +710,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q30.png"
+      ],
       "question": "Quel est l’objectif de l’ASPAS ?",
       "options": {
         "A": "Ouvrir de nouveaux circuits de randonnée",
@@ -674,7 +734,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q31.png"
+      ],
       "question": "Qu’apprend-on sur les musées de la ville du Mans ?",
       "options": {
         "A": "Il y aura une baisse des tarifs d’entrée",
@@ -696,7 +758,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q32.png"
+      ],
       "question": "Selon le journaliste, quelle est l’origine du néo-nomadisme ?",
       "options": {
         "A": "L’attirance pour les espaces naturels",
@@ -718,7 +782,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q33.png"
+      ],
       "question": "En quoi ce nouveau système d’évaluation peut-il être déstabilisant ?",
       "options": {
         "A": "Il est imposé sans explications aux enseignants",
@@ -740,7 +806,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q34.png"
+      ],
       "question": "Qu’apprend-on sur les microagressions ?",
       "options": {
         "A": "Ce sont des blessures corporelles superficielles",
@@ -762,7 +830,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q35.png"
+      ],
       "question": "Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?",
       "options": {
         "A": "Il apaise les tensions de la société",
@@ -784,7 +854,9 @@
       "points": 33,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q36.png"
+      ],
       "question": "Quel est le parti pris de ces journalistes ?",
       "options": {
         "A": "Être au plus près de l’actualité",
@@ -806,7 +878,9 @@
       "points": 33,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q37.png"
+      ],
       "question": "Que pense Éliane Viennot de l’écriture inclusive ?",
       "options": {
         "A": "Elle favorise l’évolution des mentalités",
@@ -828,7 +902,9 @@
       "points": 33,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q38.png"
+      ],
       "question": "Que cherchent à faire ces scientifiques ?",
       "options": {
         "A": "À établir un lien entre robotique et individualisme",
@@ -850,7 +926,9 @@
       "points": 33,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-44/q39.png"
+      ],
       "question": "Qu’apprend-on sur les accidents du travail ?",
       "options": {
         "A": "Ils ont une influence très préoccupante sur l’économie",

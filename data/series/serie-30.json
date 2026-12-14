@@ -69,7 +69,7 @@
       "level": "A1",
       "points": 3,
       "text": "",
-      "textHtml": "<div><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/menu-blackboard-q3-serie30-kAiPwfWdmklkcGWtyX3wuFgNRS9FW7.png\" alt=\"Menu Restaurant La bonne fourchette\" class=\"w-full\"></div>",
+      "textHtml": "<div><img src=\"/media/serie-30/q3-img1.png\" alt=\"Menu Restaurant La bonne fourchette\" class=\"w-full\"></div>",
       "images": [
         "media/serie-30/q3.png"
       ],
@@ -485,7 +485,7 @@
       "level": "B1",
       "points": 15,
       "text": "La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue. Mais la polémique demeure sur sa nécessité.\n« Quand il y aura un but dans un stade, les gens devront attendre », s’inquiète un ancien défenseur de première ligue.\nPour lui, « on oublie l'essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts ».\nGénéralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant ».\nD’après : capital.fr",
-      "textHtml": "<div class=\"flex justify-center mb-6\"><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/arbitre-q19-serie30-nobg-cOisP1XE2tYWlpTToVRNjtnvcyDxXF.png\" alt=\"arbitre\" style=\"width: 140px; height: auto;\"></div><div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue. Mais la polémique demeure sur sa nécessité.</p><p style=\"text-align: justify;\">«&nbsp;Quand il y aura un but dans un stade, les gens devront attendre&nbsp;», s’inquiète un ancien défenseur de première ligue.</p><p style=\"text-align: justify;\">Pour lui, «&nbsp;on oublie l'essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts&nbsp;».</p><p style=\"text-align: justify;\">Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or «&nbsp;actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant&nbsp;».</p><p class=\"text-right font-semibold mt-6\">D’après&nbsp;: <span style=\"color:#0ea5e9;text-decoration:underline\">capital.fr</span></p></div>",
+      "textHtml": "<div class=\"flex justify-center mb-6\"><img src=\"/media/serie-30/q19-img1.png\" alt=\"arbitre\" style=\"width: 140px; height: auto;\"></div><div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue. Mais la polémique demeure sur sa nécessité.</p><p style=\"text-align: justify;\">«&nbsp;Quand il y aura un but dans un stade, les gens devront attendre&nbsp;», s’inquiète un ancien défenseur de première ligue.</p><p style=\"text-align: justify;\">Pour lui, «&nbsp;on oublie l'essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts&nbsp;».</p><p style=\"text-align: justify;\">Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or «&nbsp;actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant&nbsp;».</p><p class=\"text-right font-semibold mt-6\">D’après&nbsp;: <span style=\"color:#0ea5e9;text-decoration:underline\">capital.fr</span></p></div>",
       "images": [
         "media/serie-30/q19.png"
       ],
