@@ -14,7 +14,9 @@
       "points": 3,
       "text": "Objet : Nouveau message\nMessage :\nSalut Justine,\nEst-ce que tu es libre samedi ?\nJ’organise une soirée pour mes 25 ans.\nCe sera chez moi à partir de 20h. Il y aura de la musique et on pourra danser.\nBastien\nPS : est-ce que tu pourrais apporter un gâteau ?",
       "textHtml": "<div class=\"mb-4 bg-gradient-to-r from-blue-200 via-sky-500 to-blue-800 px-8 py-16\"><p class=\"font-semibold italic text-left\">Objet : Nouveau message</p></div><div class=\"px-4\"><p class=\"font-semibold mb-2\">Message :</p><div class=\"border-2 border-black px-4 py-3\"><p class=\"italic font-semibold mb-4\">Salut Justine,</p><p class=\"mb-4\">Est-ce que tu es libre samedi ?</p><p class=\"mb-4\">J’organise une soirée pour mes 25 ans.</p><p class=\"mb-4\">Ce sera chez moi à partir de 20h. Il y aura de la musique et on pourra danser.</p><p class=\"mb-6\">Bastien</p><p class=\"italic font-semibold\">PS : est-ce que tu pourrais apporter un gâteau ?</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q1.png"
+      ],
       "question": "Où est invitée Justine ?",
       "options": {
         "A": "À un cours de pâtisserie.",
@@ -38,7 +40,9 @@
       "points": 3,
       "text": "Nouveau message\nMathilde,\nJe t'attends devant l'entrée du stade rue Victor Hugo.\nFais vite, le match va commencer !\nLaura",
       "textHtml": "<div class=\"mb-6 bg-gradient-to-r from-blue-100 to-blue-700 border border-black\">\n  <div class=\"font-bold text-left px-8 py-10 border-b border-black\">Nouveau message</div>\n  <div class=\"bg-white px-8 py-8\">\n    <p class=\"font-normal text-left mb-8\">Mathilde,</p>\n    <p class=\"font-normal text-left mb-8\">Je t'attends devant l'entrée du stade rue Victor Hugo.</p>\n    <p class=\"font-normal text-left mb-8\">Fais vite, le match va commencer !</p>\n    <p class=\"font-bold text-left\">Laura</p>\n  </div>\n  <div class=\"border-t border-black bg-gradient-to-r from-blue-100 to-blue-700 py-3\"></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q2.png"
+      ],
       "question": "Pourquoi est-ce que Laura attend Mathilde ?",
       "options": {
         "A": "Pour aller visiter un musée.",
@@ -62,7 +66,9 @@
       "points": 3,
       "text": "Jean, n’oublie pas d’aller chercher les\nenfants à l’école !\nJ’ai rendez-vous jusqu’à 17h.\nBisous\nClaudia",
       "textHtml": "<div class=\"space-y-8 text-left\">\n  <p>Jean, n’oublie pas d’aller chercher les</p>\n  <p>enfants à l’école !</p>\n  <p>J’ai rendez-vous jusqu’à 17h.</p>\n  <p>Bisous</p>\n  <p class=\"font-semibold pt-6\">Claudia</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q3.png"
+      ],
       "question": "Que doit faire Jean ?",
       "options": {
         "A": "Aller à une réunion.",
@@ -86,7 +92,9 @@
       "points": 3,
       "text": "Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier. Ils ont reçu 8000 réponses.\nL’instituteur explique :\n« En classe, les élèves cherchent d’où viennent les cartes et ils découvrent des capitales et des pays. »",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p>Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier. Ils ont reçu <span class=\"font-semibold\">8000</span> réponses.</p>\n  <p>L’instituteur explique :</p>\n  <p class=\"font-semibold\">« En classe, les élèves cherchent d’où viennent les cartes et ils découvrent des capitales et des pays. »</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q4.png"
+      ],
       "question": "Qu’est-ce que ces élèves font avec les cartes postales ?",
       "options": {
         "A": "Ils apprennent la géographie.",
@@ -110,7 +118,9 @@
       "points": 9,
       "text": "Salon gastronomique le 17 mars.\nVenez à la rencontre des agriculteurs, producteurs et chefs de votre région ! Vous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !\nParticipez au concours de la meilleure recette !",
       "textHtml": "<div class=\"space-y-8 text-left\">\n  <p class=\"font-bold\">Salon gastronomique le 17 mars.</p>\n  <p style=\"text-align: justify;\">Venez à la rencontre des agriculteurs, producteurs&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et chefs de votre région ! Vous pourrez discuter avec&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">eux et goûter leurs délicieux produits : pommes,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fromages, beurre, miel, etc. !</span></p>\n  <p class=\"font-bold\">Participez au concours de la meilleure recette !</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q5.png"
+      ],
       "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
       "options": {
         "A": "Découvrir la nourriture locale",
@@ -134,7 +144,9 @@
       "points": 9,
       "text": "De : cannelle@lilo.com\nÀ : Elke@mail.com\nSalut Elke,\nC’est bientôt la fête de nos 20 ans de mariage !\nBeaucoup d’invités viendront avec leurs enfants.\nComme tu adores les petits, pourrais-tu t’occuper d’eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !\nMerci, bisous.\nCannelle",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p><span class=\"font-bold\">De :</span> cannelle@lilo.com</p>\n  <p><span class=\"font-bold\">À :</span> Elke@mail.com</p>\n  <p class=\"font-bold pt-2\">Salut Elke,</p>\n  <p>C’est bientôt la fête de nos 20 ans de mariage !</p>\n  <p>Beaucoup d’invités viendront avec leurs enfants.</p>\n  <p>Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !</p>\n  <p>Merci, bisous.</p>\n  <p class=\"font-bold\">Cannelle</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q6.png"
+      ],
       "question": "Que demande Cannelle à son amie ?",
       "options": {
         "A": "D'écrire aux invités.",
@@ -158,7 +170,9 @@
       "points": 9,
       "text": "Bonjour,\nVotre colis vous attend dans votre magasin pendant sept jours. Allez à l'accueil où vous présenterez ce courriel. Si vous n'avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com\nMerci pour votre confiance.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Bonjour,</p>\n  <p>Votre colis vous attend dans votre magasin pendant sept jours. Allez à l'accueil où vous présenterez ce courriel. Si vous n'avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com</p>\n  <p class=\"font-bold\">Merci pour votre confiance.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q7.png"
+      ],
       "question": "Quelle information donne ce message ?",
       "options": {
         "A": "La boutique est fermée.",
@@ -182,7 +196,9 @@
       "points": 9,
       "text": "Chers étudiants,\nNous avons le plaisir de vous informer que notre centre vous offre 10% de moins sur le prix de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour un stage d'une ou plusieurs semaines de juin à septembre. Vous trouverez le calendrier et le programme des formations sur notre site :\nwww.coursdefrancais.org\nCordialement,\nLa responsable des cours",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">Chers étudiants,</p>\n  <p class=\"mb-4\">Nous avons le plaisir de vous informer que notre centre vous offre <span class=\"font-bold\">10%</span> de moins sur le prix de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour un stage d'une ou plusieurs semaines de juin à septembre. Vous trouverez le calendrier et le programme des formations sur notre site :</p>\n  <p class=\"font-bold mb-4\">www.coursdefrancais.org</p>\n  <p class=\"mb-4\">Cordialement,</p>\n  <p class=\"font-bold\">La responsable des cours</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q8.png"
+      ],
       "question": "Dans ce message, que propose-t-on aux étudiants ?",
       "options": {
         "A": "Une formation adaptée pendant les vacances.",
@@ -207,7 +223,9 @@
       "points": 9,
       "text": "Studio Céline\nL'école de danse « Studio Céline » ouvre ses\nportes au public le 16 septembre.\nC’EST GRATUIT : venez essayer nos cours toute\nla journée. Au programme : salsa, tango, danse\nmoderne et un goûter (boissons et gâteaux) !",
       "textHtml": "<div class=\"mb-6\">\n  <div class=\"bg-gradient-to-r from-blue-200 via-sky-400 to-blue-700 text-center font-bold py-6 mb-8\">Studio Céline</div>\n  <div class=\"space-y-6 text-center font-normal\">\n    <p>L'école de danse « <span class=\"font-bold\">Studio Céline</span> » ouvre ses</p>\n    <p>portes au public le <span class=\"font-bold\">16 septembre</span>.</p>\n    <p><span class=\"font-bold\">C’EST GRATUIT</span> : venez essayer nos cours toute</p>\n    <p>la journée. Au programme : salsa, tango, danse</p>\n    <p>moderne et un goûter <span class=\"font-bold\">(boissons et gâteaux)</span> !</p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q9.png"
+      ],
       "question": "Qu'est-ce que cette école de danse propose ?",
       "options": {
         "A": "De participer à un concours.",
@@ -231,7 +249,9 @@
       "points": 9,
       "text": "Quand vous cuisinez, prévoyez de grandes quantités et préparez ainsi plusieurs repas en une fois, c’est plus économique. Pour ne pas manger le même plat deux fois de suite, congelez-en une partie pour un autre jour.",
       "textHtml": "<div class=\"font-semibold text-left space-y-10\"><p style=\"text-align: justify;\">Quand vous cuisinez, prévoyez de grandes&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">quantités et préparez ainsi plusieurs&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">repas en une fois, c’est plus économique.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Pour ne pas manger le même plat deux&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fois de suite, congelez-en une partie pour&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un autre jour.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q10.png"
+      ],
       "question": "Qu'est-ce que cet article explique ?",
       "options": {
         "A": "Comment acheter des produits congelés.",
@@ -255,7 +275,9 @@
       "points": 15,
       "text": "Au mois de mai, les élèves des classes de première du lycée Louise Michel partent une semaine en Angleterre.\nPour payer une partie de leur voyage, ils organisent samedi prochain un concours gastronomique dans le gymnase. Venez voter pour le meilleur plat !\nEntrée : 5 euros par personne.",
       "textHtml": "<div class=\"space-y-8\">\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">Au mois de mai, les élèves des classes de première&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">du lycée Louise Michel partent une semaine en&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Angleterre.</span></p>\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">Pour payer une partie de leur voyage, ils organisent&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">samedi prochain un concours gastronomique dans&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le gymnase. Venez voter pour le meilleur plat !</span></p>\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">Entrée : <span class=\"font-bold\">5 euros par personne.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q11.png"
+      ],
       "question": "Qu'est-ce que les élèves de première veulent faire ?",
       "options": {
         "A": "Gagner de l'argent pour leur séjour.",
@@ -279,7 +301,9 @@
       "points": 15,
       "text": "On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’ « une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n'est pas nécessaire de recouvrir son corps de cacao.\nD’après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat.\nCela n’empêche pas de se protéger avec de la crème solaire et d'avoir une bonne alimentation.",
       "textHtml": "<div class=\"mb-4\"><img alt=\"Chocolat\" class=\"w-full mb-4\" src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/chocolat-q12-serie39-KdfLDOh1Zg4MYI4hmT6A8LcH22gJix.png\"></div>\n<div class=\"grid grid-cols-2 gap-8\">\n  <div><p style=\"text-align: justify;\">On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’ <span class=\"font-bold\">«&nbsp;une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil&nbsp;»</span>. Pour cela, il n'est pas nécessaire de recouvrir son corps de cacao.</p></div>\n  <div class=\"border-l-2 border-black pl-8\"><p style=\"text-align: justify; margin-bottom: 1rem;\">D’après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat.</p><p style=\"text-align: justify;\">Cela n’empêche pas de se protéger avec de la crème solaire et d'avoir une bonne alimentation.</p></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q12.png"
+      ],
       "question": "Que conseillent ces chercheurs pour se protéger du soleil ?",
       "options": {
         "A": "D’utiliser des crèmes solaires à base de chocolat",
@@ -303,7 +327,9 @@
       "points": 15,
       "text": "Message :\nMonsieur le Directeur,\nConformément au devis (en pièce jointe) qui a reçu votre accord, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.\nLe chantier nécessite l’utilisation de produits à risque et d’un appareillage bruyant. Pour la sécurité et le confort de votre personnel, il serait préférable que les services du bâtiment concerné soient suspendus la journée du 20.\nMerci par avance de me faire part de votre avis sur ce point.\nCordialement,\nJacques Legendre\nChef du service d'entretien",
       "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold\">Message :</p>\n  <p class=\"italic\">Monsieur le Directeur,</p>\n  <p style=\"text-align: justify;\">Conformément au devis (en pièce jointe) qui a reçu votre accord, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.</p>\n  <p style=\"text-align: justify;\">Le chantier nécessite l’utilisation de produits à risque et d’un appareillage bruyant. Pour la sécurité et le confort de votre personnel, il serait préférable que les services du bâtiment concerné soient suspendus la journée du 20.</p>\n  <p style=\"text-align: justify;\">Merci par avance de me faire part de votre avis sur ce point.</p>\n  <p>Cordialement,</p>\n  <p class=\"font-bold italic\">Jacques Legendre</p>\n  <p class=\"italic\">Chef du service d'entretien</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q13.png"
+      ],
       "question": "Que demande Jacques Legendre au directeur ?",
       "options": {
         "A": "D’envoyer très rapidement le devis.",
@@ -327,7 +353,9 @@
       "points": 15,
       "text": "La loi interdit de mettre à disposition des mineurs des appareils de bronzage. Nous avons envoyé trois jeunes filles, âgées de quinze ans, dans vingt-cinq solariums (centres de bronzage). Elles disaient qu’elles souhaitaient faire des séances de bronzage. Le bilan de leurs visites est affligeant : un seul centre a refusé en expliquant que les bancs solaires sont interdits aux mineurs.\nVingt-deux n’ont même pas demandé l’âge de ces jeunes filles et étaient prêts à les accepter. Deux se sont renseignés sur leur âge, ajoutant que si leurs mères étaient d’accord, il n’y avait pas de problème. Or l’interdiction est totale, même en cas d’accord parental.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">La loi interdit de mettre à disposition des mineurs des appareils de bronzage. Nous avons envoyé trois jeunes filles, âgées de quinze ans, dans vingt-cinq solariums (centres de bronzage). Elles disaient qu’elles souhaitaient faire des séances de bronzage. Le bilan de leurs visites est affligeant : un seul centre a refusé en expliquant que les bancs solaires sont interdits aux mineurs.</p>\n  <p style=\"text-align: justify;\">Vingt-deux n’ont même pas demandé l’âge de ces jeunes filles et étaient prêts à les accepter. Deux se sont renseignés sur leur âge, ajoutant que si leurs mères étaient d’accord, il n’y avait pas de problème. Or l’interdiction est totale, même en cas d’accord parental.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q14.png"
+      ],
       "question": "L’auteur de cet article tire de son enquête un bilan négatif parce que :",
       "options": {
         "A": "Certains solariums font une discrimination anti-jeunes.",
@@ -352,7 +380,9 @@
       "points": 15,
       "text": "Chers collègues,\nNous vous invitons à une rencontre sur le thème « Organisation et conduite de conférences internationales » les 3 et 4 mai prochains. De nombreux spécialistes interviendront lors d’ateliers en petits groupes. Ce stage n’est pas obligatoire mais il est fortement recommandé aux collègues du service des relations internationales.\nVous obtiendrez le programme sur simple demande auprès de Madame Dupré.\nCordialement,\nLa direction.",
       "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"font-bold mb-6\" style=\"text-align: left;\">Chers collègues,</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Nous vous invitons à une rencontre sur le thème « Organisation et conduite de conférences internationales » les 3 et 4 mai prochains. De nombreux spécialistes interviendront lors d’ateliers en petits groupes. Ce stage n’est pas obligatoire mais il est fortement recommandé aux collègues du service des relations internationales.</p>\n  <p class=\"italic font-semibold mb-6\" style=\"text-align: left;\">Vous obtiendrez le programme sur simple demande auprès de Madame Dupré.</p>\n  <p class=\"italic mb-4\" style=\"text-align: left;\">Cordialement,</p>\n  <p class=\"font-bold\" style=\"text-align: left;\">La direction.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q15.png"
+      ],
       "question": "Qu’est-ce qui est proposé aux employés ?",
       "options": {
         "A": "D’assister à une réunion.",
@@ -376,7 +406,9 @@
       "points": 15,
       "text": "NATURE +\nVous êtes-vous déjà promené en forêt après le coucher du soleil ?\nC’est un moyen unique de redécouvrir la forêt autrement, d’écouter les oiseaux et le bruit des animaux, de reconnaître les arbres et les plantes par le toucher. Vous serez accompagné d’un guide spécialiste de la région. Nature+ vous propose une promenade à pied ou à cheval.\nIl faut prévoir un vêtement chaud et une lampe de poche. Vous pouvez réserver en ligne dès à présent.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-semibold italic\">NATURE +</p>\n  <p style=\"text-align: justify;\">Vous êtes-vous déjà promené en forêt après le coucher du soleil ?</p>\n  <p style=\"text-align: justify;\">C’est un moyen unique de redécouvrir la forêt autrement, d’écouter les oiseaux et le bruit des animaux, de reconnaître les arbres et les plantes par le toucher. Vous serez accompagné d’un guide spécialiste de la région. Nature+ vous propose une promenade à pied ou à cheval.</p>\n  <p style=\"text-align: justify;\">Il faut prévoir un vêtement chaud et une lampe de poche. Vous pouvez réserver en ligne dès à présent.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q16.png"
+      ],
       "question": "Que propose Nature+ ?",
       "options": {
         "A": "De dormir en milieu naturel.",
@@ -401,7 +433,9 @@
       "points": 15,
       "text": "Le sport arrive largement en tête des nombreuses activités extra-scolaires proposées aux 12-16 ans. Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veillent à l’épanouissement global de leurs enfants. Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\"><span style=\"font-style: normal; font-weight: normal;\">Le sport arrive largement en tête des nombreuses activités&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">extra-scolaires proposées aux 12-16 ans. Les parents se font une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">obligation sociale d’inscrire leurs enfants à ces activités et de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">montrer aux autres qu’ils sont de « bons parents » qui veillent à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’épanouissement global de leurs enfants. Ils leur permettent&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ainsi de se divertir, de se dépenser, et de s’initier à un sport&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">individuel ou collectif. C’est également l’occasion pour les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">enfants de découvrir et d’accepter leurs propres limites.</span></span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q17.png"
+      ],
       "question": "Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?",
       "options": {
         "A": "La pression de la société.",
@@ -425,7 +459,9 @@
       "points": 15,
       "text": "« Beaucoup d’aliments pour enfants sont testés par des adultes », explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits. L’école agroalimentaire nantaise a ainsi entrepris de sonder les goûts des bambins et leur perception des aliments. Objectif : cerner plus subtilement leur profil alimentaire. Les résultats de cette étude devraient permettre, à terme, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur goût.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed space-y-6\"><p style=\"text-align: justify;\"><span style=\"font-style: normal; font-weight: normal;\">« Beaucoup d’aliments pour enfants sont testés par des adultes »,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pourtant ceux qui cherchent à développer des gammes de produits&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dédiés aux petits. L’école agroalimentaire nantaise a ainsi entrepris de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sonder les goûts des bambins et leur perception des aliments. Objectif :&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">cerner plus subtilement leur profil alimentaire. Les résultats de cette&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">étude devraient permettre, à terme, d’élaborer des produits bons pour&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">leur santé, c’est-à-dire conformes aux recommandations du Programme&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">national de nutrition, mais aussi bons pour leur goût.</span></span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q18.png"
+      ],
       "question": "Quelle est la vocation du projet « DisMoiGoût » ?",
       "options": {
         "A": "Corriger les mauvaises habitudes alimentaires des enfants.",
@@ -450,7 +486,9 @@
       "points": 15,
       "text": "Le projet de tunnel sous l'Atlantique \"Transatlantic\" faisait croire à un train fantôme dans un faux tunnel, mais une vraie campagne de communication.\nTout le monde en a parlé : des affiches partout en France présentaient ce projet de tunnel qui mettrait New York à 8 heures de train de Paris. La plaisanterie a bien fonctionné. Mais qui se cachait donc derrière ce projet ?\nAujourd'hui, le publicitaire et son client, la SNCF, avouent tout en révélant qu'« on ne peut pas aller partout en train ». C'est pourquoi \"voyages SNCF\" vend aussi \"de l'avion et des séjours\", à New York notamment. En attendant, les deux plaisantins en ont fait rêver plus d'un.",
       "textHtml": "<div class=\"space-y-8 italic font-semibold text-left leading-relaxed\">\n  <p style=\"text-align: justify;\"><span style=\"font-style: normal;\">Le projet de tunnel sous l'Atlantique \"Transatlantic\" faisait croire à un train fantôme dans un faux tunnel, mais une vraie campagne de communication.</span></p>\n  <p style=\"text-align: justify;\"><span style=\"font-style: normal;\">Tout le monde en a parlé : des affiches partout en France présentaient ce projet de tunnel qui mettrait New York à 8 heures de train de Paris. La plaisanterie a bien fonctionné. Mais qui se cachait donc derrière ce projet ?&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; font-style: normal;\">Aujourd'hui, le publicitaire et son client, la SNCF, avouent tout en révélant qu'« on ne peut pas aller partout en train ». C'est pourquoi \"voyages SNCF\" vend aussi \"de l'avion et des séjours\", à New York notamment. En attendant, les deux plaisantins en ont fait rêver plus d'un.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q19.png"
+      ],
       "question": "Quel était le but de la SNCF en lançant cette campagne publicitaire ?",
       "options": {
         "A": "Annoncer le lancement d’une nouvelle ligne ferroviaire.",
@@ -474,7 +512,9 @@
       "points": 21,
       "text": "Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l'art : pour des frites dorées, moelleuses dedans, croustillantes dehors, il faut les cuire deux fois, puis les frire en deux temps. Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger, dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l'art : pour des frites dorées, moelleuses dedans, croustillantes dehors, il faut les cuire deux fois, puis les frire en deux temps. Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger, dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q20.png"
+      ],
       "question": "Que révèle cet article sur les frites ?",
       "options": {
         "A": "L'origine historique de la recette.",
@@ -498,7 +538,9 @@
       "points": 21,
       "text": "Parents mode d’emploi\nSérie télévisée - Du lundi au vendredi à 20h40\nNous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d'aujourd'hui, qui cherchent un mode d'emploi pour être de bons parents ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils mais comme tous les parents, ils font de grosses erreurs... ce qui nous amuse et nous fait rire, pour notre plus grand plaisir !\nD’après www.elephant-groupe.com",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\" style=\"text-align: center;\">Parents mode d’emploi</p>\n  <p class=\"font-semibold italic mb-6\" style=\"text-align: center;\">Série télévisée - Du lundi au vendredi à 20h40</p>\n  <div class=\"space-y-4 font-normal\">\n    <p style=\"text-align: justify;\">Nous découvrons le quotidien de Gaby et Isa, les personnages&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">principaux, quadragénaires d'aujourd'hui, qui cherchent un mode&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d'emploi pour être de bons parents ! Ils essaient de contrôler la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">situation et seraient même prêts à nous donner des conseils mais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">comme tous les parents, ils font de grosses erreurs... ce qui nous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">amuse et nous fait rire, pour notre plus grand plaisir !</span></p>\n  </div>\n  <p class=\"text-right italic mt-8\" style=\"text-align: justify;\"><u>D’après www.elephant-groupe.com</u></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q21.png"
+      ],
       "question": "Quel est l’objectif de cette série télévisée ?",
       "options": {
         "A": "Informer sur de nouvelles méthodes éducatives.",
@@ -522,7 +564,9 @@
       "points": 21,
       "text": "Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s'est habillée sans payer : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l'auto-stop. « Aujourd'hui, je suis contente de ne plus vivre aussi radicalement, c'était difficile mais je cherche à intégrer dans mon quotidien ce que j'ai appris », explique-t-elle.",
       "textHtml": "<div class=\"space-y-6 font-semibold italic text-left\">\n  <p style=\"text-align: justify;\">Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s'est habillée sans payer : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l'auto-stop. « Aujourd'hui, je suis contente de ne plus vivre aussi radicalement, c'était difficile mais je cherche à intégrer dans mon quotidien ce que j'ai appris », explique-t-elle.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q22.png"
+      ],
       "question": "Quel est le constat de Greta Taubert après cette expérience ?",
       "options": {
         "A": "C’est possible à la campagne.",
@@ -546,7 +590,9 @@
       "points": 21,
       "text": "Un salarié qui avale un sandwich devant l’écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.\nInterrogés sur leurs motivations, ces salariés expliquent se sentir trop coupables de s’arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ce serait interprété comme un manque d’efficacité. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.\nD’après lexpress.fr",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Un salarié qui avale un sandwich devant l’écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.</p>\n  <p style=\"text-align: justify;\">Interrogés sur leurs motivations, ces salariés expliquent se sentir trop coupables de s’arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ce serait interprété comme un manque d’efficacité. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s’aérer l’esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.</p>\n  <p class=\"text-right font-semibold italic\" style=\"text-align: justify;\">D’après lexpress.fr</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q23.png"
+      ],
       "question": "D’après cet article, pourquoi certains salariés travaillent-ils pendant la pause déjeuner ?",
       "options": {
         "A": "Pour améliorer leur situation financière.",
@@ -571,7 +617,9 @@
       "points": 21,
       "text": "Le festival Étonnants Voyageurs de Saint-Malo ouvrira ses portes vendredi 27 mai.\nComme chaque année, ce rendez-vous soutenu par de nombreux sponsors réunit des écrivains du voyage. En revanche, la thématique qui, jusqu’à présent, était de rigueur, a été abandonnée cette année. Pas de pays à l’honneur, mais le monde, car si l’identité propre à tout groupe humain n’est pas contestée, les frontières posent problème.\nQuelle légitimité y a-t-il en effet à mettre en valeur un pays, alors que l’une des revendications de ces écrivains qui ont fondé le collectif « Pour une littérature voyageuse » est d’être citoyen du monde ? C’est donc le rapport à la route qui est questionné cette année, sans souci de localisation précise.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-6\" style=\"text-align: justify;\">Le festival Étonnants Voyageurs de Saint-Malo ouvrira ses portes vendredi 27 mai.</p>\n  <p class=\"mb-3\" style=\"text-align: justify;\">Comme chaque année, ce rendez-vous soutenu par de nombreux sponsors réunit des écrivains du voyage. En revanche, la thématique qui, jusqu’à présent, était de rigueur, a été abandonnée cette année. Pas de pays à l’honneur, mais le monde, car si l’identité propre à tout groupe humain n’est pas contestée, les frontières posent problème.</p>\n  <p style=\"text-align: justify;\">Quelle légitimité y a-t-il en effet à mettre en valeur un pays, alors que l’une des revendications de ces écrivains qui ont fondé le collectif « Pour une littérature voyageuse » est d’être citoyen du monde ? C’est donc le rapport à la route qui est questionné cette année, sans souci de localisation précise.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q24.png"
+      ],
       "question": "Pourquoi le festival Étonnants Voyageurs a-t-il cessé de mettre un pays à l’honneur ?",
       "options": {
         "A": "Parce que la majorité des pays invités en a fait la demande.",
@@ -595,7 +643,9 @@
       "points": 21,
       "text": "La population d’insectes volants, essentiels aux écosystèmes, a diminué de plus de 75 % en près de trente ans en Allemagne sans que les scientifiques ne parviennent à en déterminer la cause avec certitude. Les chercheurs, qui ont mené leur étude dans des zones protégées en Allemagne depuis 1989, suspectent les pesticides agricoles d’être responsables de ce phénomène préoccupant. Selon leurs conclusions publiées dans la revue Plos One, ce fort déclin a été observé quels que soient les changements météorologiques, le type d’exploitation des sols ou les caractéristiques de l’habitat.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\">La population d’insectes volants, essentiels aux écosystèmes, a&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">diminué de plus de 75 % en près de trente ans en Allemagne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sans que les scientifiques ne parviennent à en déterminer la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">cause avec certitude. Les chercheurs, qui ont mené leur étude&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans des zones protégées en Allemagne depuis 1989,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">suspectent les pesticides agricoles d’être responsables de ce&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">phénomène préoccupant. Selon leurs conclusions publiées dans&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la revue Plos One, ce fort déclin a été observé quels que soient&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les changements météorologiques, le type d’exploitation des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sols ou les caractéristiques de l’habitat.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q25.png"
+      ],
       "question": "À quoi serait due la baisse du nombre d’insectes ?",
       "options": {
         "A": "L’urbanisation galopante des campagnes.",
@@ -619,7 +669,9 @@
       "points": 21,
       "text": "Le lieu de travail doit-il être un espace où il faut en permanence être souriant et heureux ? L'idée qu'il est essentiel de constamment se présenter sous son meilleur jour est depuis longtemps ancrée dans les mentalités. Pour cette raison, les employeurs cherchent souvent comment faire pour stimuler le moral de leurs employés.\nIl vient pourtant d'être prouvé que cela était contre-productif : s'autoriser à ne pas toujours être aimable peut mener les employés à faire moins d'erreurs et à améliorer leurs capacités de communication.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Le lieu de travail doit-il être un espace où il faut en permanence être souriant et heureux&nbsp;? L'idée qu'il est essentiel de constamment se présenter sous son meilleur jour est depuis longtemps ancrée dans les mentalités. Pour cette raison, les employeurs cherchent souvent comment faire pour stimuler le moral de leurs employés.</p>\n  <p style=\"text-align: justify;\">Il vient pourtant d'être prouvé que cela était contre-productif&nbsp;: s'autoriser à ne pas toujours être aimable peut mener les employés à faire moins d'erreurs et à améliorer leurs capacités de communication.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q26.png"
+      ],
       "question": "Quelle idée est remise en question par cet auteur ?",
       "options": {
         "A": "L’esprit d’équipe est la clé de la réussite professionnelle.",
@@ -644,7 +696,9 @@
       "points": 21,
       "text": "Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à tromper le public car des aliments sont présentés comme des antidotes. Ainsi, une marque de yaourts suggère les effets antibactériens de son produit en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable. Ce spot a été interdit d’antenne. Il serait criminel de laisser croire que l’aliment immunise l’enfant alors qu’il vient d’un endroit qui pullule de bactéries.",
       "textHtml": "<div class=\"space-y-6 italic font-semibold text-left\">\n  <div class=\"border-t-4 border-black pt-6\" style=\"text-align: justify;\"></div>\n  <p style=\"text-align: justify;\">Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à tromper le public car des aliments sont présentés comme des antidotes. Ainsi, une marque de yaourts suggère les effets antibactériens de son produit en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable. Ce spot a été interdit d’antenne. Il serait criminel de laisser croire que l’aliment immunise l’enfant alors qu’il vient d’un endroit qui pullule de bactéries.</p>\n  <div class=\"border-b-4 border-black pt-6\"></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q27.png"
+      ],
       "question": "Pourquoi une publicité pour le yaourt a-t-elle été interdite ?",
       "options": {
         "A": "L’image proposée par la publicité nuisait au fabricant.",
@@ -668,7 +722,9 @@
       "points": 21,
       "text": "Serge Ravet est catégorique : « Demain, on étudiera dans un autre monde, un monde virtuel », affirme le directeur de l'Institut européen du e-learning, convaincu que les nouvelles technologies vont « révolutionner la manière d'apprendre et d'enseigner ».\nAvec l'e-learning (ou formation en ligne), l'étudiant devient effectivement acteur de sa formation. Grâce aux outils de communication – messagerie instantanée, tchat, visioconférence – et de collaboration – wikis, forums –, il peut entretenir une relation nouvelle avec ses professeurs. « Curieusement, la distance physique peut être un avantage car la technologie facilite les interactions, signale Serge Ravet. Il est souvent moins intimidant d'interpeller un prof derrière son écran qu'en amphithéâtre ! »",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"italic font-semibold mb-4\" style=\"text-align: justify;\">Serge Ravet est catégorique : « Demain, on étudiera dans un autre monde, un monde virtuel », affirme le directeur de l'Institut européen du e-learning, convaincu que les nouvelles technologies vont « révolutionner la manière d'apprendre et d'enseigner ».</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-bold\">A</span>vec l'e-learning (ou formation en ligne), l'étudiant devient effectivement acteur de sa formation. Grâce aux outils de communication – messagerie instantanée, tchat, visioconférence – et de collaboration – wikis, forums –, il peut entretenir une relation nouvelle avec ses professeurs. « Curieusement, la distance physique peut être un avantage car la technologie facilite les interactions, signale Serge Ravet. Il est souvent moins intimidant d'interpeller un prof derrière son écran qu'en amphithéâtre ! »</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q28.png"
+      ],
       "question": "Qu’apprend-on sur les étudiants qui pratiquent l’e-learning ?",
       "options": {
         "A": "Ils améliorent leurs résultats dans toutes les matières.",
@@ -692,7 +748,9 @@
       "points": 21,
       "text": "J’ai beau être un styliste très reconnu, je ne dirai jamais que j’ai créé la robe parfaite ! Je n’aime pas la perfection, ni les gens parfaits. Je hais que l’on me dise : « Oui, tout va très bien ! », alors qu’il y a des problèmes. Quand je suis arrivé à Paris, le mot que j’ai le plus entendu était « non ». J’aime vivre avec ce « non » car j’ai peur de la perfection. Elle est synonyme de fin puisque c’est le doute et l’insatisfaction qui font revenir à l’atelier et tout recommencer, tout améliorer. Le « non » ne cache pas la réalité, et cela stimule.\nD’après Madame Figaro",
       "textHtml": "<div class=\"pl-4 border-l-4 border-black italic font-semibold text-left space-y-6\">\n  <p style=\"text-align: justify;\">J’ai beau être un styliste très reconnu, je ne dirai jamais que j’ai créé la robe parfaite ! Je n’aime pas la perfection, ni les gens parfaits. Je hais que l’on me dise : « Oui, tout va très bien ! », alors qu’il y a des problèmes. Quand je suis arrivé à Paris, le mot que j’ai le plus entendu était « non ». J’aime vivre avec ce « non » car j’ai peur de la perfection. Elle est synonyme de fin puisque c’est le doute et l’insatisfaction qui font revenir à l’atelier et tout recommencer, tout améliorer. Le « non » ne cache pas la réalité, et cela stimule.</p>\n  <p class=\"text-right font-normal\" style=\"text-align: justify;\">D’après Madame Figaro</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q29.png"
+      ],
       "question": "Comment le styliste interprète-t-il le mot « non » ?",
       "options": {
         "A": "Comme un défaut d'honnêteté",
@@ -716,7 +774,9 @@
       "points": 26,
       "text": "Chère Madame,\nJe vous remercie de votre commande mais votre règlement ne couvre pas totalement le montant de votre achat. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et je vous demande de me faire parvenir un chèque de 20 euros, à réception.\nBien sincèrement.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-6\" style=\"text-align: justify;\">Chère Madame,</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Je vous remercie de votre commande mais votre&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">règlement ne couvre pas totalement le montant de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">votre achat. Plutôt que de vous faire supporter des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">frais supplémentaires, je vous expédie votre colis dès&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">aujourd’hui et je vous demande de me faire parvenir un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chèque de 20 euros, à réception.</span></p>\n  <p class=\"font-semibold italic\" style=\"text-align: justify;\">Bien sincèrement.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q30.png"
+      ],
       "question": "Quel est l’objet de cette lettre ?",
       "options": {
         "A": "Demander à une cliente de payer l’intégralité de sa commande.",
@@ -741,7 +801,9 @@
       "points": 26,
       "text": "Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports. L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à leur raréfaction, voire à leur disparition.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports. L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à leur raréfaction, voire à leur disparition.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q31.png"
+      ],
       "question": "Selon cet article, sur quoi la déforestation a-t-elle un impact ?",
       "options": {
         "A": "Sur l’industrie des bois rares.",
@@ -765,7 +827,9 @@
       "points": 26,
       "text": "Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre afin de mieux le vendre. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.\nOn vous dit que les conservateurs ou antioxydants (sorbates, nitrites, sulfites...) servent à vous protéger de possibles intoxications bactériennes, mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre afin de mieux le vendre. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût.</p>\n  <p style=\"text-align: justify;\">On vous dit que les conservateurs ou antioxydants (sorbates, nitrites, sulfites...) servent à vous protéger de possibles intoxications bactériennes, mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q32.png"
+      ],
       "question": "Que critique cet article ?",
       "options": {
         "A": "Le dosage des produits chimiques dans les aliments.",
@@ -789,7 +853,9 @@
       "points": 26,
       "text": "Le stress est l’ennemi numéro 1 du bien-être. Quand il prend le dessus, on perd sa motivation et on manque continuellement d’énergie.\nLes médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques. C’est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales. Voici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-4\" style=\"text-align: justify;\">Le stress est l’ennemi numéro 1 du bien-être. Quand il prend le dessus, on perd sa motivation et on manque continuellement d’énergie.</p><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-bold\">L</span>es médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques. C’est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales. Voici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q33.png"
+      ],
       "question": "Qu’apprend-on sur le stress dans cet article ?",
       "options": {
         "A": "C’est un handicap qui peut se transformer en atout.",
@@ -813,7 +879,9 @@
       "points": 26,
       "text": "La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».\n« Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-4\"><p style=\"text-align: justify;\">La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ».</p><p style=\"text-align: justify;\">« Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q34.png"
+      ],
       "question": "Quelle est l'idée principale de cet article ?",
       "options": {
         "A": "L’idée de démocratie est aujourd’hui plus controversée qu’avant.",
@@ -837,7 +905,9 @@
       "points": 26,
       "text": "« Un produit qui ne s’userait pas serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride ! Il s’agit pour les fabricants de réduire volontairement la durée de vie ou d’emploi d’un produit afin d’en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis.\nL’exemple du téléphone portable en dit long. Dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage »",
       "textHtml": "<div class=\"space-y-4 italic font-semibold text-left leading-relaxed\"><p style=\"text-align: justify;\">« Un produit qui ne s’userait pas serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d’obsolescence programmée n’a pas pris une ride&nbsp;! Il s’agit pour les fabricants de réduire volontairement la durée de vie ou d’emploi d’un produit afin d’en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel&nbsp;: les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis.</p><p style=\"text-align: justify;\">L’exemple du téléphone portable en dit long. Dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage »</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q35.png"
+      ],
       "question": "Que constate ce journaliste à propos des articles proposés par les fabricants ?",
       "options": {
         "A": "Ils se détériorent après un certain temps.",
@@ -861,7 +931,9 @@
       "points": 33,
       "text": "On connaît Cézanne surtout pour ses paysages, mais le Musée d'Orsay montre, pour la première fois, une partie méconnue de l'œuvre de l'artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l'objet d'une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel.\nDès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu'une autre forme de paysage.",
       "textHtml": "<div class=\"py-6\">\n  <div class=\"border-t-4 border-black mb-8\"></div>\n  <div class=\"space-y-4 font-semibold italic text-left leading-relaxed\">\n    <p style=\"text-align: justify;\">On connaît Cézanne surtout pour ses paysages, mais le Musée d'Orsay montre, pour la première fois, une partie méconnue de l'œuvre de l'artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l'objet d'une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel.</p>\n    <p style=\"text-align: justify;\">Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu'une autre forme de paysage.</p>\n  </div>\n  <div class=\"border-t-4 border-black mt-8\"></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q36.png"
+      ],
       "question": "Que souligne cette exposition sur Paul Cézanne ?",
       "options": {
         "A": "L’influence de ses contemporains",
@@ -886,7 +958,9 @@
       "points": 33,
       "text": "Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité.\nSi l'automatisation a fait disparaître des emplois, elle en a aussi créé d'autres. Surtout, elle a bouleversé le fonctionnement de l’entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.",
       "textHtml": "<div class=\"text-left font-medium italic leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots ? Voilà qui est encore loin de la réalité.</p><p style=\"text-align: justify;\">Si l'automatisation a fait disparaître des emplois, elle en a aussi créé d'autres. Surtout, elle a bouleversé le fonctionnement de l’entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q37.png"
+      ],
       "question": "Quelle est la conséquence de la robotisation dans le monde professionnel ?",
       "options": {
         "A": "Elle a accru la compétitivité industrielle.",
@@ -910,7 +984,9 @@
       "points": 33,
       "text": "Une époque inimaginable pour un enfant d’aujourd’hui: ce temps où les parents n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour. Maintenant nous savons qu’il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed\">\n  <div class=\"border-t-4 border-black pt-8\">\n    <p class=\"mb-6\" style=\"text-align: justify;\"><span style=\"font-style: normal;\">Une époque inimaginable pour un enfant d’aujourd’hui: ce temps où les parents&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">n’avaient pas Internet et leur progéniture, pas de portable. Les parents les plus&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">au fait s’informaient sur le monde une, voire deux fois par jour. Maintenant&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nous savons qu’il va mal tout le temps. Chaque seconde, une mauvaise&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nouvelle tombe de l’autre bout du globe dans notre smartphone. En quelques&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">années, nous avons basculé dans un nouveau monde. Plus grand, immense&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">même, tissé de rencontres improbables et d’opportunités fabuleuses, mais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">tient à nous de dompter ce vertige.</span></span></p>\n    <div class=\"border-b-4 border-black mt-10 w-4/5 mx-auto\"></div>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q38.png"
+      ],
       "question": "Que constate ce journaliste ?",
       "options": {
         "A": "La dégradation des relations sociales à cause d’Internet.",
@@ -935,7 +1011,9 @@
       "points": 33,
       "text": "Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur quelques vers de Paul Éluard, livrant leur vision originale de son univers poétique.\nS’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série En sortant de l’école met en lumière l’œuvre d’un « apparent surréaliste » dont la notoriété est souvent, hélas, réduite au seul - et incontournable - poème Liberté… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur quelques vers de Paul Éluard, livrant leur vision originale de son univers poétique.</p><p style=\"text-align: justify;\">S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série En sortant de l’école met en lumière l’œuvre d’un&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« apparent surréaliste » dont la notoriété est souvent, hélas, réduite au seul - et incontournable - poème Liberté… Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-39/q39.png"
+      ],
       "question": "Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?",
       "options": {
         "A": "Il constitue une création artistique novatrice.",

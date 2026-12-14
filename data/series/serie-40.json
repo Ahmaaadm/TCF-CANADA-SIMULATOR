@@ -14,7 +14,9 @@
       "points": 3,
       "text": "Chère Mamie,\nCet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne. J’y ai fait du camping, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses ! J’ai rencontré Benjamin et ses copains. Nous avons fait du vélo ensemble, c’était super !\nJe t’embrasse !\nLaura",
       "textHtml": "<div class=\"text-left font-normal space-y-8\"><p>Chère Mamie,</p><p style=\"text-align: justify;\">Cet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">J’y ai fait du camping, j’ai profité des belles plages et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">j’ai mangé des crêpes bretonnes délicieuses !&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">J’ai rencontré Benjamin et ses copains. Nous avons fait&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">du vélo ensemble, c’était super !</span></p><p>Je t’embrasse&nbsp;!</p><p>Laura</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q1.png"
+      ],
       "question": "Pourquoi est-ce que Laura écrit ?",
       "options": {
         "A": "Pour proposer une promenade en bateau.",
@@ -39,7 +41,9 @@
       "points": 3,
       "text": "\"Sur le site Internet www.medico.fr, vous pouvez prendre rendez-vous rapidement avec un professionnel de santé. Vous pouvez aussi télécharger gratuitement l’application sur votre téléphone et avoir une consultation vidéo de chez vous.\"",
       "textHtml": "<div class=\"text-center font-normal space-y-8\">\n  <p>\"Sur le site Internet <span class=\"font-bold\">www.medico.fr</span>, vous&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pouvez prendre rendez-vous rapidement avec&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un professionnel de santé.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Vous pouvez aussi télécharger gratuitement&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’application sur votre téléphone et avoir une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">consultation vidéo de chez vous.\"</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q2.png"
+      ],
       "question": "Qu’est-ce qu’on peut faire sur ce site Internet ?",
       "options": {
         "A": "Commander des médicaments.",
@@ -63,7 +67,9 @@
       "points": 3,
       "text": "Thierry,\nPeux-tu passer à la boulangerie et prendre du pain pour le dîner ?\nBises.\nMichèle.",
       "textHtml": "<div class=\"space-y-8 font-normal text-left\">\n  <p>Thierry,</p>\n  <p>Peux-tu passer à la boulangerie&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et prendre du pain pour le dîner&nbsp;?</span></p>\n  <p>Bises.</p>\n  <p>Michèle.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q3.png"
+      ],
       "question": "Qu’est-ce que Michèle demande à Thierry ?",
       "options": {
         "A": "De faire un achat.",
@@ -85,7 +91,9 @@
       "points": 3,
       "text": "Vous souhaitez participer au festival des arts de la rue\n« Tours dans la rue » ?\nNous recherchons des personnes bénévoles pour s’occuper de l'organisation des concerts et spectacles du 31 mai au 2 juin.\nRenseignez-vous à la mairie de Tours.\nfestival-arts-rue@mairie_tours.com",
       "textHtml": "<div class=\"text-center font-normal space-y-8\">\n  <p>Vous souhaitez participer au festival des arts de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la rue&nbsp;</span></p><p><span class=\"font-bold\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« Tours dans la rue »</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\"> ?</span></p>\n  <p>Nous recherchons des personnes bénévoles&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pour s’occuper de l'organisation des concerts et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">spectacles du 31 mai au 2 juin.</span></p>\n  <p>Renseignez-vous à la mairie de Tours.</p>\n  <p class=\"font-bold\">festival-arts-rue@mairie_tours.com</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q4.png"
+      ],
       "question": "Qu’est-ce qu’on recherche ?",
       "options": {
         "A": "De l’aide pour un événement.",
@@ -109,7 +117,9 @@
       "points": 9,
       "text": "Résidence Bellevue\n☀️\nRue de l’Océan 25013 Mer Sur l’Isle\nFacture N°13\nEntreprise Jolifleur Bruxelles\nDésignation :\n• Nuit + petit déjeuner (3 nuits) × 250,00 euros\n• Parking sécurisé × gratuit\nMerci pour votre visite.",
       "textHtml": "<div class=\"space-y-6\">\n  <div class=\"border border-black p-6 inline-block\">\n    <div class=\"flex items-start justify-between gap-6 mb-4\">\n      <p class=\"font-bold\">Résidence Bellevue</p>\n      <p>☀️</p>\n    </div>\n    <p class=\"font-bold\">Rue de l’Océan 25013 Mer Sur l’Isle</p>\n  </div>\n\n  <div class=\"flex justify-end\">\n    <p>Facture N°13</p>\n  </div>\n\n  <div class=\"flex justify-end\">\n    <p class=\"font-bold\">Entreprise Jolifleur Bruxelles</p>\n  </div>\n\n  <div class=\"mt-6 space-y-4\">\n    <p>Désignation :</p>\n    <ul class=\"list-disc pl-8 space-y-4\">\n      <li>Nuit + petit déjeuner (3 nuits) × 250,00 euros</li>\n      <li>Parking sécurisé × gratuit</li>\n    </ul>\n  </div>\n\n  <p class=\"font-bold mt-6\">Merci pour votre visite.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q5.png"
+      ],
       "question": "Que doit payer l’entreprise Jolifleur ?",
       "options": {
         "A": "Un repas au restaurant.",
@@ -133,7 +143,9 @@
       "points": 9,
       "text": "ASSOCIATION En route pour l’école\nPour 92 euros, aidez des enfants à aller à l'école !\nPour beaucoup d’entre eux le collège est très loin : ils se lèvent très tôt et rentrent tard.\nAvec une bicyclette, ils pourraient y aller plus facilement.\nFaites un don à notre association pour leur offrir une bicyclette !",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-2\">ASSOCIATION En route pour l’école</p>\n  <div class=\"border-t border-black w-3/5 mx-auto mb-6\"></div>\n  <p class=\"mb-6\">Pour 92 euros, aidez des enfants à aller à l'école&nbsp;!</p>\n  <p class=\"mb-6\">Pour beaucoup d’entre eux le collège est très loin&nbsp;: ils se&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">lèvent très tôt et rentrent tard.</span></p>\n  <p class=\"mb-6\">Avec une bicyclette, ils pourraient y aller plus facilement.</p>\n  <p class=\"mb-2\">Faites un don à notre association pour leur offrir une&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">bicyclette&nbsp;!</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q6.png"
+      ],
       "question": "Qu’est-ce que cette association voudrait faire ?",
       "options": {
         "A": "Aider des familles en difficulté.",
@@ -157,7 +169,9 @@
       "points": 9,
       "text": "Vous parlez arabe, chinois, espagnol, etc. ?\nParticipez au pique-nique international et faites\nconnaissance avec des étudiants du monde entier !\nPréparez quelque chose à manger, les boissons\nsont offertes !\nRendez-vous au Jardin des Plantes, en face de\nl'université, le 25 mai.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"mb-6\">Vous parlez arabe, chinois, espagnol, etc. ?</p>\n  <p class=\"mb-6\">Participez au pique-nique international et faites</p>\n  <p class=\"mb-6\">connaissance avec des étudiants du monde entier !</p>\n  <p class=\"mb-6\">Préparez quelque chose à manger, les boissons</p>\n  <p class=\"mb-10\">sont offertes !</p>\n  <p class=\"font-bold mb-6\">Rendez-vous au Jardin des Plantes, en face de</p>\n  <p class=\"font-bold\">l'université, le 25 mai.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q7.png"
+      ],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "D’apprendre à cuisiner des plats.",
@@ -181,7 +195,9 @@
       "points": 9,
       "text": "Salut Lucie,\nJe t'écris de l'île d'Yeu où je passe une semaine formidable: plage, mer, soleil et surtout beaucoup de calme et de repos.\nJ'espère que tu vas bien, à bientôt.\nJe t'embrasse,\nAgathe.",
       "textHtml": "<div class=\"font-normal text-left\">\n  <p class=\"font-bold mb-8\" style=\"text-align: justify;\">Salut Lucie,</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Je t'écris de l'île d'Yeu où je passe une&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">semaine formidable: plage, mer, soleil et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">surtout beaucoup de calme et de repos.</span></p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">J'espère que tu vas bien, à bientôt.</p>\n  <div class=\"mb-10\">\n    <p class=\"font-bold\" style=\"text-align: justify;\">Je t'embrasse,</p><p class=\"font-bold\"><span style=\"font-weight: var(--font-weight-normal); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Agathe.</span></p></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q8.png"
+      ],
       "question": "Pourquoi Agathe écrit-elle ?",
       "options": {
         "A": "Pour annoncer son déménagement.",
@@ -203,7 +219,9 @@
       "points": 9,
       "text": "Studio Céline\nL'école de danse « Studio Céline » ouvre ses\nportes au public le 16 septembre.\nC’EST GRATUIT : venez essayer nos cours\ntoute la journée.\nAu programme : salsa, tango, danse moderne\net un goûter (boissons et gâteaux) !",
       "textHtml": "<div class=\"text-center\">\n  <div class=\"bg-gray-300 py-6 mb-6\">\n    <p class=\"font-normal tracking-[0.35em]\">Studio Céline</p>\n  </div>\n  <p class=\"mb-4\">L'école de danse « <span class=\"font-bold\">Studio Céline</span> » ouvre ses</p>\n  <p class=\"mb-4\">portes au public le 16 septembre.</p>\n  <p class=\"mb-4\">C’EST GRATUIT : venez essayer nos cours</p>\n  <p class=\"mb-4\">toute la journée.</p>\n  <p class=\"mb-4\">Au programme : salsa, tango, danse moderne</p>\n  <p>et un goûter (<span class=\"font-bold\">boissons et gâteaux</span>) !</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q9.png"
+      ],
       "question": "Qu’est-ce que cette école de danse propose ?",
       "options": {
         "A": "De participer à un concours.",
@@ -227,7 +245,9 @@
       "points": 9,
       "text": "La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ».\nDe jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules.\nLes gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.",
       "textHtml": "<div class=\"space-y-6\">\n  <p class=\"leading-relaxed text-left\" style=\"text-align: justify;\"><span class=\"font-bold float-left leading-none mr-4\">L</span>a commune de Saint-Brieuc participe au concours Europan sur le thème « <span class=\"font-bold\">De la gare à la mer</span> ».</p>\n  <p class=\"leading-relaxed text-left\" style=\"text-align: justify;\">De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules.</p>\n  <p class=\"leading-relaxed text-left\" style=\"text-align: justify;\">Les gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q10.png"
+      ],
       "question": "Quel est le but du concours Europan ?",
       "options": {
         "A": "Dessiner des bâtiments publics originaux.",
@@ -251,7 +271,9 @@
       "points": 15,
       "text": "🌹\nVous souhaitez vivre une expérience qui sort de l’ordinaire ?\nRéservez une nuit dans l’une de nos maisons dans les arbres ! Intérieur confortable, sensation d’aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !",
       "textHtml": "<div class=\"relative\">\n  <div class=\"mb-4\">\n    <div class=\"w-28 h-28 bg-yellow-300 flex items-center justify-center mb-2\">\n      <span class=\"font-bold\">🌹</span>\n    </div>\n  </div>\n  <div class=\"border-2 border-black p-6\">\n    <p class=\"font-bold text-left mb-4\">Vous souhaitez vivre une expérience qui sort de l’ordinaire ?</p>\n    <p class=\"text-left mb-3\" style=\"text-align: justify;\">Réservez une nuit dans l’une de nos maisons dans les arbres !&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Intérieur confortable, sensation d’aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !</span></p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q11.png"
+      ],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "De dormir au milieu de la nature.",
@@ -275,7 +297,9 @@
       "points": 15,
       "text": "CuisineAZ.com vous propose de gagner des\nappareils de cuisine qui facilitent la vie !\nN’hésitez pas, allez sur notre site, c’est\ngratuit !\nBonne chance !",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-8\"><span class=\"font-bold\">CuisineAZ.com</span> vous propose de gagner des</p>\n  <p class=\"mb-8\">appareils de cuisine qui facilitent la vie !</p>\n  <p class=\"mb-8\">N’hésitez pas, allez sur notre site, c’est</p>\n  <p class=\"mb-8\">gratuit !</p>\n  <p class=\"font-bold\">Bonne chance !</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q12.png"
+      ],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "De participer à un jeu.",
@@ -299,7 +323,9 @@
       "points": 15,
       "text": "MESSAGE\nDe... Ressources humaines\nÀ... Tout personnel\nChers collègues,\nVeuillez rendre au plus tard vendredi midi votre feuille de demande de congés.\nNous vous rappelons qu'il est essentiel pour le bon fonctionnement de notre société pendant la période estivale et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et remises le plus tôt possible à votre responsable.\nNous vous remercions de votre collaboration et nous vous souhaitons une bonne semaine.\nLa direction des ressources humaines.",
       "textHtml": "<div class=\"space-y-6\">\n  <p class=\"font-bold\">MESSAGE</p>\n  <div class=\"space-y-4\">\n    <p><span class=\"font-semibold\">De...</span> Ressources humaines</p>\n    <p><span class=\"font-semibold\">À...</span> Tout personnel</p>\n  </div>\n  <div class=\"space-y-6\">\n    <p class=\"font-bold\">Chers collègues,</p>\n    <p>Veuillez rendre au plus tard vendredi midi votre feuille de demande de congés.</p>\n    <p style=\"text-align: justify;\">Nous vous rappelons qu'il est essentiel pour le bon fonctionnement de notre société pendant la période estivale et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et remises le plus tôt possible à votre responsable.</p>\n    <p>Nous vous remercions de votre collaboration et nous vous souhaitons une bonne semaine.</p>\n    <p class=\"font-bold\">La direction des ressources humaines.</p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q13.png"
+      ],
       "question": "Dans ce message électronique, que demande-t-on aux employés ?",
       "options": {
         "A": "De participer à la vie de l’entreprise",
@@ -323,7 +349,9 @@
       "points": 15,
       "text": "Message aux locataires :\nJérôme, notre gardien, part bientôt à la retraite. Nous avons besoin d’aide pour préparer sa soirée de départ samedi à 20 h (décoration, cuisine…).\nSi vous voulez participer, appelez-nous au 07 34 34 21 09.\nLes voisins du premier étage.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-8\">Message aux locataires :</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Jérôme, notre gardien, part bientôt à la retraite. Nous&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">avons besoin d’aide pour préparer sa soirée de départ&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">samedi à 20 h </span><span class=\"font-bold\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">(décoration, cuisine…).</span></p>\n  <p class=\"mb-6\">Si vous voulez participer, appelez-nous au <span class=\"font-bold\"><span style=\"white-space:nowrap\">07 34 34 21 09</span>.</span></p>\n  <p class=\"font-bold\">Les voisins du premier étage.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q14.png"
+      ],
       "question": "Quel est le but de ce message ?",
       "options": {
         "A": "Demander de l’aide",
@@ -345,7 +373,9 @@
       "points": 15,
       "text": "Vous avez besoin d'aller à l'aéroport de Marseille ?\nLe parking coûte trop cher ?\nAvec notre société, payez seulement le nombre de kilomètres nécessaires.\nAppelez-nous tous les jours, 24 h sur 24.",
       "textHtml": "<div class=\"text-center\">\n  <div class=\"border-t border-black w-3/5 mx-auto mb-8\" style=\"text-align: left;\"></div>\n  <p class=\"mb-8\" style=\"text-align: left;\">Vous avez besoin d'aller à l'aéroport de Marseille ?</p><p class=\"mb-8\" style=\"text-align: left;\">&nbsp;Le&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">parking coûte trop cher ?&nbsp;</span></p><p class=\"mb-8\" style=\"text-align: left;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Avec notre société, payez&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">seulement le nombre de kilomètres nécessaires.</span></p>\n  <p style=\"text-align: left;\">Appelez-nous tous les jours, <span class=\"font-bold\">24 h sur 24.</span></p>\n  <div class=\"border-t border-black w-3/5 mx-auto mt-8\"></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q15.png"
+      ],
       "question": "Quel service propose cette société ?",
       "options": {
         "A": "Acheter un billet d’avion",
@@ -370,7 +400,9 @@
       "points": 15,
       "text": "Notre hôtel vous offre 5 chambres de charme.\nSitué à 5 minutes seulement du centre-ville, il\nvous permettra d'explorer les principaux\nsites touristiques à pied ou à vélo. Chaque\nchambre est équipée de la TV par câble et de\nl’air conditionné.",
       "textHtml": "<div class=\"font-bold text-left space-y-8\"><p>Notre hôtel vous offre 5 chambres de charme.</p><p>Situé à 5 minutes seulement du centre-ville, il</p><p>vous permettra d'explorer les principaux</p><p>sites touristiques à pied ou à vélo. Chaque</p><p>chambre est équipée de la TV par câble et de</p><p>l’air conditionné.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q16.png"
+      ],
       "question": "Quel est le point fort de cet hôtel ?",
       "options": {
         "A": "Il dispose de chambres spacieuses.",
@@ -394,7 +426,9 @@
       "points": 15,
       "text": "Mal de tête, de ventre ou de dos, allergies... Combien de fois ces petits désagréments du quotidien vous ont-ils conduit à consulter votre médecin ? Un neurochirurgien parisien a imaginé une application capable de fournir un pré-diagnostic et de conseiller la personne sur la marche à suivre à partir d’une série de questions. « Bien sûr, il ne s’agit pas de remplacer les médecins généralistes ou les spécialistes », rassure le créateur. L’idée est simplement de faire un tri entre les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes, et les maladies plus graves qui nécessitent une visite médicale.\n(D'après Sciences Humaines)",
       "textHtml": "<div class=\"space-y-6 font-semibold text-left\"><p style=\"text-align: justify;\">Mal de tête, de ventre ou de dos, allergies... Combien de fois ces petits&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">désagréments du quotidien vous ont-ils conduit à consulter votre médecin&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">? Un neurochirurgien parisien a imaginé une application capable de fournir&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un pré-diagnostic et de conseiller la personne sur la marche à suivre à&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">partir d’une série de questions. « Bien sûr, il ne s’agit pas de remplacer les&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">médecins généralistes ou les spécialistes », rassure le créateur. L’idée est&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">simplement de faire un tri entre les petits maux du quotidien, qui peuvent&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">être traités par les gens eux-mêmes, et les maladies plus graves qui&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nécessitent une visite médicale.</span></p><p class=\"text-right mt-6\">(D'après Sciences Humaines)</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q17.png"
+      ],
       "question": "Que permet cette application ?",
       "options": {
         "A": "A. D’acheter des médicaments sans ordonnance.",
@@ -418,7 +452,9 @@
       "points": 15,
       "text": "Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ?\nHajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans. Dans son reportage, la star n’est pas le château mais ceux qui le construisent et qui racontent leur envie d’exercer un métier manuel.\nBeaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.",
       "textHtml": "<div class=\"space-y-8 font-semibold text-left\">\n  <p style=\"text-align: justify;\">Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge. Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ?</p>\n  <p style=\"text-align: justify;\">Hajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans. Dans son reportage, la star n’est pas le château mais ceux qui le construisent et qui racontent leur envie d’exercer un métier manuel.</p>\n  <p style=\"text-align: justify;\">Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q18.png"
+      ],
       "question": "Sur quel aspect du chantier de Guédelon Hajera Mohammad a-t-elle mis l’accent ?",
       "options": {
         "A": "Le rôle joué par les historiens.",
@@ -442,7 +478,9 @@
       "points": 15,
       "text": "Par une erreur d’inattention en réservant leurs billets via Internet, trois touristes étrangers ont découvert la campagne verdoyante de Rodez, en France, au lieu des plages ensoleillées de Rhodes, en Grèce. Ils ont en effet confondu les deux destinations. Ils ont donc pris l’avion pour se rendre sur l’île grecque et c’est avec surprise qu’ils ont atterri à Rodez, dans l’Aveyron. C’est joli aussi, mais il n’y a pas la mer ! Selon l’aéroport, une dizaine de touristes vivent ce type d’aventure chaque année.",
       "textHtml": "<div class=\"space-y-6 font-semibold text-left\">\n  <div class=\"flex\">\n    <div class=\"mr-4 text-left\" style=\"text-align: justify;\"><br></div>\n    <div class=\"space-y-6\">\n      <p style=\"text-align: justify;\">Par une erreur d’inattention en réservant leurs billets via Internet,&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">trois touristes étrangers ont découvert la campagne verdoyante de&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Rodez, en France, au lieu des plages ensoleillées de Rhodes, en Grèce.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ils ont en effet confondu les deux destinations.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ils ont donc pris l’avion pour se rendre sur l’île grecque et c’est avec&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">surprise qu’ils ont atterri à Rodez, dans l’Aveyron.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est joli aussi, mais il n’y a pas la mer !&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Selon l’aéroport, une dizaine de touristes vivent ce type d’aventure&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chaque année.</span></p>\n    </div>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q19.png"
+      ],
       "question": "Pourquoi ces touristes sont-ils arrivés à Rodez ?",
       "options": {
         "A": "La compagnie aérienne a annulé le vol en Grèce.",
@@ -466,7 +504,9 @@
       "points": 21,
       "text": "Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.\n« Papa, le fromage, il est dur !!!… »\nDimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père.\nEn fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer.\n(Source : Ouest France)",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p style=\"text-align: justify;\">Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.</p>\n  <p class=\"font-bold\" style=\"text-align: justify;\">« Papa, le fromage, il est dur !!!… »</p>\n  <p style=\"text-align: justify;\">Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« Comme s’il voulait vomir », raconte Yann, son père.</span></p>\n  <p style=\"text-align: justify;\">En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer.</p>\n  <p class=\"text-right italic\" style=\"text-align: right;\">(Source : Ouest France)</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q20.png"
+      ],
       "question": "Qu’est-il arrivé à Youenn ?",
       "options": {
         "A": "Il a avalé un mauvais morceau de fromage.",
@@ -490,7 +530,9 @@
       "points": 21,
       "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est « le retour à la terre ». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
       "textHtml": "<div class=\"text-center font-bold mb-8\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.</div><div class=\"space-y-6 font-normal\"><p style=\"text-align: justify;\">Cette dénomination date des années 70 : c’est « le retour à la terre ».&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Alors que la désertification des campagnes se poursuit, un mouvement&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de population inverse s’opère. Il concerne des personnes jeunes, sans&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">enfant, portant les valeurs contestataires de mai 68. Issues de toutes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les classes sociales, elles ne recherchent pas spécialement le confort.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Elles veulent avant tout vivre une expérience, ce qui les différencie de la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">population locale et ne facilite pas leur intégration.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q21.png"
+      ],
       "question": "Que veulent les néo-ruraux ?",
       "options": {
         "A": "Accéder à la propriété privée",
@@ -514,7 +556,9 @@
       "points": 21,
       "text": "Le « moustique urbain », c’est son nom, qui hibernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui pondent dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter. Ce qui donne des moustiques de taille XXL...",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">Le « <span class=\"font-bold\">moustique urbain</span> », c’est son nom, qui hibernait&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">depuis octobre, s’est réveillé plus tôt. Et une fois&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’attaque, les mâles sont immédiatement allés féconder&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les femelles, qui pondent dans les eaux stagnantes usées&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qui leur servent de nurseries et que, plus il fait chaud, plus&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">il y a de quoi profiter. Ce qui donne des moustiques de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">taille XXL...</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q22.png"
+      ],
       "question": "Pourquoi les moustiques sont-ils plus gros que d’habitude ?",
       "options": {
         "A": "Parce qu’il y a eu des pluies importantes.",
@@ -539,7 +583,9 @@
       "points": 21,
       "text": "L’enfant fréquente le musée par obligation, avec ses parents ou son instituteur. L’adulte le vit par plaisir. Entre les deux, rien.\nChez l’ado, la perspective de franchir ses portes, même gratuitement, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace. Les jeunes deviennent aujourd’hui pour les musées une cible prioritaire. Mais les inciter à venir n’est pas facile.\nLa culture Internet a bouleversé leur relation au savoir. Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. Le temps est venu de réfléchir à de nouvelles approches adaptées à ce public.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\"><span class=\"font-bold\">L</span><span>’enfant fréquente le musée par obligation, avec ses parents ou son instituteur. L’adulte le vit par plaisir. Entre les deux, rien.</span></p><p style=\"text-align: justify;\">Chez l’ado, la perspective de franchir ses portes, même gratuitement, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace. Les jeunes deviennent aujourd’hui pour les musées une cible prioritaire. Mais les inciter à venir n’est pas facile.</p><p style=\"text-align: justify;\">La culture Internet a bouleversé leur relation au savoir. Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. Le temps est venu de réfléchir à de nouvelles approches adaptées à ce public.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q23.png"
+      ],
       "question": "Que suggère l’auteur pour attirer le jeune public au musée ?",
       "options": {
         "A": "D’analyser les moyens de séduire les jeunes.",
@@ -563,7 +609,9 @@
       "points": 21,
       "text": "Le télétravail peut être bénéfique dans la mesure où le télétravailleur développe des compétences de planification et d’autogestion. Toutefois, pour qu’il soit vraiment profitable, il faut que ses modalités soient clairement définies par l’entreprise. Sinon, un climat de méfiance entre collègues, voire de rejet, risque de s’installer et d’inciter les télétravailleurs à s’investir plus intensément que nécessaire. Par ailleurs, le télétravail rend la frontière entre domaine familial et univers professionnel plus floue, il est difficile de déconnecter de l’un ou de l’autre.\nSur ce point, les chercheurs observent une différence entre les télétravailleurs qui ont beaucoup de responsabilités familiales, et ceux qui en ont moins : les premiers connaissent plus de conflits en télétravail que les seconds.\n(D’après scienceshumaines.com)",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">Le télétravail peut être bénéfique dans la mesure où le télétravailleur développe des compétences de planification et d’autogestion. Toutefois, pour qu’il soit vraiment profitable, il faut que ses modalités soient clairement définies par l’entreprise. Sinon, un climat de méfiance entre collègues, voire de rejet, risque de s’installer et d’inciter les télétravailleurs à s’investir plus intensément que nécessaire. Par ailleurs, le télétravail rend la frontière entre domaine familial et univers professionnel plus floue, il est difficile de déconnecter de l’un ou de l’autre.</p><p style=\"text-align: justify;\">Sur ce point, les chercheurs observent une différence entre les télétravailleurs qui ont beaucoup de responsabilités familiales, et ceux qui en ont moins : les premiers connaissent plus de conflits en télétravail que les seconds.</p><p class=\"text-right font-semibold\" style=\"text-align: justify;\">(D’après scienceshumaines.com)</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q24.png"
+      ],
       "question": "Que constate l’auteur de l’article à propos des télétravailleurs ?",
       "options": {
         "A": "Ils doivent être attentifs aux risques de l’isolement.",
@@ -587,7 +635,9 @@
       "points": 21,
       "text": "« Suggéré par la France, le Label du patrimoine européen met l’accent sur l’histoire des pays et sur la contribution des lieux à l’unité de l’Europe. Il est décerné par l’Union européenne à des sites choisis pour leur valeur symbolique et leur rôle historique. Ainsi, le quartier européen de Strasbourg a-t-il reçu ce label. Cette initiative a pour objectif d’aider les citoyens européens à mieux comprendre les idéaux de l’Europe, à mieux connaître leur patrimoine culturel commun, à mieux cerner les valeurs démocratiques qui sous-tendent le processus d’intégration européenne. Elle a également vocation à sensibiliser les citoyens, notamment les jeunes, aux droits de l’homme et à renforcer le dialogue interculturel par l’éducation artistique et civilisationnelle. »",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">« Suggéré par la France, le Label du patrimoine européen met l’accent sur l’histoire des pays et sur la contribution des lieux à l’unité de l’Europe.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Il est décerné par l’Union européenne à des sites choisis pour leur valeur symbolique et leur rôle historique. Ainsi, le quartier européen de Strasbourg a-t-il reçu ce label.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Cette initiative a pour objectif d’aider les citoyens européens à mieux comprendre les idéaux de l’Europe, à mieux connaître leur patrimoine culturel commun, à mieux cerner les valeurs démocratiques qui sous-tendent le processus d’intégration européenne.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Elle a également vocation à sensibiliser les citoyens, notamment les jeunes, aux droits de l’homme et à renforcer le dialogue interculturel par l’éducation artistique et civilisationnelle. »</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q25.png"
+      ],
       "question": "Quel est l’intérêt de ce label ?",
       "options": {
         "A": "Développer une identité commune.",
@@ -611,7 +661,9 @@
       "points": 21,
       "text": "Les salariés européens seraient 74 % à songer à se reconvertir, et seuls 8 % se déclarent satisfaits de leur carrière. La crise économique actuelle, loin de décourager les aspirants au changement, semble même précipiter les réorientations professionnelles volontaires.\nCe mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’une autre vie est possible est admise dans tous les niveaux de la société.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Les salariés européens seraient <span class=\"font-bold\">74 %</span> à songer à se reconvertir, et seuls <span class=\"font-bold\">8 %</span> se déclarent satisfaits de leur carrière. La crise économique actuelle, loin de décourager les aspirants au changement, semble même précipiter les réorientations professionnelles volontaires.</p>\n  <p style=\"text-align: justify;\">Ce mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’une autre vie est possible est admise dans tous les niveaux de la société.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q26.png"
+      ],
       "question": "Quel phénomène associé à la crise économique est décrit dans ce texte ?",
       "options": {
         "A": "La lutte pour le maintien du niveau des salaires.",
@@ -635,7 +687,9 @@
       "points": 21,
       "text": "CACHE-CACHE GÉANT\nUn magasin de meubles, membre d’une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour interrompre une partie de cache-cache lancée via les réseaux sociaux et intéressant plusieurs milliers de personnes.\nIronie de l’histoire, c’est pourtant la chaîne elle-même qui avait lancé la mode en proposant des jeux dans certains de ses magasins. 500 personnes y avaient alors participé.\nUn succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, sans l’autorisation de la firme.",
       "textHtml": "<div class=\"text-center font-bold mb-6\" style=\"text-align: center;\"><u>CACHE-CACHE GÉANT</u></div><div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Un magasin de meubles, membre d’une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour interrompre une partie de cache-cache lancée via les réseaux sociaux et intéressant plusieurs milliers de personnes.</p><p style=\"text-align: justify;\">Ironie de l’histoire, c’est pourtant la chaîne elle-même qui avait lancé la mode en proposant des jeux dans certains de ses magasins. <span class=\"font-bold\">500 personnes</span> y avaient alors participé.</p><p style=\"text-align: justify;\">Un succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, sans l’autorisation de la firme.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q27.png"
+      ],
       "question": "« De quoi est-il question dans cet article ? »",
       "options": {
         "A": "D’un rassemblement de clients mécontents",
@@ -660,7 +714,9 @@
       "points": 21,
       "text": "Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s'afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.\nLe nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d'un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s'aimer pour aimer quelqu'un d'autre.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4 leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-bold\">S</span>oyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s'afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.</p>\n  <p class=\"mb-4 leading-relaxed\" style=\"text-align: justify;\">Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d'un grand bonheur croisé in extremis.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s'aimer pour aimer quelqu'un d'autre.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q28.png"
+      ],
       "question": "Quelle tendance est dans l'air du temps ?",
       "options": {
         "A": "Commencer une thérapie.",
@@ -684,7 +740,9 @@
       "points": 21,
       "text": "Selon une ancienne théorie sur la différence entre cerveau gauche et cerveau droit, les individus pourraient être classés selon leur dominance hémisphérique. Les « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs. S'il existe bel et bien une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d'activité en cours. Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, le langage fait appel le plus souvent à des neurones situés dans l'hémisphère gauche.\nD'après Sciences Humaines",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p style=\"text-align: justify;\">Selon une ancienne théorie sur la différence entre cerveau gauche et cerveau droit, les individus pourraient être classés selon leur dominance hémisphérique.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Les « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">S'il existe bel et bien une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d'activité en cours. Par exemple, chez 99 % des droitiers et plus de 70 % des gauchers, le langage fait appel le plus souvent à des neurones situés dans l'hémisphère gauche.</span></p>\n  <p class=\"font-semibold text-right\" style=\"text-align: left;\"><i><u>D'après Sciences Humaines</u></i></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q29.png"
+      ],
       "question": "Qu’apprend-on sur le cerveau ?",
       "options": {
         "A": "Il est stimulé en phase d’apprentissage du langage.",
@@ -708,7 +766,9 @@
       "points": 26,
       "text": "À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à Internet.\nCette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias.\nEn effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle.\nIl est donc absolument nécessaire de développer des médias-relais et d’éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images.\nD’après scienceshumaines.com",
       "textHtml": "<div class=\"text-left font-normal space-y-6\"><p style=\"text-align: justify;\">À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à Internet.</p><p style=\"text-align: justify;\">Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias.</p><p style=\"text-align: justify;\">En effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle.</p><p style=\"text-align: justify;\">Il est donc absolument nécessaire de développer des médias-relais et d’éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images.</p><p class=\"text-right\" style=\"text-align: justify;\"><u><i>D’après scienceshumaines.com</i></u></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q30.png"
+      ],
       "question": "Quel problème évoque le journaliste ?",
       "options": {
         "A": "L’information est trop rarement contrôlée à sa source.",
@@ -732,7 +792,9 @@
       "points": 26,
       "text": "Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.\nMais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques, et faire la sieste devient une transgression.\nRituel de l’été, le petit somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.</p>\n  <p style=\"text-align: justify;\">Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques, et faire la sieste devient une transgression.</p>\n  <p style=\"text-align: justify;\">Rituel de l’été, le petit somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q31.png"
+      ],
       "question": "Que suggère l’auteur au sujet de la sieste ?",
       "options": {
         "A": "Elle devrait être réservée aux périodes de congés.",
@@ -757,7 +819,9 @@
       "points": 26,
       "text": "Le numérique bouleverse profondément l'enseignement mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n'existe de détenteur ultime du savoir.\nAinsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Le numérique bouleverse profondément l'enseignement mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n'existe de détenteur ultime du savoir.</p><p style=\"text-align: justify;\">Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non réciter bêtement des connaissances.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q32.png"
+      ],
       "question": "Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?",
       "options": {
         "A": "Développer leur esprit critique",
@@ -781,7 +845,9 @@
       "points": 26,
       "text": "Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix risqueraient d’être robotisés d’ici vingt ans. Trois millions d’emplois pourraient être détruits. Qu’en est-il en réalité ? À n’en pas douter, la révolution numérique a déjà conduit à la suppression de nombreux emplois. Mais elle en a créé de nouveaux aussi. Le paysage de l'emploi sera certainement impacté par une nouvelle génération de machines. Cependant, la vérité est que personne ne peut anticiper l’avenir technologique à l’horizon de dix ou vingt ans et encore moins mesurer ses conséquences sur l'emploi.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-8\">\n  <p style=\"text-align: justify;\">Une étude récente alerte sur les risques que la révolution digitale fait&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">peser sur les emplois : quatre postes sur dix risqueraient d’être robotisés&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’ici vingt ans. Trois millions d’emplois pourraient être détruits. Qu’en&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">est-il en réalité ? À n’en pas douter, la révolution numérique a déjà conduit&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à la suppression de nombreux emplois. Mais elle en a créé de nouveaux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">aussi. Le paysage de l'emploi sera certainement impacté par une nouvelle&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">génération de machines. Cependant, la vérité est que personne ne peut&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">anticiper l’avenir technologique à l’horizon de dix ou vingt ans et encore&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">moins mesurer ses conséquences sur l'emploi.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q33.png"
+      ],
       "question": "Quelle est la position de l’auteur au sujet de cette étude ?",
       "options": {
         "A": "Il critique la méthodologie utilisée.",
@@ -806,7 +872,9 @@
       "points": 26,
       "text": "Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, reprennent du service, notamment dans les fictions, essais et ouvrages historiques. Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136 000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su s’emparer du filon. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.\nPendant des années, on a cantonné la sorcellerie au rayon ésotérisme. Mais, depuis quelques mois, on assiste à sa consécration dans la littérature que les éditeurs mettent en avant à la rentrée littéraire.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, reprennent du service, notamment dans les fictions, essais et ouvrages historiques. Après le best-seller de Mona Chollet, « Sorcières, la puissance invaincue des femmes », écoulé à plus de 136&nbsp;000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su s’emparer du filon. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d’abord d’un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d’Albin Michel.</p><p style=\"text-align: justify;\">Pendant des années, on a cantonné la sorcellerie au rayon ésotérisme. Mais, depuis quelques mois, on assiste à sa consécration dans la littérature que les éditeurs mettent en avant à la rentrée littéraire.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q34.png"
+      ],
       "question": "Qu’explique ce journaliste sur les sorcières dans la littérature ?",
       "options": {
         "A": "Elles bénéficient d’un effet de mode.",
@@ -830,7 +898,9 @@
       "points": 26,
       "text": "Ceux qui l'ont vu cet été aux Francofolies n'en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l'assistance. Il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge. Les ritournelles des années 1970 l'avaient propulsé à son époque sur le devant de la scène, avec l'image d'un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Ceux qui l'ont vu cet été aux Francofolies n'en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l'assistance. Il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge. Les ritournelles des années 1970 l'avaient propulsé à son époque sur le devant de la scène, avec l'image d'un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q35.png"
+      ],
       "question": "Pourquoi Joseph Many a-t-il tardé à revenir sur scène ?",
       "options": {
         "A": "Il se sentait trop vieux pour les tournées.",
@@ -854,7 +924,9 @@
       "points": 33,
       "text": "Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ?\n«C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. Mais ce n’était pas qu’un peuple de valeureux guerriers, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, pacifique par nature. S'ils sont cultivateurs, les Gaulois sont aussi habiles commerçants. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses.»\nQu'en est-il alors de cette réputation de bagarreurs qu’on leur prête facilement ? « Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, comme à toutes les époques. »",
       "textHtml": "<div class=\"space-y-8\">\n  <p class=\"font-bold text-left\" style=\"text-align: justify;\">Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ?</p>\n  <div class=\"space-y-6 text-left font-normal\">\n    <p style=\"text-align: justify;\">«C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. Mais ce n’était pas qu’un peuple de valeureux guerriers, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, pacifique par nature. S'ils sont cultivateurs, les Gaulois sont aussi habiles commerçants. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses.»</p>\n    <p style=\"text-align: justify;\">Qu'en est-il alors de cette réputation de bagarreurs qu’on leur prête facilement ? « Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, comme à toutes les époques. »</p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q36.png"
+      ],
       "question": "Que remet en cause cet article à propos des Gaulois ?",
       "options": {
         "A": "Leur capacité à négocier.",
@@ -878,7 +950,9 @@
       "points": 33,
       "text": "Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : avant même que je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape quelques lettres et le moteur de recherche nous dit déjà ce qu’on veut savoir.\nL’un des dangers est de conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité. La curiosité consiste justement à essayer de dépasser ses attentes. Aller vers le bizarre, l’étonnant, le non-aligné.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-8\">\n  <p>Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : avant même que je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape quelques lettres et le moteur de recherche nous dit déjà ce qu’on veut savoir.</p>\n  <p>L’un des dangers est de conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité. La curiosité consiste justement à essayer de dépasser ses attentes. Aller vers le bizarre, l’étonnant, le non-aligné.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q37.png"
+      ],
       "question": "Que dénonce la personne interviewée à propos des moteurs de recherche Internet ?",
       "options": {
         "A": "Ils étouffent le libre-arbitre.",
@@ -902,7 +976,9 @@
       "points": 33,
       "text": "« La rhétorique de préservation de la planète est désormais omniprésente dans le discours public, elle capte l’attention des électeurs et des consommateurs. Parfois, elle relève d’une pratique qui consiste à utiliser l’argument écologique dans le seul but d’améliorer son image et qui ne date pas d’hier, si l’on pense au principe très répandu de coller un logo en forme de petite fleur ou d’ours polaire sur un emballage vert ou brun pour rassurer quant à l’origine du produit. Le bon sens et l’instinct permettent quasi toujours de déjouer les cas les plus flagrants, mais d’autres messages sont plus ambigus. Dans ce contexte, une poignée de journalistes économiques et scientifiques ont élaboré un manuel permettant de déceler de tels cas d’écoblanchiment. »",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">« La rhétorique de préservation de la planète est désormais omniprésente dans le discours public, elle capte l’attention des électeurs et des consommateurs.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Parfois, elle relève d’une pratique qui consiste à utiliser l’argument écologique dans le seul but d’améliorer son image et qui ne date pas d’hier, si l’on pense au principe très répandu de coller un logo en forme de petite fleur ou d’ours polaire sur un emballage vert ou brun pour rassurer quant à l’origine du produit.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Le bon sens et l’instinct permettent quasi toujours de déjouer les cas les plus flagrants, mais d’autres messages sont plus ambigus. Dans ce contexte, une poignée de journalistes économiques et scientifiques ont élaboré un manuel permettant de déceler de tels cas d’écoblanchiment. »</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q38.png"
+      ],
       "question": "Que critique cet article ?",
       "options": {
         "A": "A. Les évolutions des régimes alimentaires.",
@@ -926,7 +1002,9 @@
       "points": 33,
       "text": "« Né sous la plume de Georges Simenon il y a 90 ans, le commissaire Maigret a été le héros de 75 romans et de 28 nouvelles. Sa silhouette massive aura hanté les couloirs du 36, quai des Orfèvres de 1931 à 1972. Armé de sa pipe et d’une intuition affûtée, le commissaire Jules Maigret continue de séduire lecteurs et spectateurs quatre-vingt-dix ans après sa naissance. Jacques Santamaria, scénariste et adaptateur de plusieurs enquêtes de Maigret, confie : “Simenon décrit quelqu’un qui ressemble à un monolithe immobile, alors que son héros est intellectuellement toujours en mouvement, son esprit est un rouage infini, il enregistre, réfléchit, analyse sans cesse.” »",
       "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p style=\"text-align: justify;\">« Né sous la plume de Georges Simenon il y a 90 ans, le commissaire Maigret a&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">été le héros de 75 romans et de 28 nouvelles. Sa silhouette massive aura hanté&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les couloirs du 36, quai des Orfèvres de 1931 à 1972. Armé de sa pipe et d’une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">intuition affûtée, le commissaire Jules Maigret continue de séduire lecteurs et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">spectateurs quatre-vingt-dix ans après sa naissance. Jacques Santamaria,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">scénariste et adaptateur de plusieurs enquêtes de Maigret, confie : “Simenon&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">décrit quelqu’un qui ressemble à un monolithe immobile, alors que son héros&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">est intellectuellement toujours en mouvement, son esprit est un rouage infini,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">il enregistre, réfléchit, analyse sans cesse.” »</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-40/q39.png"
+      ],
       "question": "Que souligne Jacques Santamaria chez ce héros ?",
       "options": {
         "A": "La diversité de ses enquêtes.",

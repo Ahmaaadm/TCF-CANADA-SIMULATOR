@@ -14,7 +14,9 @@
       "points": 3,
       "text": "Marion,\nTu veux passer à la maison ce soir pour boire un verre ?\nOn peut aussi dîner ensemble et regarder un film.\nBisous, Stéphane",
       "textHtml": "<div class=\"text-left leading-relaxed space-y-4\">\n  <p>Marion,</p>\n  <p>Tu veux passer à la maison ce soir pour boire un verre ?</p>\n  <p>On peut aussi dîner ensemble et regarder un film.</p>\n  <p>Bisous, Stéphane</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q1.png"
+      ],
       "question": "Où Marion est-elle invitée ?",
       "options": {
         "A": "Au cinéma.",
@@ -38,7 +40,9 @@
       "points": 3,
       "text": "De: standard@entreprise.fr\nÀ: duvaljulie@eentreprise.fr\nObjet: message urgent\nRappelez monsieur Durand au\n01 47 38 91 88",
       "textHtml": "<div class=\"space-y-6\">\n  <div class=\"space-y-3\">\n    <p><span class=\"font-semibold italic\">De:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">standard@entreprise.fr</span></p>\n    <p><span class=\"font-semibold italic\">À:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">duvaljulie@eentreprise.fr</span></p>\n    <p><span class=\"font-semibold italic\">Objet:</span> message urgent</p>\n  </div>\n  <div class=\"border-2 border-black px-6 py-4 space-y-4\">\n    <p>Rappelez monsieur Durand au</p>\n    <p class=\"font-semibold italic\"><span style=\"white-space:nowrap\">01 47 38 91 88</span></p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q2.png"
+      ],
       "question": "Que doit faire la destinataire de ce message ?",
       "options": {
         "A": "Téléphoner au numéro donné.",
@@ -63,7 +67,9 @@
       "points": 3,
       "text": "Cours de cuisine au restaurant Chez nous !\nOuverts aux petits et grands.\nPour réserver, appelez le 04 25 69 35 14. Rendez-vous tous les mercredis de 16h30 à 18h, au 25 rue de la Grange, Bagneux.",
       "textHtml": "<div class=\"text-center font-normal italic space-y-6\">\n  <p style=\"text-align: left;\">Cours de cuisine au&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">restaurant Chez nous&nbsp;!</span></p>\n  <p style=\"text-align: left;\">Ouverts aux petits et&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">grands.&nbsp;</span></p><p style=\"text-align: left;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Pour réserver,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">appelez le </span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; white-space: nowrap;\">04 25 69 35&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">14. Rendez-vous tous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les mercredis de 16h30&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à 18h, au 25 rue de la </span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Grange, Bagneux.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q3.png"
+      ],
       "question": "Comment est-ce qu'on peut s'inscrire à cette activité ?",
       "options": {
         "A": "Par courrier.",
@@ -87,7 +93,9 @@
       "points": 3,
       "text": "Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier. Ils ont reçu 8000 réponses. L'instituteur explique : « En classe, les élèves cherchent d'où viennent les cartes et ils découvrent des capitales et des pays. »",
       "textHtml": "<div class=\"font-normal italic\"><p style=\"text-align: justify;\">Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier. Ils ont reçu 8000 réponses. L'instituteur explique&nbsp;: «&nbsp;En classe, les élèves cherchent d'où viennent les cartes et ils découvrent des capitales et des pays.&nbsp;»</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q4.png"
+      ],
       "question": "Qu'est-ce que ces élèves font avec les cartes postales?",
       "options": {
         "A": "Ils apprennent la géographie.",
@@ -111,7 +119,9 @@
       "points": 9,
       "text": "VISITE DU CHÂTEAU\nGratuit pour les moins de 12 ans.",
       "textHtml": "<div style=\"background: linear-gradient(to right, #bfdbfe, #60a5fa, #1e40af); padding: 3.5rem 2rem; text-align: center;\">\n  <p class=\"font-semibold italic\" style=\"margin-bottom: 2rem; color: #000;\">VISITE DU CHÂTEAU</p>\n  <p class=\"font-semibold italic\" style=\"color: #000;\">Gratuit pour les moins de 12 ans.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q5.png"
+      ],
       "question": "Quelle est l'information affichée sur ce panneau ?",
       "options": {
         "A": "Une adresse.",
@@ -135,7 +145,9 @@
       "points": 9,
       "text": "Le 21 mars prochain, l'événement Goût de France sera organisé dans des restaurants du monde entier. 2000 chefs préparent un dîner avec les meilleures spécialités de la cuisine française.\nChoisissezvitevotretablesur:\nhttp://france.fr/fr/gout-france-good-france",
       "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\">Le 21 mars prochain, l'événement Goût de France sera organisé dans des restaurants du monde entier. 2000 chefs préparent un dîner avec les meilleures spécialités de la cuisine française.</p>\n  <p class=\"font-bold italic\" style=\"display: flex; justify-content: space-between;\"><span>Choisissez</span><span>vite</span><span>votre</span><span>table</span><span>sur:</span></p>\n  <p class=\"font-bold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">http://france.fr/fr/gout-france-good-france</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q6.png"
+      ],
       "question": "Qu'est-ce qui est proposé aux lecteurs de cette annonce?",
       "options": {
         "A": "De cuisiner avec des professionnels.",
@@ -159,7 +171,9 @@
       "points": 9,
       "text": "Je propose un 3 pièces en colocation à partir du 1er septembre. Proche de la gare Montparnasse, chauffage au gaz, un salon et 2 chambres. Je recherche une personne sérieuse, de préférence en école de commerce pour préparer les examens ensemble. Si vous êtes intéressé(e), appelez Rémi au 01.56.84.92.37.",
       "textHtml": "<div class=\"font-normal leading-relaxed\"><p style=\"text-align: justify;\">Je propose un 3 pièces en colocation à partir du 1er septembre. Proche de la gare Montparnasse, chauffage au gaz, un salon et 2 chambres. Je recherche une personne sérieuse, de préférence en école de commerce pour préparer les examens ensemble. <span class=\"font-semibold italic\">Si vous êtes intéressé(e), appelez Rémi au 01.56.84.92.37.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q7.png"
+      ],
       "question": "À qui s'adresse cette annonce ?",
       "options": {
         "A": "À un commerçant.",
@@ -183,7 +197,9 @@
       "points": 9,
       "text": "Chers étudiants,\nNous avons le plaisir de vous informer que notre centre vous offre au moins 10 % sur le prix de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour un stage d'une ou plusieurs semaines de juin à septembre.\nVous trouverez le calendrier et le programme des\nformations sur notre site : www.coursdefrançais.org\nCordialement,\nLa responsable des cours",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold italic mb-8\" style=\"text-align: justify;\">Chers étudiants,</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Nous avons le plaisir de vous informer que notre centre&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vous offre au moins 10 % sur le prix de ses cours de français.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Vous pouvez bénéficier de cette offre spéciale pour un stage&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d'une ou plusieurs semaines de juin à septembre.</span></p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Vous trouverez le calendrier et le programme des</p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">formations sur notre site : <span class=\"font-bold italic\">www.coursdefrançais.org</span></p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">Cordialement,</p>\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">La responsable des cours</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q8.png"
+      ],
       "question": "Dans ce message, que propose-t-on aux étudiants?",
       "options": {
         "A": "Une formation adaptée pendant les vacances.",
@@ -208,7 +224,9 @@
       "points": 9,
       "text": "Studio Céline\nL'école de danse « Studio Céline » ouvre ses portes au public le 16 septembre. C'EST GRATUIT: venez essayer nos cours toute la journée. Au programme: salsa, tango, danse moderne et un goûter (boissons et gâteaux)!",
       "textHtml": "<div class=\"text-center\">\n  <div style=\"border: 2px solid #000; padding: 1.5rem 0; margin-bottom: 1rem;\"><p class=\"font-semibold italic\">Studio Céline</p></div>\n  <p>L'école de danse «&nbsp;Studio Céline&nbsp;» ouvre ses portes au public le <span class=\"italic font-semibold\">16 septembre</span>. <span class=\"font-normal\">C'EST GRATUIT:</span> venez essayer nos cours toute la journée. Au programme: salsa, tango, danse moderne et un goûter <span class=\"italic font-semibold\">(boissons et gâteaux)</span>!</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q9.png"
+      ],
       "question": "Qu'est-ce que cette école de danse propose ?",
       "options": {
         "A": "De participer à un concours.",
@@ -232,7 +250,9 @@
       "points": 9,
       "text": "L'Union européenne va offrir « une Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.",
       "textHtml": "<div class=\"font-normal italic\"><p style=\"text-align: justify;\">L'Union européenne va offrir «&nbsp;une Carte Jeunes&nbsp;» aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q10.png"
+      ],
       "question": "Qu'est-ce qui est proposé aux jeunes Européens?",
       "options": {
         "A": "Des visites de musées.",
@@ -256,7 +276,9 @@
       "points": 15,
       "text": "Vous souhaitez vivre une expérience qui\nsort de l'ordinaire ? Réservez une nuit dans\nl'une de nos maisons dans les arbres !\nIntérieur confortable, sensation d'aventure,\nréveil aux bruits de la nature, tout est prévu\npour un séjour inoubliable !",
       "textHtml": "<div class=\"text-center font-semibold italic space-y-8\">\n  <p>Vous souhaitez vivre une expérience qui</p>\n  <p>sort de l'ordinaire ? Réservez une nuit dans</p>\n  <p>l'une de nos maisons dans les arbres !</p>\n  <p>Intérieur confortable, sensation d'aventure,</p>\n  <p>réveil aux bruits de la nature, tout est prévu</p>\n  <p>pour un séjour inoubliable !</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q11.png"
+      ],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "De dormir au milieu de la nature.",
@@ -280,7 +302,9 @@
       "points": 15,
       "text": "Selon les résultats d'un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l'épicerie puis la viande. Pour les deux tiers des personnes interrogées, la santé est l'argument prioritaire, devant les considérations écologiques.\nCe bond de la vente des produits bio doit beaucoup à l'intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.\nCet appétit des Français a de quoi rassurer tous ceux qui pouvaient s'inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.",
       "textHtml": "<div style=\"display: flex; gap: 0;\">\n  <div style=\"width: 6px; background: #000; flex-shrink: 0; align-self: stretch;\"></div>\n  <div class=\"italic font-semibold leading-relaxed\" style=\"flex: 1; padding: 0 1.5rem;\">\n    <p style=\"text-align: justify; margin-bottom: 2rem;\">Selon les résultats d'un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l'épicerie puis la viande. Pour les deux tiers des personnes interrogées, la santé est l'argument prioritaire, devant les considérations écologiques.</p>\n    <p style=\"text-align: justify; margin-bottom: 2rem;\">Ce bond de la vente des produits bio doit beaucoup à l'intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.</p>\n    <p style=\"text-align: justify;\">Cet appétit des Français a de quoi rassurer tous ceux qui pouvaient s'inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.</p>\n  </div>\n  <div style=\"width: 6px; background: #000; flex-shrink: 0; align-self: stretch;\"></div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q12.png"
+      ],
       "question": "D'après ce texte, pourquoi les Français consomment-ils des produits bio ?",
       "options": {
         "A": "Pour éviter de tomber malades",
@@ -304,7 +328,9 @@
       "points": 15,
       "text": "Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années ? Rejoignez l'orchestre des agents de la ville de Rouen! Les répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.",
       "textHtml": "<div class=\"text-left\">\n  <img src=\"\" alt=\"Musicien jouant du violon\" class=\"w-full mb-4\" />\n  <p class=\"font-normal italic mb-3\">Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années ? Rejoignez l'orchestre des agents de la ville de Rouen! Les répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q13.png"
+      ],
       "question": "Qu'est-ce qui est proposé aux agents de la mairie ?",
       "options": {
         "A": "D'assister à un concert à Rouen",
@@ -328,7 +354,9 @@
       "points": 15,
       "text": "Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule: des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces. On achète la carte, valable un mois ou un semestre, et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.\nD'après Télérama",
       "textHtml": "<div class=\"font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Après les cartes de cinéma illimitées, la carte Scène+&nbsp;! Paris est la première ville à tester cette formule: des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces. On achète la carte, valable un mois ou un semestre, et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.</p>\n  <p class=\"text-right font-semibold italic\">D'après Télérama</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q14.png"
+      ],
       "question": "Que peut-on faire avec la carte Scène+?",
       "options": {
         "A": "Assister à des spectacles.",
@@ -352,7 +380,9 @@
       "points": 15,
       "text": "Vous voulez aller à la montagne en hiver mais vous n'aimez pas skier? Ce n'est pas un problème: il y a d'autres possibilités ! Venez chez nous à Seillac: paysages magnifiques, marches dans la neige, piscine et installations sportives disponibles.",
       "textHtml": "<div class=\"text-center\"><p style=\"text-align: center;\"><span class=\"font-semibold italic\">Vous voulez aller à la montagne en hiver mais vous n'aimez pas skier?</span> <span class=\"font-normal\">Ce n'est pas un problème: il y a d'autres possibilités&nbsp;! Venez chez nous à Seillac: paysages magnifiques, marches dans la neige, piscine et installations sportives disponibles.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q15.png"
+      ],
       "question": "Qu'est-ce que cette publicité propose ?",
       "options": {
         "A": "Des activités de loisir.",
@@ -376,7 +406,9 @@
       "points": 15,
       "text": "Amélie,\nPour le concert de ce soir, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l'Odéon. Le concert commence à 20 h 30.\nSarah",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic\" style=\"margin-bottom: 2rem;\">Amélie,</p>\n  <p style=\"text-align: justify; margin-bottom: 2rem;\">Pour le concert de ce soir, on se retrouve à 19 h 30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l'Odéon. Le concert commence à 20 h 30.</p>\n  <p class=\"font-semibold italic\">Sarah</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q16.png"
+      ],
       "question": "Que vont faire les deux femmes ce soir ?",
       "options": {
         "A": "Aller dans un bar.",
@@ -400,7 +432,9 @@
       "points": 15,
       "text": "En hiver et à l'extérieur, pour piloter n'importe quel appareil à écran tactile, il faut enlever ses gants, au risque d'attraper des engelures par les temps de grand froid. Plus de risque de se geler les mains désormais avec ce modèle de gants en chevreau doublé de soie. Les perforations au niveau de l'index permettent un meilleur contact avec l'écran tactile. On pourra être à la pointe de la technologie et de la mode. Mais être à la page a un prix, la paire de gants est plus chère que l'appareil à écran tactile : 370 euros.",
       "textHtml": "<div class=\"space-y-6 italic font-semibold text-left\"><p style=\"text-align: justify;\"><span style=\"font-style: normal;\">En hiver et à l'extérieur, pour piloter n'importe quel appareil&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à écran tactile, il faut enlever ses gants, au risque d'attraper&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">des engelures par les temps de grand froid. Plus de risque de&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">se geler les mains désormais avec ce modèle de gants en&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chevreau doublé de soie. Les perforations au niveau de&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l'index permettent un meilleur contact avec l'écran tactile.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">On pourra être à la pointe de la technologie et de la mode.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Mais être à la page a un prix, la paire de gants est plus chère&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">que l'appareil à écran tactile : 370 euros.</span></span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q17.png"
+      ],
       "question": "Quelle est la particularité de ces gants ?",
       "options": {
         "A": "Ils évitent de rayer les appareils à écran tactile",
@@ -424,7 +458,9 @@
       "points": 15,
       "text": "La question de l'orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique, aux capacités de l'étudiant ? Un livre, édité par le magazine L'Étudiant, propose une démarche progressive qui aide à définir un projet en fonction des goûts et d'un objectif professionnel.",
       "textHtml": "<div class=\"font-normal italic\"><p style=\"text-align: justify;\">La question de l'orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix&nbsp;? Sur quelles bases? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique, aux capacités de l'étudiant&nbsp;? Un livre, édité par le magazine L'Étudiant, propose une démarche progressive qui aide à définir un projet en fonction des goûts et d'un objectif professionnel.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q18.png"
+      ],
       "question": "Que peut-on trouver dans ce livre?",
       "options": {
         "A": "Des idées de stages en entreprise.",
@@ -448,7 +484,9 @@
       "points": 15,
       "text": "Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l'art. Pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire, puis les frire en deux temps. Si la Belgique et la France s'en disputent la paternité, on n'en a toujours pas trouvé l'origine. Avec le bond spectaculaire du burger dont elles sont l'accompagnement idéal, les frites sont fortement consommées au restaurant.",
       "textHtml": "<div class=\"text-center font-semibold italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Des études de marché récentes&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">montrent que les frites signent leur grand retour. Leur cote de&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">popularité ne se dément pas, mais elles doivent être préparées&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans les règles de l'art. Pour des frites dorées, moelleuses dedans,&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">croquantes dehors, il faut les cuire, puis les frire en deux temps.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Si la Belgique et la France s'en disputent la paternité, on n'en a&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">toujours pas trouvé l'origine. Avec le bond spectaculaire du burger&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dont elles sont l'accompagnement idéal, les frites sont fortement&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">consommées au restaurant.</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q19.png"
+      ],
       "question": "Que révèle cet article sur les frites ?",
       "options": {
         "A": "L'origine historique de la recette",
@@ -472,7 +510,9 @@
       "points": 21,
       "text": "Les jours rallongent, la température monte, les arbres sont en fleurs, bref... l'été approche, et les grandes vacances aussi. Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de se détendre et ils sont curieux de tout. De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances rigoureusement sélectionnés.\nAlors, appelez-nous vite!",
       "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\">Les jours rallongent, la température monte, les arbres sont en fleurs, bref... l'été approche, et les grandes vacances aussi. Mais savez-vous déjà comment vos enfants vont passer ces deux mois&nbsp;? Ils ont un besoin vital de se détendre et ils sont curieux de tout. De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances rigoureusement sélectionnés.</p>\n  <p class=\"font-bold italic\">Alors, appelez-nous vite!</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q20.png"
+      ],
       "question": "Qu'offrent ces centres de vacances ?",
       "options": {
         "A": "Des cours de rattrapage scolaire en sciences.",
@@ -497,7 +537,9 @@
       "points": 21,
       "text": "Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la Ville de Paris recueille l'avis des usagers et des riverains. Le traditionnel banc en fonte et bois a-t-il encore de l'avenir au milieu de ce mobilier futuriste?",
       "textHtml": "<div class=\"font-semibold italic leading-relaxed\"><p style=\"text-align: justify;\">Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la Ville de Paris recueille l'avis des usagers et des riverains. Le traditionnel banc en fonte et bois a-t-il encore de l'avenir au milieu de ce mobilier futuriste?</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q21.png"
+      ],
       "question": "Quelle est l'originalité de ce projet?",
       "options": {
         "A": "La priorité donnée à l'aspect écologique.",
@@ -521,7 +563,9 @@
       "points": 21,
       "text": "Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s'est habillée sans payer : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l'auto-stop. « Aujourd'hui, je suis contente de ne plus vivre aussi radicalement, c'était difficile mais je cherche à intégrer dans mon quotidien ce que j'ai appris », explique-t-elle.",
       "textHtml": "<div class=\"italic font-normal\"><p style=\"text-align: justify;\">Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s'est habillée sans payer&nbsp;: elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l'auto-stop. «&nbsp;Aujourd'hui, je suis contente de ne plus vivre aussi radicalement, c'était difficile mais je cherche à intégrer dans mon quotidien ce que j'ai appris&nbsp;», explique-t-elle.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q22.png"
+      ],
       "question": "Quel est le constat de Greta Taubert après cette expérience?",
       "options": {
         "A": "C'est possible à la campagne.",
@@ -545,7 +589,9 @@
       "points": 21,
       "text": "Un salarié qui avale un sandwich devant l'écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.\nInterrogés sur leurs motivations, ces salariés expliquent se sentir trop coupables de s'arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ce serait interprété comme un manque d'efficacité. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s'aérer l'esprit » pendant sa journée de travail. « Prendre une pause déjeuner prépare à une après-midi productive », poursuit-il.",
       "textHtml": "<div class=\"font-semibold italic leading-relaxed\">\n  <p style=\"text-align: justify; margin-bottom: 1.5rem;\">Un salarié qui avale un sandwich devant l'écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.</p>\n  <p style=\"text-align: justify;\">Interrogés sur leurs motivations, ces salariés expliquent se sentir trop coupables de s'arrêter de travailler. En ces temps de compétition exacerbée entre les salariés, ce serait interprété comme un manque d'efficacité. Un médecin rappelle pourtant que «&nbsp;faire des pauses régulières, se lever et marcher aide à s'aérer l'esprit&nbsp;» pendant sa journée de travail. «&nbsp;Prendre une pause déjeuner prépare à une après-midi productive&nbsp;», poursuit-il.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q23.png"
+      ],
       "question": "D'après cet article, pourquoi certains salariés travaillent-ils pendant la pause déjeuner?",
       "options": {
         "A": "Pour améliorer leur situation financière.",
@@ -570,7 +616,9 @@
       "points": 21,
       "text": "Journée « Portes Ouvertes » à Polytech Tours.\nVenez rencontrer les étudiants, enseignants et associations de Polytech Tours le samedi 12 février, de 9h à 16h sans interruption.\n→ Espaces d'information présents sur les trois sites de l'école.\n→ Présentation des études et des métiers d'ingénieur par les responsables des spécialités sur chaque site.\n→ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.\n→ Démonstrations de projets réalisés dans nos cursus.\nPrésentation des associations étudiantes.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"text-center font-semibold italic\" style=\"margin-bottom: 2rem;\">Journée «&nbsp;Portes Ouvertes&nbsp;» à Polytech Tours.</p>\n  <p style=\"text-align: justify; margin-bottom: 1.5rem;\">Venez rencontrer les étudiants, enseignants et associations de Polytech Tours le samedi 12 février, de 9h à 16h sans interruption.</p>\n  <p style=\"text-align: justify; margin-bottom: 1.25rem;\">→ Espaces d'information présents sur les trois sites de l'école.</p>\n  <p style=\"text-align: justify; margin-bottom: 1.25rem;\">→ Présentation des études et des métiers d'ingénieur par les responsables des spécialités sur chaque site.</p>\n  <p style=\"text-align: justify; margin-bottom: 1.25rem;\">→ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.</p>\n  <p style=\"text-align: justify; margin-bottom: 1.25rem;\">→ Démonstrations de projets réalisés dans nos cursus.</p>\n  <p style=\"text-align: justify;\">Présentation des associations étudiantes.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q24.png"
+      ],
       "question": "Quel est l'objectif de cette journée?",
       "options": {
         "A": "Découvrir le travail de recherche en laboratoire.",
@@ -594,7 +642,9 @@
       "points": 21,
       "text": "Le syndrome d'épuisement professionnel est-il uniquement lié au monde du travail ? Si l'on considère la sphère privée, certains médecins préfèrent utiliser le terme de surcharge mentale. Pour le docteur Marie-Pierre Guilho-Bailly, médecin-psychiatre spécialisée en pathologie professionnelle, il est indispensable de ne pas étendre le concept de ce syndrome à toutes les situations d'épuisement engendrées par la vie personnelle, familiale ou sociale.\nÀ son sens, le seul syndrome d'épuisement professionnel qui puisse être retenu concernant le milieu familial renvoie au travail des aidants familiaux. Toutefois, des études tendent à montrer que les symptômes peuvent survenir également dans la vie personnelle, notamment chez certains parents particulièrement épuisés.",
       "textHtml": "<div class=\"font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 3.75rem; line-height: 0.8; padding-right: 0.5rem;\">L</span>e syndrome d'épuisement professionnel est-il uniquement lié au monde du travail&nbsp;? Si l'on considère la sphère privée, certains médecins préfèrent utiliser le terme de surcharge mentale. Pour le docteur Marie-Pierre Guilho-Bailly, médecin-psychiatre spécialisée en pathologie professionnelle, il est indispensable de ne pas étendre le concept de ce syndrome à toutes les situations d'épuisement engendrées par la vie personnelle, familiale ou sociale.</p>\n  <p style=\"text-align: justify;\">À son sens, le seul syndrome d'épuisement professionnel qui puisse être retenu concernant le milieu familial renvoie au travail des aidants familiaux. Toutefois, des études tendent à montrer que les symptômes peuvent survenir également dans la vie personnelle, notamment chez certains parents particulièrement épuisés.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q25.png"
+      ],
       "question": "Qu'apprend-on à propos du syndrome d'épuisement professionnel?",
       "options": {
         "A": "Il demande une prise charge médicale.",
@@ -618,7 +668,9 @@
       "points": 21,
       "text": "FILM DOCUMENTAIRE « TISSEUSES DE RÊVES »\nMères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent sans autonomie financière ni reconnaissance de leur talent. Elles veulent farouchement s'arracher à leur condition et offrir études et avenir à leurs enfants. D'Essaouira, sur la côte atlantique, leur parviennent les nouvelles de femmes semblables à celles qui ont créé des coopératives de production d'huile d'Argan et changé leur vie. Taaborth et Erkia partent en exploratrices et, éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.\nD'après amc2-production",
       "textHtml": "<div class=\"flex items-start gap-4\"><div class=\"w-6 self-stretch bg-black\" style=\"text-align: justify;\"></div><div class=\"flex-1\"><p class=\"font-semibold italic mb-6\" style=\"text-align: justify;\">FILM DOCUMENTAIRE « TISSEUSES DE RÊVES »</p><div class=\"space-y-4 font-normal\"><p style=\"text-align: justify;\">Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent sans autonomie financière ni reconnaissance de leur talent. Elles veulent farouchement s'arracher à leur condition et offrir études et avenir à leurs enfants. D'Essaouira, sur la côte atlantique, leur parviennent les nouvelles de femmes semblables à celles qui ont créé des coopératives de production d'huile d'Argan et changé leur vie. Taaborth et Erkia partent en exploratrices et, éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.</p></div><p class=\"text-right italic font-semibold mt-8\" style=\"text-align: justify;\">D'après amc2-production</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q26.png"
+      ],
       "question": "De quoi traite le documentaire sur les femmes berbères ?",
       "options": {
         "A": "De l'éducation des plus jeunes.",
@@ -642,7 +694,9 @@
       "points": 21,
       "text": "Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s'agit d'une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants.\nCe qui explique cette confiance totale accordée au médecin. Cet abandon du patient à son médecin ou à l'hôpital exige donc en retour une éthique et un professionnalisme sans faille de l'univers médical qui doit notamment se protéger du marketing très agressif des fabricants du matériel.\nD'après Le Soir",
       "textHtml": "<div class=\"flex gap-4 items-stretch\"><div class=\"w-6 bg-black self-stretch\"></div><div class=\"flex-1 italic font-normal text-left leading-relaxed space-y-4\"><p>Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s'agit d'une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants.</p><p>Ce qui explique cette confiance totale accordée au médecin. Cet abandon du patient à son médecin ou à l'hôpital exige donc en retour une éthique et un professionnalisme sans faille de l'univers médical qui doit notamment se protéger du marketing très agressif des fabricants du matériel.</p><p class=\"text-right mt-6\">D'après Le Soir</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q27.png"
+      ],
       "question": "Que souligne l'article au sujet des prothèses?",
       "options": {
         "A": "Le coût des dispositifs pose un problème d'éthique.",
@@ -666,7 +720,9 @@
       "points": 21,
       "text": "Est-on plus heureux\nquand on est riche?\nquand on croit en Dieu?\nquand on vit en couple?\nDepuis quelques décennies, de nombreuses recherches concernant le bien-être sont menées sur les facteurs sociaux et psychologiques qui favorisent ou non le bonheur. On pourrait penser que le bien- être est un phénomène subjectif, inaccessible donc à l'investigation scientifique et à la mesure. Or, grâce à des instruments divers mis en place depuis plus de trente ans pour mesurer le niveau de satisfaction de vie des individus et des populations, des méthodologies diverses ont été mises au point pour permettre de mesurer la qualité de vie telle qu'elle est perçue.",
       "textHtml": "<div class=\"text-left\">\n  <p style=\"margin-bottom: 0.4rem;\">Est-on plus <span class=\"font-semibold italic\">heureux</span></p>\n  <p style=\"margin-bottom: 0.4rem;\">quand on est <span class=\"font-semibold italic\">riche</span>?</p>\n  <p style=\"margin-bottom: 0.4rem;\">quand on croit en <span class=\"font-semibold italic\">Dieu</span>?</p>\n  <p style=\"margin-bottom: 0.4rem;\">quand on vit en <span class=\"font-semibold italic\">couple</span>?</p>\n  <p style=\"text-align: justify; margin-top: 1.5rem;\">Depuis quelques décennies, de nombreuses recherches concernant le bien-être sont menées sur les facteurs sociaux et psychologiques qui favorisent ou non le bonheur. On pourrait penser que le bien- être est un phénomène subjectif, inaccessible donc à l'investigation scientifique et à la mesure. Or, grâce à des instruments divers mis en place depuis plus de trente ans pour mesurer le niveau de satisfaction de vie des individus et des populations, des méthodologies diverses ont été mises au point pour permettre de mesurer la qualité de vie telle qu'elle est perçue.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q28.png"
+      ],
       "question": "Qu'apprend-on sur le bien-être dans cet article?",
       "options": {
         "A": "C'est un état difficile à évaluer chez une personne.",
@@ -690,7 +746,9 @@
       "points": 21,
       "text": "Parcourir les routes d'Europe l'été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n'est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d'alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.",
       "textHtml": "<div class=\"font-normal italic\"><p style=\"text-align: justify;\">Parcourir les routes d'Europe l'été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n'est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d'alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q29.png"
+      ],
       "question": "Que fait l'auteur de cet article?",
       "options": {
         "A": "Il commente une loi.",
@@ -714,7 +772,9 @@
       "points": 26,
       "text": "Quelques astuces pour optimiser les révisions.\nLors des révisions pour un examen, l'acquisition des connaissances s'opère plus facilement en jonglant avec la mémoire visuelle et la mémoire auditive. Comme la part des deux peut varier d'une personne à l'autre, c'est à chacun de mesurer la méthode qui lui paraît la plus efficace. Il est inutile d'intégrer des notions par cœur: mieux vaut se détacher des termes employés, pour s'approprier les connaissances et les exprimer différemment. Enfin, une bonne hygiène de vie et des activités variées constituent un gage de réussite et permettent de limiter le stress : il est indispensable de s'aérer l'esprit et de faire des pauses.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"text-center font-semibold italic\" style=\"margin-bottom: 2rem;\">Quelques astuces pour optimiser les révisions.</p>\n  <p style=\"text-align: justify;\">Lors des révisions pour un examen, l'acquisition des connaissances s'opère plus facilement en jonglant avec la mémoire visuelle et la mémoire auditive. Comme la part des deux peut varier d'une personne à l'autre, c'est à chacun de mesurer la méthode qui lui paraît la plus efficace. Il est inutile d'intégrer des notions par cœur: mieux vaut se détacher des termes employés, pour s'approprier les connaissances et les exprimer différemment. Enfin, une bonne hygiène de vie et des activités variées constituent un gage de réussite et permettent de limiter le stress&nbsp;: il est indispensable de s'aérer l'esprit et de faire des pauses.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q30.png"
+      ],
       "question": "D'après cette personne, que faut-il éviter de faire lorsque l'on révise ?",
       "options": {
         "A": "Mémoriser des concepts sans les comprendre.",
@@ -738,7 +798,9 @@
       "points": 26,
       "text": "Là où leurs prédécesseurs rêvaient d'un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d'expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l'obsolescence de leurs compétences et de leur diplôme, d'où leur sentiment de n'avoir rien à perdre. L'heure n'est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu'on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.",
       "textHtml": "<div class=\"font-semibold italic leading-relaxed\"><p style=\"text-align: justify;\">Là où leurs prédécesseurs rêvaient d'un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d'expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l'obsolescence de leurs compétences et de leur diplôme, d'où leur sentiment de n'avoir rien à perdre. L'heure n'est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu'on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q31.png"
+      ],
       "question": "Qu'apprend-on sur les Millennials dans le monde du travail ?",
       "options": {
         "A": "Ils bouleversent les rapports d'autorité.",
@@ -764,7 +826,9 @@
       "points": 26,
       "text": "Le numérique bouleverse profondément l'enseignement mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles.\nExcellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle: personne ne sait et, nulle part, il n'existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L'enseignant est alors celui qui va expliquer qu'il existe plusieurs versions d'une même chose et que savoir, c'est se confronter à l'incertitude et non réciter bêtement des connaissances.",
       "textHtml": "<div class=\"italic font-semibold leading-relaxed\">\n  <p style=\"text-align: justify; margin-bottom: 1.5rem;\">Le numérique bouleverse profondément l'enseignement mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles.</p>\n  <p style=\"text-align: justify;\">Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle: personne ne sait et, nulle part, il n'existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L'enseignant est alors celui qui va expliquer qu'il existe plusieurs versions d'une même chose et que savoir, c'est se confronter à l'incertitude et non réciter bêtement des connaissances.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q32.png"
+      ],
       "question": "Selon Marcel Gauchet, quel va être le rôle de l'enseignant auprès des élèves?",
       "options": {
         "A": "Développer leur esprit critique.",
@@ -788,7 +852,9 @@
       "points": 26,
       "text": "Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste :\n« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l'Île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation.\nEt donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau. »",
       "textHtml": "<div class=\"italic font-semibold\">\n  <p style=\"text-align: justify; margin-bottom: 1rem;\">Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste&nbsp;:</p>\n  <p style=\"text-align: justify; margin-bottom: 1rem;\">«&nbsp;La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l'Île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation.</p>\n  <p style=\"text-align: justify;\">Et donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau.&nbsp;»</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q33.png"
+      ],
       "question": "D'après ces spécialistes, quel est le fond du problème de la gratuité des transports?",
       "options": {
         "A": "L'absence de modèle comparatif de mobilité.",
@@ -812,7 +878,9 @@
       "points": 26,
       "text": "SUR LE CHEMIN DE LA BIO-CONSTRUCTION\nDepuis quelque temps, la conscience écologique s'est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu'ils veulent comme habitat. En conséquence, les projets de logements 100% écologiques deviennent l'obsession de tous les cabinets d'architectes : construction basse consommation, rénovation énergétique, maison passive... Il s'agit maintenant d'adapter l'offre du marché et d'élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D'autant plus que, selon un grand nombre de spécialistes, la construction - quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l'acheteur.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"text-center font-semibold italic\" style=\"margin-bottom: 2rem;\">SUR LE CHEMIN DE LA BIO-CONSTRUCTION</p>\n  <p style=\"text-align: justify;\">Depuis quelque temps, la conscience écologique s'est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu'ils veulent comme habitat. En conséquence, les projets de logements 100% écologiques deviennent l'obsession de tous les cabinets d'architectes&nbsp;: construction basse consommation, rénovation énergétique, maison passive... Il s'agit maintenant d'adapter l'offre du marché et d'élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D'autant plus que, selon un grand nombre de spécialistes, la construction - quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l'acheteur.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q34.png"
+      ],
       "question": "Selon l'auteur, quel est le défi de la bio-construction ?",
       "options": {
         "A": "Convaincre la clientèle ciblée.",
@@ -836,7 +904,9 @@
       "points": 26,
       "text": "L'homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d'ombre et de clarté qui fait d'un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer. Cet architecte éclairé n'exige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l'œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d'une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s'allier au paysage, trait d'union avec les nuages.",
       "textHtml": "<div class=\"italic font-semibold leading-relaxed\" style=\"border-left: 4px solid #000; padding-left: 1.5rem;\"><p style=\"text-align: justify;\">L'homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d'ombre et de clarté qui fait d'un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer. Cet architecte éclairé n'exige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l'œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d'une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s'allier au paysage, trait d'union avec les nuages.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q35.png"
+      ],
       "question": "Quelle particularité de Jean Nouvel est louée dans cet article ?",
       "options": {
         "A": "Sa technique puise dans divers mouvements artistiques.",
@@ -861,7 +931,9 @@
       "points": 33,
       "text": "Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés : vous trouverez cela pour le moins troublant, voire inacceptable.\nC'est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale.\nTravail de groupe, réseaux sociaux, « open space » : l'économie moderne exige d'interagir, faisant de l'aisance en public un avantage non négligeable dans le milieu professionnel. Les cultures d'entreprise qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l'identité des introvertis dont les capacités ne sont pas suffisamment sollicitées.\nD'après actualites-du-jour.eu",
       "textHtml": "<div class=\"flex\">\n  <div class=\"mr-6 border-l-4 border-black pl-6\">\n    <p class=\"mb-4 text-left font-normal\" style=\"text-align: justify;\">Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés : vous trouverez cela pour le moins troublant, voire inacceptable.</p>\n    <p class=\"mb-4 text-left font-normal\" style=\"text-align: justify;\">C'est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale.</p>\n    <p class=\"mb-4 text-left font-normal\" style=\"text-align: justify;\">Travail de groupe, réseaux sociaux, « open space » : l'économie moderne exige d'interagir, faisant de l'aisance en public un avantage non négligeable dans le milieu professionnel. Les cultures d'entreprise qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l'identité des introvertis dont les capacités ne sont pas suffisamment sollicitées.</p>\n    <p class=\"mt-6 text-right font-semibold italic\" style=\"text-align: justify;\">D'après actualites-du-jour.eu</p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q36.png"
+      ],
       "question": "Que dénonce l'auteur de l'article ?",
       "options": {
         "A": "La primauté de l'apparence sur les compétences.",
@@ -885,7 +957,9 @@
       "points": 33,
       "text": "Les champs de mise en œuvre des robots sont légion: production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythiques. Un univers professionnel où tout serait régi par des robots? Voilà qui est encore loin de la réalité. Si l'automatisation a fait disparaître des emplois, elle en a aussi créé d'autres. Surtout, elle a bouleversé le fonctionnement de l'entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.",
       "textHtml": "<div class=\"italic font-medium leading-relaxed\" style=\"border-left: 4px solid #000; padding-left: 1.5rem;\"><p style=\"text-align: justify;\">Les champs de mise en œuvre des robots sont légion: production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythiques. Un univers professionnel où tout serait régi par des robots? Voilà qui est encore loin de la réalité. Si l'automatisation a fait disparaître des emplois, elle en a aussi créé d'autres. Surtout, elle a bouleversé le fonctionnement de l'entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q37.png"
+      ],
       "question": "Quelle est la conséquence de la robotisation dans le monde professionnel ?",
       "options": {
         "A": "Elle a accru la compétitivité industrielle.",
@@ -909,7 +983,9 @@
       "points": 33,
       "text": "Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores?\nTelle est la mission novatrice des Pierrots de la nuit, ces nouvelles « brigades d'intervention artistiques nocturnes » qui sensibilisent le public de nuit. L'originalité de la méthode interpelle, les noctambules s'interrogent: qui sont les Pierrots de la nuit? Que font-ils et pourquoi?\nL'art de rue n'est pas ressenti comme une agression, en revanche il force l'écoute et le respect. Le silence n'est pas une répression mais une forme de partage.",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-semibold italic\">Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores?</p>\n  <p>Telle est la mission novatrice des Pierrots de la nuit, ces nouvelles « brigades d'intervention artistiques nocturnes » qui sensibilisent le public de nuit. L'originalité de la méthode interpelle, les noctambules s'interrogent: qui sont les Pierrots de la nuit? Que font-ils et pourquoi?</p>\n  <p>L'art de rue n'est pas ressenti comme une agression, en revanche il force l'écoute et le respect. Le silence n'est pas une répression mais une forme de partage.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q38.png"
+      ],
       "question": "Quel est l'objectif poursuivi par les Pierrots de la nuit ?",
       "options": {
         "A": "Améliorer la cohabitation entre les habitants et les noctambules",
@@ -933,7 +1009,9 @@
       "points": 33,
       "text": "Le nombre de travailleurs indépendants progresse. Il devient simple d'être à son compte, avec pour unique outil un ordinateur. Mais le risque est de se retrouver coupé des autres. Or, notre créativité et notre productivité sont dépendantes des rencontres que nous faisons. Conserver un lien social est indispensable à notre bien-être, donc à notre travail. L'espace partagé de travail se présente comme une solution: il favorise les moments de détente et les contacts professionnels. D'ailleurs, les travailleurs utilisant ces espaces s'associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.",
       "textHtml": "<div class=\"font-semibold italic leading-relaxed\"><p style=\"text-align: justify;\">Le nombre de travailleurs indépendants progresse. Il devient simple d'être à son compte, avec pour unique outil un ordinateur. Mais le risque est de se retrouver coupé des autres. Or, notre créativité et notre productivité sont dépendantes des rencontres que nous faisons. Conserver un lien social est indispensable à notre bien-être, donc à notre travail. L'espace partagé de travail se présente comme une solution: il favorise les moments de détente et les contacts professionnels. D'ailleurs, les travailleurs utilisant ces espaces s'associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-38/q39.png"
+      ],
       "question": "Sur quoi cet article insiste-t-il?",
       "options": {
         "A": "L'importance de la gestion des ressources humaines.",
