@@ -89,7 +89,10 @@ npm run test:e2e       # Playwright, against the production build (run `npm run 
 4. Deploy. Every push to `main` redeploys automatically. Add a custom domain (e.g.
    `practice.formation-tcfcanada.com`) under *Custom domains*.
 
-Other free hosts work the same way (root `app`, build `npm run build`, output `out`): Netlify, or GitHub
-Pages via a workflow. Vercel's free Hobby plan is for non-commercial use only.
+**Netlify** (free, commercial use allowed): `netlify.toml` at the repo root already holds the settings
+(base `app`, build `npm run build`, publish `out`, Node 22, Next.js plugin skipped). Netlify → *Add new
+project* → *Import an existing project* → GitHub → pick the repo → *Deploy*.
+
+GitHub Pages also works (via a workflow). Vercel's free Hobby plan is for non-commercial use only.
 
 The site is public: anyone with the link can use it. Progress is stored in each visitor's browser.
