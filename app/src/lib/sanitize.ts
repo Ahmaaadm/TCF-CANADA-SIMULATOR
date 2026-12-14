@@ -14,10 +14,8 @@ export function sanitizeDocumentHtml(html: string): string {
       th: ['colspan', 'rowspan'],
       img: ['src', 'alt', 'width', 'height', 'class', 'style'],
     },
-    // Only local images (downloaded by `npm run images`) or the original Vercel Blob storage of the source site.
-    exclusiveFilter: (frame) =>
-      frame.tag === 'img' &&
-      !/^(\/media\/[\w/.-]+|https:\/\/[a-z0-9]+\.public\.blob\.vercel-storage\.com\/[\w/.-]+)$/.test(frame.attribs.src ?? ''),
+    // Only our own pictures (public/media), never remote ones.
+    exclusiveFilter: (frame) => frame.tag === 'img' && !/^\/media\/[\w/.-]+$/.test(frame.attribs.src ?? ''),
     allowedStyles: {
       '*': {
         'text-align': [/^(left|right|center|justify)$/],

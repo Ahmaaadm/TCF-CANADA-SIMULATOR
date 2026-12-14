@@ -13,7 +13,6 @@ export interface Question {
   text: string;
   textHtml: string | null;
   images: string[];
-  imageFallbackUrl?: string | null; // remote original, used when no local image was downloaded
   question: string;
   options: Record<Letter, string>;
   correct: Letter;

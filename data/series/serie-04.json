@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Maman\nJe fais mes devoirs de mathématiques chez Louise. Je rentre à 21 heures.\nBises et à ce soir.\nPatrick",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-2\">Maman</p>\n  <p class=\"mb-2\">Je fais mes devoirs de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mathématiques chez Louise. Je&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rentre à 21 heures.</span></p>\n  <p class=\"mb-2\">Bises et à ce soir.</p>\n  <p class=\"font-semibold italic\">Patrick</p>\n</div>",
-      "images": [
-        "media/serie-04/q1.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Patrick fait chez Louise ?",
       "options": {
         "A": "Il dort",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "France 5\n-19 h 55 SÉRIE DOCUMENTAIRE\n➔\nBonjour la Bretagne\n-20 h 35 MAGAZINES\n➔\nLa grande librairie\nPrésentation. François Busnel\n-21 h 35 DOCUMENTAIRES\n➔\nArman, portrait d’un peintre et d’un sculpteur\n-23 h 55 SÉRIE DOCUMENTAIRE\n➔\nJ’irai dormir chez vous « Maroc »",
       "textHtml": "<div class=\"text-center font-semibold mb-4\">France 5</div>\n<div class=\"space-y-3\">\n  <div class=\"flex items-baseline gap-2\">\n    <span>-19 h 55 SÉRIE DOCUMENTAIRE</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>Bonjour la Bretagne</span>\n  </div>\n  <div class=\"flex items-baseline gap-2\">\n    <span>-20 h 35 MAGAZINES</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>La grande librairie</span>\n  </div>\n  <div>Présentation. François Busnel</div>\n  <div class=\"flex items-baseline gap-2\">\n    <span>-21 h 35 DOCUMENTAIRES</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>Arman, portrait d’un peintre et d’un sculpteur</span>\n  </div>\n  <div class=\"flex items-baseline gap-2\">\n    <span>-23 h 55 SÉRIE DOCUMENTAIRE</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>J’irai dormir chez vous « Maroc »</span>\n  </div>\n</div>",
-      "images": [
-        "media/serie-04/q2.png"
-      ],
+      "images": [],
       "question": "À quelle heure est-ce qu’on peut voir une émission sur l’art ?",
       "options": {
         "A": "À 19 h 55",
@@ -66,9 +62,7 @@
       "points": 3,
       "text": "Je suis arrivée chez moi.\nJe t’appelle demain pour aller voir le film.\nJe t’embrasse\nCyprien",
       "textHtml": "<div class=\"space-y-10\">\n  <p>Je suis arrivée chez moi.</p>\n  <p>Je t’appelle demain pour aller&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">voir le film.&nbsp;</span></p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Je t’embrasse</span></p>\n  <p class=\"font-bold\">Cyprien</p>\n</div>",
-      "images": [
-        "media/serie-04/q3.png"
-      ],
+      "images": [],
       "question": "Où est Cyprien ?",
       "options": {
         "A": "À la gare.",
@@ -92,9 +86,7 @@
       "points": 3,
       "text": "LA MAIRIE VOUS INFORME\nPendant les travaux, il est interdit de stationner devant l’entrée du supermarché.\nMerci d’utiliser le parking derrière la poste.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold underline mb-4\">LA MAIRIE VOUS INFORME</p><p class=\"font-bold underline mb-4\"><br></p>\n</div>\n<div class=\"text-left\">\n  <p class=\"mb-2\">Pendant les travaux, il est interdit de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">stationner devant l’entrée du&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">supermarché.</span></p>\n  <p class=\"mb-2\">Merci d’utiliser le parking derrière la&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">poste.</span></p>\n</div>",
-      "images": [
-        "media/serie-04/q4.png"
-      ],
+      "images": [],
       "question": "Où pouvez-vous laisser votre voiture pendant les travaux ?",
       "options": {
         "A": "Devant la mairie",
@@ -118,9 +110,7 @@
       "points": 9,
       "text": "À bord du Tip Top, le plus grand bateau du bassin d’Arcachon, laissez-vous guider pour 2 h 30 de promenade au gré des vents et des courants marins.\nDépart de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.\nRenseignez-vous la veille. Prix : 25 euros par personne. 28 passagers maximum par croisière.",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p>À bord du Tip Top, le plus grand bateau du bassin d’Arcachon, laissez-vous guider pour 2 h 30 de promenade au gré des vents et des courants marins.</p>\n  <p>Départ de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.</p>\n  <p>Renseignez-vous la veille. Prix : 25 euros par personne. 28 passagers maximum par croisière.</p>\n</div>",
-      "images": [
-        "media/serie-04/q5.png"
-      ],
+      "images": [],
       "question": "Que propose ce document ?",
       "options": {
         "A": "La visite d’un bateau.",
@@ -144,9 +134,7 @@
       "points": 9,
       "text": "Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\"><b>Le centre de Branféré</b> a ouvert ses&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">portes au printemps dernier dans un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">parc de Bretagne. Des classes du&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">primaire y sont invitées. Les élèves y&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">apprennent, pendant quelques jours, à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">connaître et respecter la nature.</span></p>\n</div>",
-      "images": [
-        "media/serie-04/q6.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur le centre de Branféré ?",
       "options": {
         "A": "Il accueille les élèves et leurs parents",
@@ -170,9 +158,7 @@
       "points": 9,
       "text": "Cher Monsieur Damier,\nNous avons le plaisir de vous annoncer que vous êtes l’heureux gagnant de notre grand jeu de l’été. Vous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d’automne ont déjà commencé !\nBien cordialement",
       "textHtml": "<p class=\"font-bold italic mb-4\" style=\"text-align: justify;\">Cher Monsieur Damier,</p>\n<p class=\"mb-3\" style=\"text-align: justify;\">Nous avons le plaisir de vous annoncer que&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vous êtes l’heureux gagnant de notre grand jeu&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de l’été. Vous pouvez dès maintenant venir&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chercher votre prix dans votre magasin préféré&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">où nos soldes d’automne ont déjà commencé&nbsp;!</span></p>\n<p class=\"font-bold italic\" style=\"text-align: justify;\">Bien cordialement</p>",
-      "images": [
-        "media/serie-04/q7.png"
-      ],
+      "images": [],
       "question": "Que va recevoir monsieur Damier ?",
       "options": {
         "A": "Un cadeau",
@@ -197,9 +183,7 @@
       "points": 9,
       "text": "GRAND JEU JARDIMARCHÉ\nVous pensez avoir le plus beau jardin ?\nEnvoyez une photo à grandjeu@jardimarche.com.\nTrois gagnants recevront un chèque de 500 euros valable\ndans tous nos magasins.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold\">GRAND JEU JARDIMARCHÉ</p></div>\n<div class=\"text-left space-y-4\">\n  <p>Vous pensez avoir le plus beau jardin ?</p>\n  <p>Envoyez une photo à&nbsp;<span class=\"underline text-blue-600\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">grandjeu@jardimarche.com</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">.&nbsp;</span></p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Trois gagnants&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">recevront un chèque de 500 euros valable</span></p>\n  <p>dans tous nos magasins.</p>\n</div>",
-      "images": [
-        "media/serie-04/q8.png"
-      ],
+      "images": [],
       "question": "Que propose Jardimarché ?",
       "options": {
         "A": "D'acheter des plantes à bon prix.",
@@ -224,9 +208,7 @@
       "points": 9,
       "text": "Bonjour Ahmed,\nCe message est pour te rappeler la réunion de lundi.\nNous commanderons des paniers-repas pour le midi car la séance peut durer longtemps, les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés ? Merci d’avance.\nÀ lundi.\nPierre",
       "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Bonjour Ahmed,</p>\n  <p style=\"text-align: justify;\">Ce message est pour te rappeler la réunion de lundi.</p>\n  <p style=\"text-align: justify;\">Nous commanderons des paniers-repas pour le midi car la séance peut durer longtemps, les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés ? Merci d’avance.</p>\n  <p style=\"text-align: justify;\">À lundi.</p>\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Pierre</p>\n</div>",
-      "images": [
-        "media/serie-04/q9.png"
-      ],
+      "images": [],
       "question": "Que demande Pierre à Ahmed ?",
       "options": {
         "A": "D’apporter le déjeuner",
@@ -250,9 +232,7 @@
       "points": 9,
       "text": "Chers parents,\nJe profite d’une étape en ville pour vous envoyer un courriel. La randonnée se passe bien, nous marchons beaucoup avec les moniteurs. C’est fatiguant, mais la région est magnifique.\nBisous, à bientôt.\nKarim",
       "textHtml": "<p class=\"font-semibold italic mb-4\" style=\"text-align: justify;\">Chers parents,</p>\n<p class=\"mb-4\" style=\"text-align: justify;\">Je profite d’une étape en ville pour vous envoyer un courriel. La randonnée se passe bien, nous marchons beaucoup avec les moniteurs. C’est fatiguant, mais la région est magnifique.</p>\n<p class=\"mb-4\" style=\"text-align: justify;\">Bisous, à bientôt.</p>\n<p class=\"font-semibold italic\" style=\"text-align: justify;\">Karim</p>",
-      "images": [
-        "media/serie-04/q10.png"
-      ],
+      "images": [],
       "question": "Pourquoi est-ce que Karim écrit à ses parents ?",
       "options": {
         "A": "Pour annoncer son retour",
@@ -278,9 +258,7 @@
       "points": 15,
       "text": "Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?\nVenez rencontrer des chefs d’entreprise et connaître les formations existantes au salon de l’entreprise, du 3 au 9 avril prochain.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold italic mb-4\">Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Venez rencontrer des chefs d’entreprise&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et connaître les formations existantes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">au salon de l’entreprise, du 3 au 9 avril&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">prochain.</span></p>\n</div>",
-      "images": [
-        "media/serie-04/q11.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
       "options": {
         "A": "Participer à un stage de plusieurs jours.",
@@ -304,9 +282,7 @@
       "points": 15,
       "text": "Un récent sondage a révélé que le tourisme intercontinental des Européens commence à s’essouffler. Désormais, on connaît bien nos voisins, on veut donc voir autre chose. Les touristes n’ont pas l’impression de changer d’air s’ils ne quittent pas l’Union. On assiste à un développement du tourisme de longue distance, par exemple vers l’Afrique du Sud.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Un récent sondage a révélé que le tourisme intercontinental des Européens commence à s’essouffler. Désormais, on connaît bien nos voisins, on veut donc voir autre chose. Les touristes n’ont pas l’impression de changer d’air s’ils ne quittent pas l’Union. On assiste à un développement du tourisme de longue distance, par exemple vers l’Afrique du Sud.</p>\n</div>",
-      "images": [
-        "media/serie-04/q12.png"
-      ],
+      "images": [],
       "question": "Selon les dernières études, les Européens…",
       "options": {
         "A": "Voyagent plutôt dans l’Union Européenne",
@@ -330,9 +306,7 @@
       "points": 15,
       "text": "Ne dites plus dépendance, dites autonomie\nLes mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine, mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.",
       "textHtml": "<div class=\"text-center mb-3 font-semibold italic\" style=\"text-align: center;\"><u>Ne dites plus dépendance, dites autonomie</u></div>\n<p class=\"text-left\" style=\"text-align: justify;\">Les mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine, mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.</p>",
-      "images": [
-        "media/serie-04/q13.png"
-      ],
+      "images": [],
       "question": "Selon ce texte, quelle difficulté rencontrent les personnes âgées ?",
       "options": {
         "A": "Elles ont besoin d'accompagnement.",
@@ -356,9 +330,7 @@
       "points": 15,
       "text": "Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison, avec aussi des taux de réservation dans les résidences de tourisme en hausse de 9 % en Savoie et Haute-Savoie, dans les Alpes.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison, avec aussi des taux de réservation dans les résidences de tourisme en hausse de 9 % en Savoie et Haute-Savoie, dans les Alpes.</p>\n</div>",
-      "images": [
-        "media/serie-04/q14.png"
-      ],
+      "images": [],
       "question": "Où les Français ont-ils préféré passer leurs vacances d’été ?",
       "options": {
         "A": "À l’étranger",
@@ -382,9 +354,7 @@
       "points": 15,
       "text": "COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE\nExiste-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. Plus on est jeune, plus on a d’appétit pour découvrir le monde. L’apprentissage d’une langue, quelle qu’elle soit, est donc plus simple.\nMais il y a également une composante sociale. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.",
       "textHtml": "<div class=\"text-center font-bold underline mb-4\" style=\"text-align: center;\">COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Existe-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. Plus on est jeune, plus on a d’appétit pour découvrir le monde. L’apprentissage d’une langue, quelle qu’elle soit, est donc plus simple.</p>\n  <p style=\"text-align: justify;\">Mais il y a également une composante sociale. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.</p>\n</div>",
-      "images": [
-        "media/serie-04/q15.png"
-      ],
+      "images": [],
       "question": "D’après cet extrait, qu’est-ce qui favorise chez les enfants l’apprentissage d’une langue étrangère ?",
       "options": {
         "A": "Leur curiosité",
@@ -408,9 +378,7 @@
       "points": 15,
       "text": "Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : le consommateur échange des bouteilles en plastique vides contre un objet recyclé. Par exemple, avec une bouteille en plastique, il peut commander un stylo, avec 47 bouteilles il peut avoir un t-shirt et pour 65 bouteilles il a la possibilité d’acheter une couverture.",
       "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : le consommateur échange des bouteilles en plastique vides contre un objet recyclé. Par exemple, avec une bouteille en plastique, il peut commander un stylo, avec 47 bouteilles il peut avoir un t-shirt et pour 65 bouteilles il a la possibilité d’acheter une couverture.</p>",
-      "images": [
-        "media/serie-04/q16.png"
-      ],
+      "images": [],
       "question": "Que propose la jeune fille pour les bouteilles en plastique vides ?",
       "options": {
         "A": "De les produire de façon écologique",
@@ -434,9 +402,7 @@
       "points": 15,
       "text": "Job d’été, la première expérience\nQuand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation.\nMême saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.\nLes jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation.\nPour un employeur, c’est ce qui reste souvent le critère le plus important.",
       "textHtml": "<div class=\"text-center font-semibold italic mb-3\">Job d’été, la première expérience</div>\n<div class=\"space-y-2 text-left\">\n  <p>Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation.</p>\n  <p>Même saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.</p>\n  <p>Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation.</p>\n  <p>Pour un employeur, c’est ce qui reste souvent le critère le plus important.</p>\n</div>",
-      "images": [
-        "media/serie-04/q17.png"
-      ],
+      "images": [],
       "question": "Selon l’article, que faut-il faire pour trouver un job d’été ?",
       "options": {
         "A": "Exposer l’ensemble de ses qualités professionnelles",
@@ -461,9 +427,7 @@
       "points": 15,
       "text": "MATCH SÈTE - TOURS\nMercredi 12 novembre\n• Achat des billets aux points de vente habituels : 15 €\n• Réduction pour les étudiants et les détenteurs de\ncarte « Famille nombreuse »\n• Vente aux guichets du stade, le soir même : 20 €",
       "textHtml": "<div class=\"flex flex-col items-center text-center\">\n  <p class=\"font-bold mb-1\">MATCH SÈTE - TOURS</p>\n  <p class=\"font-bold mb-4\">Mercredi 12 novembre</p>\n</div>\n<ul class=\"list-disc pl-6 flex flex-col gap-4\">\n  <li>Achat des billets aux points de vente habituels : 15 €</li>\n  <li>Réduction pour les étudiants et les détenteurs de<br/>carte « Famille nombreuse »</li>\n  <li>Vente aux guichets du stade, le soir même : 20 €</li>\n</ul>",
-      "images": [
-        "media/serie-04/q18.png"
-      ],
+      "images": [],
       "question": "À quelle condition l’acheteur a-t-il un meilleur prix ?",
       "options": {
         "A": "En achetant les billets à l'avance.",
@@ -488,9 +452,7 @@
       "points": 15,
       "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE\nDE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est le retour à la terre, alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
       "textHtml": "<div class=\"font-semibold italic underline mb-4\"><div style=\"text-align: center;\"><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE</span></div><div style=\"text-align: center;\"><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">DE SOCIÉTÉ.</span></div></div>\n<p class=\"mb-2\" style=\"text-align: justify;\">Cette dénomination date des années 70 : c’est le retour à la terre, alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.</p>",
-      "images": [
-        "media/serie-04/q19.png"
-      ],
+      "images": [],
       "question": "Que veulent les néo-ruraux ?",
       "options": {
         "A": "Accéder à la propriété privée",
@@ -514,9 +476,7 @@
       "points": 21,
       "text": "Elle a 27 ans et a trouvé sa vocation : restauratrice de meubles. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : « La dotation va me permettre d’ouvrir mon atelier. J’ai déjà trouvé le lieu, dans un village entre Narbonne et Carcassonne.» Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, obtenu dans son auvergne natale. Nos vœux de réussite !",
       "textHtml": "<div class=\"leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Elle a 27 ans et a trouvé sa vocation : restauratrice de meubles. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : «&nbsp;La dotation va me permettre d’ouvrir mon atelier. J’ai déjà trouvé le lieu, dans un village entre Narbonne et Carcassonne.» Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, obtenu dans son auvergne natale. Nos vœux de réussite !</p>\n</div>",
-      "images": [
-        "media/serie-04/q20.png"
-      ],
+      "images": [],
       "question": "Quel projet cette personne veut-elle réaliser ?",
       "options": {
         "A": "Démarrer une activité professionnelle",
@@ -540,9 +500,7 @@
       "points": 21,
       "text": "Le rire pour soulager les enfants à l’hôpital\nLes « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour que le petit malade puisse oublier un peu ses souffrances et retrouver le sourire, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, comme de vrais médecins. On les appelle les « docteurs rêves ». C’est en artistes professionnels spécialement formés qu’ils interviennent dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale.\nLes enfants s’échappent un instant, grâce à eux, du monde hospitalier.",
       "textHtml": "<div class=\"text-center font-semibold italic underline mb-3\" style=\"text-align: center;\">Le rire pour soulager les enfants à l’hôpital</div>\n<p class=\"mb-2\" style=\"text-align: justify;\">Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour que le petit malade puisse oublier un peu ses souffrances et retrouver le sourire, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, comme de vrais médecins. On les appelle les « docteurs rêves ». C’est en artistes professionnels spécialement formés qu’ils interviennent dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale.</p>\n<p style=\"text-align: justify;\">Les enfants s’échappent un instant, grâce à eux, du monde hospitalier.</p>",
-      "images": [
-        "media/serie-04/q21.png"
-      ],
+      "images": [],
       "question": "Quelle est la fonction des « docteurs rêves » ?",
       "options": {
         "A": "Mettre en place une lettre thérapie",
@@ -568,9 +526,7 @@
       "points": 21,
       "text": "Avant de pouvoir entrer, il faut jurer par écrit que l’on s’engage à participer à la lutte contre le réchauffement de la planète.\nBar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise les mouvements des pieds des danseurs pour fournir une partie de l’électricité. L’objectif affiché est de sensibiliser les jeunes au développement durable. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…",
       "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Avant de pouvoir entrer, il faut jurer par écrit que l’on s’engage à participer à la lutte contre le réchauffement de la planète.</p>\n  <p style=\"text-align: justify;\">Bar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise les mouvements des pieds des danseurs pour fournir une partie de l’électricité. L’objectif affiché est de sensibiliser les jeunes au développement durable. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…</p>\n</div>",
-      "images": [
-        "media/serie-04/q22.png"
-      ],
+      "images": [],
       "question": "Quelle est l’originalité de la discothèque dont il est question ?",
       "options": {
         "A": "Elle s’adresse exclusivement à une clientèle soucieuse des questions d’environnement.",
@@ -595,9 +551,7 @@
       "points": 21,
       "text": "La ville chinoise de Chongqing vient d’inaugurer des voies réservées aux « accros » du portable sur les trottoirs. Les piétons sont en effet nombreux à ne prêter aucune attention à leur entourage, au risque de provoquer des accidents. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter. L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien et à faire attention aux autres.",
       "textHtml": "<p style=\"text-align: justify;\">La ville chinoise de Chongqing vient d’inaugurer des voies réservées aux «&nbsp;accros&nbsp;» du portable sur les trottoirs. Les piétons sont en effet nombreux à ne prêter aucune attention à leur entourage, au risque de provoquer des accidents. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter. L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien et à faire attention aux autres.</p>",
-      "images": [
-        "media/serie-04/q23.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de cette initiative concernant les portables ?",
       "options": {
         "A": "Faciliter leur utilisation dans l’ensemble de la commune",
@@ -621,9 +575,7 @@
       "points": 21,
       "text": "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique. « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans » a déclaré le ministre australien de l’environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce « historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.",
       "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique. « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans » a déclaré le ministre australien de l’environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce « historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.</p>\n</div>",
-      "images": [
-        "media/serie-04/q24.png"
-      ],
+      "images": [],
       "question": "Que projette le gouvernement australien ?",
       "options": {
         "A": "D’aménager des réserves restreignant la pêche",
@@ -648,9 +600,7 @@
       "points": 21,
       "text": "L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « Code » ; le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel.\nLe chantier est immense car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.",
       "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « Code » ; le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel.</p>\n  <p style=\"text-align: justify;\">Le chantier est immense car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.</p>\n</div>",
-      "images": [
-        "media/serie-04/q25.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on au sujet de l’enseignement du code à l’école ?",
       "options": {
         "A": "Les enfants ont des difficultés de concentration dans ce domaine",
@@ -675,9 +625,7 @@
       "points": 21,
       "text": "Futur manager, soyez gentil !\nDepuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.\nL’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « social business » ou de « développement durable ». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold italic mb-2\" style=\"text-align: justify;\">Futur manager, soyez gentil !</p>\n</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.</p>\n  <p style=\"text-align: justify;\">L’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « social business » ou de « développement durable ». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.</p>\n</div>",
-      "images": [
-        "media/serie-04/q26.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?",
       "options": {
         "A": "Créer des partenariats avec le milieu associatif.",
@@ -702,9 +650,7 @@
       "points": 21,
       "text": "D’abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus !! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">D’abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus !! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.</p>\n</div>",
-      "images": [
-        "media/serie-04/q27.png"
-      ],
+      "images": [],
       "question": "Quelle critique négative ce spectateur émet-il sur ce film ?",
       "options": {
         "A": "La réalisation de l’œuvre manque de maitrise",
@@ -728,9 +674,7 @@
       "points": 21,
       "text": "L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières.\nIl faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève.\nÀ l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève.\nLe rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. On lui demande d’être exigeant et juste.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Il faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. On lui demande d’être exigeant et juste.</p>\n</div>",
-      "images": [
-        "media/serie-04/q28.png"
-      ],
+      "images": [],
       "question": "Quelle est l’opinion de l’auteur ?",
       "options": {
         "A": "L’ambiance de l’école doit être calquée sur le modèle familial",
@@ -754,9 +698,7 @@
       "points": 21,
       "text": "« Pendant des millénaires, les chercheurs du monde entier ont jalousement gardé leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir. »\ndéclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres. Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l’information.\nCependant, vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-2\" style=\"text-align: justify;\">« Pendant des millénaires, les chercheurs du monde entier ont jalousement gardé leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir. »</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">déclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres. Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l’information.</p>\n  <p style=\"text-align: justify;\">Cependant, vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.</p>\n</div>",
-      "images": [
-        "media/serie-04/q29.png"
-      ],
+      "images": [],
       "question": "Que souhaitent actuellement les chercheurs ?",
       "options": {
         "A": "Mettre en commun les données",
@@ -781,9 +723,7 @@
       "points": 26,
       "text": "Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable : non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.",
       "textHtml": "<div class=\"space-y-2\">\n  <p class=\"text-left\" style=\"text-align: justify;\">Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable : non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.</p>\n</div>",
-      "images": [
-        "media/serie-04/q30.png"
-      ],
+      "images": [],
       "question": "Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?",
       "options": {
         "A": "La méfiance des propriétaires",
@@ -807,9 +747,7 @@
       "points": 26,
       "text": "L’opération « Voile à l’école » permet chaque année à des centaines d’enfants d’apprendre à faire du bateau pendant l’école.\nAu départ, la voile fait peur. Pour rassurer les élèves débutants, les leçons sont très progressives.\nLes enseignants reçoivent des cahiers avec des explications et des informations techniques.\nIls peuvent ainsi développer en classe un programme de prévention pour identifier et éviter les dangers.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">L’opération <span class=\"font-bold\">« Voile à l’école »</span> permet chaque année à des centaines d’enfants d’apprendre à faire du bateau pendant l’école.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Au départ, la voile fait peur.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Pour rassurer les élèves débutants, les leçons sont très progressives.</span></p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Les enseignants reçoivent des cahiers avec des explications et des informations techniques.</p>\n  <p style=\"text-align: justify;\">Ils peuvent ainsi développer en classe un programme de prévention pour identifier et éviter les dangers.</p>\n</div>",
-      "images": [
-        "media/serie-04/q31.png"
-      ],
+      "images": [],
       "question": "Quel est le but de l’opération « Voile à l’école » ?",
       "options": {
         "A": "Expérimenter une nouvelle technologie par le sport",
@@ -834,9 +772,7 @@
       "points": 26,
       "text": "Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu « Butch » très tôt, et pas seulement parce que dans la cour de récréation il était le portrait craché du caporal du même nom, l’un des héros de la célèbre bande dessinée « Les Tuniques Bleues »...\nC’est aussi grâce au dessin que « le petit Christian » se protégeait. « Je me coupais du monde, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de devenir un souffre-douleur. Le dessin m’a donné une stature au sein de la classe et m’a aidé à survivre... »\nDoué, il puise dans ses lectures d’enfant de quoi développer ce don : « J’étais tellement emballé par les BD que je lisais que j’essayais de perpétuer le plaisir en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke ».",
       "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu «&nbsp;Butch&nbsp;» très tôt, et pas seulement parce que dans la cour de récréation il était le portrait craché du caporal du même nom, l’un des héros de la célèbre bande dessinée «&nbsp;Les Tuniques Bleues&nbsp;»...</p>\n<p class=\"text-left mb-2\" style=\"text-align: justify;\">C’est aussi grâce au dessin que «&nbsp;le petit Christian&nbsp;» se protégeait. «&nbsp;Je me coupais du monde, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de devenir un souffre-douleur. Le dessin m’a donné une stature au sein de la classe et m’a aidé à survivre...&nbsp;»</p>\n<p class=\"text-left\" style=\"text-align: justify;\">Doué, il puise dans ses lectures d’enfant de quoi développer ce don : «&nbsp;J’étais tellement emballé par les BD que je lisais que j’essayais de perpétuer le plaisir en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke&nbsp;».</p>",
-      "images": [
-        "media/serie-04/q32.png"
-      ],
+      "images": [],
       "question": "Comment s’explique l’engouement de Christian Hincker pour le dessin ?",
       "options": {
         "A": "Il dessinait sans relâche",
@@ -862,9 +798,7 @@
       "points": 26,
       "text": "C’est un joli coup de peinture... avant fermeture !\nLe vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été investi par des artistes. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes..., tous prêts à accueillir des visiteurs, des curieux.\nL’objectif, non avoué, est de prouver que la culture est à sa place partout.",
       "textHtml": "<div class=\"text-center font-semibold underline mb-2\" style=\"text-align: center;\">C’est un joli coup de peinture... avant fermeture !</div>\n<p class=\"mb-2\" style=\"text-align: justify;\">Le vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été investi par des artistes. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes..., tous prêts à accueillir des visiteurs, des curieux.</p>\n<p style=\"text-align: justify;\">L’objectif, non avoué, est de prouver que la culture est à sa place partout.</p>",
-      "images": [
-        "media/serie-04/q33.png"
-      ],
+      "images": [],
       "question": "Que cherche à faire le collectif « Espace provisoire » ?",
       "options": {
         "A": "Convertir les lieux en maison de culture",
@@ -888,9 +822,7 @@
       "points": 26,
       "text": "« Le Fait du Roi »\nC’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison... Rien ne sert de raconter l’intrigue\nde ce roman tant elle est simple et sans surprise.\nL’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.",
       "textHtml": "<div class=\"text-center mb-3\">\n  <p class=\"font-bold underline\">« Le Fait du Roi »</p>\n</div>\n<div class=\"text-left space-y-2\">\n  <p>C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison... Rien ne sert de raconter l’intrigue</p>\n  <p>de ce roman tant elle est simple et sans surprise.</p>\n  <p>L’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.</p>\n</div>",
-      "images": [
-        "media/serie-04/q34.png"
-      ],
+      "images": [],
       "question": "Sur quel point porte la critique négative faite à ce livre ?",
       "options": {
         "A": "La description du personnage",
@@ -915,9 +847,7 @@
       "points": 26,
       "text": "L’ambition de cet auteur\nChanger l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l’intrigue, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »",
       "textHtml": "<div class=\"text-center mb-3\">\n  <p class=\"font-bold underline\" style=\"text-align: center;\">L’ambition de cet auteur</p>\n</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Changer l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l’intrigue, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »</p>\n</div>",
-      "images": [
-        "media/serie-04/q35.png"
-      ],
+      "images": [],
       "question": "De quelle manière cet auteur veut-il réaliser son ambition ?",
       "options": {
         "A": "En abandonnant les codes traditionnels du roman.",
@@ -941,9 +871,7 @@
       "points": 33,
       "text": "Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.\nAvec L’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.</p>\n  <p style=\"text-align: justify;\">Avec L’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.</p>\n</div>",
-      "images": [
-        "media/serie-04/q36.png"
-      ],
+      "images": [],
       "question": "À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?",
       "options": {
         "A": "À s’acquitter d’un engagement moral",
@@ -967,9 +895,7 @@
       "points": 33,
       "text": "Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation avant 3 ans, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, au moins pour les enfants des milieux défavorisés et sur certains aspects de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc un rôle préventif. On trouve en effet de nombreux exemples de jeunes enfants dont on a pu détecter certains problèmes psychologiques ou physiologiques grâce à leur entrée à l’école.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation avant 3 ans, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, au moins pour les enfants des milieux défavorisés et sur certains aspects de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc un rôle préventif. On trouve en effet de nombreux exemples de jeunes enfants dont on a pu détecter certains problèmes psychologiques ou physiologiques grâce à leur entrée à l’école.</p>\n</div>",
-      "images": [
-        "media/serie-04/q37.png"
-      ],
+      "images": [],
       "question": "Selon l’auteur, que permet la scolarité précoce des enfants ?",
       "options": {
         "A": "Développer leurs capacités de socialisation",
@@ -993,9 +919,7 @@
       "points": 33,
       "text": "PRIX BAS TOUTE L’ANNÉE\nDes voyages aux loisirs en passant par les voitures, plus question de rater la bonne affaire. Voilà pourquoi les fins de série, les promotions, les soldes ne se sont jamais aussi bien portés. On achète surtout des vêtements, jusqu’à 14 articles pour un montant moyen de 186 euros, même si on doit dépenser moins le reste de l’année. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.",
       "textHtml": "<div class=\"text-center font-bold underline mb-3\">PRIX BAS TOUTE L’ANNÉE</div>\n<p class=\"text-left mb-2\" style=\"text-align: justify;\">Des voyages aux loisirs en passant par les voitures, plus question de rater la bonne affaire. Voilà pourquoi les fins de série, les promotions, les soldes ne se sont jamais aussi bien portés. On achète surtout des vêtements, jusqu’à 14 articles pour un montant moyen de 186 euros, même si on doit dépenser moins le reste de l’année. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.</p>",
-      "images": [
-        "media/serie-04/q38.png"
-      ],
+      "images": [],
       "question": "Quel est le thème de cet article ?",
       "options": {
         "A": "La baisse des achats en boutique",
@@ -1020,9 +944,7 @@
       "points": 33,
       "text": "Le trois-mâts d’exploration la Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.\nLe voilier va mettre le cap en septembre prochain sur l’Amérique du sud et ses grands fleuves. Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie. Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.",
       "textHtml": "<div class=\"space-y-3\">\n  <p class=\"font-bold italic underline\">Le trois-mâts d’exploration la Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.</p>\n  <p style=\"text-align: justify;\">Le voilier va mettre le cap en septembre prochain sur l’Amérique du sud et ses grands fleuves. Il se consacrera «&nbsp;aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable&nbsp;», selon la «&nbsp;lettre de mission&nbsp;» adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie. Cette «&nbsp;lettre de mission&nbsp;» de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.</p>\n</div>",
-      "images": [
-        "media/serie-04/q39.png"
-      ],
+      "images": [],
       "question": "Selon l’article, que va faire l’équipage du voilier La Boudeuse ?",
       "options": {
         "A": "Former des scientifiques à la prévention des risques écologiques.",

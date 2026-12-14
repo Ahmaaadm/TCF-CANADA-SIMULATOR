@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Je suis en consultation.\nRevenez dans quelques minutes.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-normal mb-6\">Je suis en consultation.</p><p class=\"font-normal mb-6\">Revenez dans quelques&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">minutes.</span></p></div>",
-      "images": [
-        "media/serie-06/q1.png"
-      ],
+      "images": [],
       "question": "Que faire pour rencontrer l’infirmière ?",
       "options": {
         "A": "Frapper et entrer",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "Du 10 avril au 15 septembre, les ascenseurs de votre station de métro sont en réparation. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.",
       "textHtml": "<p style=\"text-align: justify;\">Du 10 avril au 15 septembre, les ascenseurs de votre station de métro sont en réparation. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.</p>",
-      "images": [
-        "media/serie-06/q2.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui est fermé du 10 avril au 15 septembre ?",
       "options": {
         "A": "L’escalier",
@@ -66,9 +62,7 @@
       "points": 3,
       "text": "Consommez cinq fruits et légumes par jour. Limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour ! Vous ferez le plein d’énergie !",
       "textHtml": "<div class=\"space-y-8 font-normal text-left\"><p style=\"text-align: justify;\">Consommez cinq fruits et légumes par&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">jour. Limitez la quantité de viande&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rouge, de beurre, de sucre et de sel et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">buvez au moins huit verres d’eau par&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">jour ! Vous ferez le plein d’énergie !</span></p></div>",
-      "images": [
-        "media/serie-06/q3.png"
-      ],
+      "images": [],
       "question": "Que permet le conseil de « Vie pratique » ?",
       "options": {
         "A": "De faire des économies",
@@ -94,9 +88,7 @@
       "points": 3,
       "text": "Vous souhaitez améliorer votre niveau en langue étrangère ?\nLe Conseil de l’Europe offre à ses salariés des formations dans les langues des pays de l’Union Européenne. Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic text-left\">Vous souhaitez améliorer votre niveau en langue étrangère&nbsp;?</p><p style=\"text-align: justify;\">Le Conseil de l’Europe offre à ses salariés des formations dans les langues des pays de l’Union Européenne. Inscrivez-vous dès maintenant pour les cours d’italien et d’allemand.</p></div>",
-      "images": [
-        "media/serie-06/q4.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que le Conseil de l’Europe propose à ses employés ?",
       "options": {
         "A": "Des cours gratuits.",
@@ -120,9 +112,7 @@
       "points": 9,
       "text": "Examen de biologie Juin à 15h30 en salle 454.",
       "textHtml": "<div class=\"space-y-8 font-semibold italic text-left\">\n  <p>Examen de biologie&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-size: 28px; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Juin à 15h30 en salle&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-size: 28px; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">454.</span></p>\n</div>",
-      "images": [
-        "media/serie-06/q5.png"
-      ],
+      "images": [],
       "question": "Quelle information manque au sujet de cet examen ?",
       "options": {
         "A": "La date",
@@ -144,9 +134,7 @@
       "points": 9,
       "text": "Stéphane,\nTu peux apporter le dessert jeudi soir ? Claude s’occupe des entrées, Dominique des boissons et moi du plat principal. En invités-surprise, d’autres copains de notre terminale S3. C’est super de se retrouver tous, dix ans après le lycée.\nMaryse",
       "textHtml": "<div class=\"space-y-5\">\n  <p class=\"italic\"><b>Stéphane,</b></p>\n  <p class=\"leading-relaxed\">Tu peux apporter le dessert jeudi soir ? Claude s’occupe des entrées, Dominique des boissons et moi du plat principal. En invités-surprise, d’autres copains de notre terminale S3. C’est super de se retrouver tous, dix ans après le lycée.</p>\n  <p class=\"italic\"><b>Maryse</b></p>\n</div>",
-      "images": [
-        "media/serie-06/q6.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Maryse organise ?",
       "options": {
         "A": "Un concours de cuisine entre amis",
@@ -170,9 +158,7 @@
       "points": 9,
       "text": "Anne, gérante de Somya, nouvelle boutique spécialisée dans la décoration, vous attend pour vous proposer de nombreux produits et livres spécialisés.",
       "textHtml": "<div class=\"space-y-8 font-normal text-left\"><p>Anne, gérante de Somya,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nouvelle boutique spécialisée&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans la décoration, vous attend&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pour vous proposer de nombreux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">produits et livres spécialisés.</span></p></div>",
-      "images": [
-        "media/serie-06/q7.png"
-      ],
+      "images": [],
       "question": "De quoi parle l’annonce ?",
       "options": {
         "A": "De la fermeture d’un magasin",
@@ -196,9 +182,7 @@
       "points": 9,
       "text": "Lundi 20 juin\nMme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi. Pour avoir un rendez-vous, vous pourrez la contacter demain à partir de 14 heures. Merci de votre compréhension.",
       "textHtml": "<div class=\"text-center mb-6\"><p class=\"font-bold italic\">Lundi 20 juin</p></div><p style=\"text-align: justify;\">Mme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi. Pour avoir un rendez-vous, vous pourrez la contacter demain à partir de 14 heures. Merci de votre compréhension.</p>",
-      "images": [
-        "media/serie-06/q8.png"
-      ],
+      "images": [],
       "question": "Quand madame Rico sera-t-elle disponible ?",
       "options": {
         "A": "Dans la journée",
@@ -222,9 +206,7 @@
       "points": 9,
       "text": "Cher confrère,\nCi-joint notre catalogue de boissons pour cette année. En espérant que vous pourrez satisfaire votre clientèle, nous vous remercions pour vos futurs achats. Avec nos salutations les plus cordiales.\nEntreprise Labayle et Chandon.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic text-left\">Cher confrère,</p><p style=\"text-align: justify;\">Ci-joint notre catalogue de boissons pour cette année. En espérant que vous pourrez satisfaire votre clientèle, nous vous remercions pour vos futurs achats. Avec nos salutations les plus cordiales.</p><p class=\"font-semibold italic text-left\">Entreprise Labayle et Chandon.</p></div>",
-      "images": [
-        "media/serie-06/q9.png"
-      ],
+      "images": [],
       "question": "Quel est l’objet de ce courrier ?",
       "options": {
         "A": "Demander des informations sur des produits",
@@ -248,9 +230,7 @@
       "points": 9,
       "text": "Noël Approche !\nPour que vos colis arrivent avant les fêtes, nous vous proposons de les transporter en mode express. Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.",
       "textHtml": "<div><p class=\"font-bold underline text-center mb-4\">Noël Approche !</p><p style=\"text-align: justify;\">Pour que vos colis arrivent avant les fêtes, nous vous proposons de les transporter en mode express. Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.</p></div>",
-      "images": [
-        "media/serie-06/q10.png"
-      ],
+      "images": [],
       "question": "À quoi sert ce service ?",
       "options": {
         "A": "À acheter des cadeaux",
@@ -274,9 +254,7 @@
       "points": 15,
       "text": "Nous célébrons nos 40 ans ce soir :\nNous essaierons de ne pas mettre la musique trop fort, sinon n’hésitez pas et venez nous voir ! Les invités partiront vers 2h au matin. Merci.\nAnne et Patrick.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p>Nous célébrons nos 40 ans ce soir :</p><p style=\"text-align: justify;\">Nous essaierons de ne pas mettre la musique trop fort, sinon n’hésitez pas et venez nous voir ! Les invités partiront vers 2h au matin. Merci.</p><p class=\"font-bold italic\">Anne et Patrick.</p></div>",
-      "images": [
-        "media/serie-06/q11.png"
-      ],
+      "images": [],
       "question": "Pour quelle raison Anne et Patrick ont-ils écrit ce message ?",
       "options": {
         "A": "Pour inviter des amis à leur anniversaire",
@@ -301,9 +279,7 @@
       "points": 15,
       "text": "Fini les souvenirs de voyage trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.",
       "textHtml": "<p class=\"leading-relaxed\" style=\"text-align: justify;\">Fini les souvenirs de voyage trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.</p>",
-      "images": [
-        "media/serie-06/q12.png"
-      ],
+      "images": [],
       "question": "Que propose cette agence ?",
       "options": {
         "A": "D’apprendre à s’orienter dans la ville",
@@ -327,9 +303,7 @@
       "points": 15,
       "text": "Chers clients,\nVotre supermarché vous accueille depuis 60 ans, le propriétaire et son équipe vous invitent à une semaine de festivités. À partir du 10 août, plus de 1000 OFFRES EXCEPTIONNELLES et des réductions JUSQU’À 50 % sur les articles vous attendent.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-semibold italic\">Chers clients,</p>\n  <p class=\"font-normal\">Votre supermarché vous accueille depuis 60 ans, le propriétaire et son équipe vous invitent à une semaine de festivités. À partir du 10 août, plus de 1000 OFFRES EXCEPTIONNELLES et des réductions JUSQU&rsquo;À 50 % sur les articles vous attendent.</p>\n</div>",
-      "images": [
-        "media/serie-06/q13.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu’on fête ?",
       "options": {
         "A": "L’anniversaire d’un magasin",
@@ -353,9 +327,7 @@
       "points": 15,
       "text": "Fils et petit-fils de vendeurs de fruits et légumes,\nAnthony Palou raconte les moments drôles et tendres de son enfance à Quimper, en Bretagne, dans les années 1970. Retour sur les riches heures du petit commerce et sur sa destruction par les supermarchés. Poursuivi par les banquiers, le père de l’auteur devra fermer. Le deuxième roman de l’auteur de Camille confirme un réel talent.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Fils et petit-fils de vendeurs de fruits et légumes,</p>\n  <p style=\"text-align: justify;\">Anthony Palou raconte les moments drôles et tendres de son enfance à Quimper, en Bretagne, dans les années 1970. Retour sur les riches heures du petit commerce et sur sa destruction par les supermarchés. Poursuivi par les banquiers, le père de l’auteur devra fermer. Le deuxième roman de l’auteur de Camille confirme un réel talent.</p>\n</div>",
-      "images": [
-        "media/serie-06/q14.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de cet article ?",
       "options": {
         "A": "Annoncer la sortie d’un roman",
@@ -379,9 +351,7 @@
       "points": 15,
       "text": "On fait des affaires ? C’est le titre de l’émission que notre radio vous propose d’écouter pour découvrir la vie d’une entreprise française. Apprenez à parler la langue des affaires et à comprendre les comportements et la culture du travail en France.",
       "textHtml": "<p style=\"text-align: justify;\">On fait des affaires ? C’est le titre de l’émission que notre radio vous propose d’écouter pour découvrir la vie d’une entreprise française. Apprenez à parler la langue des affaires et à comprendre les comportements et la culture du travail en France.</p>",
-      "images": [
-        "media/serie-06/q15.png"
-      ],
+      "images": [],
       "question": "Que propose cette émission ?",
       "options": {
         "A": "Une familiarisation avec les codes socioprofessionnels français",
@@ -405,9 +375,7 @@
       "points": 15,
       "text": "Bonne idée\nNuméro 1 français de badminton, Brice Leverdez a lancé lundi une opération de « financement participatif » pour sa préparation aux Jeux olympiques. Une manière de récolter de l’argent supplémentaire dans un sport peu sponsorisé. « C’est un moyen pour les gens de faire partie du projet. Si je rapporte une médaille des prochains JO, ils pourront dire qu’ils ont aidé Brice Leverdez à y arriver », explique-t-il.",
       "textHtml": "<div class=\"text-center font-bold underline mb-4\" style=\"text-align: center;\">Bonne idée</div><div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Numéro 1 français de badminton, Brice Leverdez a lancé lundi une opération de « financement participatif » pour sa préparation aux Jeux olympiques. Une manière de récolter de l’argent supplémentaire dans un sport peu sponsorisé. « C’est un moyen pour les gens de faire partie du projet. Si je rapporte une médaille des prochains JO, ils pourront dire qu’ils ont aidé Brice Leverdez à y arriver », explique-t-il.</p></div>",
-      "images": [
-        "media/serie-06/q16.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que les donateurs peuvent espérer ?",
       "options": {
         "A": "Un rendez-vous avec le sportif",
@@ -431,9 +399,7 @@
       "points": 15,
       "text": "Courir les 42,195 km du marathon de Paris ne s’improvise pas.\nC’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et 37e kilomètre.\n« Pour espérer terminer l’épreuve, il faut courir depuis au moins un an et dans les dix dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances », insiste un organisateur de stage de préparation.",
       "textHtml": "<p style=\"text-align: justify;\">Courir les 42,195 km du marathon de Paris ne s’improvise pas.<br>C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et 37e kilomètre.<br>« Pour espérer terminer l’épreuve, il faut courir depuis au moins un an et dans les dix dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances », insiste un organisateur de stage de préparation.</p>",
-      "images": [
-        "media/serie-06/q17.png"
-      ],
+      "images": [],
       "question": "Quel est le conseil de cet organisateur avant de participer au marathon ?",
       "options": {
         "A": "Avoir comme seul objectif de terminer l’épreuve",
@@ -457,9 +423,7 @@
       "points": 15,
       "text": "Le Marché des saveurs est ouvert : venez y découvrir le savoir-faire de notre région : Poulets rôtis, viandes grillées, charcuteries, fromages frais, miel, confitures, tartes, gâteaux.\nVous composerez votre menu et dégusterez nos petits plats sous le chapiteau de la buvette. Vous vous laisserez également séduire par nos artisans avec des peintres, des créateurs de bijoux, des couturiers, des botanistes, tous du pays et vous serez peut-être tentés par des jouets en bois, un tableau romantique ou un bouquet de fleurs séchées.",
       "textHtml": "<div><p style=\"text-align: justify; margin: 0;\">Le Marché des saveurs est ouvert : venez y découvrir le savoir-faire de notre région : Poulets rôtis, viandes grillées, charcuteries, fromages frais, miel, confitures, tartes, gâteaux.</p><p style=\"text-align: justify; margin: 0;\">Vous composerez votre menu et dégusterez nos petits plats sous le chapiteau de la buvette. Vous vous laisserez également séduire par nos artisans avec des peintres, des créateurs de bijoux, des couturiers, des botanistes, tous du pays et vous serez peut-être tentés par des jouets en bois, un tableau romantique ou un bouquet de fleurs séchées.</p></div>",
-      "images": [
-        "media/serie-06/q18.png"
-      ],
+      "images": [],
       "question": "Que peut-on acheter au marché des saveurs ?",
       "options": {
         "A": "Des objets d’arts",
@@ -483,9 +447,7 @@
       "points": 15,
       "text": "Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais, rendant la nourriture peu savoureuse. Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\" style=\"text-align: justify;\">\n  <span>Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais, rendant la nourriture peu savoureuse. Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.</span>\n</p>",
-      "images": [
-        "media/serie-06/q19.png"
-      ],
+      "images": [],
       "question": "Quelle est la conclusion de cette étude ?",
       "options": {
         "A": "L’anxiété en avion diminue la sensation de faim",
@@ -510,9 +472,7 @@
       "points": 21,
       "text": "Madame, Monsieur,\nCe courrier fait suite à mon achat d’un téléphone le 4 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.\nAinsi, je vous prie de bien vouloir me restituer la somme de 75 euros, correspondant à la somme versée le 5 mars par chèque.\nDans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.\nAndré Cellier",
       "textHtml": "<div><p class=\"font-semibold italic\" style=\"margin:0;\">Madame, Monsieur,</p><p style=\"text-align: justify; margin: 0;\">Ce courrier fait suite à mon achat d’un téléphone le 4 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.</p><p style=\"text-align: justify; margin: 0;\">Ainsi, je vous prie de bien vouloir me restituer la somme de 75 euros, correspondant à la somme versée le 5 mars par chèque.</p><p style=\"text-align: justify; margin: 0;\">Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.</p><p class=\"font-semibold italic\" style=\"margin:0;\">André Cellier</p></div>",
-      "images": [
-        "media/serie-06/q20.png"
-      ],
+      "images": [],
       "question": "Quel est l’objet de la lettre de monsieur Cellier ?",
       "options": {
         "A": "Le remboursement de son article",
@@ -536,9 +496,7 @@
       "points": 21,
       "text": "Pendant un an, la journaliste allemande Gret Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s’est habillée sans payer : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop. « Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Pendant un an, la journaliste allemande Gret Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s’est habillée sans payer : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop. « Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile mais je cherche à intégrer dans mon quotidien ce que j’ai appris », explique-t-elle.</p>",
-      "images": [
-        "media/serie-06/q21.png"
-      ],
+      "images": [],
       "question": "Quel est le constat de Gret Taubert après cette expérience ?",
       "options": {
         "A": "C’est possible à la campagne.",
@@ -562,9 +520,7 @@
       "points": 21,
       "text": "L’année dernière, une étude publiée par la revue Nature faisait grand bruit : menée par une équipe de l’université de Zurich, l’étude montrait qu’une odeur d’ocytocine diffusée lors d’un entretien avec un banquier pousse les gens à lui confier leur argent !\nL’expérience portait sur 56 personnes qui acceptaient de jouer à un jeu d’argent. On leur donnait une somme et ils devaient dire s’ils acceptaient ou non de la confier à un banquier après un entretien avec lui. Avant la discussion, la moitié des personnes avaient respiré un spray d’ocytocine, hormone connue pour jouer un rôle dans l’établissement des relations interpersonnelles.",
       "textHtml": "<div class=\"space-y-6\">\n  <p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">L’année dernière, une étude publiée par la revue Nature faisait grand bruit : menée par une équipe de l’université de Zurich, l’étude montrait qu’une odeur d’ocytocine diffusée lors d’un entretien avec un banquier pousse les gens à lui confier leur argent&nbsp;!</p>\n  <p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">L’expérience portait sur 56 personnes qui acceptaient de jouer à un jeu d’argent. On leur donnait une somme et ils devaient dire s’ils acceptaient ou non de la confier à un banquier après un entretien avec lui. Avant la discussion, la moitié des personnes avaient respiré un spray d’ocytocine, hormone connue pour jouer un rôle dans l’établissement des relations interpersonnelles.</p>\n</div>",
-      "images": [
-        "media/serie-06/q22.png"
-      ],
+      "images": [],
       "question": "Quel est le but de cette expérience ?",
       "options": {
         "A": "Apprendre à gérer une entrevue importante avec un banquier",
@@ -589,9 +545,7 @@
       "points": 21,
       "text": "Éducation numérique\nIl n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans avoir une double traduction, numérique et en ligne. C’est devenu le standard de la production au terme d’une mutation très rapide. Cependant, nous restons en proximité forte avec le manuel classique.\nDe nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore, à ce stade, conformes à notre mission, ni répondre aux attentes de la majorité des enseignants. En outre, cela ne correspond pas à l’équipement de la très grande majorité des établissements. Autrement dit, les conditions d’un changement d’ensemble ne sont pas réunies.\nM. Huet, éditeur de manuels scolaires",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold underline\" style=\"text-align: center;\">Éducation numérique</p></div><div class=\"space-y-3 text-left\"><p style=\"text-align: justify;\">Il n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans avoir une double traduction, numérique et en ligne. C’est devenu le standard de la production au terme d’une mutation très rapide. Cependant, nous restons en proximité forte avec le manuel classique.</p><p style=\"text-align: justify;\">De nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore, à ce stade, conformes à notre mission, ni répondre aux attentes de la majorité des enseignants. En outre, cela ne correspond pas à l’équipement de la très grande majorité des établissements. Autrement dit, les conditions d’un changement d’ensemble ne sont pas réunies.</p><p class=\"text-right font-bold italic mt-4\" style=\"text-align: justify;\">M. Huet, éditeur de manuels scolaires</p></div>",
-      "images": [
-        "media/serie-06/q23.png"
-      ],
+      "images": [],
       "question": "Quelle est la position de cet éditeur de manuels sur la croissance du support numérique ?",
       "options": {
         "A": "Il considère que l’ère du support papier est définitivement terminée",
@@ -616,9 +570,7 @@
       "points": 21,
       "text": "On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.</p></div>",
-      "images": [
-        "media/serie-06/q24.png"
-      ],
+      "images": [],
       "question": "Quel développement connaît le covoiturage ?",
       "options": {
         "A": "Il devient la solution idéale des voyages organisés à la dernière minute.",
@@ -643,9 +595,7 @@
       "points": 21,
       "text": "Le temps des cerises\nPièce de théâtre de Niels Arestrup\nUn vieil homme, dérangé dans sa vieille maison par une jeune femme : dispute, goût de la vie retrouvé, moments de tendresse. La comédienne Cécile de France joue avec autant de talent qu’au cinéma. Le comédien Eddy Mitchell, dans le rôle du vieux peintre, manque de noirceur. Dommage que le metteur en scène n’interprète pas lui-même le personnage principal. On passe un bon moment mais pas un grand moment.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold italic underline mb-1\">Le temps des cerises</p><p class=\"italic font-light\">Pièce de théâtre de Niels Arestrup</p></div><p style=\"text-align: justify;\">Un vieil homme, dérangé dans sa vieille maison par une jeune femme : dispute, goût de la vie retrouvé, moments de tendresse. La comédienne Cécile de France joue avec autant de talent qu’au cinéma. Le comédien Eddy Mitchell, dans le rôle du vieux peintre, manque de noirceur. Dommage que le metteur en scène n’interprète pas lui-même le personnage principal. On passe un bon moment mais pas un grand moment.</p>",
-      "images": [
-        "media/serie-06/q25.png"
-      ],
+      "images": [],
       "question": "Sur quel aspect de la pièce porte la critique ?",
       "options": {
         "A": "La mise en scène",
@@ -671,9 +621,7 @@
       "points": 21,
       "text": "Les auteurs européens ont persuadé la maison d’édition Livresque d’aller plus loin que la simple numérisation des livres universitaires : au lieu de ne scanner des livres qu’à des fins de recherche, les écrivains ont demandé à ce qu’ils soient remis dans le circuit commercial. Grâce à cet accord, ces millions de livres épuisés vont reprendre vie. Les bénéfices générés par la publicité et les droits de licence iront en partie à Livresque, mais la grande majorité de l’argent gagné par cette mise à disposition des ouvrages sera directement remise aux auteurs puisqu’ils toucheront leurs droits.",
       "textHtml": "<div class=\"space-y-5 font-normal text-left\"><p style=\"text-align: justify;\">Les auteurs européens ont persuadé la maison d’édition Livresque d’aller plus loin que la simple numérisation des livres universitaires : au lieu de ne scanner des livres qu’à des fins de recherche, les écrivains ont demandé à ce qu’ils soient remis dans le circuit commercial. Grâce à cet accord, ces millions de livres épuisés vont reprendre vie. Les bénéfices générés par la publicité et les droits de licence iront en partie à Livresque, mais la grande majorité de l’argent gagné par cette mise à disposition des ouvrages sera directement remise aux auteurs puisqu’ils toucheront leurs droits.</p></div>",
-      "images": [
-        "media/serie-06/q26.png"
-      ],
+      "images": [],
       "question": "D’après le texte, quel avantage les auteurs tireront-ils de la numérisation des livres ?",
       "options": {
         "A": "Elle augmentera le nombre de lecteurs",
@@ -697,9 +645,7 @@
       "points": 21,
       "text": "Depuis plusieurs années, Thierry Marx, un grand chef français, intervient pour donner des cours de cuisine en prison. Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui, c’est un moteur pour relever ce défi.",
       "textHtml": "<p class=\"font-normal\" style=\"text-align: justify;\">Depuis plusieurs années, Thierry Marx, un grand chef français, intervient pour donner des cours de cuisine en prison. Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer «&nbsp;qu’après&nbsp;», il peut y avoir une réinsertion réussie et que chacun la porte en lui, c’est un moteur pour relever ce défi.</p>",
-      "images": [
-        "media/serie-06/q27.png"
-      ],
+      "images": [],
       "question": "Pourquoi Thierry Marx intervient-il dans les prisons ?",
       "options": {
         "A": "Pour améliorer les méthodes de travail de la cantine",
@@ -723,9 +669,7 @@
       "points": 21,
       "text": "En rendant accessible à tout moment une multitude d’informations, internet modifie profondément notre relation à la connaissance. Il serait pourtant tout à fait illusoire d’imaginer que ce qui est accessible sur la toile n’a pas besoin d’être appris pour la simple raison de sa disponibilité permanente, car posséder tous les livres du monde, comme pouvoir accéder à tous les sites du monde, ne se substitue pas à la connaissance. Avoir accès par la toile aux mêmes informations ne compense absolument pas l’absence d’apprentissage.",
       "textHtml": "<p style=\"text-align: justify;\">En rendant accessible à tout moment une multitude d’informations, internet modifie profondément notre relation à la connaissance. Il serait pourtant tout à fait illusoire d’imaginer que ce qui est accessible sur la toile n’a pas besoin d’être appris pour la simple raison de sa disponibilité permanente, car posséder tous les livres du monde, comme pouvoir accéder à tous les sites du monde, ne se substitue pas à la connaissance. Avoir accès par la toile aux mêmes informations ne compense absolument pas l’absence d’apprentissage.</p>",
-      "images": [
-        "media/serie-06/q28.png"
-      ],
+      "images": [],
       "question": "D’après l’article, de quelle manière internet agit-il sur nous ?",
       "options": {
         "A": "Il change notre regard sur les livres",
@@ -749,9 +693,7 @@
       "points": 21,
       "text": "Aux débuts d’internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin : « Mon mari était absent, il passait tout son temps sur le chat », et j’en étais à tenter de visualiser ce triste état de fait lorsque je compris ma méprise : avoir confondu le chat, le félidé, avec le chat, la discussion sur internet. Depuis ce jour, aucun progrès sur cette équivoque terrible de la langue, alors que l’usage informatique du mot souris démultiplie les sources de confusion. Le bon sens voudrait que la phonétique l’emporte et que l’on écrive « tchat ».Au lieu de cette solution évidente, le Petit Larousse a laissé entrer en 2003 dans le dictionnaire le monstrueux mot-valise « clavardage ».",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\"><span class=\"block mb-4\" style=\"text-align: justify;\">Aux débuts d’internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin : « Mon mari était absent, il passait tout son temps sur le chat », et j’en étais à tenter de visualiser ce triste état de fait lorsque je compris ma méprise : avoir confondu le chat, le félidé, avec le chat, la discussion sur internet. Depuis ce jour, aucun progrès sur cette équivoque terrible de la langue, alors que l’usage informatique du mot souris démultiplie les sources de confusion. Le bon sens voudrait que la phonétique l’emporte et que l’on écrive « tchat ».</span><span class=\"block\" style=\"text-align: justify;\">Au lieu de cette solution évidente, le Petit Larousse a laissé entrer en 2003 dans le dictionnaire le monstrueux mot-valise « clavardage ».</span></p>",
-      "images": [
-        "media/serie-06/q29.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui dérange l’auteur de ce texte ?",
       "options": {
         "A": "L’abus d’anglicisme en langage informatique",
@@ -776,9 +718,7 @@
       "points": 26,
       "text": "Elle s’appelait Sarah\nLe cinéaste n’arrive pas à éviter - mais le pouvait-il ? - l’artifice du scénario : ping-pong incessant et artificiel entre le passé et le présent.\nNéanmoins, chaque fois qu’il change d’époque, le cinéaste repart à la recherche de l’émotion perdue qu’il retrouve, d’ailleurs, à force de pudeur et de retenue. Aucun débordement lacrymal. Les acteurs restent jusqu’au bout étonnamment sobres. Le film est un mélo, un vrai, puisqu’il repose sur une faute dont chacun ne peut ou ne veut se défaire. C’est aussi « un film du samedi soir », avec ses drames, ses sacrifices, parfois même ses outrances...Bref, on est dans le cinéma humaniste à l’ancienne (et, peut-être, éternel). À la frontière exacte, en tout cas, entre bons et grands sentiments.",
       "textHtml": "<div class=\"text-center\" style=\"margin:0 0 10px;\"><p class=\"font-bold italic underline\" style=\"margin:0;\">Elle s’appelait Sarah</p></div><div><p style=\"text-align: justify; margin: 0;\">Le cinéaste n’arrive pas à éviter - mais le pouvait-il ? - l’artifice du scénario : ping-pong incessant et artificiel entre le passé et le présent.</p><p style=\"text-align: justify; margin: 0;\">Néanmoins, chaque fois qu’il change d’époque, le cinéaste repart à la recherche de l’émotion perdue qu’il retrouve, d’ailleurs, à force de pudeur et de retenue. Aucun débordement lacrymal. Les acteurs restent jusqu’au bout étonnamment sobres. Le film est un mélo, un vrai, puisqu’il repose sur une faute dont chacun ne peut ou ne veut se défaire. C’est aussi « un film du samedi soir », avec ses drames, ses sacrifices, parfois même ses outrances...Bref, on est dans le cinéma humaniste à l’ancienne (et, peut-être, éternel). À la frontière exacte, en tout cas, entre bons et grands sentiments.</p></div>",
-      "images": [
-        "media/serie-06/q30.png"
-      ],
+      "images": [],
       "question": "Sur quel élément du film porte la réserve du critique ?",
       "options": {
         "A": "À l’atmosphère lourde et pathétique",
@@ -803,9 +743,7 @@
       "points": 26,
       "text": "De : Marc@radiocanada.com\nObjet : Remerciements\nChers tous,\nAmis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour Des Airs, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois sur les ondes à l’occasion de la 200e : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre. Quel bonheur de vous avoir eus tous autour de moi samedi ! Merci encore.\nMarc,",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic\">De : <span class=\"text-sky-400 underline\">Marc@radiocanada.com</span></p><p class=\"font-semibold italic\">Objet : Remerciements</p><p class=\"font-semibold italic\">Chers tous,</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Amis, techniciens, auditeurs, animateurs, président de notre radio,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vous qui avez toujours été là pour Des Airs, je voulais vous dire un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">très grand merci ! Je le répéterai le 1er juillet pour la dernière fois&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sur les ondes à l’occasion de la 200e : notre radio a été pour moi un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">merveilleux espace de liberté ! Laissez-moi remercier encore notre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">président qui continue à la faire vivre. Quel bonheur de vous avoir&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">eus tous autour de moi samedi ! Merci encore.</span></p><p class=\"font-semibold italic\">Marc,</p></div>",
-      "images": [
-        "media/serie-06/q31.png"
-      ],
+      "images": [],
       "question": "Qu’ont-ils tous fêté samedi ?",
       "options": {
         "A": "L'anniversaire d'une radio.",
@@ -827,9 +765,7 @@
       "points": 26,
       "text": "La première difficulté, qu’il avait en réalité sous-estimée, fut de réussir à atteindre l’extrémité du trottoir, c’est-à-dire de franchir la masse mouvante et compacte des hommes et des femmes qui marchaient devant lui, frange large de deux ou trois mètres mais dont la texture était dense, mobile, paisiblement hostile. Il eut beau dans un premier temps prononcer à haute voix de nombreuses paroles d’excuse, expliquant avec des gestes modestes qu’il voulait passer, se montrer on ne peut plus poli et plus encore, personne ne s’arrêta, ni ne se poussa afin de lui permettre de se faufiler entre les corps. Les hommes et les femmes qui marchaient ne le regardaient pas et beaucoup avaient sur les oreilles des écouteurs.",
       "textHtml": "<p class=\"leading-relaxed\" style=\"text-align: justify;\">La première difficulté, qu’il avait en réalité sous-estimée, fut de réussir à atteindre l’extrémité du trottoir, c’est-à-dire de franchir la masse mouvante et compacte des hommes et des femmes qui marchaient devant lui, frange large de deux ou trois mètres mais dont la texture était dense, mobile, paisiblement hostile. Il eut beau dans un premier temps prononcer à haute voix de nombreuses paroles d’excuse, expliquant avec des gestes modestes qu’il voulait passer, se montrer on ne peut plus poli et plus encore, personne ne s’arrêta, ni ne se poussa afin de lui permettre de se faufiler entre les corps. Les hommes et les femmes qui marchaient ne le regardaient pas et beaucoup avaient sur les oreilles des écouteurs.</p>",
-      "images": [
-        "media/serie-06/q32.png"
-      ],
+      "images": [],
       "question": "Dans quelle situation se trouve le personnage principal ?",
       "options": {
         "A": "Il du mal à se déplacer dans la foule",
@@ -854,9 +790,7 @@
       "points": 26,
       "text": "Mais qu’est-ce qu’être autonome ?\nL’autonomie a été un idéal de la fin des années 70 et depuis, c’est devenu une norme. Mais qu’est-ce qu’être autonome ? Est-ce rechercher en soi les forces pour agir ? Cette représentation d’un sujet en relation avec lui-même est contestée par certains penseurs pour qui agir par soi-même, ce n’est pas s’inventer mais être capable de se diriger seul. Autrement dit, on peut être autonome en appliquant des règles que l’on a apprises et dont l’origine ne se trouve donc pas au fond de nous mais dans le contexte social où nous existons. Ces règles apparaissent alors comme des capacités et non plus comme une limitation des possibilités de l’action.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold italic underline\">Mais qu’est-ce qu’être autonome ?</p></div><div class=\"space-y-3 text-left\"><p style=\"text-align: justify;\">L’autonomie a été un idéal de la fin des années 70 et depuis, c’est devenu une norme. Mais qu’est-ce qu’être autonome ? Est-ce rechercher en soi les forces pour agir ? Cette représentation d’un sujet en relation avec lui-même est contestée par certains penseurs pour qui agir par soi-même, ce n’est pas s’inventer mais être capable de se diriger seul. Autrement dit, on peut être autonome en appliquant des règles que l’on a apprises et dont l’origine ne se trouve donc pas au fond de nous mais dans le contexte social où nous existons. Ces règles apparaissent alors comme des capacités et non plus comme une limitation des possibilités de l’action.</p></div>",
-      "images": [
-        "media/serie-06/q33.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu’être autonome, selon ce texte ?",
       "options": {
         "A": "Devenir indifférent aux autres",
@@ -881,9 +815,7 @@
       "points": 26,
       "text": "Monsieur et madame Martin n’ont pas un emploi du temps également captivant. Quand monsieur se rend au travail, madame manie l’aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux. Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « Comprendre la simultanéité » en étudiant les moments de la journée d’une famille. Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed mb-2\" style=\"text-align: justify;\">Monsieur et madame Martin n’ont pas un emploi du temps également captivant. Quand monsieur se rend au travail, madame manie l’aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux. Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « Comprendre la simultanéité » en étudiant les moments de la journée d’une famille. Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »</p>",
-      "images": [
-        "media/serie-06/q34.png"
-      ],
+      "images": [],
       "question": "Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés dans la classe de sa fille ?",
       "options": {
         "A": "Ils correspondent à des programmes scolaires obsolètes",
@@ -910,9 +842,7 @@
       "points": 26,
       "text": "Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus.\nTrente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. Il lui fallut du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge. Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus.</p><p style=\"text-align: justify;\">Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance. Il lui fallut du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge. Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture, jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient, pour quelques minutes, adolescent.</p></div>",
-      "images": [
-        "media/serie-06/q35.png"
-      ],
+      "images": [],
       "question": "Pourquoi Joseph Many a-t-il tardé à revenir sur scène ?",
       "options": {
         "A": "Il se sentait trop vieux pour les tournées.",
@@ -936,9 +866,7 @@
       "points": 33,
       "text": "La bioéthique fait l’objet d’une polémique qui confronte deux écoles.\nPour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. La seconde école, de philosophes ou d’ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic underline text-left\" style=\"text-align: center;\">La bioéthique fait l’objet d’une polémique qui confronte deux écoles.</p><p class=\"text-left\" style=\"text-align: justify;\">Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. La seconde école, de philosophes ou d’ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques. Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.</p></div>",
-      "images": [
-        "media/serie-06/q36.png"
-      ],
+      "images": [],
       "question": "Sur quoi portent les réserves des partisans de la seconde école ?",
       "options": {
         "A": "Le coût social élevé de prise en charge des maladies génétiques.",
@@ -963,9 +891,7 @@
       "points": 33,
       "text": "Mozart est le compositeur le plus joué. Le plus aimé et le plus exploité. Ainsi, en 1993, la psychologue américaine Frances Rauscher annonçait que l’écoute de la sonate pour deux pianos en ré majeur développait l’intelligence. En effet, après avoir écouté ce morceau, 36 étudiants avaient obtenu de meilleurs résultats à un test de localisation spatiale. L’étude eut un retentissement fracassant, on examina la teneur en haute fréquence de la sonate. On la fit écouter à des rats de laboratoire avant de les perdre dans un labyrinthe. On évoqua l’influence des gènes. En 1999, une nouvelle étude venait contredire les conclusions de Frances Rauscher.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Mozart est le compositeur le plus joué. Le plus aimé et le plus exploité. Ainsi, en 1993, la psychologue américaine Frances Rauscher annonçait que l’écoute de la sonate pour deux pianos en ré majeur développait l’intelligence. En effet, après avoir écouté ce morceau, 36 étudiants avaient obtenu de meilleurs résultats à un test de localisation spatiale. L’étude eut un retentissement fracassant, on examina la teneur en haute fréquence de la sonate. On la fit écouter à des rats de laboratoire avant de les perdre dans un labyrinthe. On évoqua l’influence des gènes. En 1999, une nouvelle étude venait contredire les conclusions de Frances Rauscher.</p></div>",
-      "images": [
-        "media/serie-06/q37.png"
-      ],
+      "images": [],
       "question": "À quelle conclusion est arrivée Frances Rauscher concernant l’écoute de la Sonate de Mozart ?",
       "options": {
         "A": "Elle a un effet négligeable sur l’intellect",
@@ -989,9 +915,7 @@
       "points": 33,
       "text": "Prévoir le Temps\nL’énorme masse de données météorologiques collectées tous les jours par les satellites est traitée par les plus gros ordinateurs du monde. Le résultat de ces calculs est fourni sous forme de cartes des vents, des pluies ou des températures. Ces cartes peuvent être animées par l’ordinateur, ce qui donne l’impression de voir se dérouler en accéléré les mouvements de l’atmosphère. Les ordinateurs font des calculs que le météorologue doit compléter. Au vu des informations, il prépare un scénario sur le temps le plus probable dans un, deux ou trois, voire dix jours dans certains centres.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold italic underline\">Prévoir le Temps</p></div><p style=\"text-align: justify;\">L’énorme masse de données météorologiques collectées tous les jours par les satellites est traitée par les plus gros ordinateurs du monde. Le résultat de ces calculs est fourni sous forme de cartes des vents, des pluies ou des températures. Ces cartes peuvent être animées par l’ordinateur, ce qui donne l’impression de voir se dérouler en accéléré les mouvements de l’atmosphère. Les ordinateurs font des calculs que le météorologue doit compléter. Au vu des informations, il prépare un scénario sur le temps le plus probable dans un, deux ou trois, voire dix jours dans certains centres.</p>",
-      "images": [
-        "media/serie-06/q38.png"
-      ],
+      "images": [],
       "question": "En quoi consiste la profession décrite ?",
       "options": {
         "A": "Concevoir des prévisions à court terme",
@@ -1015,9 +939,7 @@
       "points": 33,
       "text": "Panache et arrogance, élégance et futilité, galanterie et gauloiserie :\nS’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, l’esprit français tire son essence particulière du fragile équilibre entre ces oppositions. Amateur de grands principes, du coup de sang et de bons mots, c’est l’esprit français. Quoi que nous en disions, il nous obsède. Que nous exaltions le génie national ou l’exception culturelle, les racines ou l’universel, le particularisme local ou l’intérêt général, il ne s’agit toujours, au fond, que de lui. La mondialisation va-t-elle le dissoudre, et nous renvoyer au triste rang de pays ordinaire ?",
       "textHtml": "<p class=\"text-left mb-4\" style=\"text-align: justify;\">Panache et arrogance, élégance et futilité, galanterie et gauloiserie :</p><p class=\"text-left mb-4\" style=\"text-align: justify;\">S’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, l’esprit français tire son essence particulière du fragile équilibre entre ces oppositions. Amateur de grands principes, du coup de sang et de bons mots, c’est l’esprit français. Quoi que nous en disions, il nous obsède. Que nous exaltions le génie national ou l’exception culturelle, les racines ou l’universel, le particularisme local ou l’intérêt général, il ne s’agit toujours, au fond, que de lui. La mondialisation va-t-elle le dissoudre, et nous renvoyer au triste rang de pays ordinaire ?</p>",
-      "images": [
-        "media/serie-06/q39.png"
-      ],
+      "images": [],
       "question": "Selon l’auteur, qu’est-ce que l’esprit français ?",
       "options": {
         "A": "Des attitudes contradictoires forgeant une identité",

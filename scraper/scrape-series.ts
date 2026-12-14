@@ -9,11 +9,12 @@
  *   npm run scrape -- 1            # one series (by "Série N" number)
  *   npm run scrape -- 1 5 12       # several
  *   npm run scrape -- --all        # all series in data/series-index.json
- *   options: --force (re-scrape even if done), --no-images
+ *   options: --force (re-scrape even if done)
+ *   Pictures are fetched separately, and only where needed: `npm run images`.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import type { APIRequestContext, Page } from 'playwright';
+import type { Page } from 'playwright';
 import { ROOT, AUTH_FILE, gotoAuthed, openSession, politeDelay, run, sleep } from './lib/session.ts';
 import { LETTERS, seriesId, type Level, type Letter, type Question, type Series, type SeriesIndexEntry } from './lib/types.ts';
 
@@ -21,12 +22,10 @@ const DATA = path.join(ROOT, 'data');
 const INDEX_FILE = path.join(DATA, 'series-index.json');
 const RAW_DIR = path.join(DATA, 'raw', 'series');
 const SERIES_DIR = path.join(DATA, 'series');
-const MEDIA_DIR = path.join(DATA, 'media');
 const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 const args = process.argv.slice(2);
 const FORCE = args.includes('--force');
-const IMAGES = !args.includes('--no-images');
 const ALL = args.includes('--all');
 const wanted = args.filter((a) => /^\d+$/.test(a)).map(Number);
 
@@ -179,25 +178,6 @@ function parseExtracted(raw: string | null): { content: string | null; question:
   }
 }
 
-async function downloadImage(request: APIRequestContext, url: string, relDir: string, base: string): Promise<string | null> {
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    try {
-      const res = await request.get(url, { timeout: 60_000 });
-      if (!res.ok()) throw new Error(`HTTP ${res.status()}`);
-      const type = res.headers()['content-type'] ?? '';
-      const ext = type.includes('jpeg') ? 'jpg' : type.includes('webp') ? 'webp' : type.includes('gif') ? 'gif' : 'png';
-      const rel = `media/${relDir}/${base}.${ext}`;
-      mkdirSync(path.join(DATA, 'media', relDir), { recursive: true });
-      writeFileSync(path.join(DATA, rel), await res.body());
-      return rel;
-    } catch (err) {
-      console.warn(`    image ${base} : tentative ${attempt}/3 échouée (${(err as Error).message})`);
-      await sleep(2000 * attempt);
-    }
-  }
-  return null;
-}
-
 async function scrapeOne(page: Page, entry: SeriesIndexEntry, pos: string): Promise<Series> {
   const id = seriesId(entry.number);
   console.log(`\n[${pos}] ${entry.title} (${entry.slug})`);
@@ -223,12 +203,7 @@ async function scrapeOne(page: Page, entry: SeriesIndexEntry, pos: string): Prom
   for (const [i, q] of rawQs.entries()) {
     const n = q.orderIndex ?? i + 1;
     const ex = parseExtracted(q.extractedText);
-    const images: string[] = [];
-    if (IMAGES && q.imageUrl) {
-      const rel = await downloadImage(page.context().request, q.imageUrl, id, `q${n}`);
-      if (rel) images.push(rel);
-      await sleep(150);
-    }
+    const images: string[] = []; // filled by `npm run images` for documents that need a picture
     if (q.options.length !== 4) console.warn(`  ⚠ Q${n} : ${q.options.length} options`);
     questions.push({
       number: n,
@@ -276,7 +251,6 @@ run(async () => {
   const targets = ALL ? index : index.filter((e) => wanted.includes(e.number));
   if (!targets.length) throw new Error('Rien à faire. Exemple : `npm run scrape -- 1` ou `npm run scrape -- --all`.');
   mkdirSync(SERIES_DIR, { recursive: true });
-  mkdirSync(MEDIA_DIR, { recursive: true });
 
   const { browser, context, page } = await openSession();
   // Only the HTML document is needed: skip images/fonts/media/stylesheets to spare the server.

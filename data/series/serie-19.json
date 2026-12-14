@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Bonjour Anna.\nEst-ce que vous pouvez vous occuper de Jérôme après l’école vendredi ? Pour le repas, j’ai fait les courses et un gâteau.\nIl doit se coucher avant 21 h.\nJe rentrerai vers 23 h. Merci beaucoup !",
       "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p>Bonjour Anna.</p>\n  <p style=\"text-align: left;\">Est-ce que vous pouvez vous occuper de Jérôme après l’école vendredi ? Pour le repas, j’ai fait les courses et un gâteau.&nbsp;</p><p style=\"text-align: left;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Il doit se coucher avant 21 h.</span></p>\n  <p>Je rentrerai vers 23 h. Merci beaucoup !</p>\n</div>",
-      "images": [
-        "media/serie-19/q1.png"
-      ],
+      "images": [],
       "question": "Que demande Agnès à Anna ?",
       "options": {
         "A": "D’aller au supermarché.",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "Restaurant\nLa bonne fourchette\nFormule légère\nSalade au choix\n9€\nFormule express\nPlat du jour\n12,50€\nFormule déjeuner\n(1/2 eau minérale et café compris)\nEntrée + plat du jour\nPlat du jour + dessert\n16€\nFormule plaisir\nEntrée + plat du jour + dessert\n20€",
       "textHtml": "<div class=\"text-center mb-4\">\n  <p class=\"font-normal mb-2\">Restaurant</p>\n  <p class=\"font-bold\">La bonne fourchette</p>\n</div>\n<div class=\"space-y-6\">\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p>Formule légère</p>\n      <p>Salade au choix</p>\n    </div>\n    <p class=\"self-center\">9€</p>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p>Formule express</p>\n      <p>Plat du jour</p>\n    </div>\n    <p class=\"self-center\">12,50€</p>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p>Formule déjeuner</p>\n      <p>(1/2 eau minérale et café compris)</p>\n      <p>Entrée + plat du jour</p>\n      <p>Plat du jour + dessert</p>\n    </div>\n    <p class=\"self-center\">16€</p>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p>Formule plaisir</p>\n      <p>Entrée + plat du jour + dessert</p>\n    </div>\n    <p class=\"self-center\">20€</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-19/q2.png"
-      ],
+      "images": [],
       "question": "Combien coûte la formule avec boisson ?",
       "options": {
         "A": "9 euros.",
@@ -67,9 +63,7 @@
       "points": 3,
       "text": "Vous souhaitez améliorer votre\nniveau en langue étrangère ?\nLe Conseil de l’Europe offre à ses salariés des\nformations dans les langues des pays de l’Union\neuropéenne.\nInscrivez-vous dès maintenant pour les cours d’italien et d’allemand.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-6\" style=\"text-align: center;\">Vous souhaitez améliorer votre</p>\n  <p class=\"font-bold mb-6\" style=\"text-align: center;\">niveau en langue étrangère ?</p>\n  <p class=\"text-left mb-4\" style=\"text-align: justify;\">Le Conseil de l’Europe offre à ses salariés des</p>\n  <p class=\"text-left mb-4\" style=\"text-align: justify;\">formations dans les langues des pays de l’Union</p>\n  <p class=\"text-left mb-4\" style=\"text-align: justify;\">européenne.&nbsp;</p><p class=\"text-left mb-4\" style=\"text-align: justify;\">Inscrivez-vous dès maintenant&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pour les cours d’italien et d’allemand.</span></p>\n</div>",
-      "images": [
-        "media/serie-19/q3.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que le Conseil de l’Europe propose à ses employés ?",
       "options": {
         "A": "Des cours gratuits.",
@@ -91,9 +85,7 @@
       "points": 3,
       "text": "La comédienne franco-suisse Pascale Rocard part tourner un film à Paris. Actrice et réalisatrice à succès, elle est aussi peintre et photographe. Mère de deux enfants, elle vit à Verbier en Suisse.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">La comédienne franco-suisse Pascale Rocard part tourner&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un film à Paris. Actrice et réalisatrice à succès, elle est aussi&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">peintre et photographe. Mère de deux enfants, elle vit à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Verbier en Suisse.</span></p></div>",
-      "images": [
-        "media/serie-19/q4.png"
-      ],
+      "images": [],
       "question": "Que va faire Pascale Rocard ?",
       "options": {
         "A": "Avoir un bébé.",
@@ -117,9 +109,7 @@
       "points": 9,
       "text": "Une société de production RECHERCHE pour faire de la FIGURATION dans un film sur le thème parent/enfants, de jeunes mères confrontées à l’éducation de leurs enfants.",
       "textHtml": "<div class=\"text-center font-normal\">\n  <p>Une société de production RECHERCHE pour faire de la FIGURATION dans un film sur le thème parent/enfants, de jeunes mères confrontées à l’éducation de leurs enfants.</p>\n</div>",
-      "images": [
-        "media/serie-19/q5.png"
-      ],
+      "images": [],
       "question": "Que recherche la société de production ?",
       "options": {
         "A": "De jeunes enfants.",
@@ -143,9 +133,7 @@
       "points": 9,
       "text": "1 PLACE\nFILM : LES 3 FRÈRES\nSÉANCE : 20 h 30\nTARIF ÉTUDIANT\n6.00€",
       "textHtml": "<div class=\"text-center font-bold space-y-6\">\n  <p>1 PLACE</p>\n  <p>FILM&nbsp;: LES 3 FRÈRES</p>\n  <p>SÉANCE&nbsp;: 20&nbsp;h&nbsp;30</p>\n  <p>TARIF ÉTUDIANT</p>\n  <p>6.00€</p>\n</div>",
-      "images": [
-        "media/serie-19/q6.png"
-      ],
+      "images": [],
       "question": "Où peut-on vous donner ce ticket ?",
       "options": {
         "A": "À la caisse d’un cinéma.",
@@ -170,9 +158,7 @@
       "points": 9,
       "text": "Chers parents,\nLes élèves de l’école du Centre sont heureux de vous inviter à voir la pièce\n« Vive les vacances »\nqu’ils ont écrite et qu’ils joueront pour vous\nle vendredi 9 mars\nà 19 heures.",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p>Chers parents,</p>\n  <p>Les élèves de l’école du Centre sont heureux de vous inviter à voir la pièce</p>\n  <p class=\"font-bold\">«&nbsp;Vive les vacances&nbsp;»</p>\n  <p>qu’ils ont écrite et qu’ils joueront pour vous</p>\n  <p class=\"font-bold\">le vendredi 9 mars</p>\n  <p class=\"font-bold\">à 19 heures.</p>\n</div>",
-      "images": [
-        "media/serie-19/q7.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu’on propose aux parents ?",
       "options": {
         "A": "De préparer un voyage.",
@@ -197,9 +183,7 @@
       "points": 9,
       "text": "Chers professeurs,\nChers étudiants,\nVenez rencontrer les nouveaux étudiants de la\nsemaine !\nCe mardi, de 8 h 30 à 10 h 30.\nRendez-vous salle « Les Mimosas ».\nJ. Lebon, directrice\nÉcole de langues ABC.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p>Chers professeurs,</p>\n  <p>Chers étudiants,</p>\n  <p>Venez rencontrer les nouveaux étudiants de la<br>semaine&nbsp;!&nbsp;</p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ce mardi, de 8 h 30 à 10 h 30.</span></p>\n  <p>Rendez-vous salle «&nbsp;Les Mimosas&nbsp;».</p>\n  <p>J. Lebon, directrice</p>\n  <p>École de langues ABC.</p>\n</div>",
-      "images": [
-        "media/serie-19/q8.png"
-      ],
+      "images": [],
       "question": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
       "options": {
         "A": "Pour changer un horaire.",
@@ -223,9 +207,7 @@
       "points": 9,
       "text": "LA CUISINE DE JEAN-ÉMILE\nJean-Émile Nodier, chef depuis 10 ans, propose\nDES COURS DE CUISINE À DOMICILE\npour une à quatre personnes\nApprenez à cuisiner des recettes de qualité.\nPour plus de renseignements :\nhttp : www.lacuisinedejeanemile.fr",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-4\">LA CUISINE DE JEAN-ÉMILE</p>\n  <p class=\"mb-4\">Jean-Émile Nodier, chef depuis 10 ans, propose</p>\n  <p class=\"font-bold mb-4\">DES COURS DE CUISINE À DOMICILE</p>\n  <p class=\"mb-4\">pour une à quatre personnes</p>\n  <p class=\"mb-4\">Apprenez à cuisiner des recettes de qualité.</p>\n  <p class=\"mb-4\">Pour plus de renseignements :</p>\n  <p>http : <span class=\"text-sky-500 underline\">www.lacuisinedejeanemile.fr</span></p>\n</div>",
-      "images": [
-        "media/serie-19/q9.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "D’apprendre à préparer des plats chez soi.",
@@ -250,9 +232,7 @@
       "points": 9,
       "text": "Madame, Monsieur,\nEn raison de travaux rue Paul Vaillant, l’accès à la piscine municipale se fera côté boulevard Camélines, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.\nLe service municipal.",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Madame, Monsieur,</p>\n  <p style=\"text-align: justify;\">En raison de travaux rue Paul Vaillant, l’accès à la piscine municipale se fera côté boulevard Camélines, du 15 au 25 mars inclus. Veuillez nous excuser pour la gêne occasionnée.</p>\n  <p class=\"font-bold text-right\">Le service municipal.</p>\n</div>",
-      "images": [
-        "media/serie-19/q10.png"
-      ],
+      "images": [],
       "question": "Quelle information est donnée au sujet de la piscine ?",
       "options": {
         "A": "Elle sera fermée au mois de mars.",
@@ -276,9 +256,7 @@
       "points": 15,
       "text": "Cher Jacques,\nCe petit mot pour vous dire que Natacha et moi-même allons être dans la région de Toulouse au mois de juillet.\nNous voudrions vous rendre visite à cette occasion. Merci de nous dire si cela est possible.\nTrès sincèrement,\nAhmed",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Cher Jacques,</p>\n  <p style=\"text-align: justify;\">Ce petit mot pour vous dire que Natacha et moi-même allons être dans la région de Toulouse au mois de juillet.</p>\n  <p style=\"text-align: justify;\">Nous voudrions vous rendre visite à cette occasion. Merci de nous dire si cela est possible.</p>\n  <p>Très sincèrement,</p>\n  <p class=\"font-bold text-right\">Ahmed</p>\n</div>",
-      "images": [
-        "media/serie-19/q11.png"
-      ],
+      "images": [],
       "question": "Pourquoi Ahmed écrit-il à Jacques ?",
       "options": {
         "A": "Pour lui communiquer la date de ses fiançailles.",
@@ -302,9 +280,7 @@
       "points": 15,
       "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">La semaine dernière, les écoles de commerce ont organisé&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les ans, son objectif a été de favoriser la rencontre entre les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">entreprises qui recrutent et les élèves. Ces derniers ont pu se&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">renseigner sur les différents secteurs d’activité et déposer leur&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">candidature pour les postes qui les intéressent. Des ateliers&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">conseil étaient animés par des professionnels.</span></p></div>",
-      "images": [
-        "media/serie-19/q12.png"
-      ],
+      "images": [],
       "question": "Quel était le but de l’événement « Avenir jeunesse » ?",
       "options": {
         "A": "Accueillir les étudiants étrangers.",
@@ -329,9 +305,7 @@
       "points": 15,
       "text": "Plusieurs types de cours de natation sont proposés dans les piscines de la ville pour enfants et adultes toute l’année sauf pendant les vacances scolaires. Il n’y a pas besoin de réserver. Les tarifs dépendent des activités mais ils comprennent systématiquement le coût de l’entrée à la piscine et au sauna. Après les cours, vous pourrez nager librement.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Plusieurs types de cours de natation sont proposés dans les piscines de la ville pour enfants et adultes toute l’année sauf pendant les vacances scolaires. Il n’y a pas besoin de réserver. Les tarifs dépendent des activités mais ils comprennent systématiquement le coût de l’entrée à la piscine et au sauna. Après les cours, vous pourrez nager librement.</p></div>",
-      "images": [
-        "media/serie-19/q13.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que l’on apprend sur les cours de natation proposés ?",
       "options": {
         "A": "Ils doivent être réservés à l’avance.",
@@ -355,9 +329,7 @@
       "points": 15,
       "text": "Monsieur Lejeune\nJe n’ai pas pu dormir de la nuit à cause de la fête que vous avez organisée dans votre appartement.\nPour le confort de tous, je vous demande d’être plus discret à partir d’une certaine heure.\nMme Quincampoix,\nLa concierge",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">Monsieur Lejeune</p>\n  <p class=\"mb-2\">Je n’ai pas pu dormir de la nuit à cause de la fête que vous avez organisée dans votre appartement.</p>\n  <p class=\"mb-4\">Pour le confort de tous, je vous demande d’être plus discret à partir d’une certaine heure.</p>\n  <p class=\"font-bold text-center mb-2\" style=\"text-align: left;\">Mme Quincampoix,</p>\n  <p class=\"font-bold text-right\" style=\"text-align: left;\">La concierge</p>\n</div>",
-      "images": [
-        "media/serie-19/q14.png"
-      ],
+      "images": [],
       "question": "Que doit faire M. Lejeune pour sa prochaine fête ?",
       "options": {
         "A": "Faire plus attention au bruit.",
@@ -381,9 +353,7 @@
       "points": 15,
       "text": "Amélie,\nPour le concert ce soir, on se retrouve à 19h30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20 h 30.\nSarah",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Amélie,</p>\n  <p style=\"text-align: justify;\">Pour le concert ce soir, on se retrouve à 19h30 devant le bar rue Daunou. Il y a un grand restaurant à côté, tout près du théâtre de l’Odéon. Le concert commence à 20&nbsp;h&nbsp;30.</p>\n  <p class=\"font-bold\">Sarah</p>\n</div>",
-      "images": [
-        "media/serie-19/q15.png"
-      ],
+      "images": [],
       "question": "Que vont faire les deux femmes ce soir ?",
       "options": {
         "A": "Aller dans un bar.",
@@ -408,9 +378,7 @@
       "points": 15,
       "text": "Pendant tout l’été, votre supermarché organise\nun concours gratuit pour gagner des milliers\nd’articles : livres, places de spectacles pour\nenfants, dîners au restaurant, entrées pour\nactivités en plein air.\nComplétez votre bulletin et envoyez-le à :\nspecial.etc@monsupermarche.com",
       "textHtml": "<div class=\"text-center font-semibold space-y-6\">\n  <p>Pendant tout l’été, votre supermarché organise</p>\n  <p>un concours gratuit pour gagner des milliers</p>\n  <p>d’articles : livres, places de spectacles pour</p>\n  <p>enfants, dîners au restaurant, entrées pour</p>\n  <p>activités en plein air.</p>\n  <div class=\"pt-4 space-y-4\">\n    <p>Complétez votre bulletin et envoyez-le à :</p>\n    <p class=\"font-normal\">special.etc@monsupermarche.com</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-19/q16.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que ce supermarché propose à ses clients ?",
       "options": {
         "A": "Des promotions.",
@@ -435,9 +403,7 @@
       "points": 15,
       "text": "Face à la crise qui touche le secteur automobile depuis plus de deux ans, nous ne pourrons malheureusement pas continuer à employer l’ensemble des techniciens.\nLa direction a décidé de renouveler seulement 80% des contrats. Pour les techniciens licenciés, la procédure débutera le 1er juin prochain et se poursuivra sur l’ensemble de l’année en cours. Les personnels concernés seront informés individuellement par courrier recommandé.\nLe service de ressources humaines",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p style=\"text-align: justify;\">Face à la crise qui touche le secteur automobile depuis plus de deux ans, nous ne pourrons malheureusement pas continuer à employer l’ensemble des techniciens.</p>\n  <p style=\"text-align: justify;\">La direction a décidé de renouveler seulement 80% des contrats. Pour les techniciens licenciés, la procédure débutera le 1er juin prochain et se poursuivra sur l’ensemble de l’année en cours. Les personnels concernés seront informés individuellement par courrier recommandé.</p>\n  <p class=\"italic font-light\">Le service de ressources humaines</p>\n</div>",
-      "images": [
-        "media/serie-19/q17.png"
-      ],
+      "images": [],
       "question": "Qu’annonce cette lettre d’information ?",
       "options": {
         "A": "La délocalisation de l’entreprise.",
@@ -463,9 +429,7 @@
       "points": 15,
       "text": "Pipelettes, soyez fières de l’être !\nD’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut libérer les tensions et s’avérer aussi efficace qu’une thérapie.\nPapoter avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de nous évader du quotidien et d’établir le contact avec les autres. D’autre part, quand les confidences se font plus sérieuses, formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-bold underline text-left\">Pipelettes, soyez fières de l’être !</p><p class=\"text-left\">D’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut libérer les tensions et s’avérer aussi efficace qu’une thérapie.</p><p class=\"text-left\">Papoter avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de nous évader du quotidien et d’établir le contact avec les autres. D’autre part, quand les confidences se font plus sérieuses, formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage.</p></div>",
-      "images": [
-        "media/serie-19/q18.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, dans quelle mesure le bavardage est-il positif ?",
       "options": {
         "A": "Il encourage les initiatives.",
@@ -490,9 +454,7 @@
       "points": 15,
       "text": "Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.\n« Papa, le fromage, il est dur !!!!… » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser.\n« Comme s’il voulait vomir », raconte Yann, son père. En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.</p><p>« Papa, le fromage, il est dur !!!!… » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser.</p><p>« Comme s’il voulait vomir », raconte Yann, son père. En fait, l’enfant est en train de recracher… un bout de plastique qui aurait pu l’étouffer.</p></div>",
-      "images": [
-        "media/serie-19/q19.png"
-      ],
+      "images": [],
       "question": "Qu’est-il arrivé à YOUENN ?",
       "options": {
         "A": "Il a avalé un mauvais morceau de fromage.",
@@ -516,9 +478,7 @@
       "points": 21,
       "text": "Laissez la voiture au garage !\nQue vous soyez un abonné ou non au transport public, un particulier, une entreprise, un cycliste régulier ou occasionnel..., la municipalité met à votre disposition tous les moyens de profiter de la ville à vélo.\nLes vélos en libre-service, la location longue durée, les vélos-parcs sécurisés ou la location touristique, ces services s’intègrent à l’offre Transroch. Ils sont un des modes de transport qui facilitent vos déplacements... Trente stations dans le centre de la ville et bientôt cinquante !\nRenseignez-vous auprès de l’Espace Accueil pour savoir quelle offre vous correspond.",
       "textHtml": "<div class=\"space-y-3 text-left\">\n  <p class=\"font-bold\" style=\"text-align: justify;\">Laissez la voiture au garage !</p>\n  <p style=\"text-align: justify;\">Que vous soyez un abonné ou non au transport public, un particulier, une entreprise, un cycliste régulier ou occasionnel..., la municipalité met à votre disposition tous les moyens de profiter de la ville à vélo.</p>\n  <p style=\"text-align: justify;\">Les vélos en libre-service, la location longue durée, les vélos-parcs sécurisés ou la location touristique, ces services s’intègrent à l’offre Transroch. Ils sont un des modes de transport qui facilitent vos déplacements... Trente stations dans le centre de la ville et bientôt cinquante !</p>\n  <p style=\"text-align: justify;\">Renseignez-vous auprès de l’Espace Accueil pour savoir quelle offre vous correspond.</p>\n</div>",
-      "images": [
-        "media/serie-19/q20.png"
-      ],
+      "images": [],
       "question": "Quel est le but de l’offre Transroch ?",
       "options": {
         "A": "Découvrir les sites touristiques hors des sentiers battus.",
@@ -544,9 +504,7 @@
       "points": 21,
       "text": "Tony Schlink, l’homme qui aime la laine !\nL’histoire ne sera sans doute jamais si ce généticien, enfant, a été traumatisé par le port de vêtements trop petits. Tristement rétrécis après un lavage. Devenu depuis chercheur, il vient d’identifier un gène du mouton responsable de la modification des fibres de laine. C’est une caractéristique qui peut être modifiée en sélectionnant les animaux lors de la reproduction, permettant ainsi aux éleveurs d’identifier, puis de sélectionner les moutons qui produisent naturellement une laine enfin susceptible de supporter le lavage en machine.",
       "textHtml": "<h1 class=\"font-bold text-center mb-6\"><u>Tony Schlink, l’homme qui aime la laine !</u></h1><p class=\"font-normal text-left mb-4\" style=\"text-align: justify;\">L’histoire ne sera sans doute jamais si ce généticien, enfant, a été traumatisé par le&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">port de vêtements trop petits. Tristement rétrécis après un lavage. Devenu depuis&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chercheur, il vient d’identifier un gène du mouton responsable de la modification des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fibres de laine. C’est une caractéristique qui peut être modifiée en sélectionnant les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">animaux lors de la reproduction, permettant ainsi aux éleveurs d’identifier, puis de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sélectionner les moutons qui produisent naturellement une laine enfin susceptible&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de supporter le lavage en machine.</span></p>",
-      "images": [
-        "media/serie-19/q21.png"
-      ],
+      "images": [],
       "question": "Après quelle découverte le chercheur Tony Schlink est-il devenu célèbre ?",
       "options": {
         "A": "Il a découvert une nouvelle race de mouton.",
@@ -571,9 +529,7 @@
       "points": 21,
       "text": "On dit souvent que, pour avoir un\nbon moral et résister au stress, il\nfaut une bonne condition physique.\nC’est encore plus vrai en période\nd’examen où il faut s’astreindre à\nquelques règles d’hygiène simples\npour une bonne concentration. Le\ncerveau a besoin plus que jamais\nd’aliments et de nutriments\nvariés pour être le plus efficace.\nPersonnellement, j’ai arrêté les\nsandwiches et le café, et privilégié\nles œufs (vitamine B9), les céréales\n(vitamine B1), les viandes riches en\nfer. L’iode avec les poissons et les\nlégumes verts.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8\">\n  <div class=\"space-y-6 text-left font-normal\">\n    <p style=\"text-align: left;\">On dit souvent que, pour avoir un</p>\n    <p style=\"text-align: left;\">bon moral et résister au stress, il</p>\n    <p style=\"text-align: left;\">faut une bonne condition physique.</p>\n    <p style=\"text-align: left;\">C’est encore plus vrai en période</p>\n    <p style=\"text-align: left;\">d’examen où il faut s’astreindre à</p>\n    <p style=\"text-align: left;\">quelques règles d’hygiène simples</p>\n    <p style=\"text-align: left;\">pour une bonne concentration. Le</p>\n    <p style=\"text-align: left;\">cerveau a besoin plus que jamais</p>\n  </div>\n  <div class=\"space-y-6 text-left font-normal\">\n    <p>d’aliments et de nutriments</p>\n    <p>variés pour être le plus efficace.</p>\n    <p>Personnellement, j’ai arrêté les</p>\n    <p>sandwiches et le café, et privilégié</p>\n    <p>les œufs (vitamine B9), les céréales</p>\n    <p>(vitamine B1), les viandes riches en</p>\n    <p>fer. L’iode avec les poissons et les</p>\n    <p>légumes verts.</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-19/q22.png"
-      ],
+      "images": [],
       "question": "Quelle conduite alimentaire a tenue cette étudiante pendant ses examens ?",
       "options": {
         "A": "Elle a consommé des sucres lents.",
@@ -599,9 +555,7 @@
       "points": 21,
       "text": "ERASMUS,\nLe programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile. Au point qu’en France près de quatre mille bourses n’ont pas trouvé preneur. Ce phénomène n’est pas spécifique à la France puisqu’une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays.\nToutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout une préférence marquée pour les stages en entreprise. Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.",
       "textHtml": "<div class=\"mb-4\"><p class=\"font-bold mb-4\">ERASMUS,</p><div class=\"grid grid-cols-2 gap-8\"><div class=\"space-y-2\"><p style=\"text-align: justify;\">Le programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile. Au point qu’en France près de quatre mille bourses n’ont pas trouvé preneur. Ce phénomène n’est pas spécifique à la France puisqu’une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays.</p></div><div class=\"space-y-2\"><p style=\"text-align: justify;\">Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût mais surtout une préférence marquée pour les stages en entreprise. Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.</p></div></div></div>",
-      "images": [
-        "media/serie-19/q23.png"
-      ],
+      "images": [],
       "question": "Qu’explique le texte au sujet du programme Erasmus ?",
       "options": {
         "A": "Il est financé par des universités publiques.",
@@ -627,9 +581,7 @@
       "points": 21,
       "text": "« Le Capacabana », restaurant brésilien.\nC’est un grand espace bien insonorisé qui offre l’ambiance et les spécialités gastronomiques du Brésil à des prix abordables. La décoration baroque est un des éléments qui permet de créer cette ambiance exotique et originale.\nLes musiciens, qui viennent directement du Brésil, se produisent ici devant un public toujours aussi nombreux et fidèle. Aussi faut-il réserver une table à l’avance pour éviter la file d’attente à l’entrée de l’établissement.\nOn peut d’ailleurs s’étonner que l’endroit soit si populaire avec un accueil si éloigné de la convivialité latino.",
       "textHtml": "<div class=\"text-center mb-4\">\n  <p class=\"font-bold mb-1\" style=\"text-align: center;\">« Le Capacabana »,&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">restaurant brésilien.</span></p>\n</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">C’est un grand espace bien insonorisé qui offre l’ambiance et les spécialités gastronomiques du Brésil à des prix abordables. La décoration baroque est un des éléments qui permet de créer cette ambiance exotique et originale.</p>\n  <p style=\"text-align: justify;\">Les musiciens, qui viennent directement du Brésil, se produisent ici devant un public toujours aussi nombreux et fidèle. Aussi faut-il réserver une table à l’avance pour éviter la file d’attente à l’entrée de l’établissement.</p>\n  <p style=\"text-align: justify;\">On peut d’ailleurs s’étonner que l’endroit soit si populaire avec un accueil si éloigné de la convivialité latino.</p>\n</div>",
-      "images": [
-        "media/serie-19/q24.png"
-      ],
+      "images": [],
       "question": "Quelle critique est faite à ce restaurant ?",
       "options": {
         "A": "La salle a besoin d’une rénovation complète.",
@@ -653,9 +605,7 @@
       "points": 21,
       "text": "Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... les cartes fleurissent sur le web et les internautes y sont accros.\nPlus de 13 millions de Français consultent régulièrement des sites de localisation sur internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne. Ces services gratuits pour les internautes cachent un véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... les cartes fleurissent sur le web et les internautes y sont accros.</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Plus de 13 millions de Français consultent régulièrement des sites de localisation sur internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne. Ces services gratuits pour les internautes cachent un véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.</p>\n</div>",
-      "images": [
-        "media/serie-19/q25.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur les services de localisation sur Internet ?",
       "options": {
         "A": "Ce sont des réseaux de commerçants qui les ont créés.",
@@ -681,9 +631,7 @@
       "points": 21,
       "text": "À l’école de chiens guides d’aveugles\nde l’Ouest, nos amis à quatre pattes\nbénéficient depuis juin dernier de\nconditions d’apprentissage plus\npropices avec la création d’un parcours\npermettant de repérer les obstacles\nprésents dans la vie quotidienne.\nL’association, forte d’une trentaine de\nsalariés, procède à la remise annuelle\nde 30 à 40 chiens guides d’aveugles et\ncompte aujourd’hui sur une soixantaine\nde familles bénévoles pour prééduquer\nles chiens. « C’est toujours insuffisant »,\nestime Christine Vaillant, qui recherche\nde nouveaux maîtres, en maison ou\nen appartement, disponibles un an\nminimum et très motivés. Les frais\nvétérinaires, alimentaires et matériels\nsont pris en charge par l’établissement.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8 leading-relaxed\">\n  <div>\n    <p class=\"mb-2\" style=\"text-align: justify;\">À l’école de chiens guides d’aveugles</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">de l’Ouest, nos amis à quatre pattes</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">bénéficient depuis juin dernier de</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">conditions d’apprentissage plus</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">propices avec la création d’un parcours</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">permettant de repérer les obstacles</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">présents dans la vie quotidienne.</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">L’association, forte d’une trentaine de</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">salariés, procède à la remise annuelle</p>\n    <p style=\"text-align: justify;\">de 30 à 40 chiens guides d’aveugles et</p>\n  </div>\n  <div>\n    <p class=\"mb-2\" style=\"text-align: justify;\">compte aujourd’hui sur une soixantaine</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">de familles bénévoles pour prééduquer</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">les chiens. « C’est toujours insuffisant »,</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">estime Christine Vaillant, qui recherche</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">de nouveaux maîtres, en maison ou</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">en appartement, disponibles un an</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">minimum et très motivés. Les frais</p>\n    <p class=\"mb-2\" style=\"text-align: justify;\">vétérinaires, alimentaires et matériels</p>\n    <p style=\"text-align: justify;\">sont pris en charge par l’établissement.</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-19/q26.png"
-      ],
+      "images": [],
       "question": "De quoi se plaint Christine Vaillant ?",
       "options": {
         "A": "Du manque de salariés motivés.",
@@ -708,9 +656,7 @@
       "points": 21,
       "text": "Ce n’est pas tout de se prétendre festival vert et responsable. Encore faut-il le prouver. C’était le rôle, tout le week-end du festival de musique des Eurockéennes, de quatre enquêteurs missionnés par l’ONG Prioriterre et le bureau de conseil Atemia. « Il s’agit de savoir où le festival en est vraiment, ce qu’il fait bien, ce qu’il doit changer, ce qu’il ne fait pas encore », détaillait Raphaël Bouju, responsable environnement chez Atemia. Les « Eurocks » sont souvent un moteur parmi les festivals français, ils ont donc peu à peu imposé les déplacements en train, le tri sélectif, les gobelets réutilisables.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">\n  Ce n’est pas tout de se prétendre festival vert et responsable. Encore faut-il le prouver. C’était le rôle, tout le week-end du festival de musique des Eurockéennes, de quatre enquêteurs missionnés par l’ONG Prioriterre et le bureau de conseil Atemia. « Il s’agit de savoir où le festival en est vraiment, ce qu’il fait bien, ce qu’il doit changer, ce qu’il ne fait pas encore », détaillait Raphaël Bouju, responsable environnement chez Atemia. Les « Eurocks » sont souvent un moteur parmi les festivals français, ils ont donc peu à peu imposé les déplacements en train, le tri sélectif, les gobelets réutilisables.\n</p>",
-      "images": [
-        "media/serie-19/q27.png"
-      ],
+      "images": [],
       "question": "Que cherche à mesurer cette enquête ?",
       "options": {
         "A": "La proportion de spectateurs écologistes.",
@@ -735,9 +681,7 @@
       "points": 21,
       "text": "Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à tromper le public, car des aliments sont présentés comme des antidotes. Ainsi, une marque de yaourts suggère les effets antibactériens de son produit en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable. Ce spot a été interdit d’antenne. Il serait criminel de laisser croire que l’aliment immunise l’enfant alors qu’il vient d’un endroit qui pullule de bactéries.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Les publicités vantant les vertus supposées des produits alimentaires sur la santé seront soumises à des règles strictes. Les allégations liées à la santé se multiplient et sont de nature à tromper le public, car des aliments sont présentés comme des antidotes. Ainsi, une marque de yaourts suggère les effets antibactériens de son produit en montrant un enfant qui remet à la bouche son gâteau tombé dans le sable. Ce spot a été interdit d’antenne. Il serait criminel de laisser croire que l’aliment immunise l’enfant alors qu’il vient d’un endroit qui pullule de bactéries.</p></div>",
-      "images": [
-        "media/serie-19/q28.png"
-      ],
+      "images": [],
       "question": "Pourquoi une publicité pour le yaourt a-t-elle été interdite ?",
       "options": {
         "A": "L’image proposée par la publicité nuisait au fabricant.",
@@ -762,9 +706,7 @@
       "points": 21,
       "text": "Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité. Des spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari. Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité. Des spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari. Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.</p>",
-      "images": [
-        "media/serie-19/q29.png"
-      ],
+      "images": [],
       "question": "À quelle conclusion aboutit cette expérience ?",
       "options": {
         "A": "Ce sont les violons récents qui sont les plus estimés.",
@@ -788,9 +730,7 @@
       "points": 26,
       "text": "Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur, la barrière est parfois infranchissable. Non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur, la barrière est parfois infranchissable. Non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.</p>",
-      "images": [
-        "media/serie-19/q30.png"
-      ],
+      "images": [],
       "question": "Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?",
       "options": {
         "A": "La méfiance des propriétaires",
@@ -812,9 +752,7 @@
       "points": 26,
       "text": "Ah ! Le bel été ! Par\ntrente-cinq degrés à\nl’ombre, les enfants\nréclament le goûter\naprès la baignade et\ncoup de chance,\nle vendeur de bei-\ngnets se profile à\nl’horizon. Résultat :\nvisite aux urgences\ncar les beignets à\nla crème avaient\npassé la journée au\nsoleil. Des histoires\ncomme celle-là cir-\nculent dans toutes\nles associations de\nconsommateurs. La\ndirection générale\nde la répression des\nfraudes dresse tout\nde même un bilan\nencourageant. Peu\nd’endroits publics\néchappent aux véri-\nfications et les escro-\nqueries ont diminué.\nMais tout de même,\nen matière d’hy-\ngiène le bon sens du\nconsommateur doit\nprévaloir et lui per-\nmettre de prévenir\ntout incident.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-10\"><div><p class=\"mb-1 text-left\">Ah ! Le bel été ! Par</p><p class=\"mb-1 text-left\">trente-cinq degrés à</p><p class=\"mb-1 text-left\">l’ombre, les enfants</p><p class=\"mb-1 text-left\">réclament le goûter</p><p class=\"mb-1 text-left\">après la baignade et</p><p class=\"mb-1 text-left\">coup de chance,</p><p class=\"mb-1 text-left\">le vendeur de bei-</p><p class=\"mb-1 text-left\">gnets se profile à</p><p class=\"mb-1 text-left\">l’horizon. Résultat :</p><p class=\"mb-1 text-left\">visite aux urgences</p><p class=\"mb-1 text-left\">car les beignets à</p><p class=\"mb-1 text-left\">la crème avaient</p><p class=\"mb-1 text-left\">passé la journée au</p><p class=\"mb-1 text-left\">soleil. Des histoires</p><p class=\"mb-1 text-left\">comme celle-là cir-</p><p class=\"mb-1 text-left\">culent dans toutes</p><p class=\"text-left\">les associations de</p></div><div><p class=\"mb-1 text-left\">consommateurs. La</p><p class=\"mb-1 text-left\">direction générale</p><p class=\"mb-1 text-left\">de la répression des</p><p class=\"mb-1 text-left\">fraudes dresse tout</p><p class=\"mb-1 text-left\">de même un bilan</p><p class=\"mb-1 text-left\">encourageant. Peu</p><p class=\"mb-1 text-left\">d’endroits publics</p><p class=\"mb-1 text-left\">échappent aux véri-</p><p class=\"mb-1 text-left\">fications et les escro-</p><p class=\"mb-1 text-left\">queries ont diminué.</p><p class=\"mb-1 text-left\">Mais tout de même,</p><p class=\"mb-1 text-left\">en matière d’hy-</p><p class=\"mb-1 text-left\">giène le bon sens du</p><p class=\"mb-1 text-left\">consommateur doit</p><p class=\"mb-1 text-left\">prévaloir et lui per-</p><p class=\"mb-1 text-left\">mettre de prévenir</p><p class=\"text-left\">tout incident.</p></div></div>",
-      "images": [
-        "media/serie-19/q31.png"
-      ],
+      "images": [],
       "question": "Selon la direction générale de la répression des fraudes…",
       "options": {
         "A": "les problèmes liés à l’hygiène sont insolubles.",
@@ -836,9 +774,7 @@
       "points": 26,
       "text": "Désormais c’est soi, son plaisir et les relations avec son environnement qui comptent. Tel est le nouveau schéma de pensée des jeunes vis-à-vis de la société et de l’entreprise en particulier.\nUn jeune a appris à d’abord miser sur lui. Ce n’est qu’en accumulant des compétences et des expériences qu’il pense pouvoir tirer son épingle du jeu. L’entreprise peut espérer le séduire en lui proposant un vrai métier et une stratégie d’accroissement de ses compétences, mais il sera de toute façon difficile de compter sur sa fidélité : le jour où vous ne lui proposez plus d’évoluer rapidement, il n’hésitera pas à vérifier si l’herbe n’est pas plus verte chez le voisin.\nIl a l’image de l’entreprise qui, dans un contexte économique difficile, ne s’engage plus envers le salarié. Il s’approprie cette logique de rentabilité et d’efficacité en la retournant à son avantage. Désormais, il ne compte plus sur une entreprise pour mener sa carrière. Son objectif sera de développer ses compétences en multipliant ses expériences afin de se valoriser sur le marché du travail. Profitant de toutes les opportunités, il quittera une entreprise sans aucun remords.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p class=\"mb-6\" style=\"text-align: justify;\">Désormais c’est soi, son plaisir et les relations avec son environnement qui comptent. Tel est le nouveau schéma de pensée des jeunes vis-à-vis de la société et de l’entreprise en particulier.</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Un jeune a appris à d’abord miser sur lui. Ce n’est qu’en accumulant des compétences et des expériences qu’il pense pouvoir tirer son épingle du jeu. L’entreprise peut espérer le séduire en lui proposant un vrai métier et une stratégie d’accroissement de ses compétences, mais il sera de toute façon difficile de compter sur sa fidélité : le jour où vous ne lui proposez plus d’évoluer rapidement, il n’hésitera pas à vérifier si l’herbe n’est pas plus verte chez le voisin.</p>\n  <p style=\"text-align: justify;\">Il a l’image de l’entreprise qui, dans un contexte économique difficile, ne s’engage plus envers le salarié. Il s’approprie cette logique de rentabilité et d’efficacité en la retournant à son avantage. Désormais, il ne compte plus sur une entreprise pour mener sa carrière. Son objectif sera de développer ses compétences en multipliant ses expériences afin de se valoriser sur le marché du travail. Profitant de toutes les opportunités, il quittera une entreprise sans aucun remords.</p>\n</div>",
-      "images": [
-        "media/serie-19/q32.png"
-      ],
+      "images": [],
       "question": "Quel est le comportement des jeunes dans le monde de l’entreprise ?",
       "options": {
         "A": "Ils apprennent à être patients.",
@@ -862,9 +798,7 @@
       "points": 26,
       "text": "Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation. Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.\nEn période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.",
       "textHtml": "<div class=\"text-left\"><p class=\"mb-2\" style=\"text-align: justify;\">Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation. Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.</p><p style=\"text-align: justify;\">En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.</p></div>",
-      "images": [
-        "media/serie-19/q33.png"
-      ],
+      "images": [],
       "question": "Quel est l’intérêt des mentorats décrits ?",
       "options": {
         "A": "Créer de nouvelles sources d’emploi.",
@@ -889,9 +823,7 @@
       "points": 26,
       "text": "Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimmie Durham et à la Brésilienne Maria Thereza Alves. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite.\nLe parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit autour d’une mer connue pour être le berceau fertile des civilisations. Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Alves tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.",
       "textHtml": "<div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimmie Durham et à la Brésilienne Maria Thereza Alves. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite.</p><p style=\"text-align: justify;\">Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit autour d’une mer connue pour être le berceau fertile des civilisations. Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Alves tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.</p></div>",
-      "images": [
-        "media/serie-19/q34.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui fait la singularité de cette exposition ?",
       "options": {
         "A": "La liberté accordée aux visiteurs.",
@@ -916,7 +848,7 @@
       "text": "",
       "textHtml": null,
       "images": [
-        "media/serie-19/q35.png"
+        "media/serie-19/q35.webp"
       ],
       "question": "",
       "options": {
@@ -939,9 +871,7 @@
       "points": 33,
       "text": "On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.",
       "textHtml": "<div class=\"text-center font-normal leading-relaxed space-y-2\">\n  <p style=\"text-align: justify;\">On connaît Cézanne surtout pour ses paysages,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mais le Musée d’Orsay montre, pour la première&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fois, une partie méconnue de l’œuvre de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’artiste. On y croisera ainsi le visage de son&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">épouse, seul motif autant étudié par le peintre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">que la montagne Sainte-Victoire. Au fil des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">versions, Hortense Fiquet devient l’objet d’une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">recherche plastique, de mise en scène et de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">géométrisation des formes. Mais Cézanne peut&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">aussi avoir le pinceau cruel. Dès ses débuts,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les figures de son père et de sa mère sont&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">tourmentées. Lui-même se représente à 27&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ans, patibulaire, et le regard injecté de sang. À&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la fin de sa vie, Cézanne choisit des anonymes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">du monde rural. Ses tableaux ne sont alors&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qu’une autre forme de paysage.</span></p>\n</div>",
-      "images": [
-        "media/serie-19/q36.png"
-      ],
+      "images": [],
       "question": "Que souligne cette exposition sur Paul Cézanne ?",
       "options": {
         "A": "L’influence de ses contemporains",
@@ -966,9 +896,7 @@
       "points": 33,
       "text": "On connaissait les vélos en acier, en alliage d’aluminium, en carbone ou même en titane. On peut désormais y ajouter le bambou. Le principal avantage de ce matériau c’est qu’il est léger, sa résistance à la traction serait même sensiblement supérieure à celle de l’acier. Il offre aussi une bonne élasticité qui absorbe mieux les vibrations, un argument qui n’est pas à sous-estimer quand on ambitionne de s’attaquer aux pistes africaines et c’est précisément la vocation de ce projet de fabrication massive de bicyclettes en bambou à destination du continent africain. Pour le promoteur du projet, plus de 600 000 foyers pourraient être intéressés par ce produit dont le prix de vente est estimé à 55 dollars, un coût encore élevé pour le marché local.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">On connaissait les vélos en acier, en alliage d’aluminium, en carbone ou même en titane. On peut désormais y ajouter le bambou. Le principal avantage de ce matériau c’est qu’il est léger, sa résistance à la traction serait même sensiblement supérieure à celle de l’acier. Il offre aussi une bonne élasticité qui absorbe mieux les vibrations, un argument qui n’est pas à sous-estimer quand on ambitionne de s’attaquer aux pistes africaines et c’est précisément la vocation de ce projet de fabrication massive de bicyclettes en bambou à destination du continent africain. Pour le promoteur du projet, plus de 600 000 foyers pourraient être intéressés par ce produit dont le prix de vente est estimé à 55 dollars, un coût encore élevé pour le marché local.</p></div>",
-      "images": [
-        "media/serie-19/q37.png"
-      ],
+      "images": [],
       "question": "Quelles caractéristiques de ce vélo intéressent les Africains ?",
       "options": {
         "A": "Sa longévité.",
@@ -993,9 +921,7 @@
       "points": 33,
       "text": "NOVECENTO\nD’Alessandro Baricco\nCompagnie vertigo\nDécouvrez la vie de Lemon Novecento, un pianiste extraordinaire abandonné à sa naissance sur un paquebot qui fait la liaison entre l’Europe et l’Amérique. Il passera son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique. Sans trouver le courage de descendre à terre. Porté par l’écriture riche, fluide et musicale du texte de Baricco. Le comédien principal nous entraîne avec une étonnante facilité dans un extraordinaire voyage où résonnent les notes de jazz. (...)",
       "textHtml": "<div class=\"mb-4\"><p class=\"font-bold mb-1\">NOVECENTO</p><p class=\"font-normal\">D’Alessandro Baricco</p></div><p class=\"text-right font-semibold mb-3\" style=\"text-align: left;\">Compagnie vertigo</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Découvrez la vie de Lemon Novecento, un pianiste extraordinaire abandonné à sa naissance sur un paquebot qui fait la liaison entre l’Europe et l’Amérique. Il passera son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique. Sans trouver le courage de descendre à terre. Porté par l’écriture riche, fluide et musicale du texte de Baricco. Le comédien principal nous entraîne avec une étonnante facilité dans un extraordinaire voyage où résonnent les notes de jazz. (...)</p>",
-      "images": [
-        "media/serie-19/q38.png"
-      ],
+      "images": [],
       "question": "Quelle est, selon le texte, la qualité principale de ce spectacle ?",
       "options": {
         "A": "L’aisance de l’acteur qui tient le rôle principal.",
@@ -1019,9 +945,7 @@
       "points": 33,
       "text": "Les entreprises dans les secteurs scientifiques, techniques et numériques ont un besoin crucial de se développer et d’embaucher, et redoublent notamment d’attention envers les femmes.\nProblème : les femmes, qui furent les premières à programmer, se détournent désormais de ces métiers.\nNon seulement le nombre de filles s’engageant dans des études scientifiques décroît fortement, mais en plus la grogne s’accroît chez leurs collègues masculins, affolés par le discours sur la parité et la concurrence potentielle. Si les jeunes femmes, un temps attirées par ces métiers, ne les convoitent plus aujourd’hui, c’est bien parce qu’elles trouvent des opportunités dans des secteurs où elles sont mieux acceptées.",
       "textHtml": "<div class=\"text-left space-y-2\">\n  <p style=\"text-align: justify;\">Les entreprises dans les secteurs scientifiques, techniques et numériques ont un besoin crucial de se développer et d’embaucher, et redoublent notamment d’attention envers les femmes.</p>\n  <p style=\"text-align: justify;\">Problème&nbsp;: les femmes, qui furent les premières à programmer, se détournent désormais de ces métiers.</p>\n  <p style=\"text-align: justify;\">Non seulement le nombre de filles s’engageant dans des études scientifiques décroît fortement, mais en plus la grogne s’accroît chez leurs collègues masculins, affolés par le discours sur la parité et la concurrence potentielle. Si les jeunes femmes, un temps attirées par ces métiers, ne les convoitent plus aujourd’hui, c’est bien parce qu’elles trouvent des opportunités dans des secteurs où elles sont mieux acceptées.</p>\n</div>",
-      "images": [
-        "media/serie-19/q39.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on dans ce texte au sujet des femmes ?",
       "options": {
         "A": "Elles ont été pionnières en informatique.",

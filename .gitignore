@@ -2,6 +2,3 @@ node_modules
 .env
 auth.json
 data/raw
-# downloaded images (~400 MB), re-create with npm run scrape
-data/media/*
-!data/media/.gitkeep

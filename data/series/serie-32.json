@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Vous partez en vacances et vous cherchez quelqu'un pour s'occuper de votre chien ? Je suis la personne idéale ! Je suis étudiant et j'habite dans une maison avec un jardin. Je serai heureux de vous rencontrer pour en parler, prenez contact avec moi :\nmikael.normand@lavilla.fr",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Vous partez en vacances et vous cherchez quelqu'un pour s'occuper de votre chien&nbsp;? Je suis la personne idéale&nbsp;! Je suis étudiant et j'habite dans une maison avec un jardin. Je serai heureux de vous rencontrer pour en parler, prenez contact avec moi&nbsp;:</p><p class=\"font-bold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">mikael.normand@lavilla.fr</span></p></div>",
-      "images": [
-        "media/serie-32/q1.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que cette personne propose ?",
       "options": {
         "A": "Une aide aux devoirs",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "Cédric,\nTa mère et moi rentrons tard ce soir. Ton repas est dans le réfrigérateur, je t'ai fait du poulet avec des légumes. Avant de te coucher, n'oublie pas de sortir le chien et de lui donner à manger !\nBonne soirée,\nPapa",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Cédric,</p><p style=\"text-align: justify;\">Ta mère et moi rentrons tard ce soir. Ton repas est dans le réfrigérateur, je t'ai fait du poulet avec des légumes. Avant de te coucher, n'oublie pas de sortir le chien et de lui donner à manger&nbsp;!</p><p>Bonne soirée,</p><p class=\"font-semibold italic\">Papa</p></div>",
-      "images": [
-        "media/serie-32/q2.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Cédric doit faire ?",
       "options": {
         "A": "Préparer le repas",
@@ -66,9 +62,7 @@
       "points": 3,
       "text": "Madame, Monsieur,\nVous êtes convoqués à l'école avec votre fils, Paul Lemaire, inscrit en 6e B, le jeudi 13 janvier à 10 h, bureau 8.\nMerci de vous présenter au secrétariat du directeur adjoint.",
       "textHtml": "<div class=\"space-y-10 text-left\"><p class=\"font-semibold italic\" style=\"text-align: justify;\">Madame, Monsieur,</p><p style=\"text-align: justify;\">Vous êtes convoqués à l'école avec votre fils, Paul Lemaire, inscrit en 6e B, le jeudi 13 janvier à 10 h, bureau 8.</p><p style=\"text-align: justify;\">Merci de vous présenter au secrétariat du directeur adjoint.</p></div>",
-      "images": [
-        "media/serie-32/q3.png"
-      ],
+      "images": [],
       "question": "Qui est Paul Lemaire ?",
       "options": {
         "A": "Un secrétaire",
@@ -92,9 +86,7 @@
       "points": 3,
       "text": "Salut Alex,\nPourrais-tu m'emmener à la fête de Lina demain soir ? Ma voiture est en panne et c'est moi qui ai son cadeau d'anniversaire.\nÀ demain\nElsa",
       "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-semibold italic\">Salut Alex,</p><p style=\"text-align: justify;\">Pourrais-tu m'emmener à la fête de Lina demain soir&nbsp;? Ma voiture est en panne et c'est moi qui ai son cadeau d'anniversaire.</p><p>À demain</p><p class=\"font-semibold italic\">Elsa</p></div>",
-      "images": [
-        "media/serie-32/q4.png"
-      ],
+      "images": [],
       "question": "Que doit faire Alex ?",
       "options": {
         "A": "Acheter un cadeau",
@@ -118,9 +110,7 @@
       "points": 9,
       "text": "François, pouvons-nous nous rencontrer dans ton bureau demain matin ?\nAriane.",
       "textHtml": "<div class=\"italic font-semibold text-left space-y-10\"><p>François, pouvons-nous&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nous rencontrer dans ton&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">bureau demain matin&nbsp;?</span></p><p>Ariane.</p></div>",
-      "images": [
-        "media/serie-32/q5.png"
-      ],
+      "images": [],
       "question": "Pourquoi Ariane écrit-elle ce message ?",
       "options": {
         "A": "Elle doit partir une journée",
@@ -142,9 +132,7 @@
       "points": 9,
       "text": "Moulin du Lac\nCadre exceptionnel\nLocation de salles de 35 à 400\npersonnes\nServices personnalisés pour mariages,\nbaptêmes et séminaires.\n04 66 81 25 24 MOULIN DU LAC\n30170 VALATOUGES",
       "textHtml": "<div style=\"background: linear-gradient(to right, #bfdbfe, #1d4ed8); padding: 1.5rem;\"><div class=\"text-center space-y-4\"><p class=\"font-bold italic\">Moulin du Lac</p><div class=\"border-t border-black w-full\"></div><p>Cadre exceptionnel</p><p>Location de salles de 35 à 400</p><p>personnes</p><p>Services personnalisés pour mariages,</p><p>baptêmes et séminaires.</p><p class=\"font-bold italic\"><span style=\"white-space:nowrap\">04 66 81 25 24</span> MOULIN DU LAC</p><p>30170 VALATOUGES</p></div></div>",
-      "images": [
-        "media/serie-32/q6.png"
-      ],
+      "images": [],
       "question": "Que peut-on faire au Moulin du Lac ?",
       "options": {
         "A": "Louer des chambres",
@@ -168,9 +156,7 @@
       "points": 9,
       "text": "Dimanche 21 mai, venez faire connaissance\navec les habitants du quartier !!\nL'association « Immeubles en fête » vous donne\nrendez-vous vers midi. Apportez un plat et une\nboisson et partageons-les ensemble !\nAnimation : tennis de table à 15 h, place de la\nVictoire.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-semibold italic mb-6\" style=\"text-align: justify;\">Dimanche 21 mai, venez faire connaissance</p>\n  <p class=\"font-semibold italic mb-6\" style=\"text-align: justify;\">avec les habitants du quartier !!</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">L'association « Immeubles en fête » vous donne</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">rendez-vous vers midi. Apportez un plat et une</p>\n  <p class=\"mb-10\" style=\"text-align: justify;\">boisson et partageons-les ensemble !</p>\n  <p class=\"italic\" style=\"text-align: justify;\">Animation : tennis de table à 15 h, place de la</p>\n  <p class=\"italic\" style=\"text-align: justify;\">Victoire.</p>\n</div>",
-      "images": [
-        "media/serie-32/q7.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que l'association « Immeubles en fête » fête ?",
       "options": {
         "A": "De cuisiner tous ensemble.",
@@ -195,9 +181,7 @@
       "points": 9,
       "text": "Votre bibliothèque vous invite à\nvenir écouter une sélection de CD\nà l'occasion du festival de musique\n« Le printemps du Jazz » qui\ncommence le mois prochain dans\ntout le département",
       "textHtml": "<div class=\"text-left font-normal space-y-6\"><p>Votre bibliothèque vous invite à</p><p>venir écouter une sélection de CD</p><p>à l'occasion du festival de musique</p><p><span class=\"font-light italic\">«&nbsp;Le printemps du Jazz&nbsp;»</span> qui</p><p>commence le mois prochain dans</p><p>tout le département</p></div>",
-      "images": [
-        "media/serie-32/q8.png"
-      ],
+      "images": [],
       "question": "Que propose la bibliothèque ?",
       "options": {
         "A": "De découvrir une sélection de livres",
@@ -221,9 +205,7 @@
       "points": 9,
       "text": "De : Jean.Roussel@epicesexotiques.com\nA : georges.Rouault@epicesexotiques.com\nGeorges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place ?\nAppelle-moi si tu as besoin. Jean",
       "textHtml": "<div class=\"space-y-8 text-left\"><div class=\"space-y-4\"><p><span class=\"font-bold\">De :</span> <span style=\"color:#0ea5e9;text-decoration:underline\">Jean.Roussel@epicesexotiques.com</span></p><p><span class=\"font-bold\">A :</span> <span style=\"color:#0ea5e9;text-decoration:underline\">georges.Rouault@epicesexotiques.com</span></p></div><div class=\"space-y-4 font-normal\"><p style=\"text-align: justify;\">Georges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place&nbsp;?</p><p>Appelle-moi si tu as besoin. Jean</p></div></div>",
-      "images": [
-        "media/serie-32/q9.png"
-      ],
+      "images": [],
       "question": "Que va faire Jean Roussel ?",
       "options": {
         "A": "Continuer ses ventes",
@@ -247,9 +229,7 @@
       "points": 9,
       "text": "Vous mangez italien, dansez le flamenco ou apprenez le suédois ?\nPartagez vos prises de vue (portraits, paysages, etc.) qui montrent que l'Europe fait partie de votre vie. Participez au concours « Europe en images ».\nÀ gagner : un séjour à Bruxelles ou un atelier cuisine.",
       "textHtml": "<div class=\"space-y-8 text-left\">\n  <p class=\"font-semibold italic\">Vous mangez italien, dansez le flamenco ou apprenez le suédois ?</p>\n  <div class=\"space-y-4 font-normal\">\n    <p>Partagez vos prises de vue (portraits, paysages, etc.) qui montrent que l'Europe fait partie de votre vie. Participez au concours « Europe en images ».</p>\n  </div>\n  <p class=\"font-semibold italic\">À gagner : un séjour à Bruxelles ou un atelier cuisine.</p>\n</div>",
-      "images": [
-        "media/serie-32/q10.png"
-      ],
+      "images": [],
       "question": "Que propose ce concours ?",
       "options": {
         "A": "D’envoyer des photos",
@@ -273,9 +253,7 @@
       "points": 15,
       "text": "Vous souhaitez vivre une expérience qui sort de l'ordinaire ? Réservez une nuit dans l'une de nos maisons dans les arbres !\nIntérieur confortable, sensation d'aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !",
       "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-bold italic\" style=\"text-align: justify;\">Vous souhaitez vivre une expérience qui sort de l'ordinaire&nbsp;? <span class=\"font-normal not-italic\">Réservez une nuit dans l'une de nos maisons dans les arbres&nbsp;!</span></p><p style=\"text-align: justify;\">Intérieur confortable, sensation d'aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable&nbsp;!</p></div>",
-      "images": [
-        "media/serie-32/q11.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "De dormir au milieu de la nature.",
@@ -299,9 +277,7 @@
       "points": 15,
       "text": "CHERS CLIENTS,\nVotre supermarché vous accueille depuis 60 ANS. Le\npropriétaire et son équipe vous invitent à une\nsemaine de festivités.\nÀ partir du 10 août, plus de 1000 OFFRES\nEXCEPTIONNELLES et des réductions JUSQU'À 50%\nsur les articles vous attendent.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-semibold italic mb-6\">CHERS CLIENTS,</p>\n  <p class=\"mb-4\">Votre supermarché vous accueille depuis 60 ANS. Le</p>\n  <p class=\"mb-4\">propriétaire et son équipe vous invitent à une</p>\n  <p class=\"mb-4\">semaine de festivités.</p>\n  <p class=\"mb-4\">À partir du 10 août, plus de 1000 OFFRES</p>\n  <p class=\"mb-4\">EXCEPTIONNELLES et des réductions JUSQU'À 50%</p>\n  <p>sur les articles vous attendent.</p>\n</div>",
-      "images": [
-        "media/serie-32/q12.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu'on fête ?",
       "options": {
         "A": "L’anniversaire d’un magasin.",
@@ -325,9 +301,7 @@
       "points": 15,
       "text": "Vous toussez ?\nSuivez les conseils de votre pharmacien.\nLa toux peut être aggravée par votre environnement : la pollution, le pollen, un air sec, des changements de température... Pour vous protéger : gardez votre gorge au chaud quand il fait froid, aérez votre chambre, mettez quelques feuilles de menthe dans vos paquets de mouchoirs et évitez de faire du sport dans les endroits pollués et où il y a de la fumée.\nEt si vous toussez beaucoup, consultez votre médecin.",
       "textHtml": "<div class=\"space-y-6 text-center\"><div style=\"background: linear-gradient(to right, #bfdbfe, #1d4ed8); padding: 1rem;\" class=\"font-semibold italic\">Vous toussez&nbsp;?</div><p class=\"font-semibold italic\">Suivez les conseils de votre pharmacien.</p><p class=\"text-left\" style=\"text-align: justify;\">La toux peut être aggravée par votre environnement&nbsp;: la pollution, le pollen, un air sec, des changements de température... Pour vous protéger&nbsp;: gardez votre gorge au chaud quand il fait froid, aérez votre chambre, mettez quelques feuilles de menthe dans vos paquets de mouchoirs et évitez de faire du sport dans les endroits pollués et où il y a de la fumée.</p><p class=\"text-center\">Et si vous toussez beaucoup, <span class=\"font-light italic\">consultez votre médecin.</span></p></div>",
-      "images": [
-        "media/serie-32/q13.png"
-      ],
+      "images": [],
       "question": "Que conseille cet article en cas de toux ?",
       "options": {
         "A": "Arrêter de fumer",
@@ -349,9 +323,7 @@
       "points": 15,
       "text": "Le week-end prochain, l'école de musique ouvre\nses portes aux habitants de la ville et des\nenvirons. Venez rencontrer nos professeurs.\nEssayez de jouer de la guitare, de la trompette,\ndu piano ou d'un autre instrument que vous\naimez !\nInformations au 02 97 86 87 88.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"mb-8\">Le week-end prochain, l'école de musique ouvre</p>\n  <p class=\"mb-8\">ses portes aux habitants de la ville et des</p>\n  <p class=\"mb-8\">environs. Venez rencontrer nos professeurs.</p>\n  <p class=\"mb-8\">Essayez de jouer de la guitare, de la trompette,</p>\n  <p class=\"mb-8\">du piano ou d'un autre instrument que vous</p>\n  <p class=\"mb-10\">aimez !</p>\n  <p class=\"font-bold italic\">Informations au 02 97 86 87 88.</p>\n</div>",
-      "images": [
-        "media/serie-32/q14.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce qu'on peut faire à l'école de musique ?",
       "options": {
         "A": "Assister à un concert",
@@ -375,9 +347,7 @@
       "points": 15,
       "text": "BLOG DE L'ASSOCIATION\nDE TENNIS MONTRÉAL\nVous aimez le tennis et vous voulez partager votre passion ?\nVotre histoire nous intéresse ! Comment est-ce que vous avez commencé ? Avec qui est-ce que vous jouez ? Quels sont vos sentiments quand vous gagnez ?\nEnvoyez-nous votre article avant le 15 juin.",
       "textHtml": "<div class=\"border-4 border-sky-700\">\n  <div class=\"border-b-4 border-sky-500 py-16 text-center\">\n    <p class=\"font-semibold italic mb-4\">BLOG DE L'ASSOCIATION</p>\n    <p class=\"font-semibold italic\">DE TENNIS MONTRÉAL</p><p class=\"font-semibold italic\" style=\"text-align: center;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; font-weight: normal;\">Vous aimez le tennis et vous voulez partager votre passion ?</span></p><p class=\"font-semibold italic\" style=\"text-align: center;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; font-weight: normal;\">Votre histoire nous intéresse ! Comment est-ce que vous avez commencé ? Avec qui est-ce que vous jouez ? Quels sont vos sentiments quand vous gagnez ?</span></p><p class=\"font-semibold italic\" style=\"text-align: center;\"><span style=\"font-weight: normal;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Envoyez-nous votre article avant </span><span class=\"font-semibold italic\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le 15 juin.</span></span></p></div>\n</div>",
-      "images": [
-        "media/serie-32/q15.png"
-      ],
+      "images": [],
       "question": "Que propose ce blog ?",
       "options": {
         "A": "Echanger avec d’autres passionnés de tennis",
@@ -402,9 +372,7 @@
       "points": 15,
       "text": "À partir d'expériences menées dans les années 1970 à New-York, des municipalités ont décidé de mettre de plus en plus d'espaces urbains à la disposition des habitants. Dans certaines villes, on délivre des permis de végétaliser aux personnes désireuses de faire pousser ce que bon leur semble dans leur quartier, avec pour seul impératif de s'engager à utiliser des espèces locales et des plantes susceptibles d'attirer les abeilles, sans employer ni insecticides ni pesticides. Parmi les avantages, on peut citer par exemple l'engazonnement qui limite les nuisances sonores, la spéculation immobilière et le bétonnage excessif.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">À partir d'expériences menées dans les années 1970 à New-York, des municipalités ont décidé de mettre de plus en plus d'espaces urbains à la disposition des habitants. Dans certaines villes, on délivre des permis de végétaliser aux personnes désireuses de faire pousser ce que bon leur semble dans leur quartier, avec pour seul impératif de s'engager à utiliser des espèces locales et des plantes susceptibles d'attirer les abeilles, sans employer ni insecticides ni pesticides. Parmi les avantages, on peut citer par exemple l'engazonnement qui limite les nuisances sonores, la spéculation immobilière et le bétonnage excessif.</p></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q16.png"
-      ],
+      "images": [],
       "question": "Que proposent certaines villes aux habitants ?",
       "options": {
         "A": "D'installer des ruches sur les toits",
@@ -428,9 +396,7 @@
       "points": 15,
       "text": "Pour bien profiter de vos vacances, oubliez vos courriels professionnels. Mais comment éviter de lire ses messages sans se retrouver avec une boîte pleine à son retour ? Il est nécessaire de préparer en amont son départ en vacances : laisser sur votre boîte un message qui précise vos dates d'absence. Cette solution toute simple réduira le nombre de messages que vous recevez chaque jour.\nQuant à l'angoisse de retrouver au bureau une boîte chargée de centaines de courriels, sachez que si vous rentrez reposé, parcourir les mille qui vous attendent ne vous semblera pas un défi insurmontable.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"space-y-4\"><p class=\"text-left\" style=\"text-align: justify;\">Pour bien profiter de vos vacances, oubliez vos courriels professionnels. Mais comment éviter de lire ses messages sans se retrouver avec une boîte pleine à son retour&nbsp;? Il est nécessaire de préparer en amont son départ en vacances&nbsp;: laisser sur votre boîte un message qui précise vos dates d'absence. Cette solution toute simple réduira le nombre de messages que vous recevez chaque jour.</p><p class=\"text-left\" style=\"text-align: justify;\">Quant à l'angoisse de retrouver au bureau une boîte chargée de centaines de courriels, sachez que si vous rentrez reposé, parcourir les mille qui vous attendent ne vous semblera pas un défi insurmontable.</p></div></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q17.png"
-      ],
+      "images": [],
       "question": "Que met en avant cet article ?",
       "options": {
         "A": "L’augmentation du mal être au bureau lié au stress",
@@ -454,9 +420,7 @@
       "points": 15,
       "text": "REGAIN\nFrance 2\n20 h 55\n★ ★ ★ ★\nFilm de Marcel Pagnol (1937) d'après le roman de Jean Giono.\nUn village abandonné en Haute-Provence reprend vie grâce à l'arrivée d'une femme qui se lie d'amitié avec l'un des derniers habitants du lieu.",
       "textHtml": "<div class=\"space-y-6\"><div class=\"flex items-start gap-8\"><div class=\"space-y-4\"><p class=\"font-bold italic\">REGAIN</p><p class=\"font-light italic\">France 2</p><p class=\"font-bold italic\">20 h 55</p></div><div class=\"flex items-center gap-1 pt-2\"><span style=\"color: #facc15;\">★</span> <span style=\"color: #facc15;\">★</span> <span style=\"color: #facc15;\">★</span> <span style=\"color: #facc15;\">★</span></div></div><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Film de Marcel Pagnol <span class=\"font-bold italic\">(1937)</span> d'après le roman de Jean Giono.</p><p style=\"text-align: justify;\">Un village abandonné en Haute-Provence reprend vie grâce à l'arrivée d'une femme qui se lie d'amitié avec l'un des derniers habitants du lieu.</p></div></div>",
-      "images": [
-        "media/serie-32/q18.png"
-      ],
+      "images": [],
       "question": "De quoi parle le film \"Regain\" de Marcel Pagnol ?",
       "options": {
         "A": "Du dernier habitant d'un village.",
@@ -480,9 +444,7 @@
       "points": 15,
       "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d'un artiste américain qui veut photographier des paysans dévêtus -, « Normandie nue » aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Il y a quelque chose de rare dans «&nbsp;<span class=\"italic font-light\">Normandie nue</span>&nbsp;»&nbsp;: ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d'un artiste américain qui veut photographier des paysans dévêtus -, «&nbsp;<span class=\"italic font-light\">Normandie nue</span>&nbsp;» aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.</p></div>",
-      "images": [
-        "media/serie-32/q19.png"
-      ],
+      "images": [],
       "question": "Quelle est l'opinion du journaliste sur le film « Normandie nue » ?",
       "options": {
         "A": "Il est facile de s'identifier aux personnages.",
@@ -506,9 +468,7 @@
       "points": 21,
       "text": "En Provence et sur la Côte d'Azur, les campagnes sont jalonnées d'oliviers, d'orangers et autres pruniers dont les fruits ne sont jamais ramassés. À Grasse, l'association d'insertion Renouer a eu l'excellente idée de valoriser ces denrées pour s'autofinancer. Depuis 2012, la structure intervient dans les vergers de particuliers via des cueillettes dites solidaires. « Nous répertorions des parcelles laissées en friche et nous proposons aux propriétaires de ramasser les fruits à leur place » précise Sophie Allain, bénévole qui coordonne l'opération. Tous les ans, l'action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l'initiative.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">En Provence et sur la Côte d'Azur, les campagnes sont jalonnées d'oliviers, d'orangers et autres pruniers dont les fruits ne sont jamais ramassés. À Grasse, l'association d'insertion Renouer a eu l'excellente idée de valoriser ces denrées pour s'autofinancer. Depuis 2012, la structure intervient dans les vergers de particuliers via des cueillettes dites solidaires. «&nbsp;Nous répertorions des parcelles laissées en friche et nous proposons aux propriétaires de ramasser les fruits à leur place&nbsp;» précise Sophie Allain, bénévole qui coordonne l'opération. Tous les ans, l'action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l'initiative.</p>",
-      "images": [
-        "media/serie-32/q20.png"
-      ],
+      "images": [],
       "question": "Quelle est l’activité de cette association ?",
       "options": {
         "A": "Elle cultive des espaces verts abandonnés",
@@ -530,9 +490,7 @@
       "points": 21,
       "text": "Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal. Aujourd'hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes. On veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l'appétit. Il s'agit de la consommation d'une viande qui n'a plus aucune référence à l'animal. En fait, on ne veut pas savoir ce que l’on mange, bien qu'en même temps, on veuille être sûr de ce que l'on mange.",
       "textHtml": "<div style=\"border: 2px solid #60a5fa; padding: 1rem 1.25rem;\"><p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal. Aujourd'hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes. On veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l'appétit. Il s'agit de la consommation d'une viande qui n'a plus aucune référence à l'animal. En fait, on ne veut pas savoir ce que l’on mange, bien qu'en même temps, on veuille être sûr de ce que l'on mange.</p></div>",
-      "images": [
-        "media/serie-32/q21.png"
-      ],
+      "images": [],
       "question": "Quel est le paradoxe évoqué à propos des consommateurs ?",
       "options": {
         "A": "Acheter les meilleurs produits et dépenser le moins possible.",
@@ -556,9 +514,7 @@
       "points": 21,
       "text": "Le smartphone participe à l'entretien d'un lien pathologique de plus en plus répandu, le désir de mainmise des parents sur les adolescents. La crise d'adolescence confronte les parents au désir d'autonomie de l'adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu'ils lâchent prise et fassent confiance à leur enfant. Mais de plus en plus de parents souhaitent que leur ado reste à la maison. Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents.\nD'après lexpress.fr",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"space-y-4\"><p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Le smartphone participe à l'entretien d'un lien pathologique de plus en plus répandu, le désir de mainmise des parents sur les adolescents. La crise d'adolescence confronte les parents au désir d'autonomie de l'adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu'ils lâchent prise et fassent confiance à leur enfant. Mais de plus en plus de parents souhaitent que leur ado reste à la maison. Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents.</p><p class=\"text-right font-light italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lexpress.fr</span></p></div></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q22.png"
-      ],
+      "images": [],
       "question": "Quel constat fait l’auteur à propos des smartphones ?",
       "options": {
         "A": "Ils éloignent les jeunes du monde des adultes.",
@@ -582,9 +538,7 @@
       "points": 21,
       "text": "La profession de marionnettiste a bien changé. « C'est un métier qui a beaucoup évolué et qui est devenu un art du théâtre à part entière », explique Lucile Bodson, directrice de l'École supérieure des arts de la marionnette (ESNAM). Et parce que la profession et la technique ont progressé, l'école propose un cursus pluridisciplinaire original. « La formation inclut non seulement les arts plastiques et la construction de marionnettes, le jeu dramatique et la manipulation mais aussi le travail sur la compréhension de la dramaturgie, la réalisation de synopsis, le rapport au corps et à l'espace ainsi que sur l'image », précise la directrice de l'ESNAM.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span>La profession de marionnettiste a bien changé. «&nbsp;C'est un métier qui a beaucoup évolué et qui est devenu un art du théâtre à part entière&nbsp;», explique Lucile Bodson, directrice de l'École supérieure des arts de la marionnette <span class=\"font-bold italic\">(ESNAM)</span>. Et parce que la profession et la technique ont progressé, l'école propose un cursus pluridisciplinaire original. «&nbsp;La formation inclut non seulement les arts plastiques et la construction de marionnettes, le jeu dramatique et la manipulation mais aussi le travail sur la compréhension de la dramaturgie, la réalisation de synopsis, le rapport au corps et à l'espace ainsi que sur l'image&nbsp;», précise la directrice de <span class=\"font-bold italic\">l'ESNAM</span>.</span></p></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q23.png"
-      ],
+      "images": [],
       "question": "Quelle est la particularité de cette école ?",
       "options": {
         "A": "Elle associe différentes formes d’expression artistique.",
@@ -608,9 +562,7 @@
       "points": 21,
       "text": "Cherchant à promouvoir les acteurs nationaux de l’ameublement, du design et de la décoration d’intérieur, le site .....fr présente à ses clients, sur la boutique en ligne, des produits variés-mobilier et outils pour le jardin, tables basses, papiers peints, linge de maison..., tous fabriqués en France. Mieux encore, la livraison se fait directement du fabricant au client. Ce choix permet de diminuer l’impact environnemental en supprimant plusieurs intermédiaires tout en accordant aux enseignes la possibilité de réaliser des marges plus intéressantes. Ce site « 100% made in France » collabore aujourd’hui sur une centaine de marques.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Cherchant à promouvoir les acteurs nationaux de l’ameublement, du design et de la décoration d’intérieur, le site .....fr présente à ses clients, sur la boutique en ligne, des produits variés-mobilier et outils pour le jardin, tables basses, papiers peints, linge de maison..., tous fabriqués en France. Mieux encore, la livraison se fait directement du fabricant au client. Ce choix permet de diminuer l’impact environnemental en supprimant plusieurs intermédiaires tout en accordant aux enseignes la possibilité de réaliser des marges plus intéressantes. Ce site «&nbsp;100% made in France&nbsp;» collabore aujourd’hui sur une centaine de marques.</p></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q24.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on à propos de ce site ?",
       "options": {
         "A": "Il propose des modèles uniques.",
@@ -634,9 +586,7 @@
       "points": 21,
       "text": "Une AMAP*, un magasin de producteurs ou une cueillette à la ferme : les circuits courts gagnent du terrain et ils s'étendent sur tout le territoire. Ils touchent désormais toutes les couches de la population, jeunes, retraités, urbains et ruraux.\nLes raisons de ce succès sont diverses. D'une part, les consommateurs sont en quête de qualité et de transparence quant à l'origine des produits. Ils sont aussi conscients des difficultés que connaissent les agriculteurs et ont compris que, grâce à leurs achats, ils pouvaient défendre l'économie locale. D'autre part, les producteurs cherchent de nouveaux débouchés et un contact approfondi avec les clients. Il s'agit donc d'une tendance qui répond aux attentes des uns et des autres.\n*AMAP : association pour le maintien d'une agriculture paysanne\nD'après Essentiel santé magazine",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\"><span class=\"italic\">Une AMAP*</span>, un magasin de producteurs ou une cueillette à la ferme&nbsp;: les circuits courts gagnent du terrain et ils s'étendent sur tout le territoire. Ils touchent désormais toutes les couches de la population, jeunes, retraités, urbains et ruraux.</p><p style=\"text-align: justify;\">Les raisons de ce succès sont diverses. D'une part, les consommateurs sont en quête de qualité et de transparence quant à l'origine des produits. Ils sont aussi conscients des difficultés que connaissent les agriculteurs et ont compris que, grâce à leurs achats, ils pouvaient défendre l'économie locale. D'autre part, les producteurs cherchent de nouveaux débouchés et un contact approfondi avec les clients. Il s'agit donc d'une tendance qui répond aux attentes des uns et des autres.</p><p class=\"font-semibold italic\">*AMAP&nbsp;: association pour le maintien d'une agriculture paysanne</p><p class=\"text-right italic\">D'après Essentiel santé magazine</p></div></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q25.png"
-      ],
+      "images": [],
       "question": "Pour quelle raison les consommateurs utilisent-ils les circuits courts ?",
       "options": {
         "A": "Pour diversifier leur approvisionnement.",
@@ -660,9 +610,7 @@
       "points": 21,
       "text": "Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante : d’après l’agence, les réserves mondiales de gaz sont plus importantes que prévues. Le marché mondial serait même sous la menace d’un excédent massif, en raison de l’essor de la production américaine et d’une chute de la demande liée à la crise.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><p class=\"font-semibold italic text-left\" style=\"text-align: justify;\">Le rapport de l’Agence internationale de l’énergie se concentre sur les données de la dernière conférence climatique. Il contient une information intéressante&nbsp;: d’après l’agence, les réserves mondiales de gaz sont plus importantes que prévues. Le marché mondial serait même sous la menace d’un excédent massif, en raison de l’essor de la production américaine et d’une chute de la demande liée à la crise.</p></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q26.png"
-      ],
+      "images": [],
       "question": "Qu’a révélé le rapport de l’Agence internationale de l’énergie ?",
       "options": {
         "A": "La consommation de gaz dans le monde augmente.",
@@ -684,9 +632,7 @@
       "points": 21,
       "text": "CACHE-CACHE GÉANT\nUn magasin de meubles, membre d'une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour interrompre une partie de cache-cache lancée via les réseaux sociaux et intéressant plusieurs milliers de personnes. Ironie de l'histoire, c'est pourtant la chaîne elle-même qui avait lancé la mode en proposant des jeux dans certains de ses magasins.\n500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, sans l'autorisation de la firme.",
       "textHtml": "<div class=\"space-y-6\"><p class=\"font-semibold italic text-left\" style=\"text-align: justify;\">CACHE-CACHE GÉANT</p><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Un magasin de meubles, membre d'une chaîne bien connue, a dû faire intervenir la police dans ses rayons pour interrompre une partie de cache-cache lancée via les réseaux sociaux et intéressant plusieurs milliers de personnes. Ironie de l'histoire, c'est pourtant la chaîne elle-même qui avait lancé la mode en proposant des jeux dans certains de ses magasins.</p><p style=\"text-align: justify;\">500 personnes y avaient alors participé. Un succès qui avait donné des idées et conduit à de nombreux autres événements du même genre un peu partout en Europe, sans l'autorisation de la firme.</p></div></div>",
-      "images": [
-        "media/serie-32/q27.png"
-      ],
+      "images": [],
       "question": "De quoi est-il question dans cet article ?",
       "options": {
         "A": "D'un rassemblement de clients mécontents",
@@ -711,9 +657,7 @@
       "points": 21,
       "text": "DRAGONS CHINOIS À PARIS\nC'est avec enthousiasme que le départ des festivités pour célébrer le Nouvel An chinois a été donné hier à 14 h 30 sur la place de l'Hôtel de Ville. Devant une foule joyeuse, éclairés par de petites lumières rouges, les dragons et les tigres ont commencé leur danse rythmée par les tambours. Si vous avez manqué ce défilé coloré, vous pourrez toujours vous rattraper aujourd'hui car il y en a un autre de prévu à 11h30 au métro Belleville.\nD'après Le Parisien",
       "textHtml": "<div class=\"space-y-4 text-left\"><div style=\"background: linear-gradient(to right, #bfdbfe, #38bdf8, #1e40af); padding: 1.25rem;\" class=\"text-center font-semibold italic\">DRAGONS CHINOIS À PARIS</div><div class=\"font-normal space-y-6\"><p style=\"text-align: justify;\">C'est avec enthousiasme que le départ des festivités pour célébrer le Nouvel An chinois a été donné hier à 14 h 30 sur la place de l'Hôtel de Ville. Devant une foule joyeuse, éclairés par de petites lumières rouges, les dragons et les tigres ont commencé leur danse rythmée par les tambours. Si vous avez manqué ce défilé coloré, vous pourrez toujours vous rattraper aujourd'hui car il y en a un autre de prévu à 11h30 au métro Belleville.</p><p class=\"italic font-light\">D'après Le Parisien</p></div></div>",
-      "images": [
-        "media/serie-32/q28.png"
-      ],
+      "images": [],
       "question": "Qu'a-t-on pu voir place de l'Hôtel de Ville ?",
       "options": {
         "A": "Un marché traditionnel",
@@ -738,9 +682,7 @@
       "points": 21,
       "text": "Au sein du groupe des 16-un rassemblement regroupant syndicats enseignants et représentants de parents d'élèves - l'idée d'une journée de grève n'a pas fait l'unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré. Résultat, une autre forme d'action est à l'étude comme « Les jeudis de l’éducation » : un rendez-vous hebdomadaire qui associerait familles et enseignants autour d'une réflexion sur le devenir de l'école.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Au sein du groupe des 16-un rassemblement regroupant syndicats enseignants et représentants de parents d'élèves - l'idée d'une journée de grève n'a pas fait l'unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. «&nbsp;On a la crainte de ne pas être assez nombreux&nbsp;», reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré. Résultat, une autre forme d'action est à l'étude comme «&nbsp;Les jeudis de l’éducation&nbsp;»&nbsp;: un rendez-vous hebdomadaire qui associerait familles et enseignants autour d'une réflexion sur le devenir de l'école.</p>",
-      "images": [
-        "media/serie-32/q29.png"
-      ],
+      "images": [],
       "question": "Sur quoi les avis de ces acteurs de l'éducation diffèrent- ils ?",
       "options": {
         "A": "La mise en œuvre d'une action collective",
@@ -764,9 +706,7 @@
       "points": 26,
       "text": "J'ai beau être un styliste très reconnu, je ne dirai jamais que j'ai créée la robe parfaite ! Je n'aime pas la perfection, ni les gens parfaits. Je hais que l'on me dise : « Oui, tout va très bien ! », alors qu'il y a des ...",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>J'ai beau être un styliste très reconnu, je ne dirai jamais que j'ai créée la robe parfaite&nbsp;! Je n'aime pas la perfection, ni les gens parfaits. Je hais que l'on me dise&nbsp;: «&nbsp;Oui, tout va très bien&nbsp;!&nbsp;», alors qu'il y a des ...</p>\n</div>",
-      "images": [
-        "media/serie-32/q30.png"
-      ],
+      "images": [],
       "question": "Comment le styliste interprète-t-il le mot « non » ?",
       "options": {
         "A": "Comme un défaut d'honnêteté",
@@ -788,9 +728,7 @@
       "points": 26,
       "text": "Deux petites saisons et puis s'en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n'en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles. Cette stratégie ne doit rien au hasard.\nDans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu'à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l'audimat.\nD'après lemonde.fr",
       "textHtml": "<div style=\"border-left: 5px solid #38bdf8; padding-left: 1.5rem;\"><div class=\"space-y-4 text-left\"><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Deux petites saisons et puis s'en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n'en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles. Cette stratégie ne doit rien au hasard.</p><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu'à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l'audimat.</p><p class=\"text-right italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lemonde.fr</span></p></div></div>",
-      "images": [
-        "media/serie-32/q31.png"
-      ],
+      "images": [],
       "question": "D'après l'article, que privilégient les plates-formes de streaming ?",
       "options": {
         "A": "La longévité des programmes.",
@@ -814,9 +752,7 @@
       "points": 26,
       "text": "Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre afin de mieux le vendre. C'est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût. On vous dit que les conservateurs ou antioxydants (sorbates, nitrites, sulfites...) servent à vous protéger de possibles intoxications bactériennes, mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise.",
       "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre afin de mieux le vendre. C'est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût. On vous dit que les conservateurs ou antioxydants <span class=\"font-light italic\">(sorbates, nitrites, sulfites...)</span> servent à vous protéger de possibles intoxications bactériennes, mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise.</p>",
-      "images": [
-        "media/serie-32/q32.png"
-      ],
+      "images": [],
       "question": "Que critique cet article ?",
       "options": {
         "A": "Le dosage des produits chimiques dans les aliments.",
@@ -838,9 +774,7 @@
       "points": 26,
       "text": "Une surenchère médiatique accable le tourisme d'activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d'autres territoires. Il n'y a pas de « surtourisme ».\nIl n'y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. La cause ? L'appât du gain.\nTous les maillons de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent leur part du gâteau sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d'or.\nD'après lemonde.fr",
       "textHtml": "<div style=\"border-left: 5px solid #38bdf8; padding-left: 1.5rem;\"><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Une surenchère médiatique accable le tourisme d'activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d'autres territoires. Il n'y a pas de «&nbsp;surtourisme&nbsp;».</p><p style=\"text-align: justify;\">Il n'y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. La cause&nbsp;? L'appât du gain.</p><p style=\"text-align: justify;\">Tous les maillons de la chaîne sont concernés&nbsp;: élus qui votent des plans de développement massifs, professionnels qui veulent leur part du gâteau sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d'or.</p><p class=\"text-right font-light italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lemonde.fr</span></p></div></div>",
-      "images": [
-        "media/serie-32/q33.png"
-      ],
+      "images": [],
       "question": "Que déplore l'auteur de cet article ?",
       "options": {
         "A": "La pénurie de logement liée à la présence des touristes.",
@@ -864,9 +798,7 @@
       "points": 26,
       "text": "Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant 500 paires de « chaussures-billets » aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro - bus - tram (hors trains de banlieue), contre 761 euros pour un forfait classique.\nLes consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente. Certains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.\nD'après lexpress.fr",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant <span class=\"font-bold italic\">500 paires</span> de <span class=\"font-bold italic\">«&nbsp;chaussures-billets&nbsp;»</span> aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro - bus - tram (hors trains de banlieue), contre 761 euros pour un forfait classique.</p><p style=\"text-align: justify;\">Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente. Certains ont même tenté de revendre en ligne leur paire «&nbsp;collector&nbsp;», à un tarif de base quintuplé.</p><p class=\"text-right italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lexpress.fr</span></p></div>",
-      "images": [
-        "media/serie-32/q34.png"
-      ],
+      "images": [],
       "question": "Quel est l'objectif de la société berlinoise des transports ?",
       "options": {
         "A": "Attirer l'attention grâce à un coup de publicité.",
@@ -890,9 +822,7 @@
       "points": 26,
       "text": "On estime que grâce au développement des technologies, 55% des salariés qui travaillent aujourd'hui devant un écran pourraient devenir des télétravailleurs. Les avantages ? Une meilleure productivité individuelle car les télétravailleurs se focalisent avant tout sur les résultats. Autre intérêt : réduire les déplacements et diminuer le stress.\nC'est le cas d'Emmanuel Denner, 40 ans, directeur d'une ligne de produits dans une grande entreprise. « Les jeudis et les vendredis, je suis à mon bureau... mais à la maison. J'économise 70 kilomètres de trajets par jour. Cette solution apporte confort et plaisir, et cela se ressent dans la qualité du travail ». Mais le principal frein au développement du télétravail se rencontre dans l'esprit du management traditionnel. Le chef d'entreprise aime bien avoir l'œil sur ses salariés et ceux-ci ont également besoin de se sentir intégrés à une équipe.",
       "textHtml": "<div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">On estime que grâce au développement des technologies, 55% des salariés qui travaillent aujourd'hui devant un écran pourraient devenir des télétravailleurs. Les avantages&nbsp;? Une meilleure productivité individuelle car les télétravailleurs se focalisent avant tout sur les résultats. Autre intérêt&nbsp;: réduire les déplacements et diminuer le stress.</p><p style=\"text-align: justify;\">C'est le cas d'Emmanuel Denner, 40 ans, directeur d'une ligne de produits dans une grande entreprise. «&nbsp;Les jeudis et les vendredis, je suis à mon bureau... mais à la maison. J'économise 70 kilomètres de trajets par jour. Cette solution apporte confort et plaisir, et cela se ressent dans la qualité du travail&nbsp;». Mais le principal frein au développement du télétravail se rencontre dans l'esprit du management traditionnel. Le chef d'entreprise aime bien avoir l'œil sur ses salariés et ceux-ci ont également besoin de se sentir intégrés à une équipe.</p></div>",
-      "images": [
-        "media/serie-32/q35.png"
-      ],
+      "images": [],
       "question": "Selon ce texte, qu'est-ce qui empêche le développement du télétravail ?",
       "options": {
         "A": "Un manque de volontaires au sein des entreprises.",
@@ -917,9 +847,7 @@
       "points": 33,
       "text": "Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L'oral a autant d'importance que l'écrit. Il a ses règles propres et ses méthodes d’apprentissage : selon moi, une quinzaine d'heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée. Bien loin d'être un discriminant social, l'oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu'il s'agisse bien d'une épreuve orale et non d'un écrit transposé à l'oral. Contrairement aux idées reçues, je pense que l'oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance venu d'une fée - y compris sociale - qui se serait penchée sur le berceau.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français. L'oral a autant d'importance que l'écrit. Il a ses règles propres et ses méthodes d’apprentissage&nbsp;: selon moi, une quinzaine d'heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée. Bien loin d'être un discriminant social, l'oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu'il s'agisse bien d'une épreuve orale et non d'un écrit transposé à l'oral. Contrairement aux idées reçues, je pense que l'oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance venu d'une fée - y compris sociale - qui se serait penchée sur le berceau.</p>",
-      "images": [
-        "media/serie-32/q36.png"
-      ],
+      "images": [],
       "question": "Selon l'auteur, quel est l'intérêt d'une épreuve orale au baccalauréat ?",
       "options": {
         "A": "Elle favorise l'égalité des chances.",
@@ -943,9 +871,7 @@
       "points": 33,
       "text": "L'individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l'individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu'il est tout le contraire. Fruit d'une pensée élaborée depuis la Renaissance, l'individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement.\nD'après scienceshumaines.com",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">L'individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés&nbsp;: égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l'individualisme à ces réactions adolescentes du type «&nbsp;j’ai bien le droit de faire ce que je veux&nbsp;», alors qu'il est tout le contraire. Fruit d'une pensée élaborée depuis la Renaissance, l'individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement.</p><p class=\"text-right font-light italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">scienceshumaines.com</span></p></div></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q37.png"
-      ],
+      "images": [],
       "question": "Qu'explique François de Singly à propos de l'individualisme ?",
       "options": {
         "A": "Il appartient à une réflexion philosophique.",
@@ -969,9 +895,7 @@
       "points": 33,
       "text": "Le nombre de travailleurs indépendants progresse : il devient simple d'être à son compte, avec pour unique outil un ordinateur.\nMais le risque est de se retrouver coupé des autres. Or, notre créativité et notre productivité sont dépendantes des rencontres que nous faisons. Conserver un lien social est indispensable à notre bien-être, donc à notre travail. L'espace partagé de travail se présente comme une solution : il favorise les moments de détente et les contacts professionnels. D'ailleurs, les travailleurs utilisant ces espaces s'associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>Le nombre de travailleurs indépendants progresse : il devient simple d'être à son compte, avec pour unique outil un ordinateur.</p><p>Mais le risque est de se retrouver coupé des autres. Or, notre créativité et notre productivité sont dépendantes des rencontres que nous faisons. Conserver un lien social est indispensable à notre bien-être, donc à notre travail. L'espace partagé de travail se présente comme une solution : il favorise les moments de détente et les contacts professionnels. D'ailleurs, les travailleurs utilisant ces espaces s'associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.</p></div>",
-      "images": [
-        "media/serie-32/q38.png"
-      ],
+      "images": [],
       "question": "Sur quoi cet article insiste-t-il ?",
       "options": {
         "A": "L'importance de la gestion des ressources humaines.",
@@ -996,9 +920,7 @@
       "points": 33,
       "text": "Le conseil suédois de la mode a annoncé ne plus vouloir cautionner les pratiques particulièrement polluantes de l'industrie textile et a donc décidé de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle.\nL'industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d'encourager le développement de marques qui façonneront respectueusement le monde de demain. Il s'agit de cette façon de s'adapter aux nouvelles demandes, d'atteindre des objectifs écologiques et d'instaurer de nouveaux modèles de développement durable au sein de cette industrie.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Le conseil suédois de la mode a annoncé ne plus vouloir cautionner les pratiques particulièrement polluantes de l'industrie textile et a donc décidé de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle.</p><p style=\"text-align: justify;\">L'industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d'encourager le développement de marques qui façonneront respectueusement le monde de demain. Il s'agit de cette façon de s'adapter aux nouvelles demandes, d'atteindre des objectifs écologiques et d'instaurer de nouveaux modèles de développement durable au sein de cette industrie.</p></div></div><div style=\"width: 5px; background: linear-gradient(to bottom, #7dd3fc, #0369a1); border-radius: 999px; flex-shrink: 0;\"></div></div>",
-      "images": [
-        "media/serie-32/q39.png"
-      ],
+      "images": [],
       "question": "Qu'a décidé le conseil suédois de la mode ?",
       "options": {
         "A": "D'arrêter les présentations de collections.",

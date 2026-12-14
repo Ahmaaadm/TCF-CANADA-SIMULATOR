@@ -14,9 +14,7 @@
       "points": 3,
       "text": "SERVICE DES VISAS\nOuvert du lundi au vendredi\nDe 8 h à 13 h",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"font-bold\">SERVICE DES VISAS</p>\n  <p>Ouvert du lundi au vendredi</p>\n  <p>De <span class=\"italic\">8 h</span> à <span class=\"italic\">13 h</span></p>\n</div>",
-      "images": [
-        "media/serie-15/q1.png"
-      ],
+      "images": [],
       "question": "Quand pouvez-vous demander un visa ?",
       "options": {
         "A": "Le jeudi soir.",
@@ -41,9 +39,7 @@
       "points": 3,
       "text": "Lucas,\nEst-ce que tu viens voir avec moi le dernier film de Doillon, lundi à 20h00 ? La place est à quatre euros seulement !\nJérémy",
       "textHtml": "<div class=\"space-y-8\">\n  <p class=\"italic font-semibold\">Lucas,</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Est-ce que tu viens voir avec moi le dernier film de Doillon, lundi à 20h00&nbsp;? La place est à quatre euros seulement&nbsp;!</p>\n  <p class=\"italic font-semibold\">Jérémy</p>\n</div>",
-      "images": [
-        "media/serie-15/q2.png"
-      ],
+      "images": [],
       "question": "Quelle information est-ce que Jérémy donne dans ce message ?",
       "options": {
         "A": "La durée du spectacle.",
@@ -67,9 +63,7 @@
       "points": 3,
       "text": "Consommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel, et buvez au moins huit verres d’eau",
       "textHtml": "<div class=\"italic font-normal leading-relaxed\" style=\"text-align: justify;\"><p>Consommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel, et buvez au moins huit verres d’eau</p></div>",
-      "images": [
-        "media/serie-15/q3.png"
-      ],
+      "images": [],
       "question": "Que permet le conseil de « vie pratique » ?",
       "options": {
         "A": "De faire des économies",
@@ -93,9 +87,7 @@
       "points": 3,
       "text": "Prière de n’emporter ni les draps de bain, ni les objets appartenant au bar de la chambre. Nous vous remercions de votre compréhension.\nLa direction de l’hôtel",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"leading-relaxed\">Prière de n’emporter ni les draps de bain, ni les objets appartenant au bar de la chambre. Nous vous remercions de votre compréhension.</p>\n  <p class=\"font-bold italic\">La direction de l’hôtel</p>\n</div>",
-      "images": [
-        "media/serie-15/q4.png"
-      ],
+      "images": [],
       "question": "À qui est destinée cette annonce ?",
       "options": {
         "A": "Aux clients de l’hôtel.",
@@ -119,9 +111,7 @@
       "points": 9,
       "text": "Prière de ne pas toucher à la photocopieuse.\nLe réparateur arrive demain à la première heure.\nEn attendant, donnez vos documents à ma secrétaire qui les photocopie au bureau de la comptable.\nMerci,\nLe directeur",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-6\" style=\"text-align: left;\">Prière de ne pas toucher à la photocopieuse.</p>\n  <p class=\"mb-6\" style=\"text-align: left;\">Le réparateur arrive demain à la première heure.</p>\n  <p class=\"mb-6\" style=\"text-align: left;\">En attendant, donnez vos documents à ma secrétaire&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qui les photocopie au bureau de la comptable.</span></p>\n  <p class=\"mb-4\" style=\"text-align: left;\">Merci,</p>\n  <p class=\"font-bold italic\" style=\"text-align: left;\">Le directeur</p>\n</div>",
-      "images": [
-        "media/serie-15/q5.png"
-      ],
+      "images": [],
       "question": "Qui va faire les photocopies pendant que la photocopieuse est en réparation ?",
       "options": {
         "A": "La comptable.",
@@ -145,9 +135,7 @@
       "points": 9,
       "text": "Le Forum de Paris s’adresse aux jeunes de moins de trente ans, avec ou sans diplôme.\nDes milliers d’offres sont disponibles dans près de 300 métiers.\nChaque année, un grand nombre de jeunes signent un contrat de travail lors du salon.",
       "textHtml": "<div class=\"text-center font-bold leading-relaxed space-y-4\">\n  <p>Le Forum de Paris s’adresse aux jeunes de moins de trente ans, avec ou sans diplôme.</p>\n  <p>Des milliers d’offres sont disponibles dans près de 300 métiers.</p>\n  <p>Chaque année, un grand nombre de jeunes signent un contrat de travail lors du salon.</p>\n</div>",
-      "images": [
-        "media/serie-15/q6.png"
-      ],
+      "images": [],
       "question": "Pourquoi le Forum de Paris est-il utile aux jeunes ?",
       "options": {
         "A": "Il les renseigne sur des informations",
@@ -172,9 +160,7 @@
       "points": 9,
       "text": "GRANDE MARCHE POUR DÉFENDRE NOS EMPLOIS\nMardi 12 juin\nVENEZ NOMBREUX !\nDépart place des Nations, devant le centre des congrès à 10h.\nArrivée prévue vers midi devant la maison des entreprises, boulevard des Platanes.",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"font-bold\">GRANDE MARCHE POUR DÉFENDRE NOS EMPLOIS</p>\n  <p class=\"font-bold\">Mardi 12 juin</p>\n  <p class=\"italic\">VENEZ NOMBREUX&nbsp;!</p>\n  <p class=\"leading-relaxed\">Départ place des Nations, devant le centre des congrès à <span class=\"font-bold italic\">10h</span>.</p>\n  <p class=\"leading-relaxed\">Arrivée prévue vers midi devant la maison des entreprises, boulevard des Platanes.</p>\n</div>",
-      "images": [
-        "media/serie-15/q7.png"
-      ],
+      "images": [],
       "question": "Qu’annonce cette affiche ?",
       "options": {
         "A": "Un salon des entrepreneurs",
@@ -199,9 +185,7 @@
       "points": 9,
       "text": "Bonjour.\nEst-ce que vous pouvez dire à vos enfants qu’il est interdit de jouer avec l’ascenseur ? Il est souvent en panne, car ils s’amusent avec les boutons. Je suis obligé de monter et descendre les 5 étages à pied.\nMerci de votre compréhension.\nM. Déroulède / 5e gauche",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"italic font-semibold\">Bonjour.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Est-ce que vous pouvez dire à vos enfants qu’il est interdit de jouer avec l’ascenseur&nbsp;? Il est souvent en panne, car ils s’amusent avec les boutons. Je suis obligé de monter et descendre les 5 étages à pied.</p>\n  <p class=\"italic font-semibold\">Merci de votre compréhension.</p>\n  <p class=\"text-right italic font-light\">M. Déroulède / 5e gauche</p>\n</div>",
-      "images": [
-        "media/serie-15/q8.png"
-      ],
+      "images": [],
       "question": "Pourquoi M. Déroulède est-il mécontent ?",
       "options": {
         "A": "C’est lui qui appelle le réparateur.",
@@ -225,9 +209,7 @@
       "points": 9,
       "text": "Vous mangez italien, dansez le flamenco ou apprenez le suédois ?\nPartagez vos prises de vue (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours « Europe en images ».\nÀ GAGNER :\nUn séjour à Bruxelles\nUn atelier cuisine",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"font-bold leading-relaxed\">Vous mangez italien, dansez le flamenco ou apprenez le suédois&nbsp;?</p>\n  <p class=\"leading-relaxed\">Partagez vos prises de vue (portraits, paysages, etc.) qui montrent que l’Europe fait partie de votre vie. Participez au concours «&nbsp;Europe en images&nbsp;».</p>\n  <p class=\"font-bold italic\">À GAGNER&nbsp;:</p>\n  <p>Un séjour à Bruxelles</p>\n  <p>Un atelier cuisine</p>\n</div>",
-      "images": [
-        "media/serie-15/q9.png"
-      ],
+      "images": [],
       "question": "Que propose ce concours ?",
       "options": {
         "A": "D’envoyer des photos",
@@ -252,9 +234,7 @@
       "points": 9,
       "text": "Journée portes ouvertes de l'école Jean Monnet\nL'école Jean Monnet organise sa « Journée Portes Ouvertes »\nSamedi prochain, de 9h00 à 16h00.\nTous les parents d'élèves sont invités.\nCe sera l'occasion de rencontrer les professeurs et l'équipe administrative, qui se tient prête à répondre aux questions.",
       "textHtml": "<div class=\"text-left space-y-6\">\n  <p>Journée portes ouvertes de l'école Jean Monnet</p>\n  <p>L'école Jean Monnet organise sa «&nbsp;<span class=\"font-semibold italic\">Journée Portes Ouvertes</span>&nbsp;»</p>\n  <p>Samedi prochain, de <span class=\"font-semibold italic\">9h00</span> à <span class=\"font-semibold italic\">16h00</span>.</p>\n  <p>Tous les parents d'élèves sont invités.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Ce sera l'occasion de rencontrer les professeurs et l'équipe administrative, qui se tient prête à répondre aux questions.</p>\n</div>",
-      "images": [
-        "media/serie-15/q10.png"
-      ],
+      "images": [],
       "question": "Que pourront faire les parents pendant cette journée ?",
       "options": {
         "A": "Dialoguer avec le personnel enseignant.",
@@ -278,9 +258,7 @@
       "points": 15,
       "text": "Vous voulez faire connaître votre entreprise ?\nNous vous proposons de très bons prix pour mettre une annonce sur notre site internet. Envoyez-nous votre texte, nous vous contacterons pour vous informer sur nos prix.",
       "textHtml": "<div class=\"text-left space-y-6\">\n  <p class=\"font-bold\">Vous voulez faire connaître votre entreprise&nbsp;?</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Nous vous proposons de très bons prix pour mettre une annonce sur notre site internet. Envoyez-nous votre texte, nous vous contacterons pour vous informer sur nos prix.</p>\n</div>",
-      "images": [
-        "media/serie-15/q11.png"
-      ],
+      "images": [],
       "question": "Que propose cette annonce aux entreprises ?",
       "options": {
         "A": "Un service de création de sites.",
@@ -304,9 +282,7 @@
       "points": 15,
       "text": "La ville de Londres s’est offert une tour, emblème des Jeux olympiques.\nCette sculpture urbaine accueille ses visiteurs dans un restaurant, leur permettant de profiter de la vue sur une plate-forme panoramique. Cependant, elle est très critiquée et a été qualifiée de « trombone géant » ou de « gigantesque gribouillis » par un journaliste du Times.\nCe qui choque surtout, c’est son coût de 21 millions d’euros, dont 18 millions financés par un groupe privé et 3 millions par la mairie de Londres.",
       "textHtml": "<div class=\"space-y-6\">\n  <p class=\"font-bold text-left\">La ville de Londres s’est offert une tour, emblème des Jeux olympiques.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Cette sculpture urbaine accueille ses visiteurs dans un restaurant, leur permettant de profiter de la vue sur une plate-forme panoramique.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Cependant, elle est très critiquée et a été qualifiée de </span><span class=\"font-semibold italic\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« trombone géant »</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\"> ou de </span><span class=\"font-semibold italic\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« gigantesque gribouillis »</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\"> par un journaliste du Times.</span></p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Ce qui choque surtout, c’est son coût de 21 millions d’euros, dont 18 millions financés par un groupe privé et 3 millions par la mairie de Londres.</p>\n</div>",
-      "images": [
-        "media/serie-15/q12.png"
-      ],
+      "images": [],
       "question": "Sur quoi portent les critiques de la tour ?",
       "options": {
         "A": "Sur l’architecte qui l’a conçue.",
@@ -330,9 +306,7 @@
       "points": 15,
       "text": "HÔTEL – MINUTE\nIncroyable mais vrai, il a fallu cinq jours et seize heures pour construire cet hôtel de 16 étages et 50 mètres de haut.\nLe « Art Hôtel » a été assemblé à partir de pièces métalliques détachées, fabriquées en usine.\nD’après l’architecte, le bâtiment est conçu pour résister aux tremblements de terre et respecter l’environnement (consommation d’énergie réduite, peu de bruit).",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">HÔTEL – MINUTE</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Incroyable mais vrai, il a fallu cinq jours et seize heures pour construire cet hôtel de <span class=\"font-bold italic\">16</span> étages et <span class=\"font-bold italic\">50</span> mètres de haut.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Le «&nbsp;Art Hôtel&nbsp;» a été assemblé à partir de pièces métalliques détachées, fabriquées en usine.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">D’après l’architecte, le bâtiment est conçu pour résister aux tremblements de terre et respecter l’environnement <span class=\"font-bold italic\">(consommation d’énergie réduite, peu de bruit).</span></p>\n</div>",
-      "images": [
-        "media/serie-15/q13.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui fait l’originalité de cet hôtel ?",
       "options": {
         "A": "L’aménagement des lieux.",
@@ -356,9 +330,7 @@
       "points": 15,
       "text": "Vous avez besoin d’aller à l’aéroport de Marseille ? Le parking coûte trop cher ? Avec notre société, payez uniquement le nombre de kilomètres nécessaires.\nAppelez-nous tous les jours, 24h/24.",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"leading-relaxed\">Vous avez besoin d’aller à l’aéroport de Marseille&nbsp;? Le parking coûte trop cher&nbsp;? Avec notre société, payez uniquement le nombre de kilomètres nécessaires.</p>\n  <p class=\"italic font-normal\">Appelez-nous tous les jours, 24h/24.</p>\n</div>",
-      "images": [
-        "media/serie-15/q14.png"
-      ],
+      "images": [],
       "question": "Quel service propose cette société ?",
       "options": {
         "A": "Acheter un billet d’avion.",
@@ -383,9 +355,7 @@
       "points": 15,
       "text": "Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu du mal à les trouver, car ils sont souvent privés. De plus, beaucoup de clubs suivent la mode et disparaissent rapidement. Un des rares clubs durables est « Voix au chapitre », actif depuis 1986.",
       "textHtml": "<div class=\"italic font-semibold leading-relaxed\" style=\"text-align: justify;\"><p>Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu du mal à les trouver, car ils sont souvent privés. De plus, beaucoup de clubs suivent la mode et disparaissent rapidement. Un des rares clubs durables est «&nbsp;Voix au chapitre&nbsp;», actif depuis 1986.</p></div>",
-      "images": [
-        "media/serie-15/q15.png"
-      ],
+      "images": [],
       "question": "Quelle difficulté Delphine Peras a-t-elle rencontrée lors de son enquête ?",
       "options": {
         "A": "Les clubs disparaissaient vite après leur création.",
@@ -409,9 +379,7 @@
       "points": 15,
       "text": "LE PROGRAMME DESCARTES\nS’adresse aux élèves français et allemands.\nLes Français séjournent 6 mois dans une famille d’accueil en Allemagne, puis accueillent leur correspondant 6 mois en France.\nObjectifs :\nAméliorer les compétences linguistiques\nDécouvrir une nouvelle culture\nGagner en autonomie et ouverture d’esprit\nAide financière : Transport + 250 € pour les dépenses culturelles.",
       "textHtml": "<div class=\"font-normal text-left space-y-6\">\n  <p class=\"font-bold\">LE PROGRAMME DESCARTES</p>\n  <p>S’adresse aux élèves français et allemands.</p>\n  <p class=\"leading-relaxed\">Les Français séjournent 6 mois dans une famille d’accueil en Allemagne, puis accueillent leur correspondant 6 mois en France.</p>\n  <p>Objectifs&nbsp;:</p>\n  <p>Améliorer les compétences linguistiques</p>\n  <p>Découvrir une nouvelle culture</p>\n  <p>Gagner en autonomie et ouverture d’esprit</p>\n  <p>Aide financière&nbsp;: Transport + 250 € pour les dépenses culturelles.</p>\n</div>",
-      "images": [
-        "media/serie-15/q16.png"
-      ],
+      "images": [],
       "question": "Que permet le programme Descartes ?",
       "options": {
         "A": "D’améliorer rapidement les résultats scolaires.",
@@ -435,9 +403,7 @@
       "points": 15,
       "text": "Association « Un pour un »\n« Un pour un » est une association de Brest qui propose du soutien scolaire individualisé. Un adulte aide bénévolement un élève en difficulté, à raison d’une séance par semaine. Le dispositif est ouvert à tous les élèves des établissements de la ville. Vous souhaitez devenir tuteur ? Rejoignez-nous !\nAdresse : 34, rue Champion, 29200 Brest",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"font-bold\">Association «&nbsp;Un pour un&nbsp;»</p>\n  <p class=\"leading-relaxed\">«&nbsp;Un pour un&nbsp;» est une association de Brest qui propose du soutien scolaire individualisé. Un adulte aide bénévolement un élève en difficulté, à raison d’une séance par semaine. Le dispositif est ouvert à tous les élèves des établissements de la ville. Vous souhaitez devenir tuteur&nbsp;? Rejoignez-nous&nbsp;!</p>\n  <p class=\"font-bold italic\">Adresse&nbsp;: 34, rue Champion, 29200 Brest</p>\n</div>",
-      "images": [
-        "media/serie-15/q17.png"
-      ],
+      "images": [],
       "question": "Que propose cette association ?",
       "options": {
         "A": "Des ateliers pendant les vacances.",
@@ -461,9 +427,7 @@
       "points": 15,
       "text": "À 88 ans, Jacques Blosseville participe au concours\nLépine.\nIl a modernisé la draisienne, un vélo sans pédale,\ninitialement conçu pour les enfants.\nPourquoi ?\nIl avait des difficultés à se déplacer.\nLe fauteuil roulant ne lui convenait pas.\nLa draisienne réduit l’effort et supporte son poids.",
       "textHtml": "<div class=\"text-center font-normal italic space-y-8\">\n  <p>À 88 ans, Jacques Blosseville participe au concours</p>\n  <p>Lépine.</p>\n  <p>Il a modernisé la draisienne, un vélo sans pédale,</p>\n  <p>initialement conçu pour les enfants.</p>\n  <p>Pourquoi ?</p>\n  <p>Il avait des difficultés à se déplacer.</p>\n  <p>Le fauteuil roulant ne lui convenait pas.</p>\n  <p>La draisienne réduit l’effort et supporte son poids.</p>\n</div>",
-      "images": [
-        "media/serie-15/q18.png"
-      ],
+      "images": [],
       "question": "Dans quel but Jacques Blosseville a-t-il modernisé la draisienne ?",
       "options": {
         "A": "Pour éviter de conduire.",
@@ -488,9 +452,7 @@
       "points": 15,
       "text": "64% des Français ont acheté bio au moins une fois. Cependant, la production locale est insuffisante, et la France importe 32% des produits labellisés. Le gouvernement a fixé des objectifs pour doubler les surfaces agricoles bio d'ici la fin du quinquennat.",
       "textHtml": "<div class=\"font-normal italic leading-relaxed\" style=\"text-align: justify;\"><p>64% des Français ont acheté bio au moins une fois. Cependant, la production locale est insuffisante, et la France importe 32% des produits labellisés. Le gouvernement a fixé des objectifs pour doubler les surfaces agricoles bio d'ici la fin du quinquennat.</p></div>",
-      "images": [
-        "media/serie-15/q19.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif des mesures gouvernementales en matière d’agriculture biologique ?",
       "options": {
         "A": "Exporter davantage de produits biologiques nationaux.",
@@ -515,9 +477,7 @@
       "points": 21,
       "text": "Notre conception du temps associe le passé à l’arrière et le futur à l’avant.\nCependant, dans la langue aymara, le passé est devant (car connu) et le futur est derrière (car inconnu).\nUne inversion totale de notre vision du temps !",
       "textHtml": "<div class=\"text-center italic font-semibold leading-relaxed space-y-4\">\n  <p>Notre conception du temps associe le passé à l’arrière et le futur à l’avant.</p>\n  <p>Cependant, dans la langue aymara, le passé est devant (car connu) et le futur est derrière (car inconnu).</p>\n  <p>Une inversion totale de notre vision du temps&nbsp;!</p>\n</div>",
-      "images": [
-        "media/serie-15/q20.png"
-      ],
+      "images": [],
       "question": "De quelle particularité de la langue aymara est-il question dans ce texte ?",
       "options": {
         "A": "Le temps chronologique est impossible à représenter.",
@@ -542,9 +502,7 @@
       "points": 21,
       "text": "Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international. Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine. Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « grand chef », il rentabilisera vite cet investissement en s’autoproclamant « élève de... », car les marques de grands chefs ne cessent de prendre de la valeur.",
       "textHtml": "<div class=\"font-semibold italic leading-relaxed\" style=\"text-align: justify;\"><p>Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international. Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine. Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un «&nbsp;grand chef&nbsp;», il rentabilisera vite cet investissement en s’autoproclamant «&nbsp;élève de...&nbsp;», car les marques de grands chefs ne cessent de prendre de la valeur.</p></div>",
-      "images": [
-        "media/serie-15/q21.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur les grands chefs ?",
       "options": {
         "A": "Leur conception de la cuisine est passée de mode.",
@@ -568,9 +526,7 @@
       "points": 21,
       "text": "Monsieur Lereux,\nJ'ai l'honneur de vous informer que votre nom a été sélectionné pour « Magasins en fête » ! Dès à présent, rendez-vous dans votre magasin, un bulletin de participation vous sera remis en caisse à partir de 25 euros d'achat ! C'est la dernière étape, alors n'attendez plus, venez remplir ce bulletin et gagnez un voyage de rêve, ou bien l'un de nos nombreux autres cadeaux !",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-semibold italic\">Monsieur Lereux,</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">J'ai l'honneur de vous informer que votre nom a été sélectionné pour «&nbsp;Magasins en fête&nbsp;»&nbsp;! Dès à présent, rendez-vous dans votre magasin, un bulletin de participation vous sera remis en caisse à partir de 25 euros d'achat&nbsp;! C'est la dernière étape, alors n'attendez plus, venez remplir ce bulletin et gagnez un voyage de rêve, ou bien l'un de nos nombreux autres cadeaux&nbsp;!</p>\n</div>",
-      "images": [
-        "media/serie-15/q22.png"
-      ],
+      "images": [],
       "question": "Pourquoi Monsieur Lereux doit-il se rendre en magasin ?",
       "options": {
         "A": "Pour bénéficier d’une promotion.",
@@ -595,9 +551,7 @@
       "points": 21,
       "text": "Où en est la propreté de Paris ?\nSelon le maire, la propreté est un enjeu majeur de la vie quotidienne : « Depuis plusieurs mois, de gros efforts ont été entrepris, car nous avons davantage de moyens humains et techniques que par le passé. Néanmoins, il y a toujours trop de salissures en tous genres. Le civisme n’est pas toujours au rendez-vous. En dehors de la capacité à nettoyer, il est fondamental de dissuader les gens de salir. Pendant quatre jours, nous serons sur le terrain pour aller à la rencontre des riverains pour les sensibiliser aux enjeux de la propreté. »",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Où en est la propreté de Paris&nbsp;?</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Selon le maire, la propreté est un enjeu majeur de la vie quotidienne&nbsp;: «&nbsp;Depuis plusieurs mois, de gros efforts ont été entrepris, car nous avons davantage de moyens humains et techniques que par le passé. Néanmoins, il y a toujours trop de salissures en tous genres. Le civisme n’est pas toujours au rendez-vous. En dehors de la capacité à nettoyer, il est fondamental de dissuader les gens de salir. Pendant quatre jours, nous serons sur le terrain pour aller à la rencontre des riverains pour les sensibiliser aux enjeux de la propreté.&nbsp;»</p>\n</div>",
-      "images": [
-        "media/serie-15/q23.png"
-      ],
+      "images": [],
       "question": "Le maire de Paris a décidé…",
       "options": {
         "A": "De lutter contre la saleté dans la capitale.",
@@ -623,9 +577,7 @@
       "points": 21,
       "text": "Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... les cartes fleurissent sur le web et les internautes y sont accros.\nPlus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne. Ces services gratuits pour les internautes cachent un véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold leading-relaxed\" style=\"text-align: justify;\">Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... les cartes fleurissent sur le web et les internautes y sont accros.</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne. Ces services gratuits pour les internautes cachent un véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.</p>\n</div>",
-      "images": [
-        "media/serie-15/q24.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur les services de localisation sur internet ?",
       "options": {
         "A": "Ce sont des réseaux de commerçants qui les ont créés.",
@@ -651,9 +603,7 @@
       "points": 21,
       "text": "Futur manager, soyez gentil !\nDepuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique. L’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « social business » ou de « développement durable ». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Futur manager, soyez gentil&nbsp;!</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés&nbsp;: ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique. L’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de «&nbsp;social business&nbsp;» ou de «&nbsp;développement durable&nbsp;». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.</p>\n</div>",
-      "images": [
-        "media/serie-15/q25.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?",
       "options": {
         "A": "Créer des partenariats avec le milieu associatif.",
@@ -678,9 +628,7 @@
       "points": 21,
       "text": "Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante.\nUne idée répandue que réfutent des chercheurs européens qui affirment qu’il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec 100% d’agriculture biologique, à deux conditions : réduire le gaspillage alimentaire et limiter la consommation de produits d'origine animale. Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.",
       "textHtml": "<div class=\"space-y-6 font-normal italic text-left\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Une idée répandue que réfutent des chercheurs européens qui affirment qu’il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec 100% d’agriculture biologique, à deux conditions&nbsp;: réduire le gaspillage alimentaire et limiter la consommation de produits d'origine animale. Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.</p>\n</div>",
-      "images": [
-        "media/serie-15/q26.png"
-      ],
+      "images": [],
       "question": "De quel défi est-il question ?",
       "options": {
         "A": "Augmenter la surface des terres agricoles.",
@@ -705,9 +653,7 @@
       "points": 21,
       "text": "Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été multipliée par cent en quarante ans.\nCe constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de se multiplier dans le Pacifique nord.\nSi la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique.",
       "textHtml": "<div class=\"text-left font-normal italic space-y-6\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été multipliée par cent en quarante ans.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de se multiplier dans le Pacifique nord.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique.</p>\n</div>",
-      "images": [
-        "media/serie-15/q27.png"
-      ],
+      "images": [],
       "question": "Quel danger représentent ces déchets ?",
       "options": {
         "A": "Un obstacle pour les bateaux de pêche.",
@@ -731,9 +677,7 @@
       "points": 21,
       "text": "DRAGONS CHINOIS À PARIS\nC’est avec enthousiasme que le départ des festivités pour\ncélébrer le Nouvel An chinois a été donné hier à 14h30 sur la\nplace de l’Hôtel de Ville devant une foule joyeuse, éclairée par de petites lumières rouges ; les dragons et les tigres ont commencé leurs danses rythmées par les tambours.\nSi vous avez manqué ce défilé coloré, vous pourrez toujours\nvous rattraper aujourd’hui, car il y en a un autre de prévu à\n11h30 au métro Belleville.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-8\">DRAGONS CHINOIS À PARIS</p>\n  <p class=\"mb-6\" style=\"text-align: left;\">C’est avec enthousiasme que le départ des festivités pour</p>\n  <p class=\"mb-6\" style=\"text-align: left;\">célébrer le Nouvel An chinois a été donné hier à 14h30 sur la</p>\n  <p class=\"mb-6\" style=\"text-align: left;\">place de l’Hôtel de Ville devant une foule joyeuse, éclairée par&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de petites lumières rouges ; les dragons et les tigres ont&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">commencé leurs danses rythmées par les tambours.</span></p>\n  <p class=\"mb-6\" style=\"text-align: left;\">Si vous avez manqué ce défilé coloré, vous pourrez toujours</p>\n  <p class=\"mb-6\" style=\"text-align: left;\">vous rattraper aujourd’hui, car il y en a un autre de prévu à</p>\n  <p style=\"text-align: left;\">11h30 au métro Belleville.</p>\n</div>",
-      "images": [
-        "media/serie-15/q28.png"
-      ],
+      "images": [],
       "question": "Qu’a-t-on pu voir place de l’Hôtel de Ville ?",
       "options": {
         "A": "Un marché traditionnel.",
@@ -758,9 +702,7 @@
       "points": 21,
       "text": "Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent.\nMais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires. C’est une manière pour certains aussi de faire des économies.\nPar ailleurs, cette pratique pose une autre question : celle du statut de la personne filmée à son insu. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold leading-relaxed\" style=\"text-align: justify;\">Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent.</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires. C’est une manière pour certains aussi de faire des économies.</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Par ailleurs, cette pratique pose une autre question&nbsp;: celle du statut de la personne filmée à son insu. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler&nbsp;?</p>\n</div>",
-      "images": [
-        "media/serie-15/q29.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, pourquoi les journalistes utilisent-ils des caméras cachées ?",
       "options": {
         "A": "Pour améliorer la qualité des documentaires.",
@@ -784,9 +726,7 @@
       "points": 26,
       "text": "Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève.\nCette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.\nLes recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.",
       "textHtml": "<div class=\"space-y-6 font-semibold italic text-left\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.</p>\n</div>",
-      "images": [
-        "media/serie-15/q30.png"
-      ],
+      "images": [],
       "question": "Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?",
       "options": {
         "A": "Ils finissent par maîtriser l’ensemble des matières.",
@@ -810,9 +750,7 @@
       "points": 26,
       "text": "Le jeunisme n’est certes pas un concept nouveau.\nIl y a toujours eu des adultes pour croire qu’ils pouvaient jouer en douce dans la cour des « jeunes ». On s’en moquait alors et ils ne trompaient personne, à commencer par eux-mêmes. La nouvelle donne est différente : les intéressés ne cherchent même pas à « faire jeune ». Ils le sont. Sans effort apparent ni ridicule particulier.\nFinies, les demandes humbles et ringardes aux enfants d’internet, pour se faire expliquer telle ou telle subtilité du web. Tout va bien, merci, les ex-vieux ont appris à se servir de leurs joujoux technos, tous seuls comme des grands ! Ils se tiennent d’ailleurs parfois aussi mal que des ados, envoyant des SMS à table ou bondissant à la moindre sonnerie.",
       "textHtml": "<div class=\"space-y-6 italic font-semibold text-left\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Le jeunisme n’est certes pas un concept nouveau.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Il y a toujours eu des adultes pour croire qu’ils pouvaient jouer en douce dans la cour des «&nbsp;jeunes&nbsp;». On s’en moquait alors et ils ne trompaient personne, à commencer par eux-mêmes. La nouvelle donne est différente&nbsp;: les intéressés ne cherchent même pas à «&nbsp;faire jeune&nbsp;». Ils le sont. Sans effort apparent ni ridicule particulier.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Finies, les demandes humbles et ringardes aux enfants d’internet, pour se faire expliquer telle ou telle subtilité du web. Tout va bien, merci, les ex-vieux ont appris à se servir de leurs joujoux technos, tous seuls comme des grands&nbsp;! Ils se tiennent d’ailleurs parfois aussi mal que des ados, envoyant des SMS à table ou bondissant à la moindre sonnerie.</p>\n</div>",
-      "images": [
-        "media/serie-15/q31.png"
-      ],
+      "images": [],
       "question": "Dans quel sens évoluent les adultes d’après l’auteur ?",
       "options": {
         "A": "Ils résistent aux comportements de la société du tout numérique.",
@@ -837,9 +775,7 @@
       "points": 26,
       "text": "Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Altamira, située en Espagne, doit rouvrir ses portes mais de manière expérimentale.\nIl s’agit d’une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.\nCette expérience se déroulera une fois par semaine pendant huit mois afin de permettre à une équipe de scientifiques d’évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète.",
       "textHtml": "<div class=\"space-y-6 italic font-semibold text-left\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Altamira, située en Espagne, doit rouvrir ses portes mais de manière expérimentale.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Il s’agit d’une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Cette expérience se déroulera une fois par semaine pendant huit mois afin de permettre à une équipe de scientifiques d’évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète.</p>\n</div>",
-      "images": [
-        "media/serie-15/q32.png"
-      ],
+      "images": [],
       "question": "Qu’évoque-t-on dans cet article ?",
       "options": {
         "A": "L’inauguration d’une exposition temporaire.",
@@ -865,9 +801,7 @@
       "points": 26,
       "text": "Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement... à leurs salariés ! « Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez un bon élément dans votre équipe, vous avez une excellente chance qu'il vous amène un autre bon élément, ça permet de limiter les risques. » Signe des temps, la « cooptation » est aujourd'hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par une prime : 4000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed\" style=\"text-align: justify;\"><p>Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement... à leurs salariés&nbsp;! «&nbsp;Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez un bon élément dans votre équipe, vous avez une excellente chance qu'il vous amène un autre bon élément, ça permet de limiter les risques.&nbsp;» Signe des temps, la «&nbsp;cooptation&nbsp;» est aujourd'hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par une prime&nbsp;: 4000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.</p></div>",
-      "images": [
-        "media/serie-15/q33.png"
-      ],
+      "images": [],
       "question": "En adoptant la cooptation pour le recrutement, que recherchent les entreprises ?",
       "options": {
         "A": "À gagner du temps.",
@@ -891,9 +825,7 @@
       "points": 26,
       "text": "Un cabinet de conseil en énergie annonce que des coupures de courant sont à\nprévoir cet hiver dans l'Hexagone. En effet, l'Allemagne, qui approvisionne la\nFrance en électricité, ne sera plus capable de faire face à la demande en raison\nde la fermeture de certains de ses réacteurs nucléaires. Le gouvernement\npourrait appeler au « civisme » des Français, leur demandant de modérer la\nconsommation électrique des foyers, qui atteint des pics quotidiens autour\nde 19 h. Pourtant, la France possède l'un des plus grands parcs nucléaires du\nmonde, mais elle exporte la quasi-totalité de l’énergie produite.",
       "textHtml": "<div class=\"text-left font-semibold italic leading-relaxed space-y-8\"><p style=\"text-align: justify;\">Un cabinet de conseil en énergie annonce que des coupures de courant sont à</p><p style=\"text-align: justify;\">prévoir cet hiver dans l'Hexagone. En effet, l'Allemagne, qui approvisionne la</p><p style=\"text-align: justify;\">France en électricité, ne sera plus capable de faire face à la demande en raison</p><p style=\"text-align: justify;\">de la fermeture de certains de ses réacteurs nucléaires. Le gouvernement</p><p style=\"text-align: justify;\">pourrait appeler au « civisme » des Français, leur demandant de modérer la</p><p style=\"text-align: justify;\">consommation électrique des foyers, qui atteint des pics quotidiens autour</p><p style=\"text-align: justify;\">de 19 h. Pourtant, la France possède l'un des plus grands parcs nucléaires du</p><p style=\"text-align: justify;\">monde, mais elle exporte la quasi-totalité de l’énergie produite.</p></div>",
-      "images": [
-        "media/serie-15/q34.png"
-      ],
+      "images": [],
       "question": "Pourquoi y a-t-il des risques de coupures de courant ?",
       "options": {
         "A": "Parce que des tests sur les réacteurs nucléaires sont en cours.",
@@ -917,9 +849,7 @@
       "points": 26,
       "text": "\"Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n'y a - presque - rien d'autre à voir, si l'on balaie d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l'industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.\"",
       "textHtml": "<div class=\"italic font-semibold leading-relaxed\" style=\"text-align: justify;\"><p>\"Sexistes, les jeux vidéo&nbsp;? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n'y a - presque - rien d'autre à voir, si l'on balaie d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les call-girls de mafioso. Pourtant, l'industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.\"</p></div>",
-      "images": [
-        "media/serie-15/q35.png"
-      ],
+      "images": [],
       "question": "Quel constat est dressé sur les jeux vidéo ?",
       "options": {
         "A": "La quasi-absence d’héroïnes.",
@@ -944,9 +874,7 @@
       "points": 33,
       "text": "Histoires d’école – Bernard Martin\n\"Longtemps, l’auteur de ce livre fut un objet de stupeur pour sa famille : incapable d’apprendre l’alphabet, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D’où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d’un. Car ce romancier jubilatoire fut un mauvais élève, terrassé par l’école. Il fut aussi professeur de français, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui n’ont pas la science infuse. À tout le monde, donc.\"",
       "textHtml": "<div class=\"text-left space-y-6\">\n  <p><span class=\"font-bold italic\">Histoires d’école</span> <span class=\"font-light italic\">– Bernard Martin</span></p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">\"Longtemps, l’auteur de ce livre fut un objet de stupeur pour sa famille&nbsp;: incapable d’apprendre l’alphabet, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. «&nbsp;D’où venait mon ânerie&nbsp;?&nbsp;», se demande-t-il dans cet ouvrage qui en réconfortera plus d’un. Car ce romancier jubilatoire fut un mauvais élève, terrassé par l’école. Il fut aussi professeur de français, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui n’ont pas la science infuse. À tout le monde, donc.\"</p>\n</div>",
-      "images": [
-        "media/serie-15/q36.png"
-      ],
+      "images": [],
       "question": "Selon l’auteur de cette critique, en quoi ce livre est-il réjouissant ?",
       "options": {
         "A": "Il permet d'apprendre à lire et à écrire de façon ludique.",
@@ -971,9 +899,7 @@
       "points": 33,
       "text": "\"Dans le Val-d’Oise, une grande entreprise immobilière envisage de bâtir un complexe commercial sur des terres agricoles parmi les plus fertiles de la région parisienne. Ce serait ainsi 80 hectares de champs qui disparaîtraient sous le béton pour laisser place à un grand temple de la consommation : locaux destinés à la culture (salle de spectacle, etc.), aux loisirs (manèges, etc.) et aux magasins en tout genre. L'ouvrage pharaonique ne devra son succès qu’à son gigantisme : les promoteurs expliquent en effet qu’ils pensent attirer les clients du fait que ce centre commercial sera encore plus grand que ses cousins… Ce n’est pas avec ce genre de raisonnement que le rythme d’artificialisation des terres va baisser, ni que la France diminuera ses émissions de CO2.\"",
       "textHtml": "<p class=\"text-left font-normal italic leading-relaxed\" style=\"text-align: justify;\">\"Dans le Val-d’Oise, une grande entreprise immobilière envisage de bâtir un complexe commercial sur des terres agricoles parmi les plus fertiles de la région parisienne. Ce serait ainsi 80 hectares de champs qui disparaîtraient sous le béton pour laisser place à un grand temple de la consommation&nbsp;: locaux destinés à la culture (salle de spectacle, etc.), aux loisirs (manèges, etc.) et aux magasins en tout genre. L'ouvrage pharaonique ne devra son succès qu’à son gigantisme&nbsp;: les promoteurs expliquent en effet qu’ils pensent attirer les clients du fait que ce centre commercial sera encore plus grand que ses cousins… Ce n’est pas avec ce genre de raisonnement que le rythme d’artificialisation des terres va baisser, ni que la France diminuera ses émissions de CO2.\"</p>",
-      "images": [
-        "media/serie-15/q37.png"
-      ],
+      "images": [],
       "question": "Que déplore l’auteur ?",
       "options": {
         "A": "La démesure du complexe imaginé.",
@@ -997,9 +923,7 @@
       "points": 33,
       "text": "Stella Baruk est une fée des chiffres\n\"Une magicienne aux pouvoirs d’autant plus étonnants qu’ils donnent vie à la matière la plus redoutée – ou la plus détestée – par beaucoup d’entre nous : les mathématiques. Haut fait de cette enseignante : l’invention d’une méthode simple qui donne aux enfants le goût de cette discipline réputée austère et leur permet de réussir. Principe de base : si les maths, comme tout savoir, font appel à une langue spécifique, il faut aider les enfants qui n’entendent pas ce que dit le prof ou entendent autre chose - sans comprendre souvent l’énoncé du problème - à entrer dans le sens de cette langue, en multipliant les ponts avec le langage ordinaire. Comme tout scientifique, c’est sur le terrain que lui vient une révélation. « J’avais préparé un cours que je pensais très bien. À la fin, un élève m’a fait cette remarque qui m’a sidérée : « 6 est le double de 5 parce que le 6, tu comprends, il double le 5. Il lui passe juste devant. » Comment avait-il pu entendre cela ? » De cet incident naît une démarche patiente, exigeante et iconoclaste. Stella Baruk cerne l’inefficacité de nos méthodes et construit la sienne, fondée sur les mots, la langue, le sens, une vraie compréhension des opérations et des nombres, car les mathématiques sont un langage spécifique. C’est l’incapacité à le comprendre qui fonde les raisons plausibles et logiques des erreurs des élèves.\"",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Stella Baruk est une fée des chiffres</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">\"Une magicienne aux pouvoirs d’autant plus étonnants qu’ils donnent vie à la matière la plus redoutée – ou la plus détestée – par beaucoup d’entre nous&nbsp;: les mathématiques. Haut fait de cette enseignante&nbsp;: l’invention d’une méthode simple qui donne aux enfants le goût de cette discipline réputée austère et leur permet de réussir. Principe de base&nbsp;: si les maths, comme tout savoir, font appel à une langue spécifique, il faut aider les enfants qui n’entendent pas ce que dit le prof ou entendent autre chose - sans comprendre souvent l’énoncé du problème - à entrer dans le sens de cette langue, en multipliant les ponts avec le langage ordinaire. Comme tout scientifique, c’est sur le terrain que lui vient une révélation. «&nbsp;J’avais préparé un cours que je pensais très bien. À la fin, un élève m’a fait cette remarque qui m’a sidérée&nbsp;: «&nbsp;6 est le double de 5 parce que le 6, tu comprends, il double le 5. Il lui passe juste devant.&nbsp;» Comment avait-il pu entendre cela&nbsp;?&nbsp;» De cet incident naît une démarche patiente, exigeante et iconoclaste. Stella Baruk cerne l’inefficacité de nos méthodes et construit la sienne, fondée sur les mots, la langue, le sens, une vraie compréhension des opérations et des nombres, car les mathématiques sont un langage spécifique. C’est l’incapacité à le comprendre qui fonde les raisons plausibles et logiques des erreurs des élèves.\"</p>\n</div>",
-      "images": [
-        "media/serie-15/q38.png"
-      ],
+      "images": [],
       "question": "Quelle est la solution à l’échec en mathématiques selon Stella Baruk ?",
       "options": {
         "A": "Redonner un côté ludique aux mathématiques.",
@@ -1024,9 +948,7 @@
       "points": 33,
       "text": "\"C’est un fait : le football en France ne fait pas déplacer grand monde. Certains s’en étonnent ; or c’est l’inverse qui devrait étonner. Au fond, quel intérêt y est-il à aller au stade ? Pour de véritables supporters, c’est le désir de manifester son amour à une équipe soutenue, de se fondre dans une masse plus ou moins chaleureuse et grégaire. Mais pour les autres ? En fait, d’un point de vue strictement footballistique, on ne voit pas. Les tribunes font ressentir le drôle de paradoxe de se trouver très près de l’événement, plus près qu’on ne l’a jamais été au point d’entendre les joueurs s’exclamer contre une décision arbitrale, tout en se sentant complètement à l’écart de l’action, orphelin des plans serrés et des ralentis étoffés de commentaires parfois éclaircissants.\"",
       "textHtml": "<div class=\"italic font-normal text-left leading-relaxed\" style=\"text-align: justify;\"><p>\"C’est un fait&nbsp;: le football en France ne fait pas déplacer grand monde. Certains s’en étonnent&nbsp;; or c’est l’inverse qui devrait étonner. Au fond, quel intérêt y est-il à aller au stade&nbsp;? Pour de véritables supporters, c’est le désir de manifester son amour à une équipe soutenue, de se fondre dans une masse plus ou moins chaleureuse et grégaire. Mais pour les autres&nbsp;? En fait, d’un point de vue strictement footballistique, on ne voit pas. Les tribunes font ressentir le drôle de paradoxe de se trouver très près de l’événement, plus près qu’on ne l’a jamais été au point d’entendre les joueurs s’exclamer contre une décision arbitrale, tout en se sentant complètement à l’écart de l’action, orphelin des plans serrés et des ralentis étoffés de commentaires parfois éclaircissants.\"</p></div>",
-      "images": [
-        "media/serie-15/q39.png"
-      ],
+      "images": [],
       "question": "Selon cet article, qu’est-ce qui explique la baisse de fréquentation des stades ?",
       "options": {
         "A": "La concurrence de reportages en direct.",

@@ -14,9 +14,7 @@
       "points": 3,
       "text": "ATTENTION\nTraversée du parc interdite aux voitures, aux vélomoteurs et aux bicyclettes.",
       "textHtml": "<div class=\"text-center space-y-6\"><p class=\"font-bold\">ATTENTION</p><p>Traversée du parc interdite aux voitures, aux vélomoteurs et aux bicyclettes.</p></div>",
-      "images": [
-        "media/serie-14/q1.png"
-      ],
+      "images": [],
       "question": "Comment peut-on se promener ?",
       "options": {
         "A": "À moto.",
@@ -39,10 +37,8 @@
       "level": "A1",
       "points": 3,
       "text": "L’école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau.",
-      "textHtml": "<div class=\"text-left\"><img src=\"/media/serie-14/q2-img1.png\" alt=\"Apprenez une langue étrangère sans aller en classe\" class=\"w-full mb-4\"><p class=\"leading-relaxed\" style=\"text-align: justify;\">L’école <span class=\"font-bold italic\">Lingua Mobile</span> vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau.</p></div>",
-      "images": [
-        "media/serie-14/q2.png"
-      ],
+      "textHtml": "<div class=\"text-left\"><img src=\"/media/serie-14/q2-img1.webp\" alt=\"Apprenez une langue étrangère sans aller en classe\" class=\"w-full mb-4\"><p class=\"leading-relaxed\" style=\"text-align: justify;\">L’école <span class=\"font-bold italic\">Lingua Mobile</span> vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par internet, depuis chez vous ou de votre bureau.</p></div>",
+      "images": [],
       "question": "Quelle est la spécialité de Lingua Mobile ?",
       "options": {
         "A": "Ses leçons à distance.",
@@ -59,7 +55,7 @@
         "questionId": 21219,
         "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2061e900b06eaf8e2a9c31b6f0c7d7877c4c71b14f0c256bca29bb01c8c7373a.png",
         "embeddedImages": {
-          "/media/serie-14/q2-img1.png": "https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/icone-langue-q2-serie14-nobg-UUb1lYECPfrefUbXEMFL1naomFgblY.png"
+          "/media/serie-14/q2-img1.webp": "https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/icone-langue-q2-serie14-nobg-UUb1lYECPfrefUbXEMFL1naomFgblY.png"
         }
       }
     },
@@ -69,9 +65,7 @@
       "points": 3,
       "text": "Désolé de te le dire si tard !\nJe ne peux pas venir ce soir.\nPierre",
       "textHtml": "<div class=\"flex flex-col gap-8 pt-10\"><p class=\"font-normal italic text-left\">Désolé de te le dire si tard&nbsp;!</p><p class=\"font-normal italic text-left\">Je ne peux pas venir ce soir.</p><p class=\"font-normal italic text-right pr-8\">Pierre</p></div>",
-      "images": [
-        "media/serie-14/q3.png"
-      ],
+      "images": [],
       "question": "Pourquoi Pierre a-t-il écrit ce message ?",
       "options": {
         "A": "Il annonce son absence.",
@@ -95,9 +89,7 @@
       "points": 3,
       "text": "Camille,\nJe ne peux pas te retrouver au concert\nce soir, désolé. Mes enfants sont\nmalades et je dois rester avec eux.\nViens déjeuner à la maison dimanche.\nJe pars bientôt en voyage. J’aimerais te\nvoir avant mon départ.\nBises,\nDriss",
       "textHtml": "<div class=\"mb-3\"><p class=\"font-bold italic mb-4\">Camille,</p><p class=\"mb-1\">Je ne peux pas te retrouver au concert</p><p class=\"mb-1\">ce soir, désolé. Mes enfants sont</p><p class=\"mb-1\">malades et je dois rester avec eux.</p><p class=\"mb-1\">Viens déjeuner à la maison dimanche.</p><p class=\"mb-1\">Je pars bientôt en voyage. J’aimerais te</p><p class=\"mb-4\">voir avant mon départ.</p><p class=\"mb-4\">Bises,</p><p class=\"font-bold italic\">Driss</p></div>",
-      "images": [
-        "media/serie-14/q4.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Driss propose à son amie ?",
       "options": {
         "A": "D’aller à un concert.",
@@ -121,9 +113,7 @@
       "points": 9,
       "text": "Examen de biologie\nJuin à 15h30 en salle 454.",
       "textHtml": "<div class=\"text-center space-y-8\"><p class=\"font-bold\">Examen de biologie</p><p class=\"font-normal\">Juin à 15h30 en salle 454.</p></div>",
-      "images": [
-        "media/serie-14/q5.png"
-      ],
+      "images": [],
       "question": "Quelle information manque au sujet de cet examen ?",
       "options": {
         "A": "La date.",
@@ -147,9 +137,7 @@
       "points": 9,
       "text": "Le restaurant « L’Esquinade » a réussi son pari : introduire l’atmosphère espagnole dans ses plats. Si vous voulez goûter à l’Espagne contemporaine pour votre pause déjeuner, cet endroit est pour vous ! Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent dans une ambiance chaleureuse, nous faisant voyager entre le sud-ouest de la France et l’Espagne.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Le restaurant «&nbsp;L’Esquinade&nbsp;» a réussi son pari&nbsp;: introduire l’atmosphère espagnole dans ses plats. Si vous voulez goûter à l’Espagne contemporaine pour votre pause déjeuner, cet endroit est pour vous&nbsp;! Tapas, cœurs de canard, jambon serrano et foie gras s’y rencontrent dans une ambiance chaleureuse, nous faisant voyager entre le sud-ouest de la France et l’Espagne.</p></div>",
-      "images": [
-        "media/serie-14/q6.png"
-      ],
+      "images": [],
       "question": "Que propose ce restaurant ?",
       "options": {
         "A": "D’apprendre à cuisiner des plats étrangers.",
@@ -173,9 +161,7 @@
       "points": 9,
       "text": "ÉCOLE FERRANDI\nLes parents peuvent venir chercher leurs enfants après les cours du matin et du soir sauf si les enfants mangent à l'école ou s'ils font des activités après la classe.\nTous les enfants doivent avoir quitté l'école à 18h.\nP. Guignoux\nDirecteur",
       "textHtml": "<div class=\"text-center space-y-4\"><p class=\"font-bold mb-2\">ÉCOLE FERRANDI</p><p>Les parents peuvent venir chercher leurs enfants après les cours du matin et du soir sauf si les enfants mangent à l'école ou s'ils font des activités après la classe.</p><p>Tous les enfants doivent avoir quitté l'école à 18h.</p><p class=\"pt-2\">P. Guignoux</p><p class=\"font-bold italic\">Directeur</p></div>",
-      "images": [
-        "media/serie-14/q7.png"
-      ],
+      "images": [],
       "question": "De quoi parle le directeur ?",
       "options": {
         "A": "De l’inscription des élèves.",
@@ -200,9 +186,7 @@
       "points": 9,
       "text": "Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville ? Profitez des conseils de Clémence, lyonnaise, qui vous donne ses adresses pour dîner ou faire la fête le soir.\nLesconseilsdeclemence-lyon.fr",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville&nbsp;? Profitez des conseils de Clémence, lyonnaise, qui vous donne ses adresses pour dîner ou faire la fête le soir.</p><p class=\"text-left\"><span class=\"underline\"><span style=\"color:#0ea5e9;text-decoration:underline\">Lesconseilsdeclemence-lyon.fr</span></span></p></div>",
-      "images": [
-        "media/serie-14/q8.png"
-      ],
+      "images": [],
       "question": "Que peut-on faire dans les endroits que propose Clémence ?",
       "options": {
         "A": "Cuisiner.",
@@ -226,9 +210,7 @@
       "points": 9,
       "text": "La France est le pays d’Europe où il y a le plus d’animaux par habitant. Chien, chat, poisson, cheval, ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.",
       "textHtml": "<div class=\"flex items-start gap-4\"><p class=\"font-bold leading-none\"><span style=\"font-weight: 400; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium;\">La France est le pays d’Europe où il y a le plus d’animaux par habitant.</span><span style=\"font-weight: 400; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\">&nbsp;</span><span style=\"font-weight: 400; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium;\">Chien, chat, poisson, cheval, ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.</span><br></p></div>",
-      "images": [
-        "media/serie-14/q9.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur les Français et les animaux ?",
       "options": {
         "A": "Ils aiment en voir dans la nature.",
@@ -253,9 +235,7 @@
       "points": 9,
       "text": "Vous mangez italien, dansez le flamenco ou\napprenez le suédois ?\nPartagez vos prises de vue (portraits, paysages, etc.)\nqui montrent que l’Europe fait partie de votre vie.\nParticipez au concours « Europe en images ».\nÀ GAGNER : un séjour à Bruxelles ou\nun atelier de cuisine.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-semibold italic mb-6\">Vous mangez italien, dansez le flamenco ou</p>\n  <p class=\"font-semibold italic mb-6\">apprenez le suédois ?</p>\n  <p class=\"mb-4\">Partagez vos prises de vue (portraits, paysages, etc.)</p>\n  <p class=\"mb-4\">qui montrent que l’Europe fait partie de votre vie.</p>\n  <p class=\"mb-6\">Participez au concours « Europe en images ».</p>\n  <p class=\"mb-4\"><span class=\"font-bold\">À GAGNER : </span><span class=\"italic\">un séjour à Bruxelles ou</span></p>\n  <p class=\"italic\">un atelier de cuisine.</p>\n</div>",
-      "images": [
-        "media/serie-14/q10.png"
-      ],
+      "images": [],
       "question": "Que propose ce concours ?",
       "options": {
         "A": "D’envoyer des photos",
@@ -280,9 +260,7 @@
       "points": 15,
       "text": "Bienvenue à\nl’hôtel du Parc\nNotre boutique vous attend :\n• -Bagages\n• -Parfums\n• -Bijoux\n• -Produits de la région.\n• -Journaux et magazines.",
       "textHtml": "<div class=\"text-left\"><p class=\"italic mb-4\">Bienvenue à</p><p class=\"font-bold mb-6\">l’hôtel du Parc</p><p class=\"font-light mb-4\">Notre boutique vous attend&nbsp;:</p><ul class=\"space-y-3\"><li>-Bagages</li><li>-Parfums</li><li>-Bijoux</li><li>-Produits de la région.</li><li>-Journaux et magazines.</li></ul></div>",
-      "images": [
-        "media/serie-14/q11.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu’on peut acheter dans la boutique ?",
       "options": {
         "A": "Des chocolats.",
@@ -306,9 +284,7 @@
       "points": 15,
       "text": "La librairie des orgues, à Paris, a récolté 9000 euros de ses clients afin de financer son déménagement. Un résultat inespéré qui a permis à la librairie de s’agrandir.\nLors de l’inauguration, la librairie a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.",
       "textHtml": "<div class=\"space-y-6 font-normal text-left\"><p style=\"text-align: justify;\"><span class=\"ml-2\"><b>L</b>a librairie des orgues, à Paris, a récolté 9000 euros de ses clients afin de financer son déménagement. Un résultat inespéré qui a permis à la librairie de s’agrandir.</span></p><p style=\"text-align: justify;\">Lors de l’inauguration, la librairie a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.</p></div>",
-      "images": [
-        "media/serie-14/q12.png"
-      ],
+      "images": [],
       "question": "Pourquoi la librairie a-t-elle récolté de l’argent ?",
       "options": {
         "A": "Pour acheter des meubles de bibliothèque.",
@@ -333,9 +309,7 @@
       "points": 15,
       "text": "Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40kg de matériel et 10kg de nourriture à une école. Les deux amis recherchent des solutions pour payer leur voyage. Vous voulez les aider ? c&p@4Ltrophy.fr",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40kg de matériel et 10kg de nourriture à une école. Les deux amis recherchent des solutions pour payer leur voyage. Vous voulez les aider&nbsp;? <span style=\"color:#0ea5e9;text-decoration:underline\">c&amp;p@4Ltrophy.fr</span></p></div>",
-      "images": [
-        "media/serie-14/q13.png"
-      ],
+      "images": [],
       "question": "De quoi ont besoin Clément et Pierre ?",
       "options": {
         "A": "D’argent pour la course.",
@@ -359,9 +333,7 @@
       "points": 15,
       "text": "Pierre,\nJe suis sorti pour une urgence. Tu peux m’attendre au café au coin de la rue, c’est le plus sympa du quartier. Je serai de retour à la maison vers 19 h. Désolé.\nDominique\nPS : Mon téléphone est cassé !",
       "textHtml": "<div class=\"space-y-6 text-left\"><p>Pierre,</p><p>Je suis sorti pour une urgence. Tu peux m’attendre&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">au café au coin de la rue, c’est le plus sympa du quartier. Je&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">serai de retour à la maison vers 19 h. Désolé.</span></p><p>Dominique</p><p><span class=\"font-bold\">PS</span> : Mon téléphone est cassé !</p></div>",
-      "images": [
-        "media/serie-14/q14.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Dominique explique à Pierre ?",
       "options": {
         "A": "Il a un rendez-vous à l’hôpital.",
@@ -385,9 +357,7 @@
       "points": 15,
       "text": "Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse.\nAu programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.",
       "textHtml": "<div class=\"flex items-start gap-6\"><div class=\"font-bold leading-none\" style=\"text-align: justify;\"><br></div><div class=\"space-y-6 font-normal text-left\"><p style=\"text-align: justify;\">Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse.</p><p style=\"text-align: justify;\">Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.</p></div></div>",
-      "images": [
-        "media/serie-14/q15.png"
-      ],
+      "images": [],
       "question": "Que pourra-t-on faire à la soirée du livre de jeunesse ?",
       "options": {
         "A": "Écouter des chansons.",
@@ -411,9 +381,7 @@
       "points": 15,
       "text": "Inauguré en décembre 2012 dans le nord de la France, le musée du Louvre-Lens célèbre ses 5 ans avec une programmation spéciale. L’ambition initiale était d’attirer un public différent de celui du célèbre musée du Louvre à Paris. L’objectif est atteint : 65% des visiteurs sont originaires de la région du Nord, 18% sont ouvriers ou employés et plus de la moitié d’entre eux déclarent aller rarement au musée. À l’occasion de cet anniversaire, une quarantaine de nouveaux chefs-d’œuvre du Louvre-Paris y seront exposés.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Inauguré en décembre 2012 dans le nord de la France, le musée du Louvre-Lens célèbre ses 5 ans avec une programmation spéciale. L’ambition initiale était d’attirer un public différent de celui du célèbre musée du Louvre à Paris. L’objectif est atteint : 65% des visiteurs sont originaires de la région du Nord, 18% sont ouvriers ou employés et plus de la moitié d’entre eux déclarent aller rarement au musée. À l’occasion de cet anniversaire, une quarantaine de nouveaux chefs-d’œuvre du Louvre-Paris y seront exposés.</p>",
-      "images": [
-        "media/serie-14/q16.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur le Louvre-Lens ?",
       "options": {
         "A": "C’est un musée peu fréquenté.",
@@ -437,9 +405,7 @@
       "points": 15,
       "text": "Dans les quartiers populaires de Kinshasa, il crée des tableaux en relief à partir des déchets trouvés dans la ville. Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio. Emmanuel Botalatala est appelé le « ministre des poubelles » ; ce poste n’est pas officiel, c’est son nom d’artiste. Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.",
       "textHtml": "<div class=\"pt-8\">\n  <div class=\"flex items-start gap-4 mb-2\">\n    <p class=\"font-normal leading-none\" style=\"text-align: justify;\"><br></p>\n    <div class=\"font-normal text-left leading-relaxed space-y-2\">\n      <p style=\"text-align: justify;\">Dans les quartiers populaires de Kinshasa, il crée des tableaux en relief à partir des déchets trouvés dans la ville. Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio. Emmanuel Botalatala est appelé le « ministre des poubelles » ; ce poste n’est pas officiel, c’est son nom d’artiste. Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.</p>\n    </div>\n  </div>\n</div>",
-      "images": [
-        "media/serie-14/q17.png"
-      ],
+      "images": [],
       "question": "De quoi est-il question dans cet article ?",
       "options": {
         "A": "D’un comédien qui tourne dans les bidonvilles.",
@@ -464,9 +430,7 @@
       "points": 15,
       "text": "La question de l’orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases ? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ? Un livre, édité par le magazine L’Étudiant, propose une démarche progressive qui aide à définir un projet en fonction des goûts et d’un objectif professionnel.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La question de l’orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires. Comment faire le bon choix ? Sur quelles bases ? Quel parcours sera le mieux adapté à la personnalité scolaire et psychologique ? Aux capacités de l’étudiant ? Un livre, édité par le magazine L’Étudiant, propose une démarche progressive qui aide à définir un projet en fonction des goûts et d’un objectif professionnel.</p>",
-      "images": [
-        "media/serie-14/q18.png"
-      ],
+      "images": [],
       "question": "Que peut-on trouver dans ce livre ?",
       "options": {
         "A": "Des idées de stages en entreprise.",
@@ -490,9 +454,7 @@
       "points": 15,
       "text": "Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps.\nSi la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.",
       "textHtml": "<div class=\"text-center font-normal leading-relaxed space-y-4\"><p style=\"text-align: left;\">Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps.</p><p style=\"text-align: left;\">Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.</p></div>",
-      "images": [
-        "media/serie-14/q19.png"
-      ],
+      "images": [],
       "question": "Que révèle cet article sur les frites ?",
       "options": {
         "A": "L’origine historique de la recette.",
@@ -516,9 +478,7 @@
       "points": 21,
       "text": "À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette. Peu importe qu’elle refroidisse, que ce soit bon ou pas. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.\nEt même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.\nD’après lefigaro.fr",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette. Peu importe qu’elle refroidisse, que ce soit bon ou pas. Sur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.</p>\n  <p class=\"text-right font-light italic mt-4\" style=\"text-align: justify;\">D’après lefigaro.fr</p>\n</div>",
-      "images": [
-        "media/serie-14/q20.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on dans cet article ?",
       "options": {
         "A": "La réputation de restaurants touristiques est menacée par internet.",
@@ -543,9 +503,7 @@
       "points": 21,
       "text": "Paris, le 13 mars\nMadame, Monsieur,\nCe courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée. Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.\nDans l’attente de votre réponse, je vous transmets,\nMadame, Monsieur, mes meilleures salutations.\nAndré Cellier",
       "textHtml": "<div class=\"text-right font-semibold italic mb-6\" style=\"text-align: left;\">Paris, le 13 mars</div><p class=\"font-semibold italic mb-6\">Madame, Monsieur,</p><p class=\"text-center mb-4\" style=\"text-align: justify;\">Ce courrier fait suite à mon achat d’un téléphone&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le 5 mars dernier. Après réflexion, je souhaiterais le&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rendre, car j’ai finalement décidé d’acheter un appareil&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">avec messagerie intégrée.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ainsi, je vous prie de bien vouloir me restituer la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">somme de 80 euros, correspondant à la somme versée&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le 5 mars par chèque.</span></p><p class=\"text-center mb-4\" style=\"text-align: left;\">Dans l’attente de votre réponse, je vous transmets,</p><p class=\"text-center mb-6\" style=\"text-align: left;\">Madame, Monsieur, mes meilleures salutations.</p><p class=\"text-right font-semibold italic\">André Cellier</p>",
-      "images": [
-        "media/serie-14/q21.png"
-      ],
+      "images": [],
       "question": "Quel est l’objet de la lettre de monsieur Cellier ?",
       "options": {
         "A": "Le remboursement de son article",
@@ -569,9 +527,7 @@
       "points": 21,
       "text": "Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s’est habillée sans payer : elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l’auto-stop. « Aujourd’hui, je suis contente de ne plus vivre aussi radicalement, c’était difficile, mais je cherche à intégrer dans mon quotidien ce que j’ai appris. » Explique-t-elle.\nD’après linternaute.com",
       "textHtml": "<div class=\"text-center font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Pendant un an, la journaliste allemande Greta&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Taubert a décidé de quitter la société de consommation&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sans quitter son appartement berlinois. Pendant cette&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">expérience, elle a bu, mangé, s’est habillée sans payer :&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">elle a échangé jupes et pantalons avec ses voisines,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">planté des légumes dans un jardin collectif. Pour&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ses vacances, elle est allée chez des amis en faisant&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de l’auto-stop. « Aujourd’hui, je suis contente de ne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">plus vivre aussi radicalement, c’était difficile, mais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">je cherche à intégrer dans mon quotidien ce que j’ai&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">appris. » Explique-t-elle.</span></p>\n  <p class=\"text-left font-light italic mt-8\" style=\"text-align: justify;\">D’après linternaute.com</p>\n</div>",
-      "images": [
-        "media/serie-14/q22.png"
-      ],
+      "images": [],
       "question": "Quel est le constat de Greta Taubert après cette expérience ?",
       "options": {
         "A": "C’est possible à la campagne.",
@@ -595,9 +551,7 @@
       "points": 21,
       "text": "Éducation numérique\nIl n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans\navoir une double traduction, numérique et en ligne. C’est devenu le\nstandard de la production au terme d’une mutation très rapide. Mais\ncependant, nous restons en proximité forte avec le manuel classique. De nouvelles applications qui seraient déconnectées du livre papier ne nous paraissent pas encore à ce stade conformes à notre mission, ni répondre aux attentes de la majorité des enseignants. En outre, cela ne correspond pas à l’équipement de la très grande majorité des établissements. Autrement dit, les conditions d’un changement d’ensemble ne sont pas réunies.\nM. Huet, éditeur de manuels scolaires",
       "textHtml": "<div class=\"text-center mb-6\"><h1 class=\"font-bold mb-6\" style=\"text-align: center;\"><u>Éducation numérique</u></h1></div><div class=\"space-y-6 font-normal text-left\"><p style=\"text-align: left;\">Il n’y a presque plus aujourd’hui de manuel scolaire qui paraisse sans</p><p style=\"text-align: left;\">avoir une double traduction, numérique et en ligne. C’est devenu le</p><p style=\"text-align: left;\">standard de la production au terme d’une mutation très rapide. Mais</p><p style=\"text-align: left;\">cependant, nous restons en proximité forte avec le manuel classique.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">De nouvelles applications qui seraient déconnectées du livre papier ne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nous paraissent pas encore à ce stade conformes à notre mission, ni&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">répondre aux attentes de la majorité des enseignants. En outre, cela ne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">correspond pas à l’équipement de la très grande majorité des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">établissements. Autrement dit, les conditions d’un changement&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’ensemble ne sont pas réunies.</span></p><p style=\"text-align: left;\"><span style=\"font-style: italic; text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\"><u>M. Huet, éditeur de manuels scolaires</u></span></p></div>",
-      "images": [
-        "media/serie-14/q23.png"
-      ],
+      "images": [],
       "question": "Quelle est la position de cet éditeur de manuels sur la croissance du support numérique ?",
       "options": {
         "A": "Il considère que l’ère du support papier est définitivement terminée.",
@@ -622,9 +576,7 @@
       "points": 21,
       "text": "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.\n« Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic text-left\" style=\"text-align: justify;\">Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.</p><p class=\"text-left\" style=\"text-align: justify;\">« Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.</p></div>",
-      "images": [
-        "media/serie-14/q24.png"
-      ],
+      "images": [],
       "question": "Que projette le gouvernement australien ?",
       "options": {
         "A": "D’aménager des réserves restreignant la pêche.",
@@ -649,9 +601,7 @@
       "points": 21,
       "text": "Dans cette belle institution qu’est l’Éducation nationale, ce sont les profs qui font tourner la boutique. Ce sont eux qui, chaque jour, nourrissent intellectuellement ceux qui feront la France de demain. Sans eux et leur amour du métier, l’école française se serait effondrée depuis belle lurette et ferait encore moins bien que ses résultats actuels. Notre journal veut donc leur dire merci en publiant quelques portraits et en vous demandant de nous signaler d’autres « héros de l’école ».\nENVOYEZ-NOUS VOS MESSAGES, NOUS LES PUBLIERONS.",
       "textHtml": "<div class=\"space-y-5\"><p class=\"text-left font-normal\" style=\"text-align: justify;\">Dans cette belle institution qu’est l’Éducation nationale, ce sont les profs qui font tourner la boutique. Ce sont eux qui, chaque jour, nourrissent intellectuellement ceux qui feront la France de demain. Sans eux et leur amour du métier, l’école française se serait effondrée depuis belle lurette et ferait encore moins bien que ses résultats actuels. Notre journal veut donc leur dire merci en publiant quelques portraits et en vous demandant de nous signaler d’autres «&nbsp;héros de l’école&nbsp;».</p><p class=\"text-left font-bold\">ENVOYEZ-NOUS VOS MESSAGES, NOUS LES PUBLIERONS.</p></div>",
-      "images": [
-        "media/serie-14/q25.png"
-      ],
+      "images": [],
       "question": "D’après le texte, quel rôle jouent les enseignants dans l’institution scolaire ?",
       "options": {
         "A": "Ils influencent les élèves au-delà de la classe.",
@@ -676,9 +626,7 @@
       "points": 21,
       "text": "Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes… Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations. Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.\nPar ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes… Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations. Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.</p>\n  <p style=\"text-align: justify;\">Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.</p>\n</div>",
-      "images": [
-        "media/serie-14/q26.png"
-      ],
+      "images": [],
       "question": "Quelle information donne cette enquête sur les pratiques des enseignants ?",
       "options": {
         "A": "Ils alternent les supports selon le type d’activité.",
@@ -704,9 +652,7 @@
       "points": 21,
       "text": "Renaissance : un mot porteur de sens à de nombreux égards Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente. Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour la nouvelle collection. C’est aussi l’énergie nouvelle, un regain de vitalité. Avec une ligne plus urbaine, hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leur mesure pour affronter l’hiver avec sourire et imagination.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-normal mb-3\" style=\"text-align: justify;\"><b><u>Renaissance : un mot porteur de sens à de nombreux égards </u></b>H<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">istoriquement, elle symbolise le passage vers une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ère nouvelle, créatrice, effervescente.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Un retour aux sources et des artistes humanistes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nourris par l’idée de temps nouveaux faits d’espoir et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de confiance en l’homme. Ces multiples lectures ont&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">été source d’inspiration pour la nouvelle collection.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est aussi l’énergie nouvelle, un regain de vitalité.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Avec une ligne plus urbaine, hommes et femmes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">trouveront dans des coupes près du corps aux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">couleurs toniques des tenues à leur mesure pour&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">affronter l’hiver avec sourire et imagination.</span></p></div>",
-      "images": [
-        "media/serie-14/q27.png"
-      ],
+      "images": [],
       "question": "D’où est tiré ce texte ?",
       "options": {
         "A": "D’un catalogue de styliste.",
@@ -731,9 +677,7 @@
       "points": 21,
       "text": "L’huile de palme est l’huile la plus produite au monde.\nUn tiers de nos produits de consommation courante en contient. Or, on lui reproche beaucoup de choses.\nElle serait responsable du cholestérol. Autre problème, environnemental cette fois : la culture du palmier à huile étant très rentable, les surfaces de plantation ne cessent d’augmenter, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.\nD’après www.liberation.fr",
       "textHtml": "<div class=\"space-y-6\"><p class=\"font-semibold italic text-left\">L’huile de palme est l’huile la plus produite au monde.</p><div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">Un tiers de nos produits de consommation courante en contient. Or, on lui reproche beaucoup de choses.</p><p style=\"text-align: justify;\">Elle serait responsable du cholestérol. Autre problème, environnemental cette fois : la culture du palmier à huile étant très rentable, les surfaces de plantation ne cessent d’augmenter, souvent en lieu et place des forêts. Il existe pourtant d’autres huiles qui peuvent la remplacer, mais c’est une solution plus onéreuse pour les industriels du secteur agro-alimentaire.</p></div><p class=\"text-left font-normal\">D’après <span class=\"underline\">www.liberation.fr</span></p></div>",
-      "images": [
-        "media/serie-14/q28.png"
-      ],
+      "images": [],
       "question": "Pourquoi l’huile de palme est-elle produite massivement ?",
       "options": {
         "A": "C’est un produit recherché par les consommateurs.",
@@ -757,9 +701,7 @@
       "points": 21,
       "text": "Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacés. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante, car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments, et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ».\n« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs.\nD’après lemonde.fr",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-normal text-left leading-relaxed\" style=\"text-align: justify;\">Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacés. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante, car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments, et servent de nourriture aux autres animaux. Leur disparition «&nbsp;aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité&nbsp;».</p><p class=\"font-normal text-left leading-relaxed\" style=\"text-align: justify;\">«&nbsp;Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies&nbsp;», écrivent les chercheurs.</p><p class=\"font-light text-right\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">lemonde.fr</span></p></div>",
-      "images": [
-        "media/serie-14/q29.png"
-      ],
+      "images": [],
       "question": "D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?",
       "options": {
         "A": "Les changements de climat.",
@@ -783,9 +725,7 @@
       "points": 26,
       "text": "Paul Bocuse n’était pas le plus créatif ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.\nHistoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.\nDès ses débuts, sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify; text-indent: 2rem;\">Paul Bocuse n’était pas le plus créatif ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.</p><p style=\"text-align: justify; text-indent: 2rem;\">Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche «&nbsp;grand chef&nbsp;», avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.</p><p style=\"text-align: justify; text-indent: 2rem;\">Dès ses débuts, sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant.</p></div>",
-      "images": [
-        "media/serie-14/q30.png"
-      ],
+      "images": [],
       "question": "D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?",
       "options": {
         "A": "Sa connaissance des médias",
@@ -807,9 +747,7 @@
       "points": 26,
       "text": "Ma chère Amélie,\nMerci pour la lettre. Je suis contente que tu te plaises dans la nouvelle résidence. Il faut dire que le soleil et la proximité de la mer rendent la vie plus agréable. Ta proposition me fait plaisir et je pense pouvoir te rejoindre bientôt. Cela ne me gêne pas que les travaux ne soient pas terminés dans la maison et je me réjouis de pouvoir profiter de la plage et de ton jardin.\nEncore mille mercis.\nFlorence",
       "textHtml": "<div class=\"text-center\"><p class=\"font-bold mb-6\" style=\"text-align: justify;\">Ma chère Amélie,</p><p class=\"mb-8\"><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Merci pour la lettre. Je suis contente&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">que tu te plaises dans la nouvelle résidence. Il&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">faut dire que le soleil et la proximité de la mer&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rendent la vie plus agréable. Ta proposition&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">me fait plaisir et je pense pouvoir te rejoindre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">bientôt. Cela ne me gêne pas que les travaux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ne soient pas terminés dans la maison et je&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">me réjouis de pouvoir profiter de la plage et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de ton jardin.</span></div></p><p class=\"mb-4\" style=\"text-align: justify;\">Encore mille mercis.</p><p class=\"text-right font-bold italic\" style=\"text-align: justify;\">Florence</p></div>",
-      "images": [
-        "media/serie-14/q31.png"
-      ],
+      "images": [],
       "question": "Quelle information est absente de la lettre ?",
       "options": {
         "A": "Amélie a déménagé récemment.",
@@ -835,9 +773,7 @@
       "points": 26,
       "text": "Dans le monde de la littérature jeunesse, Michèle Moreau est une référence. Les bénévoles de l’association «Lire et faire lire» l’ont écoutée raconter son parcours et son engagement au service de cette littérature, au cours d’un « atelier comptines ».\nMichèle Moreau a montré les constantes, l’universalité des comptines et histoires qu’elle a éditées. Elle a aussi défendu l’idée que la littérature jeunesse n’était pas « une sous-culture » : « L’idée qu’il existerait un répertoire réservé aux enfants m’est inconnue. Si l’on n’est pas d’abord ému en tant qu’adulte, les enfants ne le seront pas non plus. Un livre ou un livre-disque doit savoir parler autant aux enfants qu’aux adultes, c’est pour cela que musiques, textes et illustrations sont particulièrement soignés. »",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p>Dans le monde de la littérature jeunesse, Michèle Moreau est une référence. Les bénévoles de l’association&nbsp;<span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">«</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\"><u>Lire et faire lire</u></span><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">»</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">&nbsp;l’ont écoutée raconter son parcours et son engagement au service de cette littérature, au cours d’un « atelier comptines ».</span></p><p style=\"text-align: justify;\">Michèle Moreau a montré les constantes, l’universalité des comptines et histoires qu’elle a éditées. Elle a aussi défendu l’idée que la littérature jeunesse n’était pas « une sous-culture » : « L’idée qu’il existerait un répertoire réservé aux enfants m’est inconnue. Si l’on n’est pas d’abord ému en tant qu’adulte, les enfants ne le seront pas non plus. Un livre ou un livre-disque doit savoir parler autant aux enfants qu’aux adultes, c’est pour cela que musiques, textes et illustrations sont particulièrement soignés. »</p></div>",
-      "images": [
-        "media/serie-14/q32.png"
-      ],
+      "images": [],
       "question": "Selon Michèle Moreau, à quoi reconnaît-on un bon livre jeunesse ?",
       "options": {
         "A": "Il a plus d’illustrations que d’écrit.",
@@ -862,9 +798,7 @@
       "points": 26,
       "text": "Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. En nombre sans cesse croissant - notamment depuis que les collectivités territoriales (régions, départements...) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication - les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.\nD’après www.liberation.fr",
       "textHtml": "<div class=\"space-y-4\"><p class=\"text-left font-normal\" style=\"text-align: justify;\">Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. En nombre sans cesse croissant - notamment depuis que les collectivités territoriales (régions, départements...) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication - les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.</p><p class=\"text-left font-light\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">www.liberation.fr</span></p></div>",
-      "images": [
-        "media/serie-14/q33.png"
-      ],
+      "images": [],
       "question": "Dans cet article, qu’apprend-on sur les festivals ?",
       "options": {
         "A": "D’anciens artistes ont l’occasion de monter sur scène.",
@@ -888,9 +822,7 @@
       "points": 26,
       "text": "Sur la côte de la Tanzanie, la petite bourgade de Pangani s’organise autour de son fleuve éponyme dont l’eau est de plus en plus viciée, même s’il participe à lui donner des allures d’éden. Le fleuve a pourtant été, depuis des décennies, la principale raison de vivre dans la région, fournissant eau fraîche et travail aux pêcheurs. Dans son reportage, Federico Romano dévoile son ambivalence. Alors que Pangani est paradisiaque, calme et bordée de palmiers, il y a comme un ennemi invisible : les gens y boivent tous l’eau du fleuve, parce qu’ils n’ont tout simplement pas d’autre solution, alors que celle-ci n’a plus rien à voir avec de l’eau douce.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Sur la côte de la Tanzanie, la petite bourgade de Pangani s’organise autour de son fleuve éponyme dont l’eau est de plus en plus viciée, même s’il participe à lui donner des allures d’éden. Le fleuve a pourtant été, depuis des décennies, la principale raison de vivre dans la région, fournissant eau fraîche et travail aux pêcheurs. Dans son reportage, Federico Romano dévoile son ambivalence. Alors que Pangani est paradisiaque, calme et bordée de palmiers, il y a comme un ennemi invisible : les gens y boivent tous l’eau du fleuve, parce qu’ils n’ont tout simplement pas d’autre solution, alors que celle-ci n’a plus rien à voir avec de l’eau douce.</p>",
-      "images": [
-        "media/serie-14/q34.png"
-      ],
+      "images": [],
       "question": "Que révèle-t-on sur ce fleuve ?",
       "options": {
         "A": "Il constitue un bienfait autant qu’un problème.",
@@ -915,9 +847,7 @@
       "points": 26,
       "text": "L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer. Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages.",
       "textHtml": "<div class=\"font-normal text-left\"><p style=\"text-align: justify;\">L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer. Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages.</p></div>",
-      "images": [
-        "media/serie-14/q35.png"
-      ],
+      "images": [],
       "question": "Quelle particularité de Jean Nouvel est louée dans cet article ?",
       "options": {
         "A": "Sa technique puise dans divers mouvements artistiques.",
@@ -942,9 +872,7 @@
       "points": 33,
       "text": "On connait Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">On connait Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.</p></div>",
-      "images": [
-        "media/serie-14/q36.png"
-      ],
+      "images": [],
       "question": "Que souligne cette exposition sur Paul Cézanne ?",
       "options": {
         "A": "L’influence de ses contemporains",
@@ -969,9 +897,7 @@
       "points": 33,
       "text": "Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé. Mais nos abonnés sont souvent des établissements scolaires... où Le Monde de l’éducation est le magazine français le plus « photocopié » : environ 40 000 exemplaires vendus pour plus d’un million cent mille lecteurs ! Un écart ventes-lectorat devenu insupportable.\nDepuis 1974, Le Monde de l’éducation a accompli de nombreuses transformations. Après trente-quatre ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosques ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien Le Monde.\nD’après www.lemonde.fr",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Le Monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé. Mais nos abonnés sont souvent des établissements scolaires... où Le Monde de l’éducation est le magazine français le plus « photocopié » : environ 40 000 exemplaires vendus pour plus d’un million cent mille lecteurs ! Un écart ventes-lectorat devenu insupportable.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Depuis 1974, Le Monde de l’éducation a accompli de nombreuses transformations. Après trente-quatre ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosques ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien Le Monde.</p>\n  <p class=\"font-light\" style=\"text-align: justify;\">D’après <span class=\"underline\">www.lemonde.fr</span></p>\n</div>",
-      "images": [
-        "media/serie-14/q37.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui a justifié la transformation du Monde de l’éducation ?",
       "options": {
         "A": "Une adéquation avec l’attente des lecteurs.",
@@ -996,9 +922,7 @@
       "points": 33,
       "text": "Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise.\nToutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients… Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l’impose de moins en moins de manière systématique à tout le monde au sein d’une entreprise.</p><p style=\"text-align: justify;\">Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C’est un symbole d’autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients… Un formalisme qui n’est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d’entreprise, il n’est pas en contact avec les clients et pourtant il doit se plier à la règle.</p></div>",
-      "images": [
-        "media/serie-14/q38.png"
-      ],
+      "images": [],
       "question": "Pourquoi certains continuent-ils à porter la cravate au travail ?",
       "options": {
         "A": "C’est un accessoire d’élégance masculine.",
@@ -1022,9 +946,7 @@
       "points": 33,
       "text": "J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le but de deux choses fondamentales : l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont l’ennui et l’observation. Pourquoi s’ennuyer quand on peut regarder des vidéos de chatons ou des notifications Facebook de la plus haute importance dans une salle d’attente ? En somme, grâce à ce téléphone intelligent, vous pouvez regarder en permanence le résultat de l’imagination brillante des autres (au détriment de la vôtre).",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">J’ai la naïveté de penser qu’un peu d’imagination n’est pas totalement absurde lorsqu’on écrit des romans. Or, à mon sens, l’imagination est le but de deux choses fondamentales&nbsp;: l’ennui, à qui on donne trop souvent un mauvais rôle, et l’observation, qui n’est pas seulement un terme médical. Il s’avère que le téléphone intelligent, ce charmant objet, si nécessaire, si vital, fait peu à peu disparaître ces deux activités de fainéants du cerveau humain que sont l’ennui et l’observation. Pourquoi s’ennuyer quand on peut regarder des vidéos de chatons ou des notifications Facebook de la plus haute importance dans une salle d’attente&nbsp;? En somme, grâce à ce téléphone intelligent, vous pouvez regarder en permanence le résultat de l’imagination brillante des autres (au détriment de la vôtre).</p></div>",
-      "images": [
-        "media/serie-14/q39.png"
-      ],
+      "images": [],
       "question": "Quelle est l’attitude de l’auteur vis-à-vis du téléphone intelligent ?",
       "options": {
         "A": "Il reconnaît ses aspects pratiques.",

@@ -14,9 +14,7 @@
       "points": 3,
       "text": "RENCONTRES\nINTERCULTURELLES\nASSOCIATION DEUX RIVES\n➜ ➜ ➜\n27 – 28 novembre\nFaites connaissance avec des gens\ndu monde entier et découvrez\nd’autres cultures !\nAu programme : musique, repas, expositions…\n15 € - 10 € (moins de 25 ans)\nInscrivez-vous avant le 15 novembre\nVenez nombreux !",
       "textHtml": "<div class=\"space-y-3\">\n  <div>\n    <p class=\"font-bold\">RENCONTRES</p>\n    <p class=\"font-bold\">INTERCULTURELLES</p>\n    <p class=\"font-light\">ASSOCIATION DEUX RIVES</p>\n  </div>\n  <div class=\"flex items-center gap-3\">\n    <span class=\"font-bold\">➜ ➜ ➜</span>\n    <span><span class=\"font-bold\">27 – 28</span> <span class=\"font-bold italic\">novembre</span></span>\n  </div>\n  <div class=\"space-y-1\">\n    <p>Faites connaissance avec des gens</p>\n    <p>du monde entier et découvrez</p>\n    <p>d’autres cultures !</p>\n  </div>\n  <p class=\"font-bold italic\">Au programme : musique, repas, expositions…</p>\n  <p>15 € - 10 € (moins de 25 ans)</p>\n  <p>Inscrivez-vous avant le 15 novembre</p>\n  <p class=\"font-bold italic\">Venez nombreux !</p>\n</div>",
-      "images": [
-        "media/serie-13/q1.png"
-      ],
+      "images": [],
       "question": "Que propose cette association ?",
       "options": {
         "A": "D'apprendre une nouvelle langue.",
@@ -42,9 +40,7 @@
       "points": 3,
       "text": "Mathilde,\nJe t’attends devant l’entrée\ndu stade rue Victor Hugo.\nFais vite, le match va\ncommencer !\nLaura",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-4\">Mathilde,</p><p class=\"mb-2\">Je t’attends devant l’entrée</p><p class=\"mb-2\">du stade rue Victor Hugo.</p><p class=\"mb-2\">Fais vite, le match va</p><p class=\"mb-4\">commencer !</p><p class=\"font-bold italic\">Laura</p></div>",
-      "images": [
-        "media/serie-13/q2.png"
-      ],
+      "images": [],
       "question": "Pourquoi est-ce que Laura attend Mathilde ?",
       "options": {
         "A": "Pour aller visiter un musée.",
@@ -68,9 +64,7 @@
       "points": 3,
       "text": "Désolé de te le dire si tard !\nJe ne peux pas venir ce soir.\nPierre",
       "textHtml": "<div class=\"h-full flex flex-col justify-center\">\n  <p class=\"font-semibold italic text-left mb-10\">Désolé de te le dire si tard&nbsp;!</p>\n  <p class=\"font-semibold italic text-left mb-8\">Je ne peux pas venir ce soir.</p>\n  <p class=\"font-semibold italic text-right\">Pierre</p>\n</div>",
-      "images": [
-        "media/serie-13/q3.png"
-      ],
+      "images": [],
       "question": "Pourquoi Pierre a-t-il écrit ce message ?",
       "options": {
         "A": "Il annonce son absence.",
@@ -94,9 +88,7 @@
       "points": 3,
       "text": "Camille,\nJe ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux.\nViens déjeuner à la maison dimanche. Je pars bientôt en voyage. J’aimerais te voir avant mon départ.\nBises,\nDriss",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-semibold italic\">Camille,</p>\n  <p>Je ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux.</p>\n  <p>Viens déjeuner à la maison dimanche. Je pars bientôt en voyage. J’aimerais te voir avant mon départ.</p>\n  <p>Bises,</p>\n  <p class=\"font-semibold italic\">Driss</p>\n</div>",
-      "images": [
-        "media/serie-13/q4.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Driss propose à son amie ?",
       "options": {
         "A": "D’aller à un concert.",
@@ -120,9 +112,7 @@
       "points": 9,
       "text": "Bonjour Sophie,\nJe ne pourrais pas venir à notre soirée cinéma. Ma fille est malade, je dois rester à la maison. Si tu veux, Kevin est disponible. Je peux lui donner ma place.\nMartine",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold italic\">Bonjour Sophie,</p><p>Je ne pourrais pas venir à notre soirée cinéma. Ma fille est malade, je dois rester à la maison. Si tu veux, Kevin est disponible. Je peux lui donner ma place.</p><p class=\"font-bold italic\">Martine</p></div>",
-      "images": [
-        "media/serie-13/q5.png"
-      ],
+      "images": [],
       "question": "Pourquoi est-ce que Martine envoie un message à Sophie ?",
       "options": {
         "A": "Pour annuler un dîner.",
@@ -146,9 +136,7 @@
       "points": 9,
       "text": "Madame et monsieur Mark.\nMonsieur l’Ambassadeur de France a le plaisir de vous inviter au dîner qu’il donnera en sa résidence, le jeudi 14 juillet à 20 h, à l’occasion de la Fête nationale.\nTenue de soirée exigée.\nRéponse : secretariat-amb.france@gmail.com",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-semibold italic\">Madame et monsieur Mark.</p>\n  <div class=\"space-y-4\">\n    <p>Monsieur l’Ambassadeur de France a le plaisir de vous inviter&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">au dîner qu’il donnera en sa résidence, le jeudi 14 juillet à 20 h,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à l’occasion de la Fête nationale.</span></p>\n  </div>\n  <p class=\"font-semibold italic\">Tenue de soirée exigée.</p><p class=\"font-semibold italic\"><span class=\"font-semibold\" style=\"text-align: center; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Réponse :</span><span style=\"text-align: center; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\"> </span><span class=\"text-sky-500 underline\" style=\"text-align: center; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">secretariat-amb.france@gmail.com</span></p>\n</div>",
-      "images": [
-        "media/serie-13/q6.png"
-      ],
+      "images": [],
       "question": "À quoi sont invités Mme et M. Mark?",
       "options": {
         "A": "À un repas officiel.",
@@ -172,9 +160,7 @@
       "points": 9,
       "text": "Adèle,\nN’oublie pas l’anniversaire de Raphaël ! On pourrait partir vers 19 h et aller ensemble chez lui : où est-ce qu’on se retrouve ? Si tu ne peux pas venir finalement, appelle-moi !\nBonne journée,\nCamille",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Adèle,</p>\n  <p style=\"text-align: justify;\">N’oublie pas l’anniversaire de Raphaël ! On pourrait partir vers 19 h et aller ensemble chez lui : où est-ce qu’on se retrouve ? Si tu ne peux pas venir finalement, appelle-moi !</p>\n  <p style=\"text-align: justify;\">Bonne journée,</p>\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Camille</p>\n</div>",
-      "images": [
-        "media/serie-13/q7.png"
-      ],
+      "images": [],
       "question": "Pourquoi est-ce que Camille écrit ce message à Adèle ?",
       "options": {
         "A": "Pour acheter un cadeau avec elle.",
@@ -198,9 +184,7 @@
       "points": 9,
       "text": "« La passion de Gauguin », voici le titre d’un documentaire sur le peintre français.\nVous pouvez le regarder demain soir à la télévision. Pour les vrais passionnés, l’exposition « Gauguin en Océanie » commencera lundi prochain au Musée d’Art moderne.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">«&nbsp;La passion de Gauguin&nbsp;», voici le titre d’un documentaire sur le peintre français.</p><p style=\"text-align: justify;\">Vous pouvez le regarder demain soir à la télévision. Pour les vrais passionnés, l’exposition «&nbsp;Gauguin en Océanie&nbsp;» commencera lundi prochain au Musée d’Art moderne.</p></div>",
-      "images": [
-        "media/serie-13/q8.png"
-      ],
+      "images": [],
       "question": "De quoi parle cette annonce ?",
       "options": {
         "A": "De l’ouverture d’un musée parisien.",
@@ -224,9 +208,7 @@
       "points": 9,
       "text": "Madame,\nNous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur. Merci de nous l’adresser par courrier postal ou sous format électronique.\nCordialement,\nLe service financier.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-6\">Madame,</p><p class=\"mb-6\" style=\"text-align: justify;\">Nous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur. Merci de nous l’adresser par courrier postal ou sous format électronique.</p><p class=\"mb-6\">Cordialement,</p><p class=\"font-bold italic\">Le service financier.</p></div>",
-      "images": [
-        "media/serie-13/q9.png"
-      ],
+      "images": [],
       "question": "Quel document doit fournir la femme ?",
       "options": {
         "A": "Un document professionnel.",
@@ -250,9 +232,7 @@
       "points": 9,
       "text": "Rendez-vous samedi pour un repas de quartier devant notre immeuble.\nApportez vos chaises (il y aura des tables sur place). À boire et un plat salé ou sucré. Mireille et Pierre (3ème étage à gauche) organisent l’événement et peuvent répondre à vos questions.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Rendez-vous samedi pour un repas de quartier devant notre immeuble.</p><p style=\"text-align: justify;\">Apportez vos chaises (il y aura des tables sur place). À boire et un plat salé ou sucré. Mireille et Pierre (3ème étage à gauche) organisent l’événement et peuvent répondre à vos questions.</p></div>",
-      "images": [
-        "media/serie-13/q10.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui est organisé ?",
       "options": {
         "A": "Un atelier de cuisine.",
@@ -276,9 +256,7 @@
       "points": 15,
       "text": "CHEZ DORIS\nAu restaurant Chez Doris, si vous prenez\nun menu complet avec une entrée, un plat et un dessert entre midi et 14h, le café est offert (seulement du lundi au vendredi).",
       "textHtml": "<div class=\"text-center\">\n  <h1 class=\"font-normal mb-4\">CHEZ DORIS</h1>\n  <p class=\"mb-2\">Au restaurant Chez&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Doris, si vous prenez</span></p><p class=\"mb-2\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un menu complet avec&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">une entrée, un plat et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un dessert entre midi et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">14h, le café est offert&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">(seulement du lundi au&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vendredi).</span></p>\n</div>",
-      "images": [
-        "media/serie-13/q11.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que ce restaurant propose ?",
       "options": {
         "A": "Des cours de cuisine.",
@@ -302,9 +280,7 @@
       "points": 15,
       "text": "Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end sur place : une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps, avec un guide, les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end sur place : une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps, avec un guide, les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Il vous explique comment utiliser la lumière naturelle.</span></p></div>",
-      "images": [
-        "media/serie-13/q12.png"
-      ],
+      "images": [],
       "question": "Que propose cette agence ?",
       "options": {
         "A": "D’apprendre à s’orienter dans la ville.",
@@ -328,9 +304,7 @@
       "points": 15,
       "text": "On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’« une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n’est pas nécessaire de\nrecouvrir son corps de cacao : d’après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec la crème solaire et d’avoir une bonne alimentation.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8 leading-relaxed text-left\"><div><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 3.75rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">O</span>n savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu’«&nbsp;une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil&nbsp;». Pour cela, il n’est pas nécessaire de</p></div><div><p style=\"text-align: justify;\">recouvrir son corps de cacao&nbsp;: d’après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat. Cela n’empêche pas de se protéger avec la crème solaire et d’avoir une bonne alimentation.</p></div></div>",
-      "images": [
-        "media/serie-13/q13.png"
-      ],
+      "images": [],
       "question": "Que conseillent ces chercheurs pour se protéger du soleil ?",
       "options": {
         "A": "D’utiliser des crèmes solaires à base de chocolat",
@@ -354,9 +328,7 @@
       "points": 15,
       "text": "Le 21ème festival du film vient de se terminer à l’Alpe d’Huez, le seul endroit en France où l’on peut voir, gratuitement et avant tout le monde, les meilleures comédies de l’année et skier avec les vedettes du grand écran. Pour la 21ème édition, Franck Dubosc a présenté son premier film en tant que réalisateur. Le lendemain. Comme toujours, tout le monde s’est retrouvé sur les pistes ou aux terrasses des cafés, dans une ambiance sportive et décontractée.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\" style=\"text-align: justify;\">\n  <span>Le 21<sup>ème</sup> festival du film vient de se terminer&nbsp;</span><span>à l’Alpe d’Huez, le seul endroit en France où&nbsp;</span><span>l’on peut voir, gratuitement et avant tout le&nbsp;</span><span>monde, les meilleures comédies de l’année et&nbsp;</span><span>skier avec les vedettes du grand écran. Pour&nbsp;</span><span>la 21<sup>ème</sup> édition, Franck Dubosc a présenté&nbsp;</span><span>son premier film en tant que réalisateur. Le&nbsp;</span><span>lendemain. Comme toujours, tout le monde&nbsp;</span><span>s’est retrouvé sur les pistes ou aux terrasses&nbsp;</span><span>des cafés, dans une ambiance sportive et&nbsp;</span><span>décontractée.</span>\n</p>",
-      "images": [
-        "media/serie-13/q14.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que ce festival permet de faire ?",
       "options": {
         "A": "Découvrir de jeunes acteurs.",
@@ -380,9 +352,7 @@
       "points": 15,
       "text": "Le Guichet du Savoir\nDe la bibliothèque municipale de Lyon est un service gratuit en ligne. Il permet de poster toute demande de type documentaire. Les bibliothécaires répondent dans un délai de 72 heures maximum.\nD’après www.guichetdusavoir.org",
       "textHtml": "<div class=\"text-center mb-6\"><div class=\"font-semibold italic mb-6\">Le Guichet du Savoir</div><div class=\"text-left font-normal leading-relaxed space-y-3\"><p>De la bibliothèque municipale de Lyon est un service gratuit en ligne. Il permet de poster toute demande de type documentaire. Les bibliothécaires répondent dans un délai de 72 heures maximum.</p></div><p class=\"mt-6 text-center\"><span class=\"font-semibold italic\">D’après</span> <span class=\"text-sky-400 underline\">www.guichetdusavoir.org</span></p></div>",
-      "images": [
-        "media/serie-13/q15.png"
-      ],
+      "images": [],
       "question": "Que font les bibliothécaires sur ce site internet ?",
       "options": {
         "A": "Ils annoncent des événements culturels lyonnais.",
@@ -407,9 +377,7 @@
       "points": 15,
       "text": "Le guide-interprète travaille dans les musées, châteaux et parcs. Il prépare ses visites en recherchant des documents, pour actualiser ses connaissances. Il s’adresse aux responsables du site pour organiser la sortie et obtenir les autorisations. Pendant la visite il explique l’histoire des lieux ou des œuvres et répond aux questions des participants.",
       "textHtml": "<div class=\"font-normal text-left\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>e guide-interprète travaille dans les musées, châteaux et parcs. Il prépare ses visites en recherchant des documents, pour actualiser ses connaissances. Il s’adresse aux responsables du site pour organiser la sortie et obtenir les autorisations. Pendant la visite il explique l’histoire des lieux ou des œuvres et répond aux questions des participants.</p></div>",
-      "images": [
-        "media/serie-13/q16.png"
-      ],
+      "images": [],
       "question": "Que décrit-on dans ce texte ?",
       "options": {
         "A": "Un métier.",
@@ -435,9 +403,7 @@
       "points": 15,
       "text": "Internet est entré dans les habitudes de consommation et aucun secteur ne semble pouvoir échapper à cette pratique sauf peut-être le milieu pharmaceutique. Aujourd’hui, les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet, car le médicament n’est pas une simple marchandise, et la personne qui entre dans une pharmacie n’y cherche pas seulement un remède, mais un accompagnement et une assurance à la fois de sécurité et de santé.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Internet est entré dans les habitudes de consommation et aucun&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">secteur ne semble pouvoir échapper à cette pratique sauf peut-être&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le milieu pharmaceutique. Aujourd’hui, les trois quarts des Français&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">déclarent ne pas être prêts à acheter un médicament sur Internet, c</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ar le médicament n’est pas une simple marchandise, et la personne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qui entre dans une pharmacie n’y cherche pas seulement un remède,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mais un accompagnement et une assurance à la fois de sécurité et de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">santé.</span></p>\n</div>",
-      "images": [
-        "media/serie-13/q17.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur l’achat de médicaments en ligne ?",
       "options": {
         "A": "C’est une pratique courante.",
@@ -461,9 +427,7 @@
       "points": 15,
       "text": "Sur la bouteille de sa boisson au jus de fruits bio, un fabricant utilise une belle image d’ananas et de noix de coco. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et de bananes » viennent s’associer à l’ananas et à la noix de coco. Une jolie manière d’expliquer qu’ananas et noix de coco ne représentent que 30 % des fruits de la boisson, avec d’autres jus plus communs (et moins coûteux).",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\">Sur la bouteille de sa boisson au jus de fruits bio, un&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fabricant utilise une belle image d’ananas et de noix&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de coco. À lire de plus près, vous apprendrez que « des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">oranges gorgées de soleil et de bananes » viennent&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">s’associer à l’ananas et à la noix de coco. Une jolie&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">manière d’expliquer qu’ananas et noix de coco ne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">représentent que 30 % des fruits de la boisson, avec&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’autres jus plus communs (et moins coûteux).</span></p>\n</div>",
-      "images": [
-        "media/serie-13/q18.png"
-      ],
+      "images": [],
       "question": "Que dénonce cet article ?",
       "options": {
         "A": "L’ajout d’ingrédients malsains.",
@@ -487,9 +451,7 @@
       "points": 15,
       "text": "Quelle est la principale ressource qui manque aux chercheurs ? le temps.\n« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur ».\nexplique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.",
       "textHtml": "<div class=\"text-center font-normal leading-relaxed\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Quelle est la principale ressource qui manque aux chercheurs ? le temps.</p>\n  <div class=\"bg-black text-white px-4 py-2 mb-4 text-left\">\n    <p><div style=\"text-align: justify;\">« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur ».</div></p>\n  </div>\n  <p style=\"text-align: justify;\">explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes et que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.</p>\n</div>",
-      "images": [
-        "media/serie-13/q19.png"
-      ],
+      "images": [],
       "question": "Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?",
       "options": {
         "A": "Créer un site collaboratif de données.",
@@ -513,9 +475,7 @@
       "points": 21,
       "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.\nÀ travers une histoire qui sert de fil conducteur cocasse et insolite - celle d’un artiste américain qui veut photographier des paysans dévêtus - ; « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.\nParfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
       "textHtml": "<div class=\"space-y-6 font-normal text-left\"><p style=\"text-align: justify;\">Il y a quelque chose de rare dans «&nbsp;Normandie nue&nbsp;»&nbsp;: ce film est résolument léger, tout en ayant du fond.</p><p style=\"text-align: justify;\">À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d’un artiste américain qui veut photographier des paysans dévêtus -&nbsp;; «&nbsp;Normandie nue&nbsp;» aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.</p><p style=\"text-align: justify;\">Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.</p></div>",
-      "images": [
-        "media/serie-13/q20.png"
-      ],
+      "images": [],
       "question": "Quelle est l’opinion du journaliste sur le film « Normandie nue » ?",
       "options": {
         "A": "Il est facile de s’identifier aux personnages.",
@@ -540,9 +500,7 @@
       "points": 21,
       "text": "Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.",
       "textHtml": "<div class=\"text-left\">\n  <div class=\"flex items-start mb-2\">\n    <span class=\"font-normal leading-none mr-4\"><br></span>\n    <div class=\"flex-1\">\n      <p class=\"mb-2\" style=\"text-align: justify;\">Mathieu Lagouanère et Élodie Calas, deux&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">journalistes, ont fait un tour du monde&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">avec une idée originale : provoquer des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rencontres en faisant goûter le&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">roquefort, un fromage traditionnel, fabriqué dans leur&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">région. « Le roquefort était simplement un moyen de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">faire connaissance avec les habitants. Ses principales&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">caractéristiques, les taches de moisissure et l’odeur,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">peuvent faire réagir », explique Mathieu.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">La société Roquefort leur a fourni les fromages. Ils ont&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">raconté leurs aventures dans un blog de voyage.</span></p></div></div>\n</div>",
-      "images": [
-        "media/serie-13/q21.png"
-      ],
+      "images": [],
       "question": "Quel était l’objectif de Mathieu et Élodie ?",
       "options": {
         "A": "Découvrir des recettes locales",
@@ -567,9 +525,7 @@
       "points": 21,
       "text": "Non, Maupassant n’est pas qu’un écrivain pour les cours de français. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel… Du pain bénit pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Non, Maupassant n’est pas qu’un écrivain pour les cours de français.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité et tellement vraies dans le fond :&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel… Du pain bénit pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy.</span></p>\n</div>",
-      "images": [
-        "media/serie-13/q22.png"
-      ],
+      "images": [],
       "question": "Que présente l’auteur de l’article ?",
       "options": {
         "A": "Des adaptations télévisées de Maupassant.",
@@ -593,9 +549,7 @@
       "points": 21,
       "text": "Le PDG de la société SEB a avoué « ne plus espérer avoir une croissance importante » sur les marchés occidentaux, arrivés à saturation. Lui qui a toujours défendu la valeur ajoutée et le savoir-faire des usines tricolores, n’a pas pu faire face à l'arrivée des pays émergents dans le petit électroménager : 80% des grille-pains vendus en France coûtent désormais moins de 30€. Résultat, les ventes de l’inventeur de la cocotte-minute ont reculé de 5.6% en France et de 2.6% dans les autres pays de l'Union Européenne.",
       "textHtml": "<div class=\"text-left\"><p style=\"text-align: justify;\">Le PDG de la société SEB a avoué «&nbsp;ne plus espérer avoir une croissance importante&nbsp;» sur les marchés occidentaux, arrivés à saturation. Lui qui a toujours défendu la valeur ajoutée et le savoir-faire des usines tricolores, n’a pas pu faire face à l'arrivée des pays émergents dans le petit électroménager&nbsp;: 80% des grille-pains vendus en France coûtent désormais moins de 30€. Résultat, les ventes de l’inventeur de la cocotte-minute ont reculé de 5.6% en France et de 2.6% dans les autres pays de l'Union Européenne.</p></div>",
-      "images": [
-        "media/serie-13/q23.png"
-      ],
+      "images": [],
       "question": "Que regrette le PDG de la société SEB ?",
       "options": {
         "A": "La faible qualité de la production française.",
@@ -620,9 +574,7 @@
       "points": 21,
       "text": "Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs. Ils considèrent en effet que ces erreurs d’orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation — bref, de mieux se connaître.\nPlus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, il est moins probable qu’ils en changent une seconde fois.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-3\" style=\"text-align: justify;\"><span class=\"font-bold\">L</span>ors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ils considèrent en effet que ces erreurs d’orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation — bref, de mieux se connaître.</span></p>\n  <p style=\"text-align: justify;\">Plus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, il est moins probable qu’ils en changent une seconde fois.</p>\n</div>",
-      "images": [
-        "media/serie-13/q24.png"
-      ],
+      "images": [],
       "question": "Pourquoi les candidates qui se réorientent sont-elles privilégiées dans cette faculté ?",
       "options": {
         "A": "Ils ont plus de facilités d'apprentissage.",
@@ -646,9 +598,7 @@
       "points": 21,
       "text": "La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l'œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel. Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles. Il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali. Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.",
       "textHtml": "<div class=\"text-left\"><p style=\"text-align: justify;\">La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l'œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel. Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles. Il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali. Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.</p></div>",
-      "images": [
-        "media/serie-13/q25.png"
-      ],
+      "images": [],
       "question": "Sur quoi repose le travail photographique de Malick Sidibé ?",
       "options": {
         "A": "Un engagement politique.",
@@ -674,9 +624,7 @@
       "points": 21,
       "text": "Journée «Portes ouvertes» à Polytech ’Tours.\nVenez rencontrer les étudiants, enseignants et associations de Polytech ‘Tours Le samedi 12 février, De 9h à 16h\nsans interruption\n➜\nEspaces d’information présents sur les trois sites de l’école.\n➜\nPrésentation des études et des métiers d’ingénieur\npar les responsables des spécialités sur chaque site.\n➜\nVisites guidées des salles de travaux pratiques,\ndes centres de documentation, des laboratoires de\nrecherche et de langues.\n➜\nDémonstration des projets réalisés dans nos cursus.\n➜\nPrésentation des associations étudiantes.",
       "textHtml": "<div class=\"text-center font-semibold italic space-y-4 mb-6\">\n  <p>Journée «Portes ouvertes»&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à Polytech ’Tours.</span></p>\n  <p>Venez rencontrer les étudiants, enseignants et&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">associations de Polytech ‘Tours&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Le samedi 12 février,&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">De 9h à 16h</span></p>\n  <p class=\"font-light text-center\">sans interruption</p>\n</div>\n<div class=\"space-y-5 font-normal\">\n  <div class=\"flex items-start gap-4\">\n    <span class=\"font-bold\">➜</span>\n    <p>Espaces d’information présents sur les trois sites de l’école.</p>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span class=\"font-bold\">➜</span>\n    <div class=\"space-y-2\">\n      <p>Présentation des études et des métiers d’ingénieur</p>\n      <p>par les responsables des spécialités sur chaque site.</p>\n    </div>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span class=\"font-bold\">➜</span>\n    <div class=\"space-y-2\">\n      <p>Visites guidées des salles de travaux pratiques,</p>\n      <p>des centres de documentation, des laboratoires de</p>\n      <p>recherche et de langues.</p>\n    </div>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span class=\"font-bold\">➜</span>\n    <p>Démonstration des projets réalisés dans nos cursus.</p>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span class=\"font-bold\">➜</span>\n    <p>Présentation des associations étudiantes.</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-13/q26.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de cette journée ?",
       "options": {
         "A": "Découvrir le travail de recherche en laboratoire.",
@@ -701,9 +649,7 @@
       "points": 21,
       "text": "Dixième anniversaire du musée de l’Europe\nIl y a maintenant près de dix ans, le musée de l’Europe n’était encore qu’un projet lancé par un petit groupe d’historiens et de promoteurs culturels issus de la société civile, avec pour ambition de faire découvrir aux Européens les racines de leur civilisation commune. Installé dans la ville de Bruxelles, siège des institutions européennes, celui-ci sera le «lieu de mémoire» dont l’Europe a besoin. C’est là que le parcours permanent et les expositions temporaires offriront à tous les Européens (et à leurs hôtes) une histoire raisonnée de l’Union, entendue comme une civilisation diverse mais unique.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-4\" style=\"text-align: center;\"><u>Dixième anniversaire du musée de l’Europe</u></p><p class=\"mb-3\" style=\"text-align: justify;\">Il y a maintenant près de dix ans, le musée de l’Europe n’était encore qu’un projet lancé par un petit groupe d’historiens et de promoteurs culturels issus de la société civile, avec pour ambition de faire découvrir aux Européens les racines de leur civilisation commune. Installé dans la ville de Bruxelles, siège des institutions européennes, celui-ci sera le «lieu de mémoire» dont l’Europe a besoin. C’est là que le parcours permanent et les expositions temporaires offriront à tous les Européens (et à leurs hôtes) une histoire raisonnée de l’Union, entendue comme une civilisation diverse mais unique.</p></div>",
-      "images": [
-        "media/serie-13/q27.png"
-      ],
+      "images": [],
       "question": "Quelles sont les personnes à l’origine de ce projet ?",
       "options": {
         "A": "Des conservateurs de musée.",
@@ -727,9 +673,7 @@
       "points": 21,
       "text": "La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est surtout due à la crise internationale, qui réduit les offres d’emploi, fait pression sur les salaires et raréfie les possibilités de promotion. Mais on peut également l’attribuer à un conflit de génération larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy-boomers » triomphants tout au long de leur parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est surtout due à la crise internationale, qui réduit les offres d’emploi, fait pression sur les salaires et raréfie les possibilités de promotion. Mais on peut également l’attribuer à un conflit de génération larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy-boomers » triomphants tout au long de leur parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.</p>\n</div>",
-      "images": [
-        "media/serie-13/q28.png"
-      ],
+      "images": [],
       "question": "D’où vient la désillusion des jeunes en France ?",
       "options": {
         "A": "De la concurrence des autres générations.",
@@ -753,9 +697,7 @@
       "points": 21,
       "text": "Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.\nOn y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles. Il est donc difficile de dénombrer avec précision le modèle des implants posés et de retrouver les patients en cas de problème.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.</p><p style=\"text-align: justify;\">On y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles. Il est donc difficile de dénombrer avec précision le modèle des implants posés et de retrouver les patients en cas de problème.</p></div>",
-      "images": [
-        "media/serie-13/q29.png"
-      ],
+      "images": [],
       "question": "Quel problème révèle cet article à propos des implants médicaux ?",
       "options": {
         "A": "Les données des malades sont transmises aux fabricants.",
@@ -780,9 +722,7 @@
       "points": 26,
       "text": "Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports.\nL’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80% des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1.6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à sa raréfaction, voire à sa disparition.",
       "textHtml": "<div class=\"space-y-4 text-left leading-relaxed\"><p style=\"text-align: justify;\">Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports.</p><p style=\"text-align: justify;\">L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80% des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1.6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à sa raréfaction, voire à sa disparition.</p></div>",
-      "images": [
-        "media/serie-13/q30.png"
-      ],
+      "images": [],
       "question": "Selon cet article, sur quoi la déforestation a-t-elle un impact ?",
       "options": {
         "A": "Sur l’industrie des bois rares.",
@@ -806,9 +746,7 @@
       "points": 26,
       "text": "Salé, sucré, acide, amer, quatre termes - tels les points cardinaux - qui définissent le territoire d’expression du goût.\nNous serions en droit de penser que c’est un peu court pour dépeindre toutes les nuances de la palette aromatique et les émotions qu’elle suscite. Les Japonais y ont d’ailleurs ajouté la notion d’umami, cette saveur qui littéralement signifie «goût délicieux», enrobante, qui tapisse le palais, très addictive. Dans l’imaginaire collectif, le sucre évoque douceur, gourmandise, réconfort. L’on peut cependant imaginer une douceur à la lecture moins immédiate que celle apportée par le sucre, une douceur qui soit synonyme de complexité aromatique, qui joue sur les notes amères, piquantes ou acidulées.",
       "textHtml": "<div class=\"space-y-3 text-left leading-relaxed\"><p style=\"text-align: justify;\">Salé, sucré, acide, amer, quatre termes - tels les points cardinaux - qui définissent le territoire d’expression du goût.</p><p style=\"text-align: justify;\">Nous serions en droit de penser que c’est un peu court pour dépeindre toutes les nuances de la palette aromatique et les émotions qu’elle suscite. Les Japonais y ont d’ailleurs ajouté la notion d’umami, cette saveur qui littéralement signifie «goût délicieux», enrobante, qui tapisse le palais, très addictive. Dans l’imaginaire collectif, le sucre évoque douceur, gourmandise, réconfort. L’on peut cependant imaginer une douceur à la lecture moins immédiate que celle apportée par le sucre, une douceur qui soit synonyme de complexité aromatique, qui joue sur les notes amères, piquantes ou acidulées.</p></div>",
-      "images": [
-        "media/serie-13/q31.png"
-      ],
+      "images": [],
       "question": "Quel problème soulève cet article ?",
       "options": {
         "A": "L’addiction liée à certains aliments.",
@@ -832,9 +770,7 @@
       "points": 26,
       "text": "Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation. Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.\nEn période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\"><span class=\"float-left font-normal mr-4 leading-none\">D</span>ans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation. Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.</p><p style=\"text-align: justify;\">En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.</p></div>",
-      "images": [
-        "media/serie-13/q32.png"
-      ],
+      "images": [],
       "question": "Quel est l’intérêt des mentorats décrits ?",
       "options": {
         "A": "Créer de nouvelles sources d’emploi.",
@@ -858,9 +794,7 @@
       "points": 26,
       "text": "Plancher sur la réforme des rythmes scolaires, comme le fera la «conférence» installée aujourd’hui par le ministre de l’éducation, c’est prendre en compte toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire. C’est s’intéresser aux évolutions de la famille et à la multiplication des horaires de travail dits «atypiques». C’est examiner, du point de vue des collectivités locales, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine. C’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des professionnels du tourisme… Autant dire que l’intérêt de l’enfant se trouve plus ou moins sacrifié sur l’autel du compromis.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">P</span>lancher sur la réforme des rythmes scolaires, comme le fera la «conférence» installée aujourd’hui par le ministre de l’éducation, c’est prendre en compte toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire. C’est s’intéresser aux évolutions de la famille et à la multiplication des horaires de travail dits «atypiques». C’est examiner, du point de vue des collectivités locales, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine. C’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des professionnels du tourisme… Autant dire que l’intérêt de l’enfant se trouve plus ou moins sacrifié sur l’autel du compromis.</p></div>",
-      "images": [
-        "media/serie-13/q33.png"
-      ],
+      "images": [],
       "question": "Quel constat dresse le journaliste à propos de la réforme des rythmes scolaires ?",
       "options": {
         "A": "Les familles sont opposées à toute modification.",
@@ -884,9 +818,7 @@
       "points": 26,
       "text": "Une exposition de l’Institut d’Art Contemporain de Villeurbanne\nest consacrée à l’American Jimmie Durham et la Brésilienne\nMaria Thereza Alves. Depuis vingt ans, ils parcourent, au fil de\nleurs déplacements, le territoire méditerranéen et sont réunis au\nsein de cette exposition à la forme inédite. Le parcours se veut\néloigné de tout didactisme, laissant assez d’espace au spectateur\npour construire son propre récit autour d’une mer connue pour\nêtre le berceau fertile des civilisations. Dans un jeu de matières,\nde couleurs et d’objets, tous tangibles, Durham et Alves tentent\nde décrypter une certaine pensée historique et mythologique,\nnotamment en déjouant les codes classiques utilisés dans\nles musées.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Une exposition de l’Institut d’Art Contemporain de Villeurbanne</p><p style=\"text-align: justify;\">est consacrée à l’American Jimmie Durham et la Brésilienne</p><p style=\"text-align: justify;\">Maria Thereza Alves. Depuis vingt ans, ils parcourent, au fil de</p><p style=\"text-align: justify;\">leurs déplacements, le territoire méditerranéen et sont réunis au</p><p style=\"text-align: justify;\">sein de cette exposition à la forme inédite. Le parcours se veut</p><p style=\"text-align: justify;\">éloigné de tout didactisme, laissant assez d’espace au spectateur</p><p style=\"text-align: justify;\">pour construire son propre récit autour d’une mer connue pour</p><p style=\"text-align: justify;\">être le berceau fertile des civilisations. Dans un jeu de matières,</p><p style=\"text-align: justify;\">de couleurs et d’objets, tous tangibles, Durham et Alves tentent</p><p style=\"text-align: justify;\">de décrypter une certaine pensée historique et mythologique,</p><p style=\"text-align: justify;\">notamment en déjouant les codes classiques utilisés dans</p><p style=\"text-align: justify;\">les musées.</p></div>",
-      "images": [
-        "media/serie-13/q34.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui fait la singularité de cette exposition ?",
       "options": {
         "A": "La liberté accordée aux visiteurs.",
@@ -910,9 +842,7 @@
       "points": 26,
       "text": "Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre. C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques.\nMalheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu’ils sont réservés à l’élite. Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">J</span>e suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre. C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques.</p><p style=\"text-align: justify;\">Malheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu’ils sont réservés à l’élite. Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.</p></div>",
-      "images": [
-        "media/serie-13/q35.png"
-      ],
+      "images": [],
       "question": "Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?",
       "options": {
         "A": "Aborder des œuvres réputées difficiles avec leurs élèves.",
@@ -937,9 +867,7 @@
       "points": 33,
       "text": "Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non.\nEn tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a - presque - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
       "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p style=\"text-align: justify;\">Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non.</p>\n  <p style=\"text-align: justify;\">En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a - presque - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.</p>\n</div>",
-      "images": [
-        "media/serie-13/q36.png"
-      ],
+      "images": [],
       "question": "Quel constat est dressé sur les jeux vidéo ?",
       "options": {
         "A": "La quasi-absence d’héroïnes.",
@@ -964,9 +892,7 @@
       "points": 33,
       "text": "Défenseur.e.s et détracteur.e.s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.\nPour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.",
       "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\"><span class=\"font-serif font-normal\">D</span>éfenseur.e.s et détracteur.e.s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.</p>\n</div>",
-      "images": [
-        "media/serie-13/q37.png"
-      ],
+      "images": [],
       "question": "Que pense Éliane Viennot de l’écriture inclusive ?",
       "options": {
         "A": "Elle favorise l’évolution des mentalités.",
@@ -992,9 +918,7 @@
       "points": 33,
       "text": "Non, tous les salariés ne sont pas faits pour le télétravail.\nLe rapport Obergo le prouve à travers soixante-quinze entretiens approfondis avec des télétravailleurs. Les autres tordent le cou à une idée reçue : le télétravail serait l’organisation de demain car elle est bonne pour la productivité des entreprises et la qualité de vie des salariés. En effet, tous les métiers et les personnalités ne sont pas adaptés au télétravail.\nLa réussite du télétravail exige des profils de salariés très spécifiques. Parmi les conditions sine qua non : vouloir aimer travailler seul, disposer d’une grande autonomie et posséder un logement pouvant accueillir un bureau isolé. « Autant de conditions difficiles à rassembler », constate Jean-Paul Boucher, commanditaire du rapport.",
       "textHtml": "<div class=\"mb-4\"><p class=\"font-semibold italic text-left mb-4\">Non, tous les salariés ne sont pas faits pour le télétravail.</p><p class=\"text-left mb-3 leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-serif font-bold\">L</span>e rapport Obergo le prouve à travers soixante-quinze entretiens approfondis avec des télétravailleurs. Les autres tordent le cou à une idée reçue : le télétravail serait l’organisation de demain car elle est bonne pour la productivité des entreprises et la qualité de vie des salariés. En effet, tous les métiers et les personnalités ne sont pas adaptés au télétravail.</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-serif font-bold\">L</span>a réussite du télétravail exige des profils de salariés très spécifiques. Parmi les conditions sine qua non : vouloir aimer travailler seul, disposer d’une grande autonomie et posséder un logement pouvant accueillir un bureau isolé. « Autant de conditions difficiles à rassembler », constate Jean-Paul Boucher, commanditaire du rapport.</p></div>",
-      "images": [
-        "media/serie-13/q38.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui ressort du rapport Obergo concernant le télétravail ?",
       "options": {
         "A": "Il donne satisfaction aux employés interrogés.",
@@ -1019,9 +943,7 @@
       "points": 33,
       "text": "Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre. Pour cette Brésilienne, « un parent sans emploi doit être prioritaire pour obtenir une place en crèche ». Tout le contraire des critères actuels. Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’en échange d’une place pour son enfant sur une plage horaire de 13 heures, le parent célibataire - le plus souvent des mères - s’engage à trouver un emploi dans les mois suivants. Il bénéficie alors, dans les locaux de la crèche, d’un accompagnement professionnel personnalisé.",
       "textHtml": "<div class=\"space-y-3 font-normal text-left\">\n  <p style=\"text-align: justify;\">Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre. Pour cette Brésilienne, « un parent sans emploi doit être prioritaire pour obtenir une place en crèche ». Tout le contraire des critères actuels. Elle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’en échange d’une place pour son enfant sur une plage horaire de 13 heures, le parent célibataire - le plus souvent des mères - s’engage à trouver un emploi dans les mois suivants. Il bénéficie alors, dans les locaux de la crèche, d’un accompagnement professionnel personnalisé.</p>\n</div>",
-      "images": [
-        "media/serie-13/q39.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de l’IEPC ?",
       "options": {
         "A": "Embaucher des parents défavorisés.",

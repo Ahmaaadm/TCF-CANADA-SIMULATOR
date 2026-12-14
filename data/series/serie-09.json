@@ -14,9 +14,7 @@
       "points": 3,
       "text": "• 500 euros /mois :\nLocation deux pièces\nCuisine, vue sur mer.",
       "textHtml": "<div class=\"space-y-3 text-left font-normal\"><p>• 500 euros /mois :</p><p>Location deux pièces</p><p>Cuisine, vue sur mer.</p></div>",
-      "images": [
-        "media/serie-09/q1.png"
-      ],
+      "images": [],
       "question": "Que présente cette annonce ?",
       "options": {
         "A": "Un appartement",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS !\nInscrivez-vous dans l’association de l’Université pour :\n• • Discuter avec des étudiants français ;\n• • Participer à des groupes de conversation ;\n• • Faire des activités ensemble : sport, shopping, visites, sorties...\nET TOUT EST GRATUIT !",
       "textHtml": "<div class=\"text-left space-y-4\"><p class=\"font-bold italic underline\">ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS !</p><p>Inscrivez-vous dans l’association de l’Université pour :</p><ul class=\"space-y-2\"><li>• Discuter avec des étudiants français ;</li><li>• Participer à des groupes de conversation ;</li><li>• Faire des activités ensemble : sport, shopping, visites, sorties...</li></ul><p class=\"font-bold italic text-center\">ET TOUT EST GRATUIT !</p></div>",
-      "images": [
-        "media/serie-09/q2.png"
-      ],
+      "images": [],
       "question": "Que propose cette association ?",
       "options": {
         "A": "Des cours particuliers",
@@ -68,9 +64,7 @@
       "points": 3,
       "text": "Nous informons notre aimable clientèle que nous sommes actuellement en vacances jusqu’au dimanche 1er septembre. Nous aurons le plaisir de vous retrouver à partir du 2. Le magasin ouvrira comme tous les lundis à 11h.\nBonnes vacances à tous !",
       "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\">Nous informons notre aimable clientèle que nous sommes actuellement en vacances jusqu’au dimanche 1er septembre. Nous aurons le plaisir de vous retrouver à partir du 2. Le magasin ouvrira comme tous les lundis à 11h.</p><p class=\"text-right font-bold italic\">Bonnes vacances à tous !</p></div>",
-      "images": [
-        "media/serie-09/q3.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur le magasin ?",
       "options": {
         "A": "Il va avoir de nouveaux horaires",
@@ -94,9 +88,7 @@
       "points": 3,
       "text": "Louisa\nest arrivée avec un peu d’avance le 14 mars, pour le plus grand bonheur de sa famille.\nVous pouvez venir lui dire bonjour au 3, rue des bleuets à Laval.\nChez Agnès et Éric Tournier.",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-bold italic underline\">Louisa</p></div><p class=\"text-left\" style=\"text-align: justify;\">est arrivée avec un peu d’avance le 14 mars, pour le plus grand bonheur de sa famille.</p><div class=\"text-center space-y-1\"><p>Vous pouvez venir lui dire bonjour au 3, rue des bleuets à Laval.</p><p>Chez Agnès et Éric Tournier.</p></div></div>",
-      "images": [
-        "media/serie-09/q4.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que ce message annonce ?",
       "options": {
         "A": "Une naissance",
@@ -121,9 +113,7 @@
       "points": 9,
       "text": "Salut Paul,\nJe t’écris du Canada. J’ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.\nBises,\nElsa",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Salut Paul,</p><p style=\"text-align: justify;\">Je t’écris du Canada. J’ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.</p><p>Bises,</p><p class=\"font-bold italic\">Elsa</p></div>",
-      "images": [
-        "media/serie-09/q5.png"
-      ],
+      "images": [],
       "question": "Quelle est la nationalité d’Elsa ?",
       "options": {
         "A": "Canadienne",
@@ -147,9 +137,7 @@
       "points": 9,
       "text": "Nouveau !\nLe centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire (garde d’enfants, cours de langue…).",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-bold italic underline\">Nouveau&nbsp;!</p></div><p class=\"text-left\" style=\"text-align: justify;\">Le centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire (garde d’enfants, cours de langue…).</p></div>",
-      "images": [
-        "media/serie-09/q6.png"
-      ],
+      "images": [],
       "question": "À qui ce service est-il utile ?",
       "options": {
         "A": "Au personnel",
@@ -173,9 +161,7 @@
       "points": 9,
       "text": "Jardin de la Fontaine\nOuverture – Fermeture\nDu 1er septembre au 31 mars\n7h30 – 18 h 30\nDu 1er avril au 30 juin\n7h 30 – 20 h 30\nDu 1er juillet au 31 août\n7h 00 – 22 h 30",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-semibold italic mb-2\">Jardin de la Fontaine</p><p class=\"font-semibold italic\">Ouverture – Fermeture</p></div><div class=\"space-y-4\"><div class=\"flex justify-between items-center\"><p>Du 1er septembre au 31 mars</p><p>7h30 – 18 h 30</p></div><div class=\"flex justify-between items-center\"><p>Du 1er avril au 30 juin</p><p>7h 30 – 20 h 30</p></div><div class=\"flex justify-between items-center\"><p>Du 1er juillet au 31 août</p><p>7h 00 – 22 h 30</p></div></div></div>",
-      "images": [
-        "media/serie-09/q7.png"
-      ],
+      "images": [],
       "question": "Quand peut-on se promener dans le parc après 18 h 30 ?",
       "options": {
         "A": "En décembre",
@@ -200,9 +186,7 @@
       "points": 9,
       "text": "Tarif exceptionnel réservé aux lecteurs du Direct Montpellier\nWeek-end du goût !\nOffrez-vous une nuit avec dîner + petit-déjeuner pour 70 €.\nImportant : lors de votre réservation, utilisez le code de promotion « DIRECT » pour bénéficier de cette offre.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-4\">Tarif exceptionnel réservé aux lecteurs du Direct&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Montpellier</span></p>\n  <p class=\"font-semibold italic text-center mb-6\">Week-end du goût !</p>\n  <p class=\"mb-4\">Offrez-vous une nuit avec dîner + petit-déjeuner pour 70 €.</p>\n  <p class=\"mb-4\"><u>Important</u> : lors de votre réservation, utilisez le code de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">promotion « DIRECT » pour bénéficier de cette offre.</span></p>\n</div>",
-      "images": [
-        "media/serie-09/q8.png"
-      ],
+      "images": [],
       "question": "Que propose cette publicité ?",
       "options": {
         "A": "Un court séjour touristique",
@@ -226,9 +210,7 @@
       "points": 9,
       "text": "Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur le manque de saveur de ce que je mange ?\nJe me rappelle du bon goût des pêches et des abricots ! Je comprends mieux la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur le manque de saveur de ce que je mange&nbsp;?</p><p style=\"text-align: justify;\">Je me rappelle du bon goût des pêches et des abricots&nbsp;! Je comprends mieux la majorité des agriculteurs&nbsp;: ils ne mangeraient pas ce qu’ils vendent, c’est fou&nbsp;! J’ai apprécié d’avoir le point de vue des différentes personnes concernées&nbsp;: agriculteurs, consommateurs, enseignants, cuisiniers.</p></div>",
-      "images": [
-        "media/serie-09/q9.png"
-      ],
+      "images": [],
       "question": "Quel est le thème du documentaire ?",
       "options": {
         "A": "L’alimentation",
@@ -254,9 +236,7 @@
       "points": 9,
       "text": "Lundi 20 juin\nMme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi. Pour avoir un rendez-vous, vous pourrez la contacter demain à partir de 14 heures. Merci de votre compréhension.",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-bold italic underline\">Lundi 20 juin</p></div><p class=\"text-left font-normal\" style=\"text-align: justify;\">Mme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi. Pour avoir un rendez-vous, vous pourrez la contacter demain à partir de 14 heures. Merci de votre compréhension.</p></div>",
-      "images": [
-        "media/serie-09/q10.png"
-      ],
+      "images": [],
       "question": "Quand Madame Rico sera-t-elle disponible ?",
       "options": {
         "A": "Dans la journée",
@@ -280,9 +260,7 @@
       "points": 15,
       "text": "Vous pratiquez un instrument de musique ?\nVous avez entre 17 et 25 ans ?\nVenez jouer ensemble à la Maison de la jeunesse et de la culture !\nRendez-vous tous les mercredis, entre 15h et 19h.\nEncadrement par nos animateurs.",
       "textHtml": "<div class=\"space-y-4 text-left\"><div class=\"space-y-2 italic font-semibold\"><p style=\"text-align: justify;\">Vous pratiquez un instrument de musique&nbsp;?</p><p style=\"text-align: justify;\">Vous avez entre 17 et 25 ans&nbsp;?</p><p style=\"text-align: justify;\">Venez jouer ensemble à la Maison de la jeunesse et de la culture&nbsp;!</p></div><div class=\"space-y-2 font-normal\"><p style=\"text-align: justify;\">Rendez-vous tous les mercredis, entre 15h et 19h.</p><p style=\"text-align: justify;\">Encadrement par nos animateurs.</p></div></div>",
-      "images": [
-        "media/serie-09/q11.png"
-      ],
+      "images": [],
       "question": "Que peuvent faire les jeunes dans ce centre culturel ?",
       "options": {
         "A": "Apprendre à jouer d’un instrument de musique",
@@ -306,9 +284,7 @@
       "points": 15,
       "text": "Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire, devant les considérations écologiques. Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.\nCet appétit des Français a de quoi rassurer tous ceux qui pouvaient s’inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Selon les résultats d’un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l’épicerie puis la viande. Pour les deux tiers des personnes interrogées, la santé est l’argument prioritaire, devant les considérations écologiques. Ce bond de la vente des produits bio doit beaucoup à l’intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.</p><p style=\"text-align: justify;\">Cet appétit des Français a de quoi rassurer tous ceux qui pouvaient s’inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.</p></div>",
-      "images": [
-        "media/serie-09/q12.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, pourquoi les Français consomment-ils des produits bio ?",
       "options": {
         "A": "Pour éviter de tomber malades",
@@ -332,9 +308,7 @@
       "points": 15,
       "text": "Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le faire découvrir aux autres. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d’en savoir plus.\nEt voilà, j’ai trouvé la radio comme vecteur et j’aime ça, mais je ne suis qu’un simple musicien-animateur.",
       "textHtml": "<div class=\"space-y-6 font-normal text-left\">\n  <p style=\"text-align: justify;\">Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le faire découvrir aux autres. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C’est avant tout une façon d’amener les gens sur son terrain, sur les choses qu’on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d’en savoir plus.</p>\n  <p style=\"text-align: justify;\">Et voilà, j’ai trouvé la radio comme vecteur et j’aime ça, mais je ne suis qu’un simple musicien-animateur.</p>\n</div>",
-      "images": [
-        "media/serie-09/q13.png"
-      ],
+      "images": [],
       "question": "Pour quelle raison cet homme fait-il de la radio ?",
       "options": {
         "A": "C'est son mode de communication favori.",
@@ -359,9 +333,7 @@
       "points": 15,
       "text": "Pousser la porte de la Maison de l’adoption, c’est déjà franchir une étape. On se retrouve au milieu d’autres candidats à l’adoption. Et là, on comprend qu’au-delà de notre propre désir d’enfant, l’intérêt de l’enfant prime.\n« Moi, en tant que représentante de la protection de l’enfance, dit la directrice, je ne suis pas là pour vous trouver un enfant coûte que coûte, mais pour trouver des parents à tous les enfants orphelins ou abandonnés ».",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Pousser la porte de la Maison de l’adoption, c’est déjà franchir une étape. On se retrouve au milieu d’autres candidats à l’adoption. Et là, on comprend qu’au-delà de notre propre désir d’enfant, l’intérêt de l’enfant prime.</p><p style=\"text-align: justify;\">«&nbsp;Moi, en tant que représentante de la protection de l’enfance, dit la directrice, je ne suis pas là pour vous trouver un enfant coûte que coûte, mais pour trouver des parents à tous les enfants orphelins ou abandonnés&nbsp;».</p></div>",
-      "images": [
-        "media/serie-09/q14.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de cet établissement ?",
       "options": {
         "A": "Aider les couples en mal d’enfant",
@@ -385,9 +357,7 @@
       "points": 15,
       "text": "Les Français aiment lire, mais restent encore très attachés au papier. C’est pourquoi, afin de faire connaître les nouveaux supports de lecture, 1100 liseuses sont disponibles dans les bibliothèques de Paris, et des tablettes sont aussi proposées en libre accès. Elles sont réparties dans l’ensemble des bibliothèques de prêt de la ville : de 2 à 50 selon la fréquentation de l’établissement.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Les Français aiment lire, mais restent encore très attachés au papier. C’est pourquoi, afin de faire connaître les nouveaux supports de lecture, 1100 liseuses sont disponibles dans les bibliothèques de Paris, et des tablettes sont aussi proposées en libre accès. Elles sont réparties dans l’ensemble des bibliothèques de prêt de la ville : de 2 à 50 selon la fréquentation de l’établissement.</p></div>",
-      "images": [
-        "media/serie-09/q15.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on dans ce texte ?",
       "options": {
         "A": "La mairie de Paris va essayer de s’opposer aux livres électroniques",
@@ -412,9 +382,7 @@
       "points": 15,
       "text": "Historien de formation, gros consommateur de littérature et de bandes dessinées depuis l’adolescence, j’ai traversé une drôle de crise vers l’âge de quarante ans. Durant plus de cinq ans, je me suis mis à lire des livres de grammaire de langues étrangères et j’ai cessé de lire autre chose. Aujourd’hui, la crise est un peu passée, mais je continue à consommer beaucoup plus de grammaire de langues rares et lointaines que de romans.",
       "textHtml": "<p class=\"text-left leading-relaxed space-y-0\"><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Historien de formation, gros consommateur de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">littérature et de bandes dessinées depuis&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’adolescence, j’ai traversé une drôle de crise vers&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’âge de quarante ans. Durant plus de cinq ans, je&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">me suis mis à lire des livres de grammaire de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">langues étrangères et j’ai cessé de lire autre chose.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Aujourd’hui, la crise est un peu passée, mais je&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">continue à consommer beaucoup plus de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">grammaire de langues rares et lointaines que de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">romans.</span></div></p>",
-      "images": [
-        "media/serie-09/q16.png"
-      ],
+      "images": [],
       "question": "Que nous apprend l’auteur de ce texte ?",
       "options": {
         "A": "Il a appris plusieurs langues avec des manuels",
@@ -439,9 +407,7 @@
       "points": 15,
       "text": "Expéditeur : Philippe Tassi\nDestinataire : Maud Lenay\nObjet : Inscription en master.\nPièce jointe : Dossier d’inscription.pdf\nMademoiselle Lenay,\nSuite à votre appel téléphonique concernant le master en communication, je vous informe que les prochaines inscriptions auront lieu du 25 mai au 30 juin. Vous trouverez en pièce jointe le dossier d’inscription à nous retourner avec la photocopie de votre dernier diplôme, un CV et une lettre de motivation. N’oubliez pas d’indiquer une adresse électronique : la réponse vous sera communiquée uniquement par courriel. Consultez le site internet www.univ.fr pour toute autre information.\nCordialement,\nPhilippe Tassi,\nResponsable du master",
       "textHtml": "<div class=\"space-y-3 text-left\"><p class=\"font-semibold italic\">Expéditeur : Philippe Tassi</p><p class=\"font-semibold italic\">Destinataire : Maud Lenay</p><p class=\"font-semibold italic\">Objet : Inscription en master.</p><p class=\"font-semibold italic\">Pièce jointe : Dossier d’inscription.pdf</p><p class=\"italic\">Mademoiselle Lenay,</p><p style=\"text-align: justify;\">Suite à votre appel téléphonique concernant le master en communication, je vous informe que les prochaines inscriptions auront lieu du 25 mai au 30 juin. Vous trouverez en pièce jointe le dossier d’inscription à nous retourner avec la photocopie de votre dernier diplôme, un CV et une lettre de motivation. N’oubliez pas d’indiquer une adresse électronique : la réponse vous sera communiquée uniquement par courriel. Consultez le site internet www.univ.fr pour toute autre information.</p><p>Cordialement,</p><p class=\"font-semibold italic\">Philippe Tassi,</p><p class=\"font-semibold italic\">Responsable du master</p></div>",
-      "images": [
-        "media/serie-09/q17.png"
-      ],
+      "images": [],
       "question": "Que devra faire Mademoiselle Lenay pour savoir si sa candidature est retenue ?",
       "options": {
         "A": "Consulter sa boite de réception de courriels",
@@ -465,9 +431,7 @@
       "points": 15,
       "text": "Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer. Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :\n• 1- Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.\n• 2- Vous remplissez le questionnaire allocation logement sur notre site internet.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer. Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :</p>\n  <ol class=\"list-none pl-0 font-bold\">\n    <li class=\"mb-3\">1- <span>Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.</span></li>\n    <li>2- <span>Vous remplissez le questionnaire allocation logement sur notre site internet.</span></li>\n  </ol>\n</div>",
-      "images": [
-        "media/serie-09/q18.png"
-      ],
+      "images": [],
       "question": "À qui s’adresse ce message ?",
       "options": {
         "A": "Aux familles qui ont des factures élevées",
@@ -491,9 +455,7 @@
       "points": 15,
       "text": "Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir : « On recherche une jeune fille, Dora Bruder, 15 ans, 1,55 m, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. » Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir :&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« On recherche une jeune fille, Dora Bruder, 15 ans, 1,55 m, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.</span></p></div>",
-      "images": [
-        "media/serie-09/q19.png"
-      ],
+      "images": [],
       "question": "Que fait l’écrivain dans cet extrait ?",
       "options": {
         "A": "Il cite un extrait d’une œuvre de Modiano",
@@ -518,9 +480,7 @@
       "points": 21,
       "text": "Ralentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme... Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités associatives ou sportives, par exemple.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Ralentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme... Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités associatives ou sportives, par exemple.</p></div>",
-      "images": [
-        "media/serie-09/q20.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif des conseils donnés dans cet article ?",
       "options": {
         "A": "Améliorer les capacités physiques",
@@ -546,9 +506,7 @@
       "points": 21,
       "text": "Madame Bertrand,\nJe vous écris suite à votre message électronique du 13 avril dernier au sujet de l’offre d’emploi n°23. Votre formation universitaire et votre expérience nous semblent particulièrement intéressantes. M. Martin, attaché culturel de l’ambassade de France, accepte de vous recevoir pour un entretien au consulat de New York pour discuter avec vous des possibilités d’emploi. Je suis à votre disposition pour envisager ensemble quelques dates.\nLaetitia Xavel\nSecrétariat du service culturel",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Madame Bertrand,</p><p style=\"text-align: justify;\">Je vous écris suite à votre message électronique du 13 avril dernier au sujet de l’offre d’emploi n°23. Votre formation universitaire et votre expérience nous semblent particulièrement intéressantes. M. Martin, attaché culturel de l’ambassade de France, accepte de vous recevoir pour un entretien au consulat de New York pour discuter avec vous des possibilités d’emploi. Je suis à votre disposition pour envisager ensemble quelques dates.</p><div class=\"space-y-1\"><p class=\"font-semibold italic\">Laetitia Xavel</p><p class=\"font-semibold italic text-right\">Secrétariat du service culturel</p></div></div>",
-      "images": [
-        "media/serie-09/q21.png"
-      ],
+      "images": [],
       "question": "Quel est le but de ce message ?",
       "options": {
         "A": "Annoncer la signature d’un accord de coopération",
@@ -572,9 +530,7 @@
       "points": 21,
       "text": "La voie est libre pour la maire de Paris, mais pas sans embûches.\nDécidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira « à des phénomènes de congestion inquiétants en cas d’urgence. »",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">La voie est libre pour la maire de Paris, mais pas sans embûches.</p><p style=\"text-align: justify;\">Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d’ici 2020, elle n’entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d’alarme, car le projet municipal met en péril la capacité d’intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. Sans nier l’intérêt certain d’une piste cyclable, il estime que restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira «&nbsp;à des phénomènes de congestion inquiétants en cas d’urgence.&nbsp;»</p></div>",
-      "images": [
-        "media/serie-09/q22.png"
-      ],
+      "images": [],
       "question": "Que reproche le préfet de police au projet de la maire de Paris ?",
       "options": {
         "A": "Il néglige les commerces dans les rues piétonnes",
@@ -599,9 +555,7 @@
       "points": 21,
       "text": "Le smartphone participe à l’entretien d’un lien pathologique\nde plus en plus répandu : le désir de mainmise des parents\nsur les adolescents. La crise d’adolescence confronte les\nparents au désir d’autonomie de l’adolescent et les oblige à\nfaire le deuil de leur position de parent. Cela suppose qu’ils\nlâchent prise et fassent confiance à leur enfant. Mais de\nplus en plus de parents souhaitent que leur ado reste à la\nmaison. Le smartphone, qui permet de rester en lien avec\nses copains, arrange donc les parents.",
       "textHtml": "<p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">Le smartphone participe à l’entretien d’un lien pathologique</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">de plus en plus répandu : le désir de mainmise des parents</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">sur les adolescents. La crise d’adolescence confronte les</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">parents au désir d’autonomie de l’adolescent et les oblige à</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">faire le deuil de leur position de parent. Cela suppose qu’ils</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">lâchent prise et fassent confiance à leur enfant. Mais de</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">plus en plus de parents souhaitent que leur ado reste à la</p><p class=\"text-left font-normal mb-4\" style=\"text-align: justify;\">maison. Le smartphone, qui permet de rester en lien avec</p><p class=\"text-left font-normal\" style=\"text-align: justify;\">ses copains, arrange donc les parents.</p>",
-      "images": [
-        "media/serie-09/q23.png"
-      ],
+      "images": [],
       "question": "Quel constat fait l’auteur à propos des smartphones ?",
       "options": {
         "A": "Ils éloignent les jeunes du monde des adultes.",
@@ -628,9 +582,7 @@
       "points": 21,
       "text": "Dans le monde de l’éducation, la mode est au « Ludique »\nPas une description d’un nouveau matériel informatique sans l’utilisation de cet adjectif miraculeux. N’ayant rien de mieux à offrir, les publications insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d’exercices et à l’ennui qu’ils suscitent. En changeant l’apparence, on suscitera l’intérêt et la réussite sera assurée. La rééducation risque d’être perçue comme la modernisation de la pédagogie sans autre questionnement sur l’échec de la pédagogie traditionnelle.",
       "textHtml": "<div class=\"text-center mb-4\">\n  <p class=\"font-semibold italic mb-2\">Dans le monde de l’éducation, la mode est au&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« Ludique »</span></p>\n</div>\n<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Pas une description d’un nouveau matériel informatique sans l’utilisation de cet adjectif miraculeux. N’ayant rien de mieux à offrir, les publications insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d’exercices et à l’ennui qu’ils suscitent. En changeant l’apparence, on suscitera l’intérêt et la réussite sera assurée. La rééducation risque d’être perçue comme la modernisation de la pédagogie sans autre questionnement sur l’échec de la pédagogie traditionnelle.</p>",
-      "images": [
-        "media/serie-09/q24.png"
-      ],
+      "images": [],
       "question": "Que reproche l’auteur du texte à la mode du ludique ?",
       "options": {
         "A": "Elle demande des connaissances techniques poussées.",
@@ -654,9 +606,7 @@
       "points": 21,
       "text": "Suite au peu d’intérêt porté à la formation professionnelle à Montréal, cinq comités scolaires ont décidé de lancer un projet pour encourager les élèves à choisir cette voie plutôt que celle des études longues. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires ! » a rappelé Antonio Bernardelli, l’un des principaux créateurs du projet.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Suite au peu d’intérêt porté à la formation professionnelle à Montréal, cinq comités scolaires ont décidé de lancer un projet pour encourager les élèves à choisir cette voie plutôt que celle des études longues. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires ! » a rappelé Antonio Bernardelli, l’un des principaux créateurs du projet.</p>\n</div>",
-      "images": [
-        "media/serie-09/q25.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de ce guide ?",
       "options": {
         "A": "Faire la promotion de l’apprentissage d’un métier auprès des jeunes",
@@ -680,9 +630,7 @@
       "points": 21,
       "text": "Longtemps délaissées, les algues semblent peu à peu séduire les Consommateurs\nEn raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, leur consommation est en progression. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cocaul. Pas sûr. « Malgré » leurs bienfaits nutritionnels, leur consommation restera sans doute limitée », estime ce nutritionniste.",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-semibold italic\">Longtemps délaissées, les algues semblent peu à peu séduire les Consommateurs</p></div><p class=\"text-left font-normal\" style=\"text-align: justify;\">En raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, leur consommation est en progression. «&nbsp;Les Occidentaux sont-ils prêts à en faire un produit courant ?&nbsp;» questionne le docteur Arnaud Cocaul. Pas sûr. «&nbsp;Malgré&nbsp;» leurs bienfaits nutritionnels, leur consommation restera sans doute limitée&nbsp;», estime ce nutritionniste.</p></div>",
-      "images": [
-        "media/serie-09/q26.png"
-      ],
+      "images": [],
       "question": "Quelle place occupent les algues en France ?",
       "options": {
         "A": "Elles font partie de la gastronomie régionale",
@@ -706,9 +654,7 @@
       "points": 21,
       "text": "Renaissance : un mot porteur de sens à de nombreux égards\nHistoriquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente.\nUn retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour la nouvelle collection.\nC’est aussi l’énergie nouvelle, un regain de vitalité. Avec une ligne plus urbaine, hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leur mesure pour affronter l’hiver avec sourire et imagination.",
       "textHtml": "<div class=\"space-y-3 text-left\"><p class=\"font-semibold italic\" style=\"text-align: center;\">Renaissance : un mot porteur de sens à de nombreux égards</p><p style=\"text-align: justify;\">Historiquement, elle symbolise le passage vers une ère nouvelle, créatrice, effervescente.</p><p style=\"text-align: justify;\">Un retour aux sources et des artistes humanistes nourris par l’idée de temps nouveaux faits d’espoir et de confiance en l’homme. Ces multiples lectures ont été source d’inspiration pour la nouvelle collection.</p><p style=\"text-align: justify;\">C’est aussi l’énergie nouvelle, un regain de vitalité. Avec une ligne plus urbaine, hommes et femmes trouveront dans des coupes près du corps aux couleurs toniques des tenues à leur mesure pour affronter l’hiver avec sourire et imagination.</p></div>",
-      "images": [
-        "media/serie-09/q27.png"
-      ],
+      "images": [],
       "question": "D’où est tiré ce texte ?",
       "options": {
         "A": "D’un catalogue de styliste",
@@ -733,9 +679,7 @@
       "points": 21,
       "text": "Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes. De nombreuses observations similaires prouvent que les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions. Par exemple, elles exploitent notre préférence innée pour le sucre, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.",
       "textHtml": "<div class=\"space-y-4 leading-relaxed\">\n  <p class=\"text-left\" style=\"text-align: justify;\"><b>Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ?</b> Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes. De nombreuses observations similaires prouvent que les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions. Par exemple, elles exploitent notre préférence innée pour le sucre, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.</p>\n</div>",
-      "images": [
-        "media/serie-09/q28.png"
-      ],
+      "images": [],
       "question": "Que dénonce l’auteur de cet article ?",
       "options": {
         "A": "La manipulation des clients par les industriels.",
@@ -761,9 +705,7 @@
       "points": 21,
       "text": "L’abandon de l’énergie nucléaire ne peut s’entreprendre sur la base de motivations uniquement idéologiques et politiques. La question de la substitution des énergies doit être posée préalablement et particulièrement pour la filière bois. Cette dernière, à condition d’y être préparée, a vraisemblablement les moyens d’assurer une partie importante de la transition énergétique au moment de l’arrêt progressif des centrales nucléaires. Dans le cas contraire, la sortie du nucléaire pourrait s’apparenter, contrairement à l’idée communément admise, à un mal pour un mal.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">L’abandon de l’énergie nucléaire ne peut s’entreprendre sur la base de motivations uniquement idéologiques et politiques. La question de la substitution des énergies doit être posée préalablement et particulièrement pour la filière bois.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Cette dernière, à condition d’y être préparée, a vraisemblablement les moyens d’assurer une partie importante de la transition énergétique au moment de l’arrêt progressif des centrales nucléaires.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Dans le cas contraire, la sortie du nucléaire pourrait s’apparenter, contrairement à l’idée communément admise, à un mal pour un mal.</span></p>\n</div>",
-      "images": [
-        "media/serie-09/q29.png"
-      ],
+      "images": [],
       "question": "Quelle est l’idée développée par l’auteur ?",
       "options": {
         "A": "Le recours à l’énergie nucléaire sera toujours indispensable",
@@ -789,9 +731,7 @@
       "points": 26,
       "text": "Ils sont dix et ils sont “dys”. Comme dyslexiques, dysphasiques...\nÂgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans une classe intégrée, entourés d’une équipe de professionnels. « Les enfants ne suivent pas une formation classique, mais, durant quatre ans, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise ».\nAu sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à certaines activités et projets en commun (cours de sport, sorties...)",
       "textHtml": "<div class=\"space-y-3 text-left font-normal leading-relaxed\">\n  <p><b>Ils sont dix et ils sont “dys”. Comme dyslexiques, dysphasiques...</b></p>\n  <p style=\"text-align: justify;\">Âgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans une classe intégrée, entourés d’une équipe de professionnels. « Les enfants ne suivent pas une formation classique, mais, durant quatre ans, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise ».</p>\n  <p style=\"text-align: justify;\">Au sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à certaines activités et projets en commun (cours de sport, sorties...)</p>\n</div>",
-      "images": [
-        "media/serie-09/q30.png"
-      ],
+      "images": [],
       "question": "Que peuvent faire ces jeunes grâce à ce projet ?",
       "options": {
         "A": "Guérir de leurs troubles du langage",
@@ -816,9 +756,7 @@
       "points": 26,
       "text": "Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.\nHistoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef, avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons. »\nDès ses débuts, sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.</p><p style=\"text-align: justify;\">Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef, avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons. »</p><p style=\"text-align: justify;\">Dès ses débuts, sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant.</p></div>",
-      "images": [
-        "media/serie-09/q31.png"
-      ],
+      "images": [],
       "question": "D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?",
       "options": {
         "A": "Sa connaissance des médias",
@@ -843,9 +781,7 @@
       "points": 26,
       "text": "Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale, mais aussi que les risques d’excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement ». Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous le montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\">Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale, mais aussi que les risques d’excès se profilent. «&nbsp;Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement&nbsp;». Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges. «&nbsp;Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous le montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique&nbsp;», conseille-t-il.</p></div>",
-      "images": [
-        "media/serie-09/q32.png"
-      ],
+      "images": [],
       "question": "Que préconise le médecin aux parents ?",
       "options": {
         "A": "De participer à l’exploration du monde numérique",
@@ -870,9 +806,7 @@
       "points": 26,
       "text": "C’est un joli coup de peintre… avant fermeture !\nLe vieil hôpital psychiatrique du Mans, construit en 1828, est classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été investi par des artistes, l’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1000 m² ont été occupés par une soixantaine d’artistes : musiciens, peintres, sculpteurs, photographes…, tous prêts à accueillir des visiteurs, des curieux. L’objectif, non avoué, est de prouver que la culture est à sa place partout.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold italic underline\">C’est un joli coup de peintre… avant fermeture !</p></div><div class=\"space-y-3 text-left font-normal\"><p style=\"text-align: justify;\">Le vieil hôpital psychiatrique du Mans, construit en 1828, est classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été investi par des artistes, l’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1000 m² ont été occupés par une soixantaine d’artistes : musiciens, peintres, sculpteurs, photographes…, tous prêts à accueillir des visiteurs, des curieux. L’objectif, non avoué, est de prouver que la culture est à sa place partout.</p></div>",
-      "images": [
-        "media/serie-09/q33.png"
-      ],
+      "images": [],
       "question": "Que cherche à faire le collectif « Espace provisoire » ?",
       "options": {
         "A": "Convertir les lieux en maison de culture",
@@ -896,9 +830,7 @@
       "points": 26,
       "text": "Je ne connais pas son prénom, mais il y a dans les Alpes, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir l’acoustique d’un cirque rocheux. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Je ne connais pas son prénom, mais il y a dans les Alpes, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l’applaudissiez pas, pour vous permettre de ressentir l’acoustique d’un cirque rocheux. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l’écorce terrestre.</p></div>",
-      "images": [
-        "media/serie-09/q34.png"
-      ],
+      "images": [],
       "question": "Où exerce la personne décrite ?",
       "options": {
         "A": "Dans un centre de relaxation",
@@ -924,9 +856,7 @@
       "points": 26,
       "text": "Le discours écologique actuel est très factuel, « pratico-pratique », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour laquelle l’écologie politique ne rallie pas tant que ça.\nSi on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait « d’environnement » et de « développement durable ». Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Le discours écologique actuel est très factuel, <span class=\"font-semibold italic\">« pratico-pratique »</span>, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour laquelle l’écologie politique ne rallie pas tant que ça.</p>\n  <p style=\"text-align: justify;\">Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait <span>« d’environnement »</span> et de <span>« développement durable »</span>. Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.</p>\n</div>",
-      "images": [
-        "media/serie-09/q35.png"
-      ],
+      "images": [],
       "question": "Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?",
       "options": {
         "A": "Il apaise les tensions de la société.",
@@ -951,9 +881,7 @@
       "points": 33,
       "text": "On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.\nAu fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.",
       "textHtml": "<div class=\"text-left leading-relaxed space-y-4\"><p style=\"text-align: justify;\">On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire.</p><p style=\"text-align: justify;\">Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.</p></div>",
-      "images": [
-        "media/serie-09/q36.png"
-      ],
+      "images": [],
       "question": "Que souligne cette exposition sur Paul Cézanne ?",
       "options": {
         "A": "L’influence de ses contemporains",
@@ -978,9 +906,7 @@
       "points": 33,
       "text": "Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des « super-plants » avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des «&nbsp;super-plants&nbsp;» avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.</p></div>",
-      "images": [
-        "media/serie-09/q37.png"
-      ],
+      "images": [],
       "question": "Sur quel point porte le scepticisme du journaliste ?",
       "options": {
         "A": "La capacité des plantes à nettoyer les sols.",
@@ -1005,9 +931,7 @@
       "points": 33,
       "text": "Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas internet et leur progéniture pas de portable. Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour. Maintenant, nous savons qu’il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde, plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Une époque inimaginable pour un enfant d’aujourd’hui : ce temps où les parents n’avaient pas internet et leur progéniture pas de portable. Les parents les plus au fait s’informaient sur le monde une, voire deux fois par jour. Maintenant, nous savons qu’il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l’autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde, plus grand, immense même, tissé de rencontres improbables et d’opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.</p>\n</div>",
-      "images": [
-        "media/serie-09/q38.png"
-      ],
+      "images": [],
       "question": "Que constate ce journaliste ?",
       "options": {
         "A": "La dégradation des relations sociales à cause d’Internet.",
@@ -1032,9 +956,7 @@
       "points": 33,
       "text": "Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur quelques vers de Paul Eluard, livrant leur vision originale de son univers poétique. S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série En sortant de l’école met en lumière l’œuvre d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul et incontournable poème Liberté. Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur quelques vers de Paul Eluard, livrant leur vision originale de son univers poétique. S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série En sortant de l’école met en lumière l’œuvre d’un « apparenté surréaliste » dont la notoriété est souvent, hélas, réduite au seul et incontournable poème Liberté. Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.</p>\n</div>",
-      "images": [
-        "media/serie-09/q39.png"
-      ],
+      "images": [],
       "question": "Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?",
       "options": {
         "A": "Il constitue une création artistique novatrice",

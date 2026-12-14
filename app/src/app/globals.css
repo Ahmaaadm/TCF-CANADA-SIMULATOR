@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Classes used inside the scraped document HTML, collected by scripts/doc-classes.mjs (predev/prebuild). */
+/* Classes used inside the scraped document HTML, collected by scripts/sync-data.mjs (predev/prebuild). */
 @source "./doc-classes.generated.txt";
 
 @theme {

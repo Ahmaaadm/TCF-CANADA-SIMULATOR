@@ -247,7 +247,7 @@ export function ExamApp({ series }: { series: Series }) {
     );
   }
 
-  const imageSrc = q.images[0] ? `/${q.images[0]}` : (q.imageFallbackUrl ?? null);
+  const imageSrc = q.images[0] ? `/${q.images[0]}` : null;
   const lowTime = remaining < 5 * 60_000;
 
   return (

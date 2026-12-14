@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Paul,\nM. Redon a téléphoné. Il Ne vient pas aujourd’hui Car il a la grippe.",
       "textHtml": "<div class=\"italic font-normal text-left space-y-4\"><p>Paul,</p><p style=\"text-align: justify;\">M. Redon a téléphoné. Il Ne vient pas aujourd’hui Car il a la grippe.</p></div>",
-      "images": [
-        "media/serie-10/q1.png"
-      ],
+      "images": [],
       "question": "Pourquoi est-ce que M. Redon annule son rendez-vous ?",
       "options": {
         "A": "Il a perdu ses papiers",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "ATTENTION !\nDu 10 avril au 15 septembre, les ascenseurs de votre station de métro sont en réparation. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-normal italic underline\">ATTENTION&nbsp;!</p></div><p class=\"text-left\" style=\"text-align: justify;\">Du 10 avril au 15 septembre, les ascenseurs de votre station de métro sont en réparation. Pour faciliter vos déplacements, les installations changent. Pendant les travaux, prenez l’escalier à droite des guichets.</p></div>",
-      "images": [
-        "media/serie-10/q2.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui est fermé du 10 avril au 15 septembre ?",
       "options": {
         "A": "L’escalier",
@@ -66,9 +62,7 @@
       "points": 3,
       "text": "AU CLUB DES ENFANTS\nCINÉ- GOÛTER\nSAMEDI 16 HEURES - SALLE DES JOUETS.\n« L’HISTOIRE SANS FIN »\n(DE W. PETERSEN) – 1 H 35",
       "textHtml": "<div class=\"space-y-3 text-left\"><p class=\"font-normal\">AU CLUB DES ENFANTS</p><p class=\"font-bold italic\">CINÉ- GOÛTER</p><p class=\"font-normal\">SAMEDI 16 HEURES - SALLE DES JOUETS.</p><p class=\"font-bold italic\">«&nbsp;L’HISTOIRE SANS FIN&nbsp;»</p><p class=\"font-normal\">(DE W. PETERSEN) – 1 H 35</p></div>",
-      "images": [
-        "media/serie-10/q3.png"
-      ],
+      "images": [],
       "question": "Que propose le club des enfants ce samedi ?",
       "options": {
         "A": "D’écouter une histoire",
@@ -93,9 +87,7 @@
       "points": 3,
       "text": "Pascal,\nnous sommes en réunion sur la publicité du jus de fruit Koj. C’est en salle 20.\nJean",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Pascal,</p><p style=\"text-align: justify;\">nous sommes en réunion sur la publicité du jus de fruit Koj. C’est en salle 20.</p><p class=\"font-bold italic\">Jean</p></div>",
-      "images": [
-        "media/serie-10/q4.png"
-      ],
+      "images": [],
       "question": "Où est Jean ?",
       "options": {
         "A": "Dans un café",
@@ -119,9 +111,7 @@
       "points": 9,
       "text": "De : Société BALY INFORMATIQUE\nÀ : Monsieur Lefort\nObjet : Printemps des conférences – Lyon\nMonsieur,\nUne voiture de notre société va nous attendre à votre arrivée à l’aéroport (porte-F) pour vous conduire au Palais des Congrès.\nCordialement,\nMme Deor",
       "textHtml": "<div class=\"space-y-4 italic text-left\"><p class=\"font-semibold\">De : Société BALY INFORMATIQUE</p><p class=\"font-semibold\">À : Monsieur Lefort</p><p class=\"font-semibold\">Objet : Printemps des conférences – Lyon</p><p>Monsieur,</p><div class=\"not-italic space-y-3\"><p style=\"text-align: justify;\">Une voiture de notre société va nous attendre à votre arrivée à l’aéroport (porte-F) pour vous conduire au Palais des Congrès.</p><p>Cordialement,</p></div><p class=\"font-semibold\">Mme Deor</p></div>",
-      "images": [
-        "media/serie-10/q5.png"
-      ],
+      "images": [],
       "question": "Comment est-ce que M. Lefort va aller au palais des Congrès ?",
       "options": {
         "A": "Avec Mme Deor",
@@ -145,9 +135,7 @@
       "points": 9,
       "text": "Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine.\nVeuillez nous excuser pour le bruit.\nM. et Mme Garnier\n7 janvier, rue du Général Leclerc Appt. 307",
       "textHtml": "<div class=\"space-y-8\">\n  <p class=\"text-left font-normal\">Nous avons prévu quelques réparations&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans l’appartement à la fin de la semaine.&nbsp;</span></p><p class=\"text-left font-normal\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Veuillez nous excuser pour le bruit.</span></p>\n  <div class=\"pt-4 space-y-4 italic font-semibold text-left\">\n    <p>M. et Mme Garnier</p>\n    <p>7 janvier, rue du Général Leclerc&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Appt. 307</span></p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-10/q6.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que M. et Mme Garnier écrivent à leurs voisins ?",
       "options": {
         "A": "Ils vont bientôt déménager",
@@ -172,9 +160,7 @@
       "points": 9,
       "text": "Adèle,\nN’oublie pas l’anniversaire de Raphaël ! On pourrait partir vers 19h et aller ensemble chez lui : où est-ce qu’on se retrouve ? Si tu ne peux pas venir finalement, Appelle-moi !\nBonne journée,\nCamille",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\"><i>Adèle,</i></p><p style=\"text-align: justify;\">N’oublie pas l’anniversaire de Raphaël ! On pourrait partir vers 19h et aller ensemble chez lui : où est-ce qu’on se retrouve ? Si tu ne peux pas venir finalement, Appelle-moi !</p><p style=\"text-align: justify;\">Bonne journée,</p><p class=\"font-bold italic\">Camille</p></div>",
-      "images": [
-        "media/serie-10/q7.png"
-      ],
+      "images": [],
       "question": "Pourquoi est-ce que Camille écrit ce message à Adèle ?",
       "options": {
         "A": "Pour acheter un cadeau avec elle.",
@@ -198,9 +184,7 @@
       "points": 9,
       "text": "Chers étudiants,\nNous avons le plaisir de vous informer que notre centre vous offre 10 % sur le prix de ses cours de français. Vous pouvez bénéficier de cette offre spéciale pour un stage d’une ou plusieurs semaines de juin à septembre.\nVous trouverez le calendrier et le programme des formations sur notre site : www.coursdefrançais.org\nCordialement,\nLa responsable des cours",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Chers étudiants,</p><p style=\"text-align: justify;\">Nous avons le plaisir de vous informer que notre centre vous offre 10 % sur le prix de ses cours de français.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Vous pouvez bénéficier de cette offre spéciale pour un stage d’une ou plusieurs semaines de juin à septembre.</span></p><p style=\"text-align: justify;\">Vous trouverez le calendrier et le programme des formations sur notre site : <span class=\"text-sky-500 underline\">www.coursdefrançais.org</span></p><p style=\"text-align: justify;\">Cordialement,</p><p class=\"font-semibold italic\">La responsable des cours</p></div>",
-      "images": [
-        "media/serie-10/q8.png"
-      ],
+      "images": [],
       "question": "Dans ce message, que propose-t-on aux étudiants ?",
       "options": {
         "A": "Une formation adaptée pendant les vacances.",
@@ -225,9 +209,7 @@
       "points": 9,
       "text": "L’Union européenne va offrir une « carte jeune » aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">L’Union européenne va offrir une «&nbsp;carte jeune&nbsp;» aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.</p></div>",
-      "images": [
-        "media/serie-10/q9.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui est proposé aux jeunes Européens ?",
       "options": {
         "A": "Des visites de musées.",
@@ -251,9 +233,7 @@
       "points": 9,
       "text": "Chers collègues,\nNous vous informons que la réunion parents-professeurs des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. Votre présence est obligatoire.\nLa direction du lycée",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Chers collègues,</p><p style=\"text-align: justify;\">Nous vous informons que la réunion parents-professeurs des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi. Votre présence est obligatoire.</p><p class=\"font-bold italic\">La direction du lycée</p></div>",
-      "images": [
-        "media/serie-10/q10.png"
-      ],
+      "images": [],
       "question": "À qui est adressé ce message ?",
       "options": {
         "A": "Aux élèves",
@@ -278,9 +258,7 @@
       "points": 15,
       "text": "Pierre,\nCe soir, je rentre tard. Peux-tu acheter du pain et du fromage pour le dîner ?\nAnne",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Pierre,</p><p style=\"text-align: justify;\">Ce soir, je rentre tard. Peux-tu acheter du pain et du fromage pour le dîner ?</p><p class=\"font-bold italic\">Anne</p></div>",
-      "images": [
-        "media/serie-10/q11.png"
-      ],
+      "images": [],
       "question": "Que doit faire Pierre ?",
       "options": {
         "A": "Aller chercher Anne",
@@ -304,9 +282,7 @@
       "points": 15,
       "text": "Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées.\nCes chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement. Avant, il fallait rester immobile et écouter ; aujourd’hui, les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration. Il renforce également la construction musculaire.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées.</p>\n  <p style=\"text-align: justify;\">Ces chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement. Avant, il fallait rester immobile et écouter ; aujourd’hui, les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration. Il renforce également la construction musculaire.</p>\n</div>",
-      "images": [
-        "media/serie-10/q12.png"
-      ],
+      "images": [],
       "question": "Pourquoi a-t-on remplacé le mobilier des écoles allemandes ?",
       "options": {
         "A": "Pour accueillir des élèves handicapés.",
@@ -331,9 +307,7 @@
       "points": 15,
       "text": "Un salon automobile est un lieu de rêve, mais pas le salon de cette année. Voici mon classement des modèles les plus laids :\n• La V210 : un aspirateur sur quatre roues.\n• La Tata Aria : pas chère, mais pas belle non plus.\n• Le cabriolet Aurus : plus large que haut.\nVivement l’année prochaine !",
       "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\">Un salon automobile est un lieu de rêve, mais pas le salon de cette année. Voici mon classement des modèles les plus laids :</p><ol class=\"list-decimal pl-8 space-y-2 font-semibold italic\"><li>La V210 : un aspirateur sur quatre roues.</li><li>La Tata Aria : pas chère, mais pas belle non plus.</li><li>Le cabriolet Aurus : plus large que haut.</li></ol><p class=\"text-center font-semibold italic\">Vivement l’année prochaine !</p></div>",
-      "images": [
-        "media/serie-10/q13.png"
-      ],
+      "images": [],
       "question": "Quel est le problème de ces voitures ?",
       "options": {
         "A": "Leur couleur",
@@ -359,9 +333,7 @@
       "points": 15,
       "text": "Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. L’étude chiffre cette « chute de productivité » à 12,4 %.\nConcrètement, l’utilisation personnelle d’internet au travail coûterait 26 jours par an à l’entreprise, soit près d’un mois de travail !\nEn comparant les catégories de sites les plus consultés entre 2010 et 2011, on remarque que les sites de jeux en ligne gagnent 5 %, tandis que la vidéo progresse, elle, de 13 %.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Selon une étude, les salariés passent chaque jour en moyenne une heure et demie à surfer au bureau et consacrent un peu plus d’une demi-heure à un usage professionnel, contre 53 minutes à des fins personnelles. L’étude chiffre cette « chute de productivité » à 12,4 %.</p><p style=\"text-align: justify;\">Concrètement, l’utilisation personnelle d’internet au travail coûterait 26 jours par an à l’entreprise, soit près d’un mois de travail&nbsp;!</p><p style=\"text-align: justify;\">En comparant les catégories de sites les plus consultés entre 2010 et 2011, on remarque que les sites de jeux en ligne gagnent 5 %, tandis que la vidéo progresse, elle, de 13 %.</p></div>",
-      "images": [
-        "media/serie-10/q14.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur les salariés qui utilisent internet ?",
       "options": {
         "A": "Ils téléchargent des jeux sur leur poste",
@@ -386,9 +358,7 @@
       "points": 15,
       "text": "Plus de 95% des enfants français disent avoir reçu les consignes parentales de base destinées à encadrer leur navigation sur internet : ne pas se rendre seul à un rendez-vous avec un inconnu, ne pas répondre aux messages de gens qu’ils ne connaissent pas, ne pas dévoiler d’informations privées, comme leur nom, leur adresse, celle de leur école, etc. Mais, dans la réalité, plus d’un enfant sur deux a le sentiment de pouvoir faire ce qu’il veut sur internet sans que ses parents le sachent.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Plus de 95% des enfants français disent avoir reçu les consignes parentales de base destinées à encadrer leur navigation sur internet : ne pas se rendre seul à un rendez-vous avec un inconnu, ne pas répondre aux messages de gens qu’ils ne connaissent pas, ne pas dévoiler d’informations privées, comme leur nom, leur adresse, celle de leur école, etc. Mais, dans la réalité, plus d’un enfant sur deux a le sentiment de pouvoir faire ce qu’il veut sur internet sans que ses parents le sachent.</p>",
-      "images": [
-        "media/serie-10/q15.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, comment la plupart des enfants se comportent-ils avec internet ?",
       "options": {
         "A": "Ils l’utilisent plus que les adultes",
@@ -412,9 +382,7 @@
       "points": 15,
       "text": "L’art et ses modes de production contribuent à sensibiliser les gens au développement durable, commente Élise Morin, créatrice de l’œuvre Waste Land scape composée de vieux CD.\nLe recyclage ça ne se passe pas que dans la poubelle, intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. Les déchets sont partout, on ne peut pas y échapper, on est envahi. Alors pourquoi ne pas m’en servir pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\" style=\"text-align: justify;\">L’art et ses modes de production contribuent à sensibiliser les gens au développement durable, commente Élise Morin, créatrice de l’œuvre Waste Land scape composée de vieux CD.</p><p style=\"text-align: justify;\">Le recyclage ça ne se passe pas que dans la poubelle, intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. Les déchets sont partout, on ne peut pas y échapper, on est envahi. Alors pourquoi ne pas m’en servir pour aller plus loin ? Pour montrer aux gens qu’à un moment, ces questions sur l’environnement vont arriver chez eux.</p></div>",
-      "images": [
-        "media/serie-10/q16.png"
-      ],
+      "images": [],
       "question": "Que proposent ces artistes ?",
       "options": {
         "A": "De diffuser de la musique.",
@@ -439,9 +407,7 @@
       "points": 15,
       "text": "Dans le secteur de la téléphonie mobile, il est indispensable d’avoir des boutiques. On tel possède déjà un petit réseau dans les grandes surfaces. En effet, malgré le développement d’internet, 70 % des ventes se font dans les magasins. Le téléphone mobile étant un objet technique, les clients ont besoin d’avoir quelqu’un en face d’eux qui les rassure, qui leur explique le fonctionnement de l’appareil. Le portable est devenu un objet complexe. Les utilisateurs se sentent plus en confiance lorsqu’on peut leur apporter une aide au moment de l’achat.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Dans le secteur de la téléphonie mobile, il est indispensable d’avoir des boutiques. On tel possède déjà un petit réseau dans les grandes surfaces. En effet, malgré le développement d’internet, 70 % des ventes se font dans les magasins. Le téléphone mobile étant un objet technique, les clients ont besoin d’avoir quelqu’un en face d’eux qui les rassure, qui leur explique le fonctionnement de l’appareil. Le portable est devenu un objet complexe. Les utilisateurs se sentent plus en confiance lorsqu’on peut leur apporter une aide au moment de l’achat.</p></div>",
-      "images": [
-        "media/serie-10/q17.png"
-      ],
+      "images": [],
       "question": "D’après ce document, pourquoi les clients préfèrent-ils acheter leur téléphone en magasin ?",
       "options": {
         "A": "Ils bénéficient d’un meilleur service après-vente",
@@ -466,9 +432,7 @@
       "points": 15,
       "text": "L’expérience « cours le matin, sport l’après-midi », qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l’an dernier ». Ils semblent avoir meilleur appétit et « ils parlent plus de leurs activités avec leurs parents ». Cependant, il n’y a pas d’influence sur la ponctualité, la concentration ou les résultats scolaires ».",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">L’expérience <span class=\"font-bold italic\">«&nbsp;cours le matin, sport l’après-midi&nbsp;»,</span> qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que «&nbsp;la santé de leur enfant a peu varié par rapport à l’an dernier&nbsp;». Ils semblent avoir meilleur appétit et «&nbsp;ils parlent plus de leurs activités avec leurs parents&nbsp;». Cependant, il n’y a pas d’influence sur la ponctualité, la concentration ou les résultats scolaires&nbsp;».</p>",
-      "images": [
-        "media/serie-10/q18.png"
-      ],
+      "images": [],
       "question": "Quels sont les effets de cette expérience ?",
       "options": {
         "A": "Les échanges en famille s'améliorent.",
@@ -492,9 +456,7 @@
       "points": 15,
       "text": "Pipelettes, soyez fières de l’être !\nD’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut libérer les tensions et s’avérer aussi efficace qu’une thérapie ! Papoter avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de nous évader du quotidien et d’établir le contact avec les autres.\nD’autre part, quand les confidences se font plus sérieuses, formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage.",
       "textHtml": "<div class=\"text-center font-semibold italic mb-4\" style=\"text-align: center;\">Pipelettes, soyez fières de l’être !</div><p class=\"text-left mb-2\" style=\"text-align: justify;\">D’après les psychologues, ce charmant défaut n’en est finalement pas un. S’il irrite parfois notre conjoint, le bavardage peut libérer les tensions et s’avérer aussi efficace qu’une thérapie ! Papoter avec sa voisine de table, la gardienne de l’immeuble ou sa coiffeuse, parler de tout et de rien, du beau temps qui s’en va et des vacances qui sont loin, ou encore des dernières tendances de la mode, cela n’a l’air de rien, mais c’est essentiel ! Ces bavardages nous permettent de nous évader du quotidien et d’établir le contact avec les autres.</p><p class=\"text-left\" style=\"text-align: justify;\">D’autre part, quand les confidences se font plus sérieuses, formuler nos soucis ou nos contrariétés nous aide à les relativiser : cela soulage.</p>",
-      "images": [
-        "media/serie-10/q19.png"
-      ],
+      "images": [],
       "question": "D’après ce texte, dans quelle mesure le bavardage est-il positif ?",
       "options": {
         "A": "Il encourage les initiatives",
@@ -519,9 +481,7 @@
       "points": 21,
       "text": "MATCH SÈTE – TOURS\nMercredi 12 novembre\n• Achat des billets aux points de vente habituels : 15 €.\n• Réduction pour les étudiants et les détenteurs de la carte « Famille nombreuse ».\n• Vente aux guichets du stade, le soir même : 20 €.",
       "textHtml": "<div class=\"text-center mb-6\"><p class=\"font-bold italic mb-6\">MATCH SÈTE – TOURS</p><p class=\"font-bold italic\">Mercredi 12 novembre</p></div><ul class=\"list-disc pl-8 space-y-6\"><li>Achat des billets aux points de vente habituels : 15 €.</li><li>Réduction pour les étudiants et les détenteurs de la carte « Famille nombreuse ».</li><li>Vente aux guichets du stade, le soir même : 20 €.</li></ul>",
-      "images": [
-        "media/serie-10/q20.png"
-      ],
+      "images": [],
       "question": "À quelle condition l’acheteur a-t-il un meilleur prix ?",
       "options": {
         "A": "En achetant les billets à l'avance.",
@@ -546,9 +506,7 @@
       "points": 21,
       "text": "Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la ville de Paris recueille l’avis des usagers et des riverains.\nLe traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la ville de Paris recueille l’avis des usagers et des riverains.</p><p style=\"text-align: justify;\">Le traditionnel banc en fonte et bois a-t-il encore de l’avenir au milieu de ce mobilier futuriste ?</p></div>",
-      "images": [
-        "media/serie-10/q21.png"
-      ],
+      "images": [],
       "question": "Quelle est l’originalité de ce projet ?",
       "options": {
         "A": "La priorité donnée à l’aspect écologique.",
@@ -572,9 +530,7 @@
       "points": 21,
       "text": "Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’à celui des chercheurs.\nComme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé. Je ne l’ai jamais regretté.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’on riait beaucoup plus au contact des êtres humains plongés dans la vie qu’à celui des chercheurs.</p><p style=\"text-align: justify;\">Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé. Je ne l’ai jamais regretté.</p></div>",
-      "images": [
-        "media/serie-10/q22.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui a guidé l’auteur dans ses choix professionnels ?",
       "options": {
         "A": "L’attirance pour les études",
@@ -599,9 +555,7 @@
       "points": 21,
       "text": "Changer de métier : éviter les aléas !\nChanger de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies. Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-semibold italic\">Changer de métier : éviter les aléas !</p></div><p class=\"text-left\" style=\"text-align: justify;\">Changer de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s’orienter pour la recherche d’un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies. Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.</p></div>",
-      "images": [
-        "media/serie-10/q23.png"
-      ],
+      "images": [],
       "question": "Que conseille cet article à ceux qui désirent changer de métier ?",
       "options": {
         "A": "D'élargir leurs perspectives professionnelles.",
@@ -625,9 +579,7 @@
       "points": 21,
       "text": "On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.</p>",
-      "images": [
-        "media/serie-10/q24.png"
-      ],
+      "images": [],
       "question": "Quel développement connaît le covoiturage ?",
       "options": {
         "A": "Il devient la solution idéale des voyages organisés à la dernière minute",
@@ -652,9 +604,7 @@
       "points": 21,
       "text": "Les salariés européens seraient 74% à songer à se reconvertir et seuls 8% se déclarent satisfaits de leur carrière. La crise économique actuelle, loin de décourager les aspirants au changement, semble même précipiter les réorientations professionnelles volontaires.\nCe mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’une autre vie est possible est admise dans tous les niveaux de la société.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Les salariés européens seraient 74% à songer à se reconvertir et seuls 8% se déclarent satisfaits de leur carrière. La crise économique actuelle, loin de décourager les aspirants au changement, semble même précipiter les réorientations professionnelles volontaires.</p><p style=\"text-align: justify;\">Ce mouvement est à la fois individuel et social. Certes, l’individu, majeur et responsable, demeure l’acteur principal de sa reconversion. Mais la société, à tant valoriser le changement personnel, transforme le changement professionnel en expérience sociale. L’idée qu’une autre vie est possible est admise dans tous les niveaux de la société.</p></div>",
-      "images": [
-        "media/serie-10/q25.png"
-      ],
+      "images": [],
       "question": "Quel phénomène est associé à la crise économique et décrit dans ce texte ?",
       "options": {
         "A": "La lutte pour le maintien du niveau des salaires",
@@ -679,9 +629,7 @@
       "points": 21,
       "text": "Selon une analyse approfondie réalisée par l’agence d’urbanisation de la région d’Angers, la périurbanisation gagne du terrain. Ce terme un peu technique désigne l’installation à la campagne de personnes qui travaillent en zone urbaine et y reviennent pour différentes activités et services. L’agence mène actuellement une étude sociologique pour mieux comprendre ce qui pousse les habitants à s’éloigner des métropoles. Leurs motivations correspondent souvent au désir d’accéder à la propriété ou de trouver un logement adapté lorsque la famille s’agrandit.",
       "textHtml": "<p class=\"text-left font-normal mb-2\" style=\"text-align: justify;\">Selon une analyse approfondie réalisée par l’agence d’urbanisation de la région d’Angers, la périurbanisation gagne du terrain. Ce terme un peu technique désigne l’installation à la campagne de personnes qui travaillent en zone urbaine et y reviennent pour différentes activités et services. L’agence mène actuellement une étude sociologique pour mieux comprendre ce qui pousse les habitants à s’éloigner des métropoles. Leurs motivations correspondent souvent au désir d’accéder à la propriété ou de trouver un logement adapté lorsque la famille s’agrandit.</p>",
-      "images": [
-        "media/serie-10/q26.png"
-      ],
+      "images": [],
       "question": "Quelle est l’une des caractéristiques des « périurbains » ?",
       "options": {
         "A": "Ils ont une bonne situation financière",
@@ -705,9 +653,7 @@
       "points": 21,
       "text": "En écrivant à la main, chacun trouve sa manière de\ntracer son rythme et choisit son moment et ses mots. Le\nmonde de la communication par textos, lui, est celui\nd’une communication homogène avec la numérisation\ndes échanges, on ne connaît plus l’attente d’une lettre ou\nd’une carte postale. Rendez-vous avec un ami : un SMS\npour prévenir qu’on arrive dans cinq minutes, un autre\ndès qu’on est arrivé, un autre si on est en retard.\nBienvenue dans un monde sans attente, où tous les vides\ndoivent être comblés.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">En écrivant à la main, chacun trouve sa manière de</p><p style=\"text-align: justify;\">tracer son rythme et choisit son moment et ses mots. Le</p><p style=\"text-align: justify;\">monde de la communication par textos, lui, est celui</p><p style=\"text-align: justify;\">d’une communication homogène avec la numérisation</p><p style=\"text-align: justify;\">des échanges, on ne connaît plus l’attente d’une lettre ou</p><p style=\"text-align: justify;\">d’une carte postale. Rendez-vous avec un ami : un SMS</p><p style=\"text-align: justify;\">pour prévenir qu’on arrive dans cinq minutes, un autre</p><p style=\"text-align: justify;\">dès qu’on est arrivé, un autre si on est en retard.</p><p style=\"text-align: justify;\">Bienvenue dans un monde sans attente, où tous les vides</p><p style=\"text-align: justify;\">doivent être comblés.</p></div>",
-      "images": [
-        "media/serie-10/q27.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur la communication numérique ?",
       "options": {
         "A": "Elle appauvrit le lexique courant",
@@ -732,9 +678,7 @@
       "points": 21,
       "text": "Marilyn Monroe\nÉtait une grande actrice et aussi une vraie énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif. Elle voulait que ce soit toujours mieux, toujours plus intense. Elle était en quête d’absolu, ce qui se traduisait à l’écran, par un don de soi total. Elle ne comptait pas. Et Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold italic underline\" style=\"text-align: center;\">Marilyn Monroe</p></div><div class=\"space-y-3 text-left\"><p style=\"text-align: justify;\">Était une grande actrice et aussi une vraie énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif. Elle voulait que ce soit toujours mieux, toujours plus intense. Elle était en quête d’absolu, ce qui se traduisait à l’écran, par un don de soi total. Elle ne comptait pas. Et Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres.</p></div>",
-      "images": [
-        "media/serie-10/q28.png"
-      ],
+      "images": [],
       "question": "Selon l’auteur, qu’est-ce qui explique la passion du public pour l’actrice Marilyn Monroe ?",
       "options": {
         "A": "L’affection qu’elle portait à ses admirateurs",
@@ -756,9 +700,7 @@
       "points": 21,
       "text": "L’Europe s’est dotée de son propre Label du patrimoine décerné à de hauts lieux de l’histoire et de la culture du Vieux Continent, en complément de la célèbre liste mondiale établie par L’UNESCO.\nUn accord est intervenu lors d’une réunion des ministres de la Culture de l’Union européenne. Ce label incitera un plus grand nombre de personnes à réfléchir à la dimension européenne de notre histoire commune. Le tourisme et l’économie devraient également en tirer parti.\nLe label sera accordé en fonction non de qualités architecturales ou esthétiques, mais de la valeur symbolique européenne des lieux et de leur dimension pédagogique.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">L’Europe s’est dotée de son propre Label du patrimoine décerné à de hauts lieux de l’histoire et de la culture du Vieux Continent, en complément de la célèbre liste mondiale établie par L’UNESCO.</p><p style=\"text-align: justify;\">Un accord est intervenu lors d’une réunion des ministres de la Culture de l’Union européenne. Ce label incitera un plus grand nombre de personnes à réfléchir à la dimension européenne de notre histoire commune. Le tourisme et l’économie devraient également en tirer parti.</p><p style=\"text-align: justify;\">Le label sera accordé en fonction non de qualités architecturales ou esthétiques, mais de la valeur symbolique européenne des lieux et de leur dimension pédagogique.</p></div>",
-      "images": [
-        "media/serie-10/q29.png"
-      ],
+      "images": [],
       "question": "D’après l’article, à quoi servira le label du patrimoine européen ?",
       "options": {
         "A": "À concurrencer la liste des hauts lieux dressée par l’UNESCO",
@@ -783,9 +725,7 @@
       "points": 26,
       "text": "Chère Madame,\nJe vous remercie de votre commande, mais votre règlement ne couvre pas totalement le montant de votre achat. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et je vous demande de me faire parvenir un chèque de 20 euros, à réception.\nBien sincèrement",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Chère Madame,</p><p style=\"text-align: justify;\">Je vous remercie de votre commande, mais votre règlement ne couvre pas totalement le montant de votre achat. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd’hui et je vous demande de me faire parvenir un chèque de 20 euros, à réception.</p><p class=\"font-semibold italic\">Bien sincèrement</p></div>",
-      "images": [
-        "media/serie-10/q30.png"
-      ],
+      "images": [],
       "question": "Quel est l’objet de cette lettre ?",
       "options": {
         "A": "Demander à une cliente de payer l’intégralité de sa commande.",
@@ -810,9 +750,7 @@
       "points": 26,
       "text": "Le partage d’expérience d’Adeline et de Jérôme\nAdeline et Jérôme ont créé Pyrénées-randonnées, qui propose un ensemble d’itinéraires dans ces montagnes, accompagnés de leurs photos personnelles et du tracé sur la carte. Animé depuis Bordeaux où ils étudient, le blog est étoffé à chacune de leurs vacances. On y trouve aussi des informations sur la météo, l’équipement nécessaire, comment s’orienter... Un blog destiné à partager, échanger, faire des rencontres... souvent virtuelles. Et se faire plaisir.",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-bold italic underline\">Le partage d’expérience d’Adeline et de Jérôme</p></div><p class=\"text-left\" style=\"text-align: justify;\">Adeline et Jérôme ont créé Pyrénées-randonnées, qui propose un ensemble d’itinéraires dans ces montagnes, accompagnés de leurs photos personnelles et du tracé sur la carte. Animé depuis Bordeaux où ils étudient, le blog est étoffé à chacune de leurs vacances. On y trouve aussi des informations sur la météo, l’équipement nécessaire, comment s’orienter... Un blog destiné à partager, échanger, faire des rencontres... souvent virtuelles. Et se faire plaisir.</p></div>",
-      "images": [
-        "media/serie-10/q31.png"
-      ],
+      "images": [],
       "question": "Qui sont Adeline et Jérôme ?",
       "options": {
         "A": "Des blogueurs professionnels",
@@ -837,9 +775,7 @@
       "points": 26,
       "text": "Vincent Van Gogh, un illuminé miséreux à l’oreille coupée et méconnu de son vivant ?\nCe mythe tenace s’est construit autour du peintre à partir d’une histoire romancée. Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh - échangée essentiellement avec son frère Théo, mais aussi avec Gauguin - donne une impression beaucoup plus nuancée. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.",
       "textHtml": "<div class=\"space-y-3 text-left\"><p class=\"font-semibold italic underline\">Vincent Van Gogh, un illuminé miséreux à l’oreille coupée et méconnu de son vivant ?</p><p style=\"text-align: justify;\">Ce mythe tenace s’est construit autour du peintre à partir d’une histoire romancée. Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh - échangée essentiellement avec son frère Théo, mais aussi avec Gauguin - donne une impression beaucoup plus nuancée. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.</p></div>",
-      "images": [
-        "media/serie-10/q32.png"
-      ],
+      "images": [],
       "question": "Que révèle la correspondance de Van Gogh ?",
       "options": {
         "A": "Il appréciait de lire les récits d’écrivains de sa génération",
@@ -863,9 +799,7 @@
       "points": 26,
       "text": "Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’avoir une bonne orthographe fait partie des comportements attendus : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS, mais une faute dans le milieu professionnel a plus de conséquences : on risque de donner une mauvaise image de soi et donc d’être mal jugé.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Le linguiste Alain Rey explique le sentiment de honte à l’idée de faire une faute par le fait qu’avoir une bonne orthographe fait partie des comportements attendus : la mauvaise orthographe est devenue problématique à partir du moment où tout le monde est allé à l’école. On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS, mais une faute dans le milieu professionnel a plus de conséquences : on risque de donner une mauvaise image de soi et donc d’être mal jugé.</p></div>",
-      "images": [
-        "media/serie-10/q33.png"
-      ],
+      "images": [],
       "question": "Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?",
       "options": {
         "A": "C’est un indice de savoir-vivre",
@@ -889,9 +823,7 @@
       "points": 26,
       "text": "Le terme « famille monoparentale » évoque le plus souvent les mères qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés. De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité, certains hommes ont du mal à trouver leur juste place.\nCes hommes font encore l’objet d’un regard particulier de la société. Contrairement aux mères, ils doivent très souvent justifier leur statut. On considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Le terme «&nbsp;<span class=\"font-bold italic\">famille monoparentale</span>&nbsp;» évoque le plus souvent les mères qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés. De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité, certains hommes ont du mal à trouver leur juste place.</p><p style=\"text-align: justify;\">Ces hommes font encore l’objet d’un regard particulier de la société. Contrairement aux mères, ils doivent très souvent justifier leur statut. On considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.</p></div>",
-      "images": [
-        "media/serie-10/q34.png"
-      ],
+      "images": [],
       "question": "Quelle est l’idée abordée par le texte ?",
       "options": {
         "A": "L’absence du père oblige les mères à mettre leur vie affective entre parenthèses",
@@ -917,9 +849,7 @@
       "points": 26,
       "text": "Il me semble pertinent de ne pas confondre, même si le fait d’être un intellectuel renvoie banalement à une certaine aptitude au maniement des idées, les intellectuels avec les catégories proches. Les écrivains, notamment les romanciers, ne constituent pas naturellement des « intellectuels » dans la mesure où précisément le genre romanesque, pour être parfaitement réussi, a toujours exigé une distance par rapport à l’univers théorique. La qualité fondamentale de la fiction est l’imagination, alors que le brassage d’idées et de concepts s’oppose à la liberté et à l’imprévisibilité du roman. Ainsi, si dans telle ou telle œuvre de fiction, un auteur peut apparaître plus <intellectuel> que romancier, c’est parce que le second a capitulé devant le premier ou n’est jamais parvenu à s’en libérer. Cela ne fait pas forcément de mauvais livres, mais empêche qu’ils soient à mon sens de grands romans. Ils font penser, mais je ne suis pas persuadé qu’ils fassent rêver le lecteur.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Il me semble pertinent de ne pas confondre, même si le fait d’être un intellectuel renvoie banalement à une certaine aptitude au maniement des idées, les intellectuels avec les catégories proches. Les écrivains, notamment les romanciers, ne constituent pas naturellement des « intellectuels » dans la mesure où précisément le genre romanesque, pour être parfaitement réussi, a toujours exigé une distance par rapport à l’univers théorique. La qualité fondamentale de la fiction est l’imagination, alors que le brassage d’idées et de concepts s’oppose à la liberté et à l’imprévisibilité du roman. Ainsi, si dans telle ou telle œuvre de fiction, un auteur peut apparaître plus &lt;intellectuel&gt; que romancier, c’est parce que le second a capitulé devant le premier ou n’est jamais parvenu à s’en libérer. Cela ne fait pas forcément de mauvais livres, mais empêche qu’ils soient à mon sens de grands romans. Ils font penser, mais je ne suis pas persuadé qu’ils fassent rêver le lecteur.</p>",
-      "images": [
-        "media/serie-10/q35.png"
-      ],
+      "images": [],
       "question": "Quelle est la thèse défendue par cet auteur ?",
       "options": {
         "A": "L’écriture requiert les mêmes qualités pour une fiction ou un essai",
@@ -944,9 +874,7 @@
       "points": 33,
       "text": "J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout : défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre. Je ne savais pas encore lire que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. Je l’ai vu mille fois se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout : défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre. Je ne savais pas encore lire que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ces objets culturels avec une dextérité d’officiant. Je l’ai vu mille fois se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.</p></div>",
-      "images": [
-        "media/serie-10/q36.png"
-      ],
+      "images": [],
       "question": "Que fait l’écrivain dans cet extrait ?",
       "options": {
         "A": "Il revit des souvenirs lointains dans le bureau de la maison familiale.",
@@ -971,9 +899,7 @@
       "points": 33,
       "text": "Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.\nAvec L’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.",
       "textHtml": "<div class=\"text-center font-normal leading-relaxed space-y-4\">\n  <p style=\"text-align: left;\">Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.</p>\n  <p style=\"text-align: left;\">Avec <span class=\"italic\">L’autre fille</span>, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.</p>\n</div>",
-      "images": [
-        "media/serie-10/q37.png"
-      ],
+      "images": [],
       "question": "À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?",
       "options": {
         "A": "À s’acquitter d’un engagement moral",
@@ -997,9 +923,7 @@
       "points": 33,
       "text": "Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites et d’autres abominations.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Le contrôle, en toute matière, aboutit à pervertir l’action… Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites et d’autres abominations.</p></div>",
-      "images": [
-        "media/serie-10/q38.png"
-      ],
+      "images": [],
       "question": "Que soutient l’auteur de ce texte à propos du contrôle ?",
       "options": {
         "A": "Il contribue à améliorer les méthodes d’apprentissage",
@@ -1024,9 +948,7 @@
       "points": 33,
       "text": "Depuis l’adolescence, je fréquente assidûment les dictionnaires.\nChaque fois que je bute sur un mot, que je suis dans le flou culturel, Ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !\nJean-Claude Simon éditeur",
       "textHtml": "<div class=\"space-y-3 text-left\"><p class=\"font-semibold italic underline\">Depuis l’adolescence, je fréquente assidûment les dictionnaires.</p><p style=\"text-align: justify;\">Chaque fois que je bute sur un mot, que je suis dans le flou culturel, Ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages. J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela. C’est le self-service de la pensée !</p><p class=\"font-bold italic\">Jean-Claude Simon éditeur</p></div>",
-      "images": [
-        "media/serie-10/q39.png"
-      ],
+      "images": [],
       "question": "Pourquoi Jean-Claude Simon aime-t-il les dictionnaires ?",
       "options": {
         "A": "Pour découvrir de nouvelles références",

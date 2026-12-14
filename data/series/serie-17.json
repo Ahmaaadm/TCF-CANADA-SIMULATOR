@@ -14,9 +14,7 @@
       "points": 3,
       "text": "La bibliothèque de Chatou vous invite à passer un moment parent-enfant mercredi prochain.\nVenez avec votre enfant écrire une histoire avec des dessins. À la fin de la journée, nous imprimerons ces histoires et vous pourrez repartir avec un petit livre !",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">La bibliothèque de Chatou vous invite à passer un moment parent-enfant mercredi prochain.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Venez avec votre enfant écrire une histoire avec des dessins. À la fin de la journée, nous imprimerons ces histoires et vous pourrez repartir avec un petit livre&nbsp;!</p>\n</div>",
-      "images": [
-        "media/serie-17/q1.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que la bibliothèque de Chatou organise ?",
       "options": {
         "A": "La décoration de ses salles.",
@@ -41,9 +39,7 @@
       "points": 3,
       "text": "La société des transports T2C offre plusieurs moyens de transport\npublics : trente-quatre stations de\ntramway, de train et de métro en journée, 23 lignes de bus, dont une de nuit.\nPlus de renseignements sur notre site\nwww.t2c.fr !",
       "textHtml": "<div class=\"text-center font-normal space-y-8\">\n  <p>La société des transports <span class=\"font-bold\">T2C</span> offre&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">plusieurs moyens de transport</span></p>\n  <p>publics : trente-quatre stations de</p>\n  <p>tramway, de train et de métro en&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">journée, 23 lignes de bus,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dont une de nuit.&nbsp;</span></p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Plus de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">renseignements sur notre site</span></p>\n  <p>www.t2c.fr !</p>\n</div>",
-      "images": [
-        "media/serie-17/q2.png"
-      ],
+      "images": [],
       "question": "Quel transport circule après 23h ?",
       "options": {
         "A": "Le bus.",
@@ -67,9 +63,7 @@
       "points": 3,
       "text": "Salut Anthony,\nJe t’annonce une bonne nouvelle : j’ai trouvé un poste de vendeur pour cet été. C’est dans une boutique du centre-ville de Bordeaux. C’est un peu loin de la maison, mais en voiture j’y serai en 20 minutes. On fêtera ça samedi !\nSimon",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">Salut Anthony,</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Je t’annonce une bonne nouvelle : j’ai trouvé un poste&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de vendeur pour cet été.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est dans une boutique du centre-ville de Bordeaux.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est un peu loin de la maison, mais en voiture j’y serai&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">en 20 minutes.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">On fêtera ça samedi !</span></p>\n  <p class=\"font-bold\">Simon</p>\n</div>",
-      "images": [
-        "media/serie-17/q3.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Simon va faire ?",
       "options": {
         "A": "Acheter une voiture.",
@@ -94,9 +88,7 @@
       "points": 3,
       "text": "IMAGES\nVous êtes passionné de photographie et vous voulez partager vos créations ?\nInscrivez-vous au prix du « Petit Reporter » : envoyez une photo sur le thème de l’amitié au club « Images » !\nUn appareil photo à gagner !\nInscription :\nwww.clubImages.fr/PrixPetitReporter",
       "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-bold\">IMAGES</p>\n  <p>Vous êtes passionné de photographie et vous voulez partager vos créations&nbsp;?</p>\n  <p>Inscrivez-vous au prix du «&nbsp;Petit Reporter&nbsp;»&nbsp;: envoyez une photo sur le thème de l’amitié au club «&nbsp;Images&nbsp;»&nbsp;!</p>\n  <p>Un appareil photo à gagner&nbsp;!</p>\n  <p>Inscription&nbsp;:</p>\n  <p class=\"font-bold\"><span style=\"color:#0ea5e9;text-decoration:underline\">www.clubImages.fr/PrixPetitReporter</span></p>\n</div>",
-      "images": [
-        "media/serie-17/q4.png"
-      ],
+      "images": [],
       "question": "Que propose le club « Images » ?",
       "options": {
         "A": "D'acheter du matériel en soldes.",
@@ -121,9 +113,7 @@
       "points": 9,
       "text": "SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION « TOUS ENSEMBLE POUR LA PAIX ».\nRENDEZ-VOUS À 10H, AU PARC DE VINCENNES.\nAMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX !",
       "textHtml": "<div class=\"text-center font-bold uppercase space-y-4\">\n  <p>SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION «&nbsp;TOUS ENSEMBLE POUR LA PAIX&nbsp;».</p>\n  <p>RENDEZ-VOUS À 10H, AU PARC DE VINCENNES.</p>\n  <p>AMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX&nbsp;!</p>\n</div>",
-      "images": [
-        "media/serie-17/q5.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "D’aider à organiser une fête.",
@@ -147,9 +137,7 @@
       "points": 9,
       "text": "De: cannelle@lilo.com\nÀ : Elke@mail.com\nSalut Elke,\nC'est bientôt la fête de nos 20 ans de mariage !\nBeaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble ! Merci, bisous.\nCannelle",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p>De: <span style=\"color:#0ea5e9;text-decoration:underline\">cannelle@lilo.com</span></p>\n  <p>À : <span style=\"color:#0ea5e9;text-decoration:underline\">Elke@mail.com</span></p>\n  <p>Salut Elke,</p>\n  <p>C'est bientôt la fête de nos 20 ans de mariage&nbsp;!</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Beaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée&nbsp;? Quand ils seront couchés, nous pourrons danser tous ensemble&nbsp;! Merci, bisous.</p>\n  <p>Cannelle</p>\n</div>",
-      "images": [
-        "media/serie-17/q6.png"
-      ],
+      "images": [],
       "question": "Que demande Cannelle à son amie ?",
       "options": {
         "A": "D'écrire aux invités.",
@@ -174,9 +162,7 @@
       "points": 9,
       "text": "Chers professeurs,\nChers étudiants,\nVenez rencontrer les nouveaux étudiants de la semaine !\nCe mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas »\nJ. Lebon, directrice\nÉcole de langues ABC.",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p>Chers professeurs,</p>\n  <p>Chers étudiants,</p>\n  <p class=\"font-bold\">Venez rencontrer les nouveaux étudiants de la semaine&nbsp;!</p>\n  <p>Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle «&nbsp;Les Mimosas&nbsp;»</p>\n  <p>J. Lebon, directrice</p>\n  <p>École de langues ABC.</p>\n</div>",
-      "images": [
-        "media/serie-17/q7.png"
-      ],
+      "images": [],
       "question": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
       "options": {
         "A": "Pour changer un horaire.",
@@ -200,9 +186,7 @@
       "points": 9,
       "text": "Madame Chanmont,\nVous avez participé à notre concours et vous avez gagné un séjour d'une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie ! Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.\nLe service commercial.",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Madame Chanmont,</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Vous avez participé à notre concours et vous avez gagné un séjour d'une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie&nbsp;! Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.</p>\n  <p class=\"font-bold text-right\">Le service commercial.</p>\n</div>",
-      "images": [
-        "media/serie-17/q8.png"
-      ],
+      "images": [],
       "question": "Que doit faire madame Chanmont ?",
       "options": {
         "A": "Écrire un message.",
@@ -226,9 +210,7 @@
       "points": 9,
       "text": "Vous avez une expérience dans l'éducation ? Vous avez du temps libre, et vous avez envie d'aider des élèves en difficulté ?\nOffrez vos services de soutien scolaire dans notre association de quartier !\nÉcrivez-nous à avotreservice@amandarine.fr",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-semibold leading-relaxed\" style=\"text-align: justify;\">Vous avez une expérience dans l'éducation&nbsp;? Vous avez du temps libre, et vous avez envie d'aider des élèves en difficulté&nbsp;?</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Offrez vos services de soutien scolaire dans notre association de quartier&nbsp;!</p>\n  <p>Écrivez-nous à <span style=\"color:#0ea5e9;text-decoration:underline\">avotreservice@amandarine.fr</span></p>\n</div>",
-      "images": [
-        "media/serie-17/q9.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "De donner des cours.",
@@ -252,9 +234,7 @@
       "points": 9,
       "text": "Marché facile est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: left;\"><span class=\"font-bold\">Marché facile</span> est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.</p>",
-      "images": [
-        "media/serie-17/q10.png"
-      ],
+      "images": [],
       "question": "À quoi sert cette application ?",
       "options": {
         "A": "À acheter sur Internet.",
@@ -279,9 +259,7 @@
       "points": 15,
       "text": "Montréal, la plus grande ville du Québec, figure en tête de liste des métropoles francophones.\nPatrons à la découverte de ce\nplus américaine des francophones.\nmorceau du Vieux Continent intégré\nEt c'est d'abord cet aspect-là qui\nau Nouveau Monde ! On le décrit\nsurprend les Européens tout juste\ncomme la cité la plus européenne\narrivés dans cette ville pleine\nd'Amérique mais, surtout, comme la\nd'énergie et de caractère",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"leading-relaxed mb-4\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">M</span>ontréal, la plus grande ville du Québec, figure en tête de liste des métropoles francophones.</p>\n  <div class=\"grid grid-cols-2 gap-x-8 gap-y-2\" style=\"clear: both;\">\n    <p>Patrons à la découverte de ce</p>\n    <p>plus américaine des francophones.</p>\n    <p>morceau du Vieux Continent intégré</p>\n    <p>Et c'est d'abord cet aspect-là qui</p>\n    <p>au Nouveau Monde ! On le décrit</p>\n    <p>surprend les Européens tout juste</p>\n    <p>comme la cité la plus européenne</p>\n    <p>arrivés dans cette ville pleine</p>\n    <p>d'Amérique mais, surtout, comme la</p>\n    <p>d'énergie et de caractère</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-17/q11.png"
-      ],
+      "images": [],
       "question": "Pourquoi cette ville est-elle particulière ?",
       "options": {
         "A": "C'est la destination préférée des touristes français.",
@@ -303,9 +281,7 @@
       "points": 15,
       "text": "SAUVEZ DES VIES\nTous les samedis pendant l'été, vous pouvez donner votre sang pour les malades et les blessés.\nOù ?\nDans un camion spécialisé garé devant la mairie.\nNOUS AVONS BESOIN DE VOUS !",
       "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-bold\">SAUVEZ DES VIES</p>\n  <p>Tous les samedis pendant l'été, vous pouvez donner votre sang pour les malades et les blessés.</p>\n  <p>Où&nbsp;?</p>\n  <p>Dans un camion spécialisé garé devant la mairie.</p>\n  <p class=\"font-bold\">NOUS AVONS BESOIN DE VOUS&nbsp;!</p>\n</div>",
-      "images": [
-        "media/serie-17/q12.png"
-      ],
+      "images": [],
       "question": "Que propose cette annonce ?",
       "options": {
         "A": "D'aider des malades.",
@@ -329,9 +305,7 @@
       "points": 15,
       "text": "Nous cherchons des acteurs sportifs entre 18 et 45 ans. Expérience comme chanteur et danseur souhaitée. Le tournage se fera à Limoges. Si vous êtes intéressé(e), envoyez votre CV à casting@art.com.",
       "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p>Nous cherchons des acteurs sportifs entre 18 et 45 ans. Expérience comme chanteur et danseur souhaitée. Le tournage se fera à Limoges. Si vous êtes intéressé(e), envoyez votre CV à <span style=\"color:#0ea5e9;text-decoration:underline\">casting@art.com</span>.</p></div>",
-      "images": [
-        "media/serie-17/q13.png"
-      ],
+      "images": [],
       "question": "Quelle activité est proposée dans cette annonce ?",
       "options": {
         "A": "Écrire une pièce.",
@@ -355,9 +329,7 @@
       "points": 15,
       "text": "VOUS MANGEZ ITALIEN, DANSEZ LE FLAMENCO OU APPRENEZ LE SUÉDOIS ?\nPartagez vos images qui montrent que l'Europe fait partie de votre vie. Participez au concours « Fenêtres sur l'Europe ». À gagner : un séjour à Bruxelles ou un atelier cuisine.",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold text-center\">VOUS MANGEZ ITALIEN, DANSEZ LE FLAMENCO OU APPRENEZ LE SUÉDOIS&nbsp;?</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Partagez vos images qui montrent que l'Europe fait partie de votre vie. Participez au concours «&nbsp;Fenêtres sur l'Europe&nbsp;». À gagner&nbsp;: un séjour à Bruxelles ou un atelier cuisine.</p>\n</div>",
-      "images": [
-        "media/serie-17/q14.png"
-      ],
+      "images": [],
       "question": "Que propose ce concours ?",
       "options": {
         "A": "D’envoyer des photos",
@@ -381,9 +353,7 @@
       "points": 15,
       "text": "Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse. Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.",
       "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p><span class=\"font-bold\">Lundi</span> prochain, en France, les librairies organisent une soirée du livre de jeunesse. Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.</p></div>",
-      "images": [
-        "media/serie-17/q15.png"
-      ],
+      "images": [],
       "question": "Que pourra-t-on faire aux soirées du livre de jeunesse ?",
       "options": {
         "A": "Écouter des chansons.",
@@ -407,9 +377,7 @@
       "points": 15,
       "text": "Et si on partait vivre à la campagne ?\nBeaucoup d'habitants de la ville rêvent d'une maison, d'un jardin potager. Et justement, de plus en plus de régions et de villes s'organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd'hui à Paris. Selon un sondage, 30 % des habitants de l'agglomération parisienne seraient prêts à partir. S'ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <h1 class=\"font-bold leading-tight\">Et si on partait vivre à la campagne&nbsp;?</h1>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Beaucoup d'habitants de la ville rêvent d'une maison, d'un jardin potager. Et justement, de plus en plus de régions et de villes s'organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd'hui à Paris. Selon un sondage, 30 % des habitants de l'agglomération parisienne seraient prêts à partir. S'ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.</p>\n</div>",
-      "images": [
-        "media/serie-17/q16.png"
-      ],
+      "images": [],
       "question": "Selon cet article, à quelle condition les gens quitteraient la ville ?",
       "options": {
         "A": "Avoir un logement spacieux.",
@@ -433,9 +401,7 @@
       "points": 15,
       "text": "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté. Nantes, \"la bourgeoise cité des ducs de Bretagne,\" est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble ». Pas étonnant qu'elle connaisse une des plus fortes croissances des métropoles de France.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">La ville de Nantes a de quoi séduire grâce à son dynamisme culturel. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté. Nantes, \"la bourgeoise cité des ducs de Bretagne,\" est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le «&nbsp;vivre ensemble&nbsp;». Pas étonnant qu'elle connaisse une des plus fortes croissances des métropoles de France.</p>",
-      "images": [
-        "media/serie-17/q17.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce qui attire les gens à Nantes ?",
       "options": {
         "A": "Sa position géographique.",
@@ -461,9 +427,7 @@
       "points": 15,
       "text": "PÉDAGOGIE\nTwitter dès l'école primaire, pour donner le goût d'écrire, de lire et de l'orthographe. Un instituteur raconte : « J'utilise Twitter dans ma classe depuis un an. Les productions d'élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète. Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l'écriture ? Les enfants n'y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix. »",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">PÉDAGOGIE</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Twitter dès l'école primaire, pour donner le goût d'écrire, de lire et de l'orthographe. Un instituteur raconte&nbsp;: «&nbsp;J'utilise Twitter dans ma classe depuis un an. Les productions d'élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète. Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l'écriture&nbsp;? Les enfants n'y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix.&nbsp;»</p>\n</div>",
-      "images": [
-        "media/serie-17/q18.png"
-      ],
+      "images": [],
       "question": "D'après cet article, qu'apporte l'utilisation de Twitter aux élèves ?",
       "options": {
         "A": "Ils apprennent à se servir correctement des réseaux sociaux.",
@@ -489,9 +453,7 @@
       "points": 15,
       "text": "Les recherches sur le cerveau et le numérique n'en sont qu'à leurs débuts. Si le cerveau reste génétiquement constant, il s'adapte culturellement aux innovations de l'époque. Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé. Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d'être bombardé d'informations, et enfin celui d'être interrompu fréquemment par des notifications. Par conséquent, les apprentissages, l'assimilation des informations et la capacité d'enchaîner les tâches s'en trouvent ralentis.",
       "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p>Les recherches sur le cerveau et le numérique n'en sont qu'à leurs débuts. Si le cerveau reste génétiquement constant, il s'adapte culturellement aux innovations de l'époque. Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé. Quant à la concentration, trois facteurs perturbent son fonctionnement&nbsp;: le fait de tenter de faire plusieurs tâches à la fois, celui d'être bombardé d'informations, et enfin celui d'être interrompu fréquemment par des notifications. Par conséquent, les apprentissages, l'assimilation des informations et la capacité d'enchaîner les tâches s'en trouvent ralentis.</p></div>",
-      "images": [
-        "media/serie-17/q19.png"
-      ],
+      "images": [],
       "question": "Qu'explique ce texte au sujet des outils numériques ?",
       "options": {
         "A": "Ils améliorent l'efficacité au travail.",
@@ -517,9 +479,7 @@
       "points": 21,
       "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d'un artiste américain qui veut photographier des paysans dévêtus -, « Normandie nue » aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Il y a quelque chose de rare dans «&nbsp;Normandie nue&nbsp;»&nbsp;: ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d'un artiste américain qui veut photographier des paysans dévêtus -, «&nbsp;Normandie nue&nbsp;» aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.</p>",
-      "images": [
-        "media/serie-17/q20.png"
-      ],
+      "images": [],
       "question": "Quelle est l'opinion du journaliste sur le film « Normandie nue » ?",
       "options": {
         "A": "Il est facile de s'identifier aux personnages.",
@@ -544,9 +504,7 @@
       "points": 21,
       "text": "Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer\ndes rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l'odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\">Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer</p><p class=\"mt-2\" style=\"text-align: justify;\">des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l'odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.</p></div>",
-      "images": [
-        "media/serie-17/q21.png"
-      ],
+      "images": [],
       "question": "Quel était l'objectif de Mathieu et Élodie ?",
       "options": {
         "A": "Découvrir des recettes locales",
@@ -571,9 +529,7 @@
       "points": 21,
       "text": "Dans le monde de l'éducation, la mode est au\n« ludique »\nPas une description d'un nouveau matériel informatique mais l'utilisation de cet adjectif miraculeux. N'ayant rien de mieux à offrir, les publicitaires insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d'exercices et à l'ennui qu'ils suscitent. En changeant l'apparence, on suscitera l'intérêt et la réussite sera assurée. La rééducation risque d'être perçue comme la modernisation de la pédagogie sans autre questionnement sur l'échec de la pédagogie traditionnelle.",
       "textHtml": "<div class=\"text-center mb-6\">\n  <p class=\"mb-2\" style=\"text-align: center;\">Dans le monde de l'éducation, la mode est au</p>\n  <p class=\"font-bold\" style=\"text-align: center;\">« ludique »</p>\n</div>\n<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Pas une description d'un nouveau matériel informatique mais l'utilisation de cet adjectif miraculeux. N'ayant rien de mieux à offrir, les publicitaires insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d'exercices et à l'ennui qu'ils suscitent. En changeant l'apparence, on suscitera l'intérêt et la réussite sera assurée. La rééducation risque d'être perçue comme la modernisation de la pédagogie sans autre questionnement sur l'échec de la pédagogie traditionnelle.</p>",
-      "images": [
-        "media/serie-17/q22.png"
-      ],
+      "images": [],
       "question": "Que reproche l'auteur du texte à la mode du ludique ?",
       "options": {
         "A": "Elle demande des connaissances techniques poussées.",
@@ -597,9 +553,7 @@
       "points": 21,
       "text": "Elle devait être démolie et un nouveau lieu de culte reconstruit à l'arrière de l'église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l'îlot avec la création de logements sociaux, ne verra finalement pas le jour. La Ville et le diocèse ont pris la décision de conserver l'église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d'un élément important du patrimoine nantais. Des travaux d'urgence vont être réalisés avant le lancement d'un véritable programme de restauration et de mise en valeur du bâtiment.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Elle devait être démolie et un nouveau lieu de culte reconstruit à l'arrière de l'église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l'îlot avec la création de logements sociaux, ne verra finalement pas le jour. La Ville et le diocèse ont pris la décision de conserver l'église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d'un élément important du patrimoine nantais. Des travaux d'urgence vont être réalisés avant le lancement d'un véritable programme de restauration et de mise en valeur du bâtiment.</p>",
-      "images": [
-        "media/serie-17/q23.png"
-      ],
+      "images": [],
       "question": "Selon cet article, quelle décision a été prise ?",
       "options": {
         "A": "Bâtir une église identique dans le quartier.",
@@ -624,9 +578,7 @@
       "points": 21,
       "text": "La charte des Jeux olympiques est sans ambiguïté : les deux langues officielles du Comité international olympique sont le français et l'anglais. Une étude permettant d'identifier la place et le statut de la langue française dans les organisations sportives internationales a été lancée en 2008 : les francophones sont présents dans les instances des fédérations sportives internationales mais en nombre insuffisant aux postes de décision, les documents officiels étant rarement rédigés en français. Priorité a donc été accordée à l'aide à la traduction des textes et à la mobilisation des francophones dans leur ensemble, afin qu'ils s'entraident à accéder aux postes décisionnels.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">La charte des Jeux olympiques est sans ambiguïté : les deux langues officielles du Comité international olympique sont le français et l'anglais. Une étude permettant d'identifier la place et le statut de la langue française dans les organisations&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sportives internationales a été lancée en 2008 : les francophones sont présents dans les instances des fédérations sportives internationales mais en nombre insuffisant aux postes de décision, les documents officiels étant rarement rédigés en français. Priorité a donc été accordée à l'aide à la traduction des textes et à la mobilisation des francophones dans leur ensemble, afin qu'ils s'entraident à accéder aux postes décisionnels.</span></p>\n</div>",
-      "images": [
-        "media/serie-17/q24.png"
-      ],
+      "images": [],
       "question": "À quel constat a abouti l'enquête sur la place de la francophonie dans le mouvement sportif mondial ?",
       "options": {
         "A": "La langue française et l'anglais jouissent d'un statut équitable.",
@@ -650,9 +602,7 @@
       "points": 21,
       "text": "Les villes se montrent soucieuses d'améliorer leur qualité de l'air. Une solution : la plantation d'arbres. En effet, les arbres filtrent les particules contenues dans l'atmosphère. Mais la plantation d'arbres doit être réfléchie. Il est pertinent de mettre des arbres le long des axes de circulation pour protéger les habitations des polluants, mais aussi dans les zones piétonnes.\nLe choix des arbres a aussi son importance. Les espèces d'arbres plantées il y a 50 ans ne répondent pas aux besoins d'aujourd'hui, car elles forment un couvercle retenant au sol la pollution. En revanche, les arbres aux feuilles poilues sont, eux, efficaces.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Les villes se montrent soucieuses d'améliorer leur qualité de l'air. Une solution : la plantation d'arbres. En effet, les arbres filtrent les particules contenues dans l'atmosphère. Mais la plantation d'arbres doit être réfléchie. Il est pertinent de mettre des arbres le long des axes de circulation pour protéger les habitations des polluants, mais aussi dans les zones piétonnes.</p><p class=\"text-left font-normal leading-relaxed mt-2\" style=\"text-align: justify;\">Le choix des arbres a aussi son importance. Les espèces d'arbres plantées il y a 50 ans ne répondent pas aux besoins d'aujourd'hui, car elles forment un couvercle retenant au sol la pollution. En revanche, les arbres aux feuilles poilues sont, eux, efficaces.</p>",
-      "images": [
-        "media/serie-17/q25.png"
-      ],
+      "images": [],
       "question": "À quelle condition les arbres peuvent-ils aider à combattre la pollution urbaine ?",
       "options": {
         "A": "S'ils appartiennent à une espèce adéquate.",
@@ -677,9 +627,7 @@
       "points": 21,
       "text": "Les bénéfices du bio pour la santé et pour l'environnement sont aujourd'hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d'une planète à la démographie galopante. Une idée répandue que réfutent des chercheurs européens qui affirment qu'il est possible de nourrir plus de 9 milliards d'êtres humains en 2050 avec 100% d'agriculture biologique, à deux conditions : réduire le gaspillage alimentaire et limiter la consommation de produits d'origine animale. Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Les bénéfices du bio pour la santé et pour l'environnement sont aujourd'hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d'une planète à la démographie galopante. Une idée répandue que réfutent des chercheurs européens qui affirment qu'il est possible de nourrir plus de 9 milliards d'êtres humains en 2050 avec 100% d'agriculture biologique, à deux conditions&nbsp;: réduire le gaspillage alimentaire et limiter la consommation de produits d'origine animale. Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.</p>",
-      "images": [
-        "media/serie-17/q26.png"
-      ],
+      "images": [],
       "question": "De quel défi est-il question ?",
       "options": {
         "A": "Augmenter la surface des terres agricoles.",
@@ -703,9 +651,7 @@
       "points": 21,
       "text": "Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe. Maîtriser l'exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c'est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris. Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile",
       "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p>Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe. Maîtriser l'exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c'est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris. Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile</p></div>",
-      "images": [
-        "media/serie-17/q27.png"
-      ],
+      "images": [],
       "question": "Quel est l'objectif de la ville de Paris ?",
       "options": {
         "A": "Améliorer la puissance de la réception.",
@@ -730,9 +676,7 @@
       "points": 21,
       "text": "Les conséquences de l'analphabétisme sont profondes, au point qu'elles peuvent mettre la vie en danger. Elles s'enracinent dans le refus d'un droit humain fondamental : le droit à l'éducation. À l'échelle de la société, dénier le droit à l'éducation, c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationale. En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes. L'analphabétisme prive également l'individu d'autres joies, comme celles de la culture et de l'art en général.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Les conséquences de l'analphabétisme sont profondes, au point qu'elles peuvent mettre la vie en danger. Elles s'enracinent dans le refus d'un droit humain fondamental : le droit à l'éducation. À l'échelle de la société, dénier le droit à l'éducation, c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationale. En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes. L'analphabétisme prive également l'individu d'autres joies, comme celles de la culture et de l'art en général.</p>",
-      "images": [
-        "media/serie-17/q28.png"
-      ],
+      "images": [],
       "question": "Selon ce texte, que favorise le respect du droit à l'éducation ?",
       "options": {
         "A": "La constitution d'une culture nationale.",
@@ -757,9 +701,7 @@
       "points": 21,
       "text": "Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité ». « Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies », écrivent les chercheurs.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition «&nbsp;aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité&nbsp;». «&nbsp;Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies&nbsp;», écrivent les chercheurs.</p>",
-      "images": [
-        "media/serie-17/q29.png"
-      ],
+      "images": [],
       "question": "D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?",
       "options": {
         "A": "Les changements de climat.",
@@ -783,9 +725,7 @@
       "points": 26,
       "text": "Deux mondes s'affrontent : ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire : l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.",
       "textHtml": "<div class=\"text-left\"><p class=\"leading-relaxed\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">D</span>eux mondes s'affrontent&nbsp;: ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire&nbsp;: l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.</p></div>",
-      "images": [
-        "media/serie-17/q30.png"
-      ],
+      "images": [],
       "question": "Que défend le journaliste ?",
       "options": {
         "A": "L'accès universel à des aliments bon marché.",
@@ -810,9 +750,7 @@
       "points": 26,
       "text": "\"Il faut te le dire en quelle langue ?\" Cette question, que des milliers de mères posent à leur enfant lorsqu'elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">\"Il faut te le dire en quelle langue&nbsp;?\" Cette question, que des milliers de mères posent à leur enfant lorsqu'elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante&nbsp;: nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité.</p>",
-      "images": [
-        "media/serie-17/q31.png"
-      ],
+      "images": [],
       "question": "Que permet l'utilisation d'une langue autre que la langue maternelle ?",
       "options": {
         "A": "D'attirer l'attention de l'interlocuteur.",
@@ -837,9 +775,7 @@
       "points": 26,
       "text": "Depuis un an, l'association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d'une pièce inédite. Pour cela, l'association a convié une auteure professionnelle à venir en résidence pour l'écrire. Elle a recueilli le témoignage d'une trentaine d'habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L'enjeu pour cette association est que les spectateurs s'approprient la pièce : quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span class=\"ml-1\">Depuis un an, l'association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d'une pièce inédite. Pour cela, l'association a convié une auteure professionnelle à venir en résidence pour l'écrire. Elle a recueilli le témoignage d'une trentaine d'habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L'enjeu pour cette association est que les spectateurs s'approprient la pièce : quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.</span></p></div>",
-      "images": [
-        "media/serie-17/q32.png"
-      ],
+      "images": [],
       "question": "Quel objectif poursuit cette association avec ce projet ?",
       "options": {
         "A": "Encourager le dialogue avec le public.",
@@ -864,9 +800,7 @@
       "points": 26,
       "text": "Le stress est l'ennemi numéro 1 du bien-être.\nQuand il prend le dessus, on perd sa motivation\net on manque continuellement d'énergie.\nLes médecins sont formels : le stress est souvent à l'origine de dysfonctionnements physiques.\nC'est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales.\nVoici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">Le stress est l'ennemi numéro 1 du bien-être.</p>\n  <p class=\"font-bold mb-4\">Quand il prend le dessus, on perd sa motivation</p>\n  <p class=\"font-bold mb-8\">et on manque continuellement d'énergie.</p>\n\n  <div class=\"flex items-start\"> \n    <div>\n      <p class=\"mb-2\">Les médecins sont formels : le stress est souvent à l'origine de dysfonctionnements physiques.</p>\n      <p class=\"mb-2\">C'est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales.</p>\n      <p>Voici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.</p>\n    </div>\n  </div>\n</div>",
-      "images": [
-        "media/serie-17/q33.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur le stress dans cet article ?",
       "options": {
         "A": "C’est un handicap qui peut se transformer en atout.",
@@ -891,9 +825,7 @@
       "points": 26,
       "text": "Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant 500 paires de « chaussures-billets » aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro - bus - tram (hors trains de banlieue), contre 761 euros pour un forfait classique. Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente. Certains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.",
       "textHtml": "<div class=\"text-left font-semibold leading-relaxed\" style=\"text-align: justify;\"><p>Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant 500 paires de «&nbsp;chaussures-billets&nbsp;» aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro - bus - tram (hors trains de banlieue), contre 761 euros pour un forfait classique. Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente. Certains ont même tenté de revendre en ligne leur paire «&nbsp;collector&nbsp;», à un tarif de base quintuplé.</p></div>",
-      "images": [
-        "media/serie-17/q34.png"
-      ],
+      "images": [],
       "question": "Quel est l'objectif de la société berlinoise des transports?",
       "options": {
         "A": "Attirer l'attention grâce à un coup de publicité.",
@@ -918,9 +850,7 @@
       "points": 26,
       "text": "« Un produit qui ne s'userait pas serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d'obsolescence programmée n'a pas pris une ride ! Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L'exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">«&nbsp;Un produit qui ne s'userait pas serait une tragédie pour les affaires&nbsp;», lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d'obsolescence programmée n'a pas pris une ride&nbsp;! Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel&nbsp;: les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L'exemple du téléphone portable en dit long&nbsp;: dans un rapport, une sénatrice souligne que «&nbsp;la conception des téléphones est délibérément défavorable au réemploi et au recyclage&nbsp;».</p>",
-      "images": [
-        "media/serie-17/q35.png"
-      ],
+      "images": [],
       "question": "Que constate ce journaliste à propos des articles proposés par les fabricants ?",
       "options": {
         "A": "Ils se détériorent après un certain temps.",
@@ -944,9 +874,7 @@
       "points": 33,
       "text": "Le Sénat a adopté une proposition de loi visant à lutter contre l'exposition précoce des enfants aux écrans. Elle prévoit qu'un message avertissant des dangers des écrans chez les enfants de moins de 3 ans devra apparaître sur les emballages des outils et jeux numériques. Cette initiative salutaire n'a rien d'un gadget : de nombreux psychologues et pédopsychiatres considèrent que l'exposition aux écrans avant 3 ans peut être nocive pour un cerveau en construction, notamment parce qu'elle parasite l'interaction avec autrui. Verra-t-on bientôt un autocollant « à utiliser avec modération » sur les consoles de jeu et les tablettes ?",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Le Sénat a adopté une proposition de loi visant à lutter contre l'exposition précoce des enfants aux écrans. Elle prévoit qu'un message avertissant des dangers des écrans chez les enfants de moins de 3 ans devra apparaître sur les emballages des outils et jeux numériques. Cette initiative salutaire n'a rien d'un gadget&nbsp;: de nombreux psychologues et pédopsychiatres considèrent que l'exposition aux écrans avant 3 ans peut être nocive pour un cerveau en construction, notamment parce qu'elle parasite l'interaction avec autrui. Verra-t-on bientôt un autocollant «&nbsp;à utiliser avec modération&nbsp;» sur les consoles de jeu et les tablettes&nbsp;?</p>",
-      "images": [
-        "media/serie-17/q36.png"
-      ],
+      "images": [],
       "question": "D'après cet article, quel est l'objectif de cette loi ?",
       "options": {
         "A": "Encadrer le marché du numérique.",
@@ -971,9 +899,7 @@
       "points": 33,
       "text": "Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l'influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore. À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisiniaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s'arrêtaient ou se déplaçaient au pas du loisir. Au gré de la soif, au goût du hasard.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l'influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore. À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisiniaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s'arrêtaient ou se déplaçaient au pas du loisir. Au gré de la soif, au goût du hasard.</p>",
-      "images": [
-        "media/serie-17/q37.png"
-      ],
+      "images": [],
       "question": "Quelle phrase résume exactement cet extrait de roman ?",
       "options": {
         "A": "Je ressentais pleinement l'anxiété des bêtes.",
@@ -999,9 +925,7 @@
       "points": 33,
       "text": "Les études le montrent : loin de disparaître, la pause-déjeuner reste un moment sacré pour une très grande majorité du personnel. Et pas seulement pour se restaurer et recharger ses batteries.\nCette coupure rituelle est aussi l'occasion de partager un moment avec ses collègues, d'échanger, de nouer des liens de convivialité. Immuable, la pause-déjeuner connaît pourtant depuis quelques années d'importantes mutations. La crise économique a évidemment eu ses effets, en pesant sur le budget du consommateur. Mais les bouleversements vont au-delà de ces aspects purement financiers et s'étendent au domaine alimentaire. Autrefois prépondérant, le souci de quantité a laissé la place à la sélection, gage selon les consommateurs de plus de qualité. Dans les restaurants d'entreprises, les salariés vont privilégier une offre moins large mais mieux choisie.",
       "textHtml": "<div class=\"text-left space-y-3\">\n  <p class=\"font-bold leading-relaxed\" style=\"text-align: justify;\">Les études le montrent&nbsp;: loin de disparaître, la pause-déjeuner reste un moment sacré pour une très grande majorité du personnel. Et pas seulement pour se restaurer et recharger ses batteries.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Cette coupure rituelle est aussi l'occasion de partager un moment avec ses collègues, d'échanger, de nouer des liens de convivialité. Immuable, la pause-déjeuner connaît pourtant depuis quelques années d'importantes mutations. La crise économique a évidemment eu ses effets, en pesant sur le budget du consommateur. Mais les bouleversements vont au-delà de ces aspects purement financiers et s'étendent au domaine alimentaire. Autrefois prépondérant, le souci de quantité a laissé la place à la sélection, gage selon les consommateurs de plus de qualité. Dans les restaurants d'entreprises, les salariés vont privilégier une offre moins large mais mieux choisie.</p>\n</div>",
-      "images": [
-        "media/serie-17/q38.png"
-      ],
+      "images": [],
       "question": "Qu'apprend-on sur la pause-déjeuner au travail ?",
       "options": {
         "A": "Elle engendre une baisse du rendement du personnel",
@@ -1023,9 +947,7 @@
       "points": 33,
       "text": "La créativité instinctive, qui serait naturelle, est souvent opposée à la créativité plus rationalisée, cérébrale, éduquée, notamment en musique. Les musiciens ont tendance à surestimer la première, avec l'idée que moins on en sait, mieux c'est. Comme si la connaissance risquait de mettre des œillères et d'enfermer la créativité dans un cadre, à la manière d'un adulte qui s'autoriserait moins à imaginer des choses fantaisistes qu'un enfant.\nCe n'est pas impossible, mais la créativité est la capacité du cerveau à faire des associations mentales originales et cohérentes. Une éducation musicale, associée à l'intelligence, peut faciliter ces associations puisqu'elle nourrit le cerveau d'expériences, notamment esthétiques pour les artistes, et d'idées que l'on peut ensuite lier.",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">La créativité instinctive, qui serait naturelle, est souvent opposée à la créativité plus rationalisée, cérébrale, éduquée, notamment en musique. Les musiciens ont tendance à surestimer la première, avec l'idée que moins on en sait, mieux c'est. Comme si la connaissance risquait de mettre des œillères et d'enfermer la créativité dans un cadre, à la manière d'un adulte qui s'autoriserait moins à imaginer des choses fantaisistes qu'un enfant.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Ce n'est pas impossible, mais la créativité est la capacité du cerveau à faire des associations mentales originales et cohérentes. Une éducation musicale, associée à l'intelligence, peut faciliter ces associations puisqu'elle nourrit le cerveau d'expériences, notamment esthétiques pour les artistes, et d'idées que l'on peut ensuite lier.</p>\n</div>",
-      "images": [
-        "media/serie-17/q39.png"
-      ],
+      "images": [],
       "question": "Que souligne ce journaliste à propos du processus de création musicale ?",
       "options": {
         "A": "Il mobilise une zone spécifique du cerveau.",

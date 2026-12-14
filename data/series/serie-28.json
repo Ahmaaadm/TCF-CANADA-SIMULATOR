@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Bonjour Anna.\nEst-ce que vous pouvez vous occuper de Jérôme après l'école vendredi ? Pour le repas, j’ai fait les courses et un gâteau. Il doit se coucher avant 21h.\nJe rentrerai vers 23h.\nMerci beaucoup !",
       "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-6\">Bonjour Anna.</p>\n  <p class=\"mb-6\">Est-ce que vous pouvez vous&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">occuper de Jérôme après l'école&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vendredi ? Pour le repas, j’ai&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fait les courses et un gâteau.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Il doit se coucher avant 21h.</span></p>\n  <p class=\"mb-6\">Je rentrerai vers 23h.&nbsp;</p><p class=\"mb-6\">Merci&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">beaucoup !</span></p>\n</div>",
-      "images": [
-        "media/serie-28/q1.png"
-      ],
+      "images": [],
       "question": "Que demande Agnès à Anna ?",
       "options": {
         "A": "D’aller au supermarché.",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "Restaurant\nLa bonne fourchette\nFormule légère\nSalade au choix\n9€\nFormule express\nPlat du jour\n12,50€\nFormule déjeuner\n(1/2 eau minérale et café compris)\nEntrée + plat du jour\nPlat du jour + dessert\n16€\nFormule plaisir\nEntrée + plat du jour + dessert\n20€",
       "textHtml": "<div class=\"text-center mb-6\">\n  <p class=\"font-normal mb-2\">Restaurant</p>\n  <p class=\"font-bold\">La bonne fourchette</p>\n</div>\n<div class=\"space-y-6\">\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-8 items-start\">\n    <div>\n      <p>Formule légère</p>\n      <p>Salade au choix</p>\n    </div>\n    <div class=\"text-right\">\n      <p>9€</p>\n    </div>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-8 items-start\">\n    <div>\n      <p>Formule express</p>\n      <p>Plat du jour</p>\n    </div>\n    <div class=\"text-right\">\n      <p>12,50€</p>\n    </div>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-8 items-start\">\n    <div>\n      <p>Formule déjeuner</p>\n      <p>(1/2 eau minérale et café compris)</p>\n      <p>Entrée + plat du jour</p>\n      <p>Plat du jour + dessert</p>\n    </div>\n    <div class=\"text-right\">\n      <p>16€</p>\n    </div>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-8 items-start\">\n    <div>\n      <p>Formule plaisir</p>\n      <p>Entrée + plat du jour + dessert</p>\n    </div>\n    <div class=\"text-right\">\n      <p>20€</p>\n    </div>\n  </div>\n</div>",
-      "images": [
-        "media/serie-28/q2.png"
-      ],
+      "images": [],
       "question": "Combien coûte la formule avec boisson ?",
       "options": {
         "A": "9 euros.",
@@ -67,9 +63,7 @@
       "points": 3,
       "text": "Vous souhaitez améliorer votre\nniveau en langue étrangère ?\nLe Conseil de l’Europe offre à ses salariés des\nformations dans les langues des pays de l’Union\neuropéenne. Inscrivez-vous dès maintenant\npour les cours d’italien et d’allemand.",
       "textHtml": "<div class=\"text-center mb-6\">\n  <p class=\"font-bold mb-4\">Vous souhaitez améliorer votre</p>\n  <p class=\"font-bold\">niveau en langue étrangère ?</p>\n</div>\n<div class=\"space-y-3 text-left\">\n  <p>Le Conseil de l’Europe offre à ses salariés des</p>\n  <p>formations dans les langues des pays de l’Union</p>\n  <p>européenne. Inscrivez-vous dès maintenant</p>\n  <p>pour les cours d’italien et d’allemand.</p>\n</div>",
-      "images": [
-        "media/serie-28/q3.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que le Conseil de l’Europe propose à ses employés ?",
       "options": {
         "A": "Des cours gratuits.",
@@ -91,9 +85,7 @@
       "points": 3,
       "text": "La comédienne franco-suisse Pascale Rocard part tourner\nun film à Paris. Actrice et réalisatrice à succès, elle est aussi\npeintre et photographe. Mère de deux enfants, elle vit à\nVerbier en Suisse.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">La comédienne franco-suisse Pascale Rocard part tourner</p><p style=\"text-align: justify;\">un film à Paris. Actrice et réalisatrice à succès, elle est aussi</p><p style=\"text-align: justify;\">peintre et photographe. Mère de deux enfants, elle vit à</p><p style=\"text-align: justify;\">Verbier en Suisse.</p></div>",
-      "images": [
-        "media/serie-28/q4.png"
-      ],
+      "images": [],
       "question": "Que va faire Pascale Rocard ?",
       "options": {
         "A": "Avoir un bébé.",
@@ -117,9 +109,7 @@
       "points": 9,
       "text": "Une société de production\nRECHERCHE pour faire de la\nFIGURATION dans un film sur le\nthème parent/enfants, de jeunes\nmères confrontées à l’éducation de\nleurs enfants.",
       "textHtml": "<div class=\"text-center font-normal space-y-10\"><p>Une société de production</p><p>RECHERCHE pour faire de la</p><p>FIGURATION dans un film sur le</p><p>thème parent/enfants, de jeunes</p><p>mères confrontées à l’éducation de</p><p>leurs enfants.</p></div>",
-      "images": [
-        "media/serie-28/q5.png"
-      ],
+      "images": [],
       "question": "Que recherche la société de production ?",
       "options": {
         "A": "De jeunes enfants.",
@@ -143,9 +133,7 @@
       "points": 9,
       "text": "1 PLACE\nFILM : LES 3 FRÈRES\nSÉANCE : 20 h 30\nTARIF ÉTUDIANT\n6.00€",
       "textHtml": "<div class=\"text-center font-bold space-y-8\"><p>1 PLACE</p><p>FILM&nbsp;: LES 3 FRÈRES</p><p>SÉANCE&nbsp;: 20 h 30</p><div class=\"space-y-4\"><p>TARIF ÉTUDIANT</p><p>6.00€</p></div></div>",
-      "images": [
-        "media/serie-28/q6.png"
-      ],
+      "images": [],
       "question": "Où peut-on vous donner ce ticket ?",
       "options": {
         "A": "À la caisse d’un cinéma.",
@@ -170,9 +158,7 @@
       "points": 9,
       "text": "Chers parents,\nLes élèves de l’école du Centre sont heureux\nde vous inviter à voir la pièce\n« Vive les vacances »\nqu’ils ont écrite et qu’ils joueront pour vous\nle vendredi 9 mars\nà 19 heures.",
       "textHtml": "<div class=\"text-center leading-relaxed\"><p class=\"mb-6\">Chers parents,</p><p class=\"mb-6\">Les élèves de l’école du Centre sont heureux</p><p class=\"mb-6\">de vous inviter à voir la pièce</p><p class=\"mb-6 font-bold\">«&nbsp;Vive les vacances&nbsp;»</p><p class=\"mb-6\">qu’ils ont écrite et qu’ils joueront pour vous</p><p class=\"mb-6 font-bold\">le vendredi 9 mars</p><p class=\"font-bold\">à 19 heures.</p></div>",
-      "images": [
-        "media/serie-28/q7.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qu’on propose aux parents ?",
       "options": {
         "A": "De préparer un voyage.",
@@ -196,9 +182,7 @@
       "points": 9,
       "text": "Chers professeurs.\nChers étudiants.\nVenez rencontrer les nouveaux étudiants de la Semaine !\nCe mardi, de 8 h 30 à 10 h 30.\nRendez-vous salle « Les Mimosas ».\nJ. Lebon, directrice\nÉcole de langues ABC.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p>Chers professeurs.</p><p>Chers étudiants.</p><p>Venez rencontrer les nouveaux étudiants de la Semaine&nbsp;!</p><p>Ce mardi, de 8 h 30 à 10 h 30.</p><p>Rendez-vous salle «&nbsp;Les Mimosas&nbsp;».</p><p>J. Lebon, directrice</p><p>École de langues ABC.</p></div>",
-      "images": [
-        "media/serie-28/q8.png"
-      ],
+      "images": [],
       "question": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
       "options": {
         "A": "Pour changer un horaire.",
@@ -222,9 +206,7 @@
       "points": 9,
       "text": "LA CUISINE DE JEAN-Émile\nJean-Émile Nodier, chef depuis 10 ans, propose\nDES COURS DE CUISINE À DOMICILE\npour une à quatre personnes\nApprenez à cuisiner des recettes de qualité.\nPour plus de renseignements :\nhttp: www.lacuisinedejeanemile.fr",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">LA CUISINE DE JEAN-Émile</p>\n  <p class=\"mb-4\">Jean-Émile Nodier, chef depuis 10 ans, propose</p>\n  <p class=\"font-bold mb-4\">DES COURS DE CUISINE À DOMICILE</p>\n  <p class=\"mb-4\">pour&nbsp;&nbsp;&nbsp;une&nbsp;&nbsp;&nbsp;à&nbsp;&nbsp;&nbsp;quatre&nbsp;&nbsp;&nbsp;personnes</p>\n  <p class=\"mb-4\">Apprenez à cuisiner des recettes de qualité.</p>\n  <p class=\"mb-4\">Pour plus de renseignements :</p>\n  <p>http: <span class=\"text-sky-400 underline\">www.lacuisinedejeanemile.fr</span></p>\n</div>",
-      "images": [
-        "media/serie-28/q9.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "D’apprendre à préparer des plats chez soi.",
@@ -249,9 +231,7 @@
       "points": 9,
       "text": "Madame, Monsieur,\nEn raison de travaux rue Paul Vaillant, l’accès à la piscine municipale se fera côté boulevard Camélines, du 15 au 25 mars inclus.\nVeuillez nous excuser pour la gêne occasionnée.\nLe service municipal.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-4\">Madame, Monsieur,</p><p class=\"mb-4\" style=\"text-align: justify;\">En raison de travaux rue Paul Vaillant, l’accès à la piscine municipale se fera côté boulevard Camélines, du 15 au 25 mars inclus.</p><p class=\"mb-6\" style=\"text-align: justify;\">Veuillez nous excuser pour la gêne occasionnée.</p><p class=\"font-bold text-right\">Le service municipal.</p></div>",
-      "images": [
-        "media/serie-28/q10.png"
-      ],
+      "images": [],
       "question": "Quelle information est donnée au sujet de la piscine ?",
       "options": {
         "A": "Elle sera fermée au mois de mars.",
@@ -275,9 +255,7 @@
       "points": 15,
       "text": "Cher Jacques,\nCe petit mot pour vous dire que Natacha et moi-même allons être dans la région de Toulouse au mois de juillet. Nous voudrions vous rendre visite à cette occasion. Merci de nous dire si cela est possible.\nTrès sincèrement,\nAhmed",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-4\">Cher Jacques,</p><p class=\"mb-4\" style=\"text-align: justify;\">Ce petit mot pour vous dire que Natacha et moi-même allons être dans la région de Toulouse au mois de juillet. Nous voudrions vous rendre visite à cette occasion. Merci de nous dire si cela est possible.</p><p class=\"mb-4\">Très sincèrement,</p><p class=\"font-bold text-right\">Ahmed</p></div>",
-      "images": [
-        "media/serie-28/q11.png"
-      ],
+      "images": [],
       "question": "Pourquoi Ahmed écrit-il à Jacques ?",
       "options": {
         "A": "Pour lui communiquer la date de ses fiançailles.",
@@ -302,9 +280,7 @@
       "points": 15,
       "text": "Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années ? Rejoignez l'orchestre des agents de la ville de Rouen !\nLes répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13 h30 au conservatoire de la ville.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p class=\"mb-4\" style=\"text-align: justify;\">Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années&nbsp;? Rejoignez l'orchestre des agents de la ville de Rouen&nbsp;!</p><p style=\"text-align: justify;\">Les répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13 h30 au conservatoire de la ville.</p></div>",
-      "images": [
-        "media/serie-28/q12.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce qui est proposé aux agents de la mairie ?",
       "options": {
         "A": "D'assister à un concert à Rouen",
@@ -328,9 +304,7 @@
       "points": 15,
       "text": "Nous vivons dans une grande maison à 15 minutes du centre de Marseille. Nos enfants ont quitté la maison et nous souhaitons louer une chambre à un(e) étudiant(e) pour 150€ par mois. Si vous êtes intéressé(e), écrivez-nous à :\n« alouer@mailnet.com ».",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Nous vivons dans une grande maison à 15 minutes du centre de Marseille. Nos enfants&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ont quitté la maison et nous souhaitons&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">louer une chambre à un(e) étudiant(e) pour&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">150€ par mois. Si vous êtes intéressé(e),&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">écrivez-nous à :</span></p><p style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« alouer@mailnet.com ».</span></p>\n</div>",
-      "images": [
-        "media/serie-28/q13.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce qui est proposé dans cette annonce ?",
       "options": {
         "A": "Un échange de maison",
@@ -355,9 +329,7 @@
       "points": 15,
       "text": "INFORMATION\nPendant la conférence internationale sur la ville, vous pouvez demander un accompagnateur : il vous aidera dans vos déplacements, dans vos recherches, pour vos repas, etc. Pour plus d'informations, demandez à l'accueil.",
       "textHtml": "<div class=\"text-left\"><p class=\"italic font-semibold mb-6\">INFORMATION</p><p style=\"text-align: justify;\">Pendant la conférence internationale sur la ville, vous pouvez demander un accompagnateur&nbsp;: il vous aidera dans vos déplacements, dans vos recherches, pour vos repas, etc. Pour plus d'informations, demandez à l'accueil.</p></div>",
-      "images": [
-        "media/serie-28/q14.png"
-      ],
+      "images": [],
       "question": "Que pouvez-vous demander à l'accueil ?",
       "options": {
         "A": "L'assistance d'une personne.",
@@ -381,9 +353,7 @@
       "points": 15,
       "text": "Ah ! Le bel été ! Par trente-cinq degrés à l'ombre, les enfants réclament le goûter après la baignade et coup de chance, le vendeur de beignets se profile à l'horizon. Résultat : visite aux urgences, car les beignets à la crème avaient passé la journée au soleil. Des histoires comme celle-là circulent dans toutes les associations de\nconsommateurs. La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d'endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, en matière d'hygiène le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8 leading-relaxed\"><div class=\"text-left\"><p style=\"text-align: justify;\">Ah&nbsp;! Le bel été&nbsp;! Par trente-cinq degrés à l'ombre, les enfants réclament le goûter après la baignade et coup de chance, le vendeur de beignets se profile à l'horizon. Résultat&nbsp;: visite aux urgences, car les beignets à la crème avaient passé la journée au soleil. Des histoires comme celle-là circulent dans toutes les associations de</p></div><div class=\"text-left\"><p style=\"text-align: justify;\">consommateurs. La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d'endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, en matière d'hygiène le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.</p></div></div>",
-      "images": [
-        "media/serie-28/q15.png"
-      ],
+      "images": [],
       "question": "L'anecdote racontée dans cet article dénonce :",
       "options": {
         "A": "Le grand nombre de vendeurs ambulants.",
@@ -408,9 +378,7 @@
       "points": 15,
       "text": "« L'art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de l'œuvre Waste Landscape composée de vieux CD.\n« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « Les déchets sont partout, on ne peut pas y échapper, on est envahi. Alors, pourquoi ne pas m'en servir pour aller plus loin ? Pour montrer aux gens qu'à un moment, ces questions sur l'environnement vont arriver chez eux ».",
       "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-semibold italic text-left\" style=\"text-align: justify;\">« L'art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Élise Morin, créatrice de l'œuvre Waste Landscape composée de vieux CD.</p>\n  <p class=\"font-normal text-left\" style=\"text-align: justify;\">« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « Les déchets sont partout, on ne peut pas y échapper, on est envahi. Alors, pourquoi ne pas m'en servir pour aller plus loin ? Pour montrer aux gens qu'à un moment, ces questions sur l'environnement vont arriver chez eux ».</p>\n</div>",
-      "images": [
-        "media/serie-28/q16.png"
-      ],
+      "images": [],
       "question": "Que proposent ces artistes ?",
       "options": {
         "A": "De diffuser de la musique.",
@@ -435,9 +403,7 @@
       "points": 15,
       "text": "DU 4 AU 26 JUIN\nvenez visiter\nLE SALON DE L'AGRICULTURE À STRASBOURG\n• Ateliers pour les adultes, balades avec des animaux pour les enfants.\n• Stands de nourriture et boissons sur place.\n• Tarif spécial pour les groupes et enfants de moins de 12 ans.\nInformations sur salon-agriculture-strasbourg.fr",
       "textHtml": "<div class=\"font-normal text-left\"><p class=\"font-bold mb-1\">DU 4 AU 26 JUIN</p><p class=\"font-bold mb-1\">venez visiter</p><p class=\"font-bold mb-6\">LE SALON DE L'AGRICULTURE À STRASBOURG</p><ul class=\"mb-6\" style=\"list-style-type: disc; list-style-position: inside; padding-left: 0;\"><li class=\"mb-4\" style=\"display: list-item; text-align: justify;\">Ateliers pour les adultes, balades avec des animaux pour les enfants.</li><li class=\"mb-4\" style=\"display: list-item; text-align: justify;\">Stands de nourriture et boissons sur place.</li><li class=\"mb-4\" style=\"display: list-item; text-align: justify;\">Tarif spécial pour les groupes et enfants de moins de 12 ans.</li></ul><p class=\"font-bold italic\">Informations sur <span style=\"color:#0ea5e9;text-decoration:underline\">salon-agriculture-strasbourg.fr</span></p></div>",
-      "images": [
-        "media/serie-28/q17.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "De découvrir un parc d'animation.",
@@ -461,9 +427,7 @@
       "points": 15,
       "text": "Sur la bouteille de sa boisson de jus de fruits bio, un fabricant utilise une belle image d'ananas et de noix de coco. À lire de plus près, vous apprendrez que « des oranges gorgées de soleil et des bananes » viennent s'associer à l'ananas et à la noix de coco. Une jolie manière d'expliquer qu'ananas et noix de coco ne représentent que 30% des fruits de la boisson avec d'autres jus plus communs (et moins coûteux).",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Sur la bouteille de sa boisson de jus de fruits bio, un fabricant utilise une belle image d'ananas et de noix de coco. À lire de plus près, vous apprendrez que «&nbsp;des oranges gorgées de soleil et des bananes&nbsp;» viennent s'associer à l'ananas et à la noix de coco. Une jolie manière d'expliquer qu'ananas et noix de coco ne représentent que 30% des fruits de la boisson avec d'autres jus plus communs (et moins coûteux).</p>",
-      "images": [
-        "media/serie-28/q18.png"
-      ],
+      "images": [],
       "question": "Que dénonce cet article ?",
       "options": {
         "A": "L’ajout d’ingrédients malsains.",
@@ -487,9 +451,7 @@
       "points": 15,
       "text": "L'exposition des sculptures de César s'est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d'œuvres de l'artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">L'exposition des sculptures de César s'est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d'œuvres de l'artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.</p>",
-      "images": [
-        "media/serie-28/q19.png"
-      ],
+      "images": [],
       "question": "Qu'est-ce qu'on apprend sur cette exposition ?",
       "options": {
         "A": "C'est un succès.",
@@ -513,9 +475,7 @@
       "points": 21,
       "text": "Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.\n« Papa, le fromage, il est dur !!!!... » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d'à côté, l'entendent tousser. « Comme s'il voulait vomir », raconte Yann, son père. En fait, l'enfant est en train de recracher... un bout de plastique qui aurait pu l'étouffer.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p class=\"mb-6\" style=\"text-align: justify;\">Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage.</p><p style=\"text-align: justify;\">«&nbsp;Papa, le fromage, il est dur&nbsp;!!!!...&nbsp;» Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d'à côté, l'entendent tousser. «&nbsp;Comme s'il voulait vomir&nbsp;», raconte Yann, son père. En fait, l'enfant est en train de recracher... un bout de plastique qui aurait pu l'étouffer.</p></div>",
-      "images": [
-        "media/serie-28/q20.png"
-      ],
+      "images": [],
       "question": "Qu'est-il arrivé à Youenn ?",
       "options": {
         "A": "Il a avalé un mauvais morceau de fromage.",
@@ -539,9 +499,7 @@
       "points": 21,
       "text": "En tournage dans le Vaucluse jusqu'en décembre, l'héroïne d'« Une femme d'honneur », l'un des feuilletons stars de la première chaîne de télévision (TF1), a pris le temps de marquer une pause pour parler de la sécurité routière. « Non, pas avec le prisme de mon rôle de gendarme », dit-elle, « mais en tant que mère et automobiliste choquée par le comportement de certains conducteurs. » Corinne Touzet sait de quoi elle parle : chaque année, elle avale en monospace 25 000 kilomètres sur les routes de France.",
       "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p style=\"text-align: left;\">En tournage dans le Vaucluse jusqu'en décembre, l'héroïne&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d'« Une femme d'honneur », l'un des feuilletons stars de la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">première chaîne de télévision (TF1), a pris le temps de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">marquer une pause pour parler de la sécurité routière. « Non,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pas avec le prisme de mon rôle de gendarme », dit-elle, « mais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">en tant que mère et automobiliste choquée par le&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">comportement de certains conducteurs. » Corinne Touzet&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sait de quoi elle parle : chaque année, elle avale en&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">monospace 25 000 kilomètres sur les routes de France.</span></p>\n</div>",
-      "images": [
-        "media/serie-28/q21.png"
-      ],
+      "images": [],
       "question": "Corinne Touzet est.",
       "options": {
         "A": "actrice à la télévision française.",
@@ -565,9 +523,7 @@
       "points": 21,
       "text": "On dit souvent que, pour avoir un\nbon moral et résister au stress, il\nfaut une bonne condition physique.\nC’est encore plus vrai en période\nd’examen où il faut s’astreindre à\nquelques règles d’hygiène simples\npour une bonne concentration. Le\ncerveau a besoin plus que jamais\nd’aliments et de nutriments\nvariés pour être le plus efficace.\nPersonnellement, j’ai arrêté les\nsandwiches et le café, et privilégié\nles œufs (vitamine B9), les céréales\n(vitamine B1), les viandes riches en\nfer, l’iode avec les poissons et les\nlégumes verts.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-10 leading-relaxed\">\n  <div class=\"space-y-6 text-left\">\n    <p style=\"text-align: justify;\">On dit souvent que, pour avoir un</p>\n    <p style=\"text-align: justify;\">bon moral et résister au stress, il</p>\n    <p style=\"text-align: justify;\">faut une bonne condition physique.</p>\n    <p style=\"text-align: justify;\">C’est encore plus vrai en période</p>\n    <p style=\"text-align: justify;\">d’examen où il faut s’astreindre à</p>\n    <p style=\"text-align: justify;\">quelques règles d’hygiène simples</p>\n    <p style=\"text-align: justify;\">pour une bonne concentration. Le</p>\n    <p style=\"text-align: justify;\">cerveau a besoin plus que jamais</p>\n  </div>\n  <div class=\"space-y-6 text-left\">\n    <p style=\"text-align: justify;\">d’aliments et de nutriments</p>\n    <p style=\"text-align: justify;\">variés pour être le plus efficace.</p>\n    <p style=\"text-align: justify;\">Personnellement, j’ai arrêté les</p>\n    <p style=\"text-align: justify;\">sandwiches et le café, et privilégié</p>\n    <p style=\"text-align: justify;\">les œufs (vitamine B9), les céréales</p>\n    <p style=\"text-align: justify;\">(vitamine B1), les viandes riches en</p>\n    <p style=\"text-align: justify;\">fer, l’iode avec les poissons et les</p>\n    <p style=\"text-align: justify;\">légumes verts.</p>\n  </div>\n</div>",
-      "images": [
-        "media/serie-28/q22.png"
-      ],
+      "images": [],
       "question": "Quelle conduite alimentaire a tenue cette étudiante pendant ses examens ?",
       "options": {
         "A": "Elle a consommé des sucres lents.",
@@ -592,9 +548,7 @@
       "points": 21,
       "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d'un genre inédit : coiffés d'un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d'algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l'est aussi !",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d'un genre inédit&nbsp;: coiffés d'un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d'algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l'est aussi&nbsp;!</p>",
-      "images": [
-        "media/serie-28/q23.png"
-      ],
+      "images": [],
       "question": "Quel est le rôle des participants à cette expérience ?",
       "options": {
         "A": "Effectuer un calcul.",
@@ -618,9 +572,7 @@
       "points": 21,
       "text": "Les arts premiers au musée !\nSi cette reconnaissance sonne comme un cri de victoire, c'est qu'il marque l'issue d'un combat idéaliste qui n'a fait d'autres victimes que l'arrogance et les préjugés. Le signal en fut donné par Guillaume Apollinaire en 1909 : « le Louvre devrait recueillir certains chefs-d'œuvre exotiques dont l'aspect n'est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale ». Près d'un siècle plus tard, le vœu du poète est enfin comblé : plus d'une centaine de sculptures primitives d'Afrique, d'Asie, d'Océanie et des Amériques, jusqu'alors confinées dans des réserves ethnographiques, prennent place dans le temple de l'Art, jusqu'alors réservé à l'Europe et à ses sources.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Les arts premiers au musée&nbsp;!</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Si cette reconnaissance sonne comme un cri de victoire, c'est qu'il marque l'issue d'un combat idéaliste qui n'a fait d'autres victimes que l'arrogance et les préjugés. Le signal en fut donné par Guillaume Apollinaire en 1909&nbsp;: «&nbsp;le Louvre devrait recueillir certains chefs-d'œuvre exotiques dont l'aspect n'est pas moins émouvant que celui des beaux spécimens de la statuaire occidentale&nbsp;». Près d'un siècle plus tard, le vœu du poète est enfin comblé&nbsp;: plus d'une centaine de sculptures primitives d'Afrique, d'Asie, d'Océanie et des Amériques, jusqu'alors confinées dans des réserves ethnographiques, prennent place dans le temple de l'Art, jusqu'alors réservé à l'Europe et à ses sources.</p></div>",
-      "images": [
-        "media/serie-28/q24.png"
-      ],
+      "images": [],
       "question": "Cet événement est présenté comme...",
       "options": {
         "A": "Le résultat d’une lutte menée par des gens orgueilleux et intolérants.",
@@ -646,9 +598,7 @@
       "points": 21,
       "text": "Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d'être sûr à 100% que la personne choisie soit vraiment la bonne. C'est pourquoi, pour une somme modique, une entreprise californienne, Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes. Cependant, l'usage de l'intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L'entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Comment recruter la bonne personne, baby-sitter ou collaborateur&nbsp;? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d'être sûr à 100% que la personne choisie soit vraiment la bonne. C'est pourquoi, pour une somme modique, une entreprise californienne, Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux&nbsp;: grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes. Cependant, l'usage de l'intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L'entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.</p>",
-      "images": [
-        "media/serie-28/q25.png"
-      ],
+      "images": [],
       "question": "Que devrait permettre l’intelligence artificielle dans le monde professionnel ?",
       "options": {
         "A": "De protéger les droits du personnel.",
@@ -672,9 +622,7 @@
       "points": 21,
       "text": "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>elon plusieurs scientifiques, les nouvelles solutions «&nbsp;écologiques&nbsp;», comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites «&nbsp;vertes&nbsp;» est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.</p></div>",
-      "images": [
-        "media/serie-28/q26.png"
-      ],
+      "images": [],
       "question": "Que pense l'auteur des nouvelles solutions écologiques ?",
       "options": {
         "A": "Il déconseille au grand public de les adopter.",
@@ -699,9 +647,7 @@
       "points": 21,
       "text": "7 116 TONNES\nC'est la quantité de médicaments non utilisés qui dorment\ndans les armoires des Français. Pour les inciter à les\nramener en pharmacie, l'Association santé environnement\nFrance (Asef) lance une grande opération. Des tampons\navec l'inscription « rapportez vos médicaments non utilisés\nà votre pharmacie » vont être remis aux 1 500 médecins et\nprofessionnels de santé adhérents de l'Asef. Ces derniers\npourront les appliquer sur les ordonnances pour\nsensibiliser les patients au gaspillage des médicaments.",
       "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">7 116 TONNES</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">C'est la quantité de médicaments non utilisés qui dorment</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">dans les armoires des Français. Pour les inciter à les</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">ramener en pharmacie, l'Association santé environnement</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">France (Asef) lance une grande opération. Des tampons</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">avec l'inscription « rapportez vos médicaments non utilisés</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">à votre pharmacie » vont être remis aux 1 500 médecins et</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">professionnels de santé adhérents de l'Asef. Ces derniers</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">pourront les appliquer sur les ordonnances pour</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">sensibiliser les patients au gaspillage des médicaments.</p>\n</div>",
-      "images": [
-        "media/serie-28/q27.png"
-      ],
+      "images": [],
       "question": "Sur quoi repose le bon fonctionnement de l'opération lancée par l'Asef ?",
       "options": {
         "A": "L'efficacité d'un slogan choc.",
@@ -726,9 +672,7 @@
       "points": 21,
       "text": "Minoritaires au sein des filières scientifiques universitaires et dans les écoles d'ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70% des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession. Mais l'origine de l'élève en médecine a peu changé : 40% de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale - contre 30% à l'université. Des chiffres stables qui en font une des formations les plus clivées socialement, derrière les classes préparatoires aux grandes écoles.",
       "textHtml": "<div class=\"flex items-start\"><div class=\"w-8 bg-black self-stretch mr-3\"></div><div class=\"space-y-3 text-left\"><p style=\"text-align: justify;\">Minoritaires au sein des filières scientifiques universitaires et dans les écoles d'ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70% des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession. Mais l'origine de l'élève en médecine a peu changé&nbsp;: 40% de ces étudiants ont des parents-cadres supérieurs ou exerçant une profession libérale - contre 30% à l'université. Des chiffres stables qui en font une des formations les plus clivées socialement, derrière les classes préparatoires aux grandes écoles.</p></div></div>",
-      "images": [
-        "media/serie-28/q28.png"
-      ],
+      "images": [],
       "question": "Que constate le journaliste à propos des études de médecine ?",
       "options": {
         "A": "Elles ont moins de succès que les cursus scientifiques.",
@@ -753,9 +697,7 @@
       "points": 21,
       "text": "Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l'origine d'incidents en nombre croissant. C'est ce que révèle la dernière enquête du Consortium international des journalistes d'investigation.\nOn y apprend que, en France, le nombre d'incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l'enquête, c'est que les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles. Il est donc difficile de dénombrer avec précision les incidents, de connaître la marque et le modèle des implants posés, et de retrouver les patients en cas de problème.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l'origine d'incidents en nombre croissant. C'est ce que révèle la dernière enquête du Consortium international des journalistes d'investigation.</p>\n  <p style=\"text-align: justify;\">On y apprend que, en France, le nombre d'incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l'enquête, c'est que les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles. Il est donc difficile de dénombrer avec précision les incidents, de connaître la marque et le modèle des implants posés, et de retrouver les patients en cas de problème.</p>\n</div>",
-      "images": [
-        "media/serie-28/q29.png"
-      ],
+      "images": [],
       "question": "Quel problème révèle cet article à propos des implants médicaux ?",
       "options": {
         "A": "Les données des malades sont transmises aux fabricants.",
@@ -780,9 +722,7 @@
       "points": 26,
       "text": "Selon une ancienne théorie sur la différence entre cerveau gauche et cerveau droit, les individus pourraient être classés selon leur dominance hémisphérique.\nLes « plus à gauche » seraient ainsi plus logiques et analytiques tandis que les « plus à droite » seraient créatifs et intuitifs. S'il existe bel et bien une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d'activité en cours. Par exemple, chez 99% des droitiers et plus de 70% des gauchers, le langage fait appel le plus souvent à des neurones situés dans l'hémisphère gauche.",
       "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>elon une ancienne théorie sur la différence entre cerveau gauche et cerveau droit, les individus pourraient être classés selon leur dominance hémisphérique.</p><p style=\"text-align: justify;\">Les «&nbsp;plus à gauche&nbsp;» seraient ainsi plus logiques et analytiques tandis que les «&nbsp;plus à droite&nbsp;» seraient créatifs et intuitifs. S'il existe bel et bien une forme de dominance hémisphérique, elle dépend non pas de la personne, mais du type d'activité en cours. Par exemple, chez 99% des droitiers et plus de 70% des gauchers, le langage fait appel le plus souvent à des neurones situés dans l'hémisphère gauche.</p></div>",
-      "images": [
-        "media/serie-28/q30.png"
-      ],
+      "images": [],
       "question": "Qu'apprend-on sur le cerveau ?",
       "options": {
         "A": "Il est stimulé en phase d’apprentissage du langage.",
@@ -807,9 +747,7 @@
       "points": 26,
       "text": "Deux petites saisons et puis s'en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n'en sont pas moins soumises à une rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles. Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu'à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l'audimat.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Deux petites saisons et puis s'en vont. Sur les plates-formes de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">streaming vidéo par abonnement, les séries ont beau être reines,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">elles n'en sont pas moins soumises à une rude concurrence. Et leur&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">durée de vie peut se révéler bien plus courte que sur les chaînes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">traditionnelles. Cette stratégie ne doit rien au hasard. Dans leur&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">objectif de conquête de nouveaux abonnés, les plates-formes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">accordent en effet plus de vertus à la nouveauté qu'à la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">longévité. Quitte à décevoir certains fans qui payent un service&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de streaming spécialisé dont le baromètre de satisfaction&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">devrait en théorie être plus important que celui de l'audimat.</span></p></div>",
-      "images": [
-        "media/serie-28/q31.png"
-      ],
+      "images": [],
       "question": "D'après l'article, que privilégient les plates-formes de streaming ?",
       "options": {
         "A": "La longévité des programmes.",
@@ -833,9 +771,7 @@
       "points": 26,
       "text": "Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. En nombre sans cesse croissant - notamment depuis que les collectivités territoriales (régions, départements...) ont compris le parti qu'elles pouvaient tirer de leur investissement en matière de communication, les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L'année dernière, ils assuraient avoir battu des records de fréquentation.",
       "textHtml": "<div style=\"text-align: left;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; text-align: justify;\">Cette année encore, les adeptes de la culture ne savent plus où&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">donner de la tête et du porte-monnaie. En nombre sans cesse&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">croissant - notamment depuis que les collectivités territoriales&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">(régions, départements...) ont compris le parti qu'elles pouvaient&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">tirer de leur investissement en matière de communication, les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">festivals de musique foisonnent et les indicateurs sont au beau&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">fixe, avec des rendez-vous emblématiques comme les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">Francofolies de La Rochelle et les Vieilles Charrues. L'année&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif; border-color: var(--border); border-image-source: none; text-align: justify;\">dernière, ils assuraient avoir battu des records de fréquentation.</span></div>",
-      "images": [
-        "media/serie-28/q32.png"
-      ],
+      "images": [],
       "question": "Dans cet article, qu'apprend-on sur les festivals ?",
       "options": {
         "A": "D’anciens artistes ont l’occasion de monter sur scène.",
@@ -859,9 +795,7 @@
       "points": 26,
       "text": "« Le programme de mobilité Erasmus n'est plus réservé aux étudiants, explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d'un grand appel d'air. La demande progresse, et l'offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup. Si le programme Erasmus+ pour les enseignants semble\ntrès apprécié de ceux qui y participent, il souffre néanmoins d'un vrai déficit de notoriété. On le découvre souvent par hasard ou à la faveur d'une rencontre. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l'étranger restent complexes à mettre en œuvre, car très chronophages.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8\"><div style=\"padding-right: 1.5rem;\"><p style=\"text-align: justify;\">« Le programme de mobilité Erasmus n'est plus réservé aux étudiants, explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d'un grand appel d'air. La demande progresse, et l'offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup. Si le programme Erasmus+ pour les enseignants semble</p></div><div style=\"border-left: 3px solid #000; padding-left: 1.5rem;\"><p style=\"text-align: justify;\">très apprécié de ceux qui y participent, il souffre néanmoins d'un vrai déficit de notoriété. On le découvre souvent par hasard ou à la faveur d'une rencontre. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l'étranger restent complexes à mettre en œuvre, car très chronophages.</p></div></div>",
-      "images": [
-        "media/serie-28/q33.png"
-      ],
+      "images": [],
       "question": "Qu'apprend-on sur le programme Erasmus+ ?",
       "options": {
         "A": "Il est méconnu du public visé.",
@@ -886,9 +820,7 @@
       "points": 26,
       "text": "Je ne connais pas son prénom, mais il y a, dans les Alpes, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l'applaudissiez pas, pour vous permettre de ressentir l'acoustique d'un cirque rocheux. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l'écorce terrestre.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Je ne connais pas son prénom, mais il y a, dans les Alpes, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine. Elle chantera peut-être, à condition que vous ne l'applaudissiez pas, pour vous permettre de ressentir l'acoustique d'un cirque rocheux. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium. Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l'écorce terrestre.</p>",
-      "images": [
-        "media/serie-28/q34.png"
-      ],
+      "images": [],
       "question": "Où exerce la personne décrite ?",
       "options": {
         "A": "Dans un centre de relaxation.",
@@ -914,9 +846,7 @@
       "points": 26,
       "text": "Bonjour,\nVous parlez dans votre article du risque de coupure générale d'électricité pour la Bretagne du fait d'une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid... Le risque est réel, cependant les Bretons se serrent la ceinture ! La Bretagne s'est toujours montrée en avance dans l'action, comme un village d'irréductibles Gaulois entouré par les Romains ! Ce qui est agaçant, c'est que, pendant qu'ils jettent la pierre aux particuliers, les médias ne dénoncent pas l'absence d'efforts des milieux industriels ! C'est même écœurant de le constater, ils ne subissent aucune restriction à ce jour !\nQui consomme réellement plus ?",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold\">Bonjour,</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Vous parlez dans votre article du risque de coupure générale d'électricité pour la Bretagne du fait d'une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension&nbsp;! La pression est forte à chaque épisode de grand froid... Le risque est réel, cependant les Bretons se serrent la ceinture&nbsp;! La Bretagne s'est toujours montrée en avance dans l'action, comme un village d'irréductibles Gaulois entouré par les Romains&nbsp;! Ce qui est agaçant, c'est que, pendant qu'ils jettent la pierre aux particuliers, les médias ne dénoncent pas l'absence d'efforts des milieux industriels&nbsp;! C'est même écœurant de le constater, ils ne subissent aucune restriction à ce jour&nbsp;!</p><p>Qui consomme réellement plus&nbsp;?</p></div>",
-      "images": [
-        "media/serie-28/q35.png"
-      ],
+      "images": [],
       "question": "Quelle est la réaction dont ce lecteur fait part ?",
       "options": {
         "A": "Il aimerait que sa région soit plus combative et engagée face aux problèmes locaux.",
@@ -941,9 +871,7 @@
       "points": 33,
       "text": "Dans l'intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l'on peut comprendre qu'une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot « ensemble » est une arme souvent victorieuse. Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s'harmonisent. Pour commencer, cherchons à nous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Dans l'intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l'on peut comprendre qu'une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot «&nbsp;ensemble&nbsp;» est une arme souvent victorieuse. Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s'harmonisent. Pour commencer, cherchons à nous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.</p></div>",
-      "images": [
-        "media/serie-28/q36.png"
-      ],
+      "images": [],
       "question": "Quel point de vue défend l'auteur ?",
       "options": {
         "A": "L'écologie est avant tout une affaire d'État.",
@@ -968,9 +896,7 @@
       "points": 33,
       "text": "L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire…).\nCe nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre.\nIl a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures. Au travers de ce projet de nouvelle université, le Président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.",
       "textHtml": "<div class=\"flex items-start\"><div class=\"w-4 bg-black self-stretch mr-2\"></div><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire…).</p><p style=\"text-align: justify;\">Ce nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre.</p><p style=\"text-align: justify;\">Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures. Au travers de ce projet de nouvelle université, le Président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.</p></div></div>",
-      "images": [
-        "media/serie-28/q37.png"
-      ],
+      "images": [],
       "question": "Quel est l'objectif de cette université ?",
       "options": {
         "A": "Attirer davantage d'étudiants brillants.",
@@ -994,9 +920,7 @@
       "points": 33,
       "text": "La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu'en leur temps l'invention de l'écriture, puis celle de l'imprimerie. Les notions de temps et d'espace en sont transformées et les façons d'accéder à la connaissance profondément modifiées. À cet égard, chaque grande rupture dans l'histoire de l'humanité conduit à priver l'homme de facultés («il perd»), mais chaque révolution lui en apporte de nouvelles («il gagne»).\nPour chaque perte d'une part de mémoire et de capacité de traitement de l'information liée à la diffusion des technologies numériques, l'homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu'une faculté décuplée d'invention et de création.",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-4\" style=\"text-align: justify;\">La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu'en leur temps l'invention de l'écriture, puis celle de l'imprimerie. Les notions de temps et d'espace en sont transformées et les façons d'accéder à la connaissance profondément modifiées. À cet égard, chaque grande rupture dans l'histoire de l'humanité conduit à priver l'homme de facultés («il perd»), mais chaque révolution lui en apporte de nouvelles («il gagne»).</p><p style=\"text-align: justify;\">Pour chaque perte d'une part de mémoire et de capacité de traitement de l'information liée à la diffusion des technologies numériques, l'homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu'une faculté décuplée d'invention et de création.</p></div>",
-      "images": [
-        "media/serie-28/q38.png"
-      ],
+      "images": [],
       "question": "Sur quoi Michel Serres attire-t-il l'attention ?",
       "options": {
         "A": "L'évolution des aptitudes mentales.",
@@ -1021,9 +945,7 @@
       "points": 33,
       "text": "L'histoire des sociétés humaines tourne autour de la recherche d'un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d'égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d'être à l'état de la société. Aucune élite ne peut se contenter de posséder davantage d'argent ou de pouvoir que les autres de façon explicitement arbitraire.\nDe ce fait, l'organisation sociale est expliquée et justifiée par un discours sophistiqué. Ce discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d'hypocrisie.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p class=\"mb-4\" style=\"text-align: justify;\">L'histoire des sociétés humaines tourne autour de la recherche d'un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d'égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale&nbsp;: ils se soucient forcément de la vie des autres et veulent trouver une raison d'être à l'état de la société. Aucune élite ne peut se contenter de posséder davantage d'argent ou de pouvoir que les autres de façon explicitement arbitraire.</p><p style=\"text-align: justify;\">De ce fait, l'organisation sociale est expliquée et justifiée par un discours sophistiqué. Ce discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d'hypocrisie.</p></div>",
-      "images": [
-        "media/serie-28/q39.png"
-      ],
+      "images": [],
       "question": "Qu'explique l'auteur sur les inégalités sociales ?",
       "options": {
         "A": "Elles diminuent dans toutes les organisations.",

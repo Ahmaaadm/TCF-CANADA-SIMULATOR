@@ -22,7 +22,7 @@ cp .env.example .env        # optional: SITE_URL, NAV_DELAY_MS
 | Log in **manually** (email, password, code) in a visible browser | `npm run login` | `auth.json` (git-ignored) |
 | List all series and their real slugs | `npm run list-series` | `data/series-index.json` |
 | Scrape one series / several / all | `npm run scrape -- 1` · `npm run scrape -- 3 7` · `npm run scrape -- --all` | `data/series/serie-XX.json` |
-| Download document images (optional, slow) | `npm run images` | `data/media/serie-XX/qN.png` |
+| Download the pictures the app needs (WebP) | `npm run images` | `data/media/serie-XX/*.webp` |
 | Check the data | `npm run validate` | report, exit code 1 on errors |
 
 How it works: each exam page embeds the full series in its Next.js server-component payload
@@ -30,7 +30,7 @@ How it works: each exam page embeds the full series in its Next.js server-compon
 **once** and reads that payload: it never clicks “Commencer”, never answers, never submits, so
 nothing is written to the account. Pages are loaded one at a time with a 1.5–2 s pause.
 
-- Re-running skips series already complete; `--force` re-scrapes, `--no-images` skips images.
+- Re-running skips series already complete; `--force` re-scrapes (then run `npm run images` again).
 - If the session expired, scripts stop with *“Relancez `npm run login`”*.
 - The verification code is never automated; passwords are never stored.
 - `npm run investigate -- <slug>` re-runs the Phase-3 network investigation on one page.
@@ -38,15 +38,17 @@ nothing is written to the account. Pages are loaded one at a time with a 1.5–2
 ### Adding a new series
 
 1. `npm run login` (if the session expired) then `npm run list-series`.
-2. `npm run scrape -- <number>` (and `npm run images -- <number>` if you want its images).
+2. `npm run scrape -- <number>` then `npm run images -- <number>`.
 3. `npm run validate`, then rebuild/redeploy the app: pages are generated at build time.
 
 ### Known data facts (from `npm run validate`)
 
 - 44 series × 39 questions, 699 points each; levels/points always follow
   A1 3 · A2 9 · B1 15 · B2 21 · C1 26 · C2 33.
-- Some documents exist only as an image on the source site (all of Série 44, and a few
-  questions elsewhere): the app shows the image for those.
+- Documents are shown as **text**. Pictures are kept only where needed (53 files, ~3 MB, WebP, in git):
+  45 documents with no text on the source site (all of Série 44 + a few others), 2 whose question is
+  only in the picture, and 6 pictures inside documents (menu, flags…). `npm run images` downloads only
+  these (and converts them to WebP if ImageMagick is installed).
 - ~75 questions have no explanation (all of Série 44 included).
 
 ## 2. App
@@ -63,13 +65,13 @@ npm run test:e2e       # Playwright, against the production build (run `npm run 
 - Reads `../data/series/*.json` at build time (`src/lib/data.ts`). To move to a database, re-implement
   `getSeriesIndex()` / `getSeries()` there; progress storage is behind `ProgressStore` in `src/lib/storage.ts`
   (localStorage today).
-- Images are served from `../data/media` by `src/app/media/[...path]/route.ts`; if an image was not
-  downloaded, the original URL is used.
+- Before `dev`/`build`, `scripts/sync-data.mjs` copies `../data/media` to `public/media` (served as static
+  files) and collects the CSS classes used inside documents for Tailwind.
 - Scores: TCF bands A1 100–199 … C2 600–699, plus the NCLC equivalence for compréhension écrite
   (`src/lib/scoring.ts`).
 
 ### Deploying
 
-Pages are prerendered, so the deployed app needs `data/series` at **build** time only, and `data/media`
-at run time only if you want local images. Deployment target and access control are still to be decided
+Pages and pictures are static: the deployed app needs `data/series` and `data/media` at **build** time only
+(both are in git). Deployment target and access control are still to be decided
 (see Phase 7).

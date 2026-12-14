@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useLayoutEffect, useRef } from 'react';
 
 interface Props {
   html: string | null; // sanitized document HTML
@@ -10,7 +10,7 @@ interface Props {
   highlighterOn: boolean;
   onToggleHighlighter: () => void;
   quotes: string[]; // key passages, emphasized once the answer is revealed
-  imageSrc: string | null;
+  imageSrc: string | null; // set only when the document must be shown as a picture
 }
 
 const escapeHtml = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -49,9 +49,8 @@ const apos = (s: string) => s.replace(/[’‘]/g, "'").replace(/ /g, ' ');
 
 export function DocumentView({ html, text, savedHtml, onHighlightsChange, highlighterOn, onToggleHighlighter, quotes, imageSrc }: Props) {
   const ref = useRef<HTMLDivElement>(null);
-  const imageOnly = !html && !text.trim(); // some documents exist only as an image on the source site
-  const [showImageToggle, setShowImage] = useState(false);
-  const showImage = imageOnly || showImageToggle;
+  // Pictures exist only where needed (no text on the source site, or question only in the picture).
+  const showImage = !!imageSrc;
   const content = savedHtml ?? html ?? textToHtml(text);
 
   // The document is managed imperatively (highlights are DOM edits), so React never re-renders its inside.
@@ -120,7 +119,7 @@ export function DocumentView({ html, text, savedHtml, onHighlightsChange, highli
 
   return (
     <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white shadow-sm">
-      {!imageOnly && (
+      {!showImage && (
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-100 px-3 py-2" role="toolbar" aria-label="Surligneur">
         <span className="mr-1 text-xs font-bold uppercase tracking-wide text-amber-800">Surligneur</span>
         <button
@@ -138,20 +137,11 @@ export function DocumentView({ html, text, savedHtml, onHighlightsChange, highli
         <button type="button" onClick={clearAll} disabled={!savedHtml} className={`${toolBtn} border-slate-300 bg-white text-slate-700 hover:bg-slate-50 disabled:opacity-40`}>
           Tout effacer
         </button>
-        {imageSrc && (
-          <button type="button" onClick={() => setShowImage((v) => !v)} aria-pressed={showImage} className={`${toolBtn} ml-auto border-slate-300 bg-white text-slate-700 hover:bg-slate-50`}>
-            {showImage ? 'Voir le texte' : 'Voir l’image'}
-          </button>
-        )}
       </div>
       )}
       {showImage ? (
-        imageSrc ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={imageSrc} alt="Document à lire (image)" className="m-3 h-auto max-w-[calc(100%-1.5rem)] rounded-lg border border-slate-200" />
-        ) : (
-          <p className="p-6 text-slate-600">Document indisponible.</p>
-        )
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={imageSrc!} alt="Document à lire" decoding="async" className="m-3 h-auto max-w-[calc(100%-1.5rem)] rounded-lg border border-slate-200" />
       ) : (
         <div
           ref={ref}

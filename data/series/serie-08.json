@@ -14,9 +14,7 @@
       "points": 3,
       "text": "Taméo,\nLe train de ta collègue Allemande arrive à 15 heures. Tu peux aller la chercher ?\nSMS 12 :14",
       "textHtml": "<div class=\"space-y-4 text-left\"><p>Taméo,</p><p style=\"text-align: justify;\">Le train de ta collègue Allemande arrive à 15 heures. Tu peux aller la chercher&nbsp;?</p><p class=\"pt-4 text-gray-600\">SMS 12 :14</p></div>",
-      "images": [
-        "media/serie-08/q1.png"
-      ],
+      "images": [],
       "question": "Où doit aller Taméo ?",
       "options": {
         "A": "La gare",
@@ -40,9 +38,7 @@
       "points": 3,
       "text": "Vous êtes petit, blond, gros ?\nVous avez les cheveux longs ?\nVous voulez faire du cinéma ?\nContactez-nous au 05 45 87 86 68",
       "textHtml": "<div class=\"space-y-4 text-left\"><p>Vous êtes petit, blond, gros ?</p><p>Vous avez les cheveux longs ?</p><p>Vous voulez faire du cinéma ?</p><p class=\"italic\">Contactez-nous au <span style=\"white-space:nowrap\">05 45 87 86 68</span></p></div>",
-      "images": [
-        "media/serie-08/q2.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que cette annonce propose ?",
       "options": {
         "A": "De changer de coiffure",
@@ -66,9 +62,7 @@
       "points": 3,
       "text": "Visite d’un musée des beaux-arts vendredi prochain. Merci de donner deux tickets de métro à votre enfant.\nLe professeur.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Visite d’un musée des beaux-arts vendredi prochain. Merci de donner deux tickets de métro à votre enfant.</p><p>Le professeur.</p></div>",
-      "images": [
-        "media/serie-08/q3.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que les parents payent pour cette activité ?",
       "options": {
         "A": "L’entrée",
@@ -92,9 +86,7 @@
       "points": 3,
       "text": "Vend Renault grise 50 000 km.\nClimatiseur automatique airbag.\n4 vitres électriques, autoradio.\nBon état général, 2100 euros.\nContactez Pierre au 06 97 73 61 27.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p>Vend Renault grise 50 000 km.</p><p>Climatiseur automatique airbag.</p><p>4 vitres électriques, autoradio.</p><p>Bon état général, 2100 euros.</p><p>Contactez Pierre au <span class=\"font-bold\"><span style=\"white-space:nowrap\">06 97 73 61 27</span></span>.</p></div>",
-      "images": [
-        "media/serie-08/q4.png"
-      ],
+      "images": [],
       "question": "Que cherche Pierre ?",
       "options": {
         "A": "Un acheteur",
@@ -118,9 +110,7 @@
       "points": 9,
       "text": "Sophie,\nRendez-vous vers midi en face du cinéma pour choisir un bijou pour Marie.\nNadia.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Sophie,</p><p style=\"text-align: justify;\">Rendez-vous vers midi en face du cinéma pour choisir un bijou pour Marie.</p><p class=\"font-semibold italic\">Nadia.</p></div>",
-      "images": [
-        "media/serie-08/q5.png"
-      ],
+      "images": [],
       "question": "Que vont faire Sophie et Nadia à midi ?",
       "options": {
         "A": "Acheter un cadeau",
@@ -144,9 +134,7 @@
       "points": 9,
       "text": "Stéphane,\nTu peux apporter le dessert jeudi soir ? Claude s’occupe des entrées, Dominique des boissons et moi du plat principal.\nOn invite en surprise d’autres copains de notre terminale S3.\nC’est super de se retrouver tous, dix ans après le lycée.\nMaryse.",
       "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-semibold italic text-left\">Stéphane,</p>\n  <p class=\"text-left\">Tu peux apporter le dessert jeudi soir ? Claude s’occupe des entrées, Dominique des boissons et moi du plat principal.</p>\n  <p class=\"text-left\">On invite en surprise d’autres copains de notre terminale S3.</p>\n  <p class=\"text-left\">C’est super de se retrouver tous, dix ans après le lycée.</p>\n  <p class=\"font-semibold italic text-left\">Maryse.</p>\n</div>",
-      "images": [
-        "media/serie-08/q6.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce que Maryse organise ?",
       "options": {
         "A": "Un concours de cuisine entre amis",
@@ -172,9 +160,7 @@
       "points": 9,
       "text": "Monsieur et Madame Mroussi\nMonsieur l’Ambassadeur de France a le plaisir de vous inviter à dîner qu’il donnera en sa résidence, le jeudi 14 juillet à 20 heures à l’occasion de la fête nationale.\nTenue de soirée exigée.\nRéponse : secrétariat-ambafrancea@gmail.com",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Monsieur et Madame Mroussi</p><p>Monsieur l’Ambassadeur de France a le plaisir de vous inviter à dîner qu’il donnera en sa résidence, le jeudi 14 juillet à 20 heures à l’occasion de la fête nationale.</p><p>Tenue de soirée exigée.</p><p><span class=\"font-bold\">Réponse :</span> <span class=\"underline text-sky-500\">secrétariat-ambafrancea@gmail.com</span></p></div>",
-      "images": [
-        "media/serie-08/q7.png"
-      ],
+      "images": [],
       "question": "À quoi sont conviés Madame et Monsieur Mroussi ?",
       "options": {
         "A": "À un repas officiel",
@@ -198,9 +184,7 @@
       "points": 9,
       "text": "GRANDE MARCHE POUR\nDÉFENDRE NOS EMPLOIS\nMARDI 12 JUIN\nVENEZ NOMBREUX\nDÉPART PLACE DES NATIONS DEVANT LE CENTRE DES CONGRÈS À 10 H.\nARRIVÉE PRÉVUE VERS MIDI DEVANT LA MAISON DES ENTREPRISES.\nBOULEVARD DES PLATANES.",
       "textHtml": "<div class=\"text-center italic font-semibold space-y-6\">\n  <p>GRANDE MARCHE POUR</p>\n  <p>DÉFENDRE NOS EMPLOIS</p>\n  <p>MARDI 12 JUIN</p>\n  <p>VENEZ NOMBREUX</p>\n</div>\n<div class=\"text-center mt-12 space-y-10 font-normal\">\n  <p>DÉPART PLACE DES NATIONS DEVANT LE CENTRE DES CONGRÈS À 10 H.</p>\n  <p>ARRIVÉE PRÉVUE VERS MIDI DEVANT LA MAISON DES ENTREPRISES.</p>\n  <p>BOULEVARD DES PLATANES.</p>\n</div>",
-      "images": [
-        "media/serie-08/q8.png"
-      ],
+      "images": [],
       "question": "Qu’annonce cette affiche ?",
       "options": {
         "A": "Un salon des entrepreneurs",
@@ -225,9 +209,7 @@
       "points": 9,
       "text": "Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville ?\nProfitez des conseils de Clémence, lyonnaise, qui vous donne ses adresses pour dîner ou faire la fête le soir.\nLesconseilsdeclémence-lyon.fr",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Vous venez d’arriver à Lyon pour suivre des&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">cours à l’université, mais vous ne connaissez&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pas la ville ?&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Profitez des conseils de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Clémence, lyonnaise, qui vous donne ses&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">adresses pour dîner ou faire la fête le soir.</span></p><p><span class=\"text-sky-400 underline\">Lesconseilsdeclémence-lyon.fr</span></p></div>",
-      "images": [
-        "media/serie-08/q9.png"
-      ],
+      "images": [],
       "question": "Que peut-on faire dans les endroits que propose Clémence ?",
       "options": {
         "A": "Cuisiner",
@@ -251,9 +233,7 @@
       "points": 9,
       "text": "Semaine du 6 au 10 septembre\nLe restaurant universitaire vous propose des recettes régionales variées au tarif normal. Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.\nBon appétit !",
       "textHtml": "<div class=\"space-y-4\"><div class=\"text-center\"><p class=\"font-semibold italic\">Semaine du 6 au 10 septembre</p></div><p class=\"text-left\" style=\"text-align: justify;\">Le restaurant universitaire vous propose des recettes régionales variées au tarif normal. Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.</p><div class=\"text-center\"><p class=\"font-semibold italic\">Bon appétit&nbsp;!</p></div></div>",
-      "images": [
-        "media/serie-08/q10.png"
-      ],
+      "images": [],
       "question": "Que nous propose le restaurant du 6 au 10 septembre ?",
       "options": {
         "A": "Des cours de cuisine",
@@ -277,9 +257,7 @@
       "points": 15,
       "text": "Vous pratiquez un instrument de musique ?\nVous avez entre 17 et 25 ans ?\nVenez jouer ensemble à la Maison de la Jeunesse et de la Culture !\nRendez-vous tous les mercredis entre 15h et 19h.\nEncadrement par nos animateurs.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Vous pratiquez un instrument de musique&nbsp;?</p><p>Vous avez entre 17 et 25 ans&nbsp;?</p><p style=\"text-align: justify;\">Venez jouer ensemble à la Maison de la Jeunesse et de la Culture&nbsp;!</p><p>Rendez-vous tous les mercredis entre 15h et 19h.</p><p>Encadrement par nos animateurs.</p></div>",
-      "images": [
-        "media/serie-08/q11.png"
-      ],
+      "images": [],
       "question": "Que peuvent faire les jeunes dans ce centre culturel ?",
       "options": {
         "A": "Apprendre à jouer d’un instrument de musique",
@@ -303,9 +281,7 @@
       "points": 15,
       "text": "Un salon automobile est un lieu de rêve, mais pas le salon de cette année. Voici mon classement des modèles les plus laids.\n1-La VZ10 : un aspirateur sur quatre roues.\n2-La Tala Aria : pas chère, mais pas belle non plus.\n3-Le cabriolet Augustin : plus large que haute.\nVivement l’année prochaine !",
       "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\">Un salon automobile est un lieu de rêve, mais pas le salon de cette année. Voici mon classement des modèles les plus laids.</p><div class=\"space-y-2\"><div class=\"flex items-start gap-4\"><span class=\"font-semibold\">1-</span><p><span class=\"font-bold\">La VZ10 : un aspirateur sur quatre roues.</span></p></div><div class=\"flex items-start gap-4\"><span class=\"font-semibold\">2-</span><p><span class=\"font-bold\">La Tala Aria : pas chère, mais pas belle non plus.</span></p></div><div class=\"flex items-start gap-4\"><span class=\"font-semibold\">3-</span><p><span class=\"font-bold\">Le cabriolet Augustin : plus large que haute.</span></p></div></div><p class=\"italic font-light\">Vivement l’année prochaine !</p></div>",
-      "images": [
-        "media/serie-08/q12.png"
-      ],
+      "images": [],
       "question": "Quel est le problème de ces voitures ?",
       "options": {
         "A": "Leur couleur",
@@ -331,9 +307,7 @@
       "points": 15,
       "text": "Connaître deux langues présente des avantages.\nLa gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture.\nQuand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.",
       "textHtml": "<div class=\"text-center\"><p class=\"font-bold italic underline mb-6\">Connaître deux langues présente des avantages.</p><p class=\"mb-4\" style=\"text-align: justify;\">La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture.</p><p class=\"mb-4\" style=\"text-align: justify;\">Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.</p></div>",
-      "images": [
-        "media/serie-08/q13.png"
-      ],
+      "images": [],
       "question": "Selon cet article, qu’apporte la pratique de deux langues ?",
       "options": {
         "A": "Elle est bonne pour la santé",
@@ -357,9 +331,7 @@
       "points": 15,
       "text": "Notre entreprise vous propose une formule simple : rendez-vous sur notre site internet où nous évaluons la valeur de votre téléphone portable. Si l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste ; en échange, vous recevez la somme correspondante.\n50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. Ceux qui fonctionnent bien sont remis sur le marché en France et ailleurs. La preuve qu’une deuxième vie est possible.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Notre entreprise vous propose une formule simple : rendez-vous sur notre site internet où nous évaluons la valeur de votre téléphone portable. Si l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste ; en échange, vous recevez la somme correspondante.</p><p style=\"text-align: justify;\">50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. Ceux qui fonctionnent bien sont remis sur le marché en France et ailleurs. La preuve qu’une deuxième vie est possible.</p></div>",
-      "images": [
-        "media/serie-08/q14.png"
-      ],
+      "images": [],
       "question": "Que fait l’entreprise avec les téléphones portables ?",
       "options": {
         "A": "Elle compare leurs caractéristiques",
@@ -383,9 +355,7 @@
       "points": 15,
       "text": "Madame,\nJe suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. J’aimerais faire un stage dans votre maison d’édition afin de mieux connaître ce domaine professionnel. J’ai déjà plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.\nDans l’attente d’une réponse de votre part, veuillez accepter l’expression de mes sincères salutations.\nJörg Hans",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-semibold italic\" style=\"text-align: justify;\">Madame,</p>\n  <p style=\"text-align: justify;\">Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. J’aimerais faire un stage dans votre maison d’édition afin de mieux connaître ce domaine professionnel. J’ai déjà plusieurs expériences comme libraire dans mon pays d’origine, la Norvège. Je suis responsable, dynamique et motivé.</p>\n  <p style=\"text-align: justify;\">Dans l’attente d’une réponse de votre part, veuillez accepter l’expression de mes sincères salutations.</p>\n  <p class=\"font-semibold italic\" style=\"text-align: justify;\">Jörg Hans</p>\n</div>",
-      "images": [
-        "media/serie-08/q15.png"
-      ],
+      "images": [],
       "question": "Que souhaite Jörg ?",
       "options": {
         "A": "Obtenir un poste chez un libraire",
@@ -409,9 +379,7 @@
       "points": 15,
       "text": "Pour devenir l’unique propriétaire de votre invention, vous devez déposer un dossier auprès de l’Institut national de la propriété industrielle (INPI). Cela permettra de l’exploiter pendant 20 ans. Cette démarche permet d’éviter qu’une invention qui répond à un problème technique donné soit commercialisée par d’autres. Il faut toutefois vérifier que celle-ci n’existe pas déjà sur le marché, avant d’effectuer cette démarche. L’INPI peut vous aider à le savoir.\n(au 08 20 21 32 13 ou sur www.inpi.fr)",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Pour devenir l’unique propriétaire de votre invention, vous devez déposer un dossier auprès de l’Institut national de la propriété industrielle (INPI). Cela permettra de l’exploiter pendant 20 ans. Cette démarche permet d’éviter qu’une invention qui répond à un problème technique donné soit commercialisée par d’autres. Il faut toutefois vérifier que celle-ci n’existe pas déjà sur le marché, avant d’effectuer cette démarche. L’INPI peut vous aider à le savoir.</p><p>(au <span style=\"white-space:nowrap\">08 20 21 32 13</span> ou sur <span class=\"text-sky-500 underline\">www.inpi.fr</span>)</p></div>",
-      "images": [
-        "media/serie-08/q16.png"
-      ],
+      "images": [],
       "question": "Dans quel domaine INPI propose-t-elle son aide ?",
       "options": {
         "A": "Dans la création d’entreprise",
@@ -436,9 +404,7 @@
       "points": 15,
       "text": "Vous n’avez plus le courage d’ouvrir un magazine.\nVous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports…\nAlors retrouvez le plaisir de la lecture différemment, Socrate Édition transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens. Vous suivez ainsi l’actualité et vous continuez à vous informer.\nRetrouvez nos offres sur notre site internet.",
       "textHtml": "<div class=\"space-y-6\">\n  <div class=\"space-y-4 font-semibold italic\">\n    <p>Vous n’avez plus le courage d’ouvrir un magazine.</p>\n    <p>Vous ne prenez plus le temps de lire, votre emploi du temps&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">est surchargé, vous passez du temps dans les transports…</span></p>\n  </div>\n  <div class=\"space-y-4 font-normal\">\n    <p style=\"text-align: justify;\">Alors retrouvez le plaisir de la lecture différemment, Socrate&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Édition transforme la presse écrite en presse audio et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">garantit la qualité de la lecture grâce à des comédiens. Vous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">suivez ainsi l’actualité et vous continuez à vous informer.</span></p>\n  </div>\n  <p class=\"font-normal\">Retrouvez nos offres sur notre site internet.</p>\n</div>",
-      "images": [
-        "media/serie-08/q17.png"
-      ],
+      "images": [],
       "question": "Que propose cet éditeur ?",
       "options": {
         "A": "Des enregistrements sonores d'articles de journaux.",
@@ -463,9 +429,7 @@
       "points": 15,
       "text": "Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer. Cette aide peut aller jusqu’à 75% de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :\n1-Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.\n2-Vous remplissez le questionnaire allocation logement sur notre site web.",
       "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\">Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer. Cette aide peut aller jusqu’à 75% de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :</p><p class=\"font-semibold italic\" style=\"text-align: justify;\">1-Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.</p><p class=\"font-semibold italic\" style=\"text-align: justify;\">2-Vous remplissez le questionnaire allocation logement sur notre site web.</p></div>",
-      "images": [
-        "media/serie-08/q18.png"
-      ],
+      "images": [],
       "question": "À qui s’adresse ce message ?",
       "options": {
         "A": "Aux familles qui ont des factures élevées",
@@ -489,9 +453,7 @@
       "points": 15,
       "text": "Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais et rendre la nourriture peu savoureuse.\nLe vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur. Mais il semblerait que les chefs n’y soient pour rien. D’après une étude, les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais et rendre la nourriture peu savoureuse.</p>\n  <p style=\"text-align: justify;\">Le vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord. Les chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.</p>\n</div>",
-      "images": [
-        "media/serie-08/q19.png"
-      ],
+      "images": [],
       "question": "Quelle est la conclusion de cette étude ?",
       "options": {
         "A": "L’anxiété en avion diminue la sensation de faim",
@@ -516,9 +478,7 @@
       "points": 21,
       "text": "Ralentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme.\nAvec l’âge, le vieillissement du cerveau semble inévitable.\nPourtant, notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver les activités associatives ou sportives par exemple.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Ralentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme.</p><p style=\"text-align: justify;\">Avec l’âge, le vieillissement du cerveau semble inévitable.</p><p style=\"text-align: justify;\">Pourtant, notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver les activités associatives ou sportives par exemple.</p></div>",
-      "images": [
-        "media/serie-08/q20.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif des conseils donnés dans ce texte ?",
       "options": {
         "A": "Améliorer les capacités physiques",
@@ -543,9 +503,7 @@
       "points": 21,
       "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est le retour à la terre. Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de Mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold underline mb-4\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Cette dénomination date des années 70 : c’est le retour à la&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">terre. Alors que la désertification des campagnes se poursuit, un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mouvement de population inverse s’opère. Il concerne des&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">personnes jeunes, sans enfant, portant les valeurs contestataires&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de Mai 68. Issues de toutes les classes sociales, elles ne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">recherchent pas spécialement le confort. Elles veulent avant tout&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vivre une expérience, ce qui les différencie de la population&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">locale et ne facilite pas leur intégration.</span></p>\n</div>",
-      "images": [
-        "media/serie-08/q21.png"
-      ],
+      "images": [],
       "question": "Que veulent les néo-ruraux ?",
       "options": {
         "A": "Accéder à la propriété privée",
@@ -569,9 +527,7 @@
       "points": 21,
       "text": "Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’on rirait beaucoup plus au contact des êtres humains plongés dans la vie qu’à celui des chercheurs. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé. Je ne l’ai jamais regretté.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p>Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie au fait que l’on rirait beaucoup plus au contact des êtres humains plongés dans la vie qu’à celui des chercheurs. Comme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé. Je ne l’ai jamais regretté.</p></div>",
-      "images": [
-        "media/serie-08/q22.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui a guidé l’auteur dans ses choix professionnels ?",
       "options": {
         "A": "L’attirance pour les études",
@@ -596,9 +552,7 @@
       "points": 21,
       "text": "Difficile d’affirmer qu’on attendait beaucoup de ce film. En effet, avec le réalisateur du très moyen Maison bleue aux commandes, Franck Christian et Articus dans les rôles principaux, cette comédie partait avec plusieurs handicaps du côté du capital sympathie. Des handicaps qui allaient demander un bon paquet de qualités pour nous convaincre qu’imperturbable n’était pas juste un énième bouche-trou pour prime time télévisuel tel que l’on continue à en voir toutes les semaines. Résultat : miracle, les qualités d’un bon film sont là ! Et même plus encore !",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">Difficile d’affirmer qu’on attendait beaucoup de ce film. En effet,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">avec le réalisateur du très moyen Maison bleue aux commandes,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Franck Christian et Articus dans les rôles principaux, cette&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">comédie partait avec plusieurs handicaps du côté du capital&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sympathie. Des handicaps qui allaient demander un bon paquet&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de qualités pour nous convaincre qu’imperturbable n’était pas&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">juste un énième bouche-trou pour prime time télévisuel tel&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">que l’on continue à en voir toutes les semaines. Résultat : </span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">miracle, les qualités d’un bon film sont là ! Et même plus encore !</span></p></div>",
-      "images": [
-        "media/serie-08/q23.png"
-      ],
+      "images": [],
       "question": "Que pense cette personne de ce film ?",
       "options": {
         "A": "Elle le trouve juste bon pour la télévision",
@@ -623,9 +577,7 @@
       "points": 21,
       "text": "La Maison de campagne :\nCe restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorés dans un joli style provençal. On choisit même sa bouteille de vin à la cave, comme à la maison ! Malheureusement, bien que les plats proposés soient élaborés à partir de produits frais sélectionnés au marché, la cuisine reste une cuisine vue et revue, tellement prévisible qu’il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette campagne-là.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold italic underline\">La Maison de campagne :</p></div><div class=\"space-y-4 text-left\"><p>Ce restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorés dans un joli style provençal. On choisit même sa bouteille de vin à la cave, comme à la maison ! Malheureusement, bien que les plats proposés soient élaborés à partir de produits frais sélectionnés au marché, la cuisine reste une cuisine vue et revue, tellement prévisible qu’il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette campagne-là.</p></div>",
-      "images": [
-        "media/serie-08/q24.png"
-      ],
+      "images": [],
       "question": "Sur quel point porte la critique négative faite à ce restaurant ?",
       "options": {
         "A": "L’originalité des plats",
@@ -649,9 +601,7 @@
       "points": 21,
       "text": "L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel. Le chantier est immense, car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel. Le chantier est immense, car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.</p>",
-      "images": [
-        "media/serie-08/q25.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur l’enseignement du code à l’école ?",
       "options": {
         "A": "Les enfants ont des difficultés de concentration dans ce domaine",
@@ -676,9 +626,7 @@
       "points": 21,
       "text": "Suite au peu d’intérêt porté à la formation professionnelle à Montréal, cinq comités scolaires ont décidé de lancer un projet pour encourager les élèves à choisir cette voie plutôt que celle des études longues. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires », a rappelé Antonio Bernard, l’un des principaux créateurs du projet.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Suite au peu d’intérêt porté à la formation professionnelle à Montréal, cinq comités scolaires ont décidé de lancer un projet pour encourager les élèves à choisir cette voie plutôt que celle des études longues. Ils ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants à faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage. « D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles. Pas des diplômes universitaires », a rappelé Antonio Bernard, l’un des principaux créateurs du projet.</p></div>",
-      "images": [
-        "media/serie-08/q26.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif de ce projet ?",
       "options": {
         "A": "Faire la promotion de l’apprentissage d’un métier auprès des jeunes",
@@ -703,9 +651,7 @@
       "points": 21,
       "text": "En écrivant à la main, chacun trouve son moyen de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par texto, lui, est celui d’une communication homogène. Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour dire qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. Bienvenue dans un monde sans attente où tous les vides doivent être comblés.",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">En écrivant à la main, chacun trouve son moyen de tracer son rythme et choisit son moment et ses mots. Le monde de la communication par texto, lui, est celui d’une communication homogène. Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale. Rendez-vous avec un ami : un SMS pour dire qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard. Bienvenue dans un monde sans attente où tous les vides doivent être comblés.</p></div>",
-      "images": [
-        "media/serie-08/q27.png"
-      ],
+      "images": [],
       "question": "Qu’apprend-on sur la communication numérique ?",
       "options": {
         "A": "Elle appauvrit le lexique courant",
@@ -730,9 +676,7 @@
       "points": 21,
       "text": "Marilyn Monroe\nMarilyn Monroe était une grande actrice, mais aussi une énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif. Elle voulait que ce soit toujours mieux. Toujours plus intense. Elle était en quête de l’absolu, ce qui se traduisait à l’écran par un don de soi total. Elle ne comptait pas. Et Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres.",
       "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-semibold italic underline\" style=\"text-align: center;\">Marilyn Monroe</p></div><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Marilyn Monroe était une grande actrice, mais aussi une énigme. Ce qui est frappant, c’est que tout le monde l’aime. Il y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard. Son souvenir reste vif. Elle voulait que ce soit toujours mieux. Toujours plus intense. Elle était en quête de l’absolu, ce qui se traduisait à l’écran par un don de soi total. Elle ne comptait pas. Et Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres.</p></div>",
-      "images": [
-        "media/serie-08/q28.png"
-      ],
+      "images": [],
       "question": "Selon l’auteur, qu’est-ce qui explique la passion du public pour l’actrice Marilyn Monroe ?",
       "options": {
         "A": "L’affection qu’elle portait à ses admirateurs",
@@ -754,9 +698,7 @@
       "points": 21,
       "text": "Je photographiais parce qu’il le fallait, mais avec toujours le sentiment que cela représentait une perte de temps, une perte d’attention. Pourtant j’ai beaucoup aimé et pas mal pratiqué la photographie dans mon adolescence. Mon père était artiste peintre et bricolait beaucoup la photo. Mais la photographie constitue un métier à part, si je puis dire. Ce que j’ai fait est un travail de photographe au niveau zéro. J’ai publié un livre de photos (Saudades do Brazil que l’on peut traduire par Nostalgie du Brésil) parce qu’autour de moi, on a beaucoup insisté. L’éditeur a choisi un peu moins de 200 clichés parmi tant d’autres.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Je photographiais parce qu’il le fallait, mais avec toujours le sentiment que cela représentait une perte de temps, une perte d’attention. Pourtant j’ai beaucoup aimé et pas mal pratiqué la photographie dans mon adolescence. Mon père était artiste peintre et bricolait beaucoup la photo. Mais la photographie constitue un métier à part, si je puis dire. Ce que j’ai fait est un travail de photographe au niveau zéro. J’ai publié un livre de photos (Saudades do Brazil que l’on peut traduire par Nostalgie du Brésil) parce qu’autour de moi, on a beaucoup insisté. L’éditeur a choisi un peu moins de 200 clichés parmi tant d’autres.</p></div>",
-      "images": [
-        "media/serie-08/q29.png"
-      ],
+      "images": [],
       "question": "Quelle relation Claude Lévi-Strauss a-t-il avec la photographie ?",
       "options": {
         "A": "Il a hérité de son père cette fascination qui ne l’a jamais quitté",
@@ -781,9 +723,7 @@
       "points": 26,
       "text": "Dans une éducation qui prône l’épanouissement de l’enfant, l’obéissance a mauvaise presse.\nEn partie parce qu’elle est confondue avec la soumission, mais ça n’en est pas une. C’est une construction culturelle qui demande aussi aux parents de se contrôler. C’est de ce mouvement de retenue que naît l’obéissance intelligente, qui fait appel à la participation active de l’enfant et qui est basée sur le respect réciproque, contrairement à celle obtenue par la contrainte et la menace. L’obéissance intelligente demande de réajuster en permanence ses exigences en fonction de l’âge de l’enfant, car le rôle des parents est d’accompagner leur enfant jusqu’au point où il va conquérir sa liberté. Or ce passage ne se fait jamais dans la soumission.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic\" style=\"text-align: justify;\">Dans une éducation qui prône l’épanouissement de l’enfant, l’obéissance a mauvaise presse.</p><p class=\"font-normal\" style=\"text-align: justify;\">En partie parce qu’elle est confondue avec la soumission, m<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ais ça n’en est pas une. C’est une construction culturelle qui demande aussi aux parents de se contrôler. C’est de ce mouvement de retenue que naît l’obéissance intelligente, qui fait appel à la participation active de l’enfant et qui est basée sur le respect réciproque, contrairement à celle obtenue par la contrainte et la menace. L’obéissance intelligente demande de réajuster en permanence ses exigences en fonction de l’âge de l’enfant, car le rôle des parents est d’accompagner leur enfant jusqu’au point où il va conquérir sa liberté. Or ce passage ne se fait jamais dans la soumission.</span></p></div>",
-      "images": [
-        "media/serie-08/q30.png"
-      ],
+      "images": [],
       "question": "Qu’explique le texte au sujet de l’éducation des enfants ?",
       "options": {
         "A": "Elle doit se fonder sur l’estime mutuelle",
@@ -807,9 +747,7 @@
       "points": 26,
       "text": "Solitude, conflits avec les parents, difficultés scolaires… les adolescents peuvent se confier sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années. De l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion. L’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par les professionnels. Le réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Solitude, conflits avec les parents, difficultés scolaires… les adolescents peuvent se confier sur des sites spécialisés, où leur parole sera prise en compte. Fil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années. De l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion. L’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par les professionnels. Le réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.</p>",
-      "images": [
-        "media/serie-08/q31.png"
-      ],
+      "images": [],
       "question": "À quelle difficulté se heurtent les spécialistes ?",
       "options": {
         "A": "L’absence totale des signes visuels du langage",
@@ -833,9 +771,7 @@
       "points": 26,
       "text": "La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables.\nJusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.",
       "textHtml": "<div class=\"space-y-3 font-normal text-left\"><p style=\"text-align: justify;\">La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables.</p><p style=\"text-align: justify;\">Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.</p></div>",
-      "images": [
-        "media/serie-08/q32.png"
-      ],
+      "images": [],
       "question": "Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union européenne ?",
       "options": {
         "A": "Pour bénéficier des aides financières de l’Union",
@@ -859,9 +795,7 @@
       "points": 26,
       "text": "Le terme « famille monoparentale » évoque le plus souvent les mères\nqui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation. Le développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés. De même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité. Certains hommes ont du mal à trouver leur juste place. Ces hommes font encore l’objet d’un regard particulier de la société. Contrairement aux mères, ils doivent très souvent justifier leur statut. On considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.",
       "textHtml": "<p class=\"text-left leading-relaxed space-y-0\">\n  <span>Le terme « famille monoparentale » évoque le plus souvent les mères</span><br><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">cette situation. Le développement de la garde alternée a conduit les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pères à faire face à des situations auxquelles ils n’étaient pas forcément&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">préparés. De même que les femmes qui élèvent seules leurs enfants&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sont parfois démunies par l’absence du père, notamment pour exercer&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">leur autorité. Certains hommes ont du mal à trouver leur juste place. Ces&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">hommes font encore l’objet d’un regard particulier de la société.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Contrairement aux mères, ils doivent très souvent justifier leur statut. On&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">considère encore qu’un enfant, dans les premières années de sa vie, ne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">peut grandir correctement qu’en présence d’une figure maternelle.</span></div>\n  </p>",
-      "images": [
-        "media/serie-08/q33.png"
-      ],
+      "images": [],
       "question": "Quelle est l’idée abordée par le texte ?",
       "options": {
         "A": "L’absence du père oblige les mères à mettre leur vie affective entre parenthèses",
@@ -887,9 +821,7 @@
       "points": 26,
       "text": "Des chercheurs mettent en doute l’idée répandue que la langue dont nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues sujet, objet et verbe pour d’autres. Leurs 40 sujets locuteurs d’anglais, d’espagnol, de mandarin, des trucs ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes. Si les descriptions verbales diffèrent dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventés par des locuteurs sourds.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Des chercheurs mettent en doute l’idée répandue que la langue dont nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues sujet, objet et verbe pour d’autres. Leurs 40 sujets locuteurs d’anglais, d’espagnol, de mandarin, des trucs ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes. Si les descriptions verbales diffèrent dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventés par des locuteurs sourds.</p></div>",
-      "images": [
-        "media/serie-08/q34.png"
-      ],
+      "images": [],
       "question": "Quel est le résultat de l’article présenté par ce texte ?",
       "options": {
         "A": "Les gestes révèleraient systématiquement la langue maternelle des locuteurs",
@@ -914,9 +846,7 @@
       "points": 26,
       "text": "Très controversée, la semaine des quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie ainsi que de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire a posteriori que c’est une erreur de privilégier le rythme des parents et des enseignants au détriment de celui des enfants. Dit-il : « En France, la scolarisation annuelle est de 144 jours contre une moyenne de 180 jours pour les pays développés ». Il faut laisser du temps scolaire, estime une experte.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Très controversée, la semaine des quatre jours à l’école est dénoncée dans un rapport parlementaire. Les députés proposent de revenir à la semaine de quatre journées et demie ainsi que de réduire la période des vacances estivales. La mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers. Selon un député, on peut dire a posteriori que c’est une erreur de privilégier le rythme des parents et des enseignants au détriment de celui des enfants. Dit-il : « En France, la scolarisation annuelle est de 144 jours contre une moyenne de 180 jours pour les pays développés ». Il faut laisser du temps scolaire, estime une experte.</p>",
-      "images": [
-        "media/serie-08/q35.png"
-      ],
+      "images": [],
       "question": "Que reprochent les députés à la semaine de quatre jours ?",
       "options": {
         "A": "De laisser trop de temps à l’oisiveté",
@@ -940,9 +870,7 @@
       "points": 33,
       "text": "J’ai commencé ma vie comme je la finirais sans doute : au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout ; défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre. Je ne savais pas encore lire que, déjà, je les révêrais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ses objets culturels avec une dextérité d’officiant. Je l’ai vu mille fois se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrit d’un coup sec à la bonne page.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">J’ai commencé ma vie comme je la finirais sans doute : au milieu des&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">livres. Dans le bureau de mon grand-père, il y en avait partout ;&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">défense était faite de les épousseter sauf une fois l’an, avant la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rentrée d’octobre. Je ne savais pas encore lire que, déjà, je les révêrais.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Je les touchais en cachette pour honorer mes mains de leur poussière,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mais je ne savais trop qu’en faire. Mon grand-père maniait ses objets&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">culturels avec une dextérité d’officiant. Je l’ai vu mille fois se lever&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’un air absent, faire le tour de sa table, traverser la pièce en deux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">enjambées, prendre un volume sans hésiter, le feuilleter en regagnant&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">son fauteuil puis, à peine assis, l’ouvrit d’un coup sec à la bonne page.</span></p></div>",
-      "images": [
-        "media/serie-08/q36.png"
-      ],
+      "images": [],
       "question": "Que fait l’écrivain dans cet extrait ?",
       "options": {
         "A": "Il revit des souvenirs lointains dans le bureau de la maison familiale.",
@@ -967,9 +895,7 @@
       "points": 33,
       "text": "Le monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé. Mais nos abonnés sont souvent des établissements scolaires… où le monde de l’éducation est le magazine français le plus « photocopié ».\nEnviron 4000 exemplaires vendus pour plus d’un million cent mille lecteurs ! Un écart vente-lectorat devenu insupportable. Depuis 1974, le monde de l’éducation a accompli de nombreuses transformations. Après 34 ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosque ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Le monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement. Un succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé. Mais nos abonnés sont souvent des établissements scolaires… où le monde de l’éducation est le magazine français le plus « photocopié ».</p><p style=\"text-align: justify;\">Environ 4000 exemplaires vendus pour plus d’un million cent mille lecteurs ! Un écart vente-lectorat devenu insupportable. Depuis 1974, le monde de l’éducation a accompli de nombreuses transformations. Après 34 ans au service de l’éducation, votre magazine va vivre sa mue la plus importante. De mensuel payant vendu en kiosque ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien.</p></div>",
-      "images": [
-        "media/serie-08/q37.png"
-      ],
+      "images": [],
       "question": "Qu’est-ce qui a justifié la transformation du monde de l’éducation ?",
       "options": {
         "A": "Une adéquation avec l’attente des lecteurs",
@@ -994,9 +920,7 @@
       "points": 33,
       "text": "Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores. Telle est la mission des pierrots de la nuit. Ces nouvelles « brigades d’intervention artistique nocturnes » sensibilisent le public de nuit. L’originalité de la méthode interpelle les noctambules qui s’interrogent : qui sont les pierrots de la nuit ? Que font-ils et pourquoi ? L’art de rue n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. Le silence n’est pas une répression, mais une forme de partage.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores. Telle est la mission des pierrots de la nuit. Ces nouvelles « brigades d’intervention artistique nocturnes » sensibilisent le public de nuit. L’originalité de la méthode interpelle les noctambules qui s’interrogent : qui sont les pierrots de la nuit ? Que font-ils et pourquoi ? L’art de rue n’est pas ressenti comme une agression, en revanche, il force l’écoute et le respect. Le silence n’est pas une répression, mais une forme de partage.</p></div>",
-      "images": [
-        "media/serie-08/q38.png"
-      ],
+      "images": [],
       "question": "Quel est l’objectif poursuivi par les pierrots de la nuit ?",
       "options": {
         "A": "Améliorer la cohabitation entre les habitants et les noctambules",
@@ -1021,9 +945,7 @@
       "points": 33,
       "text": "Si vous pensez pouvoir comprendre un poème, pourvu que l’on vous laisse le temps d’y réfléchir, ou que l’on vous laisse en paix pour vous y absorber, et si vous refusez de voir les choses autrement, alors vous pourriez bien vous priver d’un texte qui a peut-être été écrit expressément pour n’être lu ou récité que dans des circonstances bien précises, qui elles-mêmes peuvent réclamer l’absence des conditions que vous vous efforcez d’imposer. Ce qu’on appelle « l’usage », que vous l’ayez institué ou adopté par imitation, peut ainsi aller à l’encontre de l’efficacité. Il ne suffit pas d’affirmer que « ses règles sont sacro-saintes » : elles ne le sont pas, ne peuvent pas l’être et personne n’apportera la preuve qu’elles le sont.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\"><span class=\"block mb-2\" style=\"text-align: justify;\">Si vous pensez pouvoir comprendre un poème, pourvu que l’on vous&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">laisse le temps d’y réfléchir, ou que l’on vous laisse en paix pour vous y&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">absorber, et si vous refusez de voir les choses autrement, alors vous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pourriez bien vous priver d’un texte qui a peut-être été écrit&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">expressément pour n’être lu ou récité que dans des circonstances bien&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">précises, qui elles-mêmes peuvent réclamer l’absence des conditions&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">que vous vous efforcez d’imposer. Ce qu’on appelle « l’usage », que vous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’ayez institué ou adopté par imitation, peut ainsi aller à l’encontre de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’efficacité. Il ne suffit pas d’affirmer que « ses règles sont sacro-saintes » :&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">elles ne le sont pas, ne peuvent pas l’être et personne n’apportera la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">preuve qu’elles le sont.</span></span></p>",
-      "images": [
-        "media/serie-08/q39.png"
-      ],
+      "images": [],
       "question": "Quelles règles établies sont dénoncées dans ce texte ?",
       "options": {
         "A": "Celles des critiques",
