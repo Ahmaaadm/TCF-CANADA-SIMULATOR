@@ -57,7 +57,10 @@
       ],
       "source": {
         "questionId": 21219,
-        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2061e900b06eaf8e2a9c31b6f0c7d7877c4c71b14f0c256bca29bb01c8c7373a.png"
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2061e900b06eaf8e2a9c31b6f0c7d7877c4c71b14f0c256bca29bb01c8c7373a.png",
+        "embeddedImages": {
+          "/media/serie-14/q2-img1.png": "https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/icone-langue-q2-serie14-nobg-UUb1lYECPfrefUbXEMFL1naomFgblY.png"
+        }
       }
     },
     {

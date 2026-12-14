@@ -85,7 +85,10 @@
       "justificationQuotes": [],
       "source": {
         "questionId": 22546,
-        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0d94d259f2742f9314eb689d28508e9764c6f0d533753741d726e87a26d34c64.png"
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0d94d259f2742f9314eb689d28508e9764c6f0d533753741d726e87a26d34c64.png",
+        "embeddedImages": {
+          "/media/serie-30/q3-img1.png": "https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/menu-blackboard-q3-serie30-kAiPwfWdmklkcGWtyX3wuFgNRS9FW7.png"
+        }
       }
     },
     {
@@ -504,7 +507,10 @@
       ],
       "source": {
         "questionId": 22562,
-        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/83f8ec82dc12f1ac3c4751448bf1e161327960218e763bc131cae0479f397f54.png"
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/83f8ec82dc12f1ac3c4751448bf1e161327960218e763bc131cae0479f397f54.png",
+        "embeddedImages": {
+          "/media/serie-30/q19-img1.png": "https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/arbitre-q19-serie30-nobg-cOisP1XE2tYWlpTToVRNjtnvcyDxXF.png"
+        }
       }
     },
     {

@@ -81,6 +81,7 @@ run(async () => {
             await sleep(150);
           }
           q.textHtml = q.textHtml.split(`src="${src}"`).join(`src="/${rel}"`);
+          q.source.embeddedImages = { ...q.source.embeddedImages, [`/${rel}`]: src }; // fallback for the app
           changed = true;
         } catch (err) {
           failed++;

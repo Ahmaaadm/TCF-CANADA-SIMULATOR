@@ -21,7 +21,8 @@ export interface Question {
   correct: Letter;
   explanation: string | null; // site's explanation, else its AI reasoning
   justificationQuotes: string[];
-  source: { questionId: number; imageUrl: string | null };
+  /** imageUrl: original document image; embeddedImages: local /media path → original URL of images inside textHtml. */
+  source: { questionId: number; imageUrl: string | null; embeddedImages?: Record<string, string> };
 }
 
 export interface Series {

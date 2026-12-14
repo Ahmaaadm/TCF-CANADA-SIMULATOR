@@ -1,4 +1,5 @@
 import 'server-only';
+import { existsSync } from 'node:fs';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { cacheLife } from 'next/cache';
@@ -12,6 +13,13 @@ import type { Series, SeriesSummary } from './types';
 // Series are read at build time (pages are prerendered); data changes only when re-scraped → cacheLife('max').
 const SERIES_DIR = process.env.SERIES_DIR ?? path.join(/*turbopackIgnore: true*/ process.cwd(), '..', 'data', 'series');
 const FILE_RE = /^serie-\d+\.json$/;
+/** Downloaded images (optional, not in git). When a file is missing, the original remote URL is used instead. */
+const DATA_DIR = process.env.DATA_DIR ?? path.join(/*turbopackIgnore: true*/ process.cwd(), '..', 'data');
+const hasLocal = (rel: string) => existsSync(path.join(/*turbopackIgnore: true*/ DATA_DIR, rel.replace(/^\//, '')));
+
+type StoredQuestion = Series['questions'][number] & {
+  source?: { imageUrl?: string | null; embeddedImages?: Record<string, string> };
+};
 
 async function readSeriesFile(file: string): Promise<Series> {
   return JSON.parse(await readFile(path.join(SERIES_DIR, file), 'utf8')) as Series;
@@ -51,19 +59,27 @@ export async function getSeries(id: string): Promise<Series | null> {
     title: s.title,
     durationMinutes: s.durationMinutes,
     totalPoints: s.totalPoints,
-    questions: s.questions.map((q) => ({
+    questions: (s.questions as StoredQuestion[]).map((q) => {
+      const images = q.images.filter(hasLocal);
+      // Images inside the document: point back to the original address if the local copy is absent.
+      let html = q.textHtml;
+      for (const [local, remote] of Object.entries(q.source?.embeddedImages ?? {})) {
+        if (html && !hasLocal(local)) html = html.split(`src="${local}"`).join(`src="${remote}"`);
+      }
+      return {
       number: q.number,
       level: q.level,
       points: q.points,
       text: q.text,
-      textHtml: q.textHtml ? sanitizeDocumentHtml(q.textHtml) : null,
-      images: q.images,
-      imageFallbackUrl: q.images.length ? null : ((q as { source?: { imageUrl?: string | null } }).source?.imageUrl ?? null),
+      textHtml: html ? sanitizeDocumentHtml(html) : null,
+      images,
+      imageFallbackUrl: images.length ? null : (q.source?.imageUrl ?? null),
       question: q.question,
       options: q.options,
       correct: q.correct,
       explanation: q.explanation,
       justificationQuotes: q.justificationQuotes ?? [],
-    })),
+      };
+    }),
   };
 }
