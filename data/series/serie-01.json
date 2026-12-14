@@ -1,0 +1,1040 @@
+{
+  "id": "serie-01",
+  "number": 1,
+  "title": "Série 1",
+  "sourceSlug": "comprehension-ecrite-test-1",
+  "sourceSeriesId": 630,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:25:06.920Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Maman.\nJe fais mes devoirs de mathématiques chez Louise.\nJe rentre à 21 heures.\nBises et à ce soir.\nPatrick",
+      "textHtml": "<div class=\"space-y-2\">\n  <p class=\"font-semibold italic\">Maman.</p>\n  <p>Je fais mes devoirs de mathématiques chez Louise.</p>\n  <p>Je rentre à 21 heures.</p>\n  <p>Bises et à ce soir.</p>\n  <p class=\"font-semibold italic\">Patrick</p>\n</div>",
+      "images": [
+        "media/serie-01/q1.png"
+      ],
+      "question": "Qu'est-ce que Patrick fait chez Louise ?",
+      "options": {
+        "A": "Il dort",
+        "B": "Il travaille",
+        "C": "Il joue",
+        "D": "Il mange"
+      },
+      "correct": "B",
+      "explanation": "Patrick écrit : « Je fais mes devoirs de mathématiques chez Louise. » Faire ses devoirs signifie travailler. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Je fais mes devoirs de mathématiques chez Louise."
+      ],
+      "source": {
+        "questionId": 20711,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dbe9cf1e844d831816d1b3771e0f6b44beda4fb02d3d07640e88cab12f50f129.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Attention\nCette semaine, l'accueil de\nl'université est fermé lundi\ntoute la journée et vendredi\naprès-midi.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-4\">Attention</p>\n  <p>Cette semaine, l'accueil de</p>\n  <p>l'université est fermé lundi</p>\n  <p>toute la journée et vendredi</p>\n  <p>après-midi.</p>\n</div>",
+      "images": [
+        "media/serie-01/q2.png"
+      ],
+      "question": "À quoi sert cette affiche ?",
+      "options": {
+        "A": "Annoncer un changement",
+        "B": "Décrire un endroit",
+        "C": "Donner un rendez-vous",
+        "D": "Organiser une réunion"
+      },
+      "correct": "A",
+      "explanation": "L’affiche informe d’une modification des horaires d’accueil de l’université : fermé lundi toute la journée et vendredi après-midi. Elle sert donc à annoncer un changement.",
+      "justificationQuotes": [
+        "Cette semaine, l'accueil de l'université est fermé lundi toute la journée et vendredi après-midi."
+      ],
+      "source": {
+        "questionId": 20712,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e29005a44f378433d35c4ed4ab5c7312433ed9755e72d61d51b583efec9ddc7.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Aline, bonjour,\nC'est d'accord, RV avec les copines chez moi le 30 avril pour déjeuner.\nBisous\nYvette",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2 italic\">Aline, bonjour,</p>\n  <p class=\"mb-2\">C'est d'accord, RV avec les copines chez moi le 30 avril pour déjeuner.</p>\n  <p class=\"mb-2\">Bisous</p>\n  <p class=\"font-bold italic\">Yvette</p>\n</div>",
+      "images": [
+        "media/serie-01/q3.png"
+      ],
+      "question": "Quelles sont les relations entre Aline et Yvette ?",
+      "options": {
+        "A": "Professionnelles",
+        "B": "Familiales",
+        "C": "Amicales",
+        "D": "Commerciales"
+      },
+      "correct": "C",
+      "explanation": "Le message parle d’un rendez-vous « avec les copines » chez Yvette pour déjeuner et se termine par « Bisous », ce qui montre une relation amicale.",
+      "justificationQuotes": [
+        "C'est d'accord, RV avec les copines chez moi le 30 avril pour déjeuner."
+      ],
+      "source": {
+        "questionId": 20713,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dc1796d28bd3b031a4d2c2838f7af2b30d3213eab7e08027ed9b761ef02ccc23.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Nous informons notre aimable clientèle que\nnous sommes actuellement en vacances\njusqu'au dimanche 1er septembre. Nous aurons\nle plaisir de vous retrouver à partir du 2. Le\nmagasin ouvrira comme tous les lundis à 11 h.\nBonnes vacances à tous.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\">Nous informons notre aimable clientèle que</p>\n  <p class=\"mb-2\">nous sommes actuellement en vacances</p>\n  <p class=\"mb-2\">jusqu'au dimanche 1er septembre. Nous aurons</p>\n  <p class=\"mb-2\">le plaisir de vous retrouver à partir du 2. Le</p>\n  <p class=\"mb-2\">magasin ouvrira comme tous les lundis à 11 h.</p>\n  <p>Bonnes vacances à tous.</p>\n</div>",
+      "images": [
+        "media/serie-01/q4.png"
+      ],
+      "question": "Qu'apprend-on sur le magasin ?",
+      "options": {
+        "A": "Il va avoir de nouveaux horaires",
+        "B": "Il va changer de propriétaire",
+        "C": "Il va déménager en septembre",
+        "D": "Il va fermer pendant l'été"
+      },
+      "correct": "D",
+      "explanation": "Le texte indique que le magasin est « actuellement en vacances jusqu'au dimanche 1er septembre » et qu’il rouvrira le 2. On apprend donc qu’il est fermé pendant la période estivale. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "nous sommes actuellement en vacances jusqu'au dimanche 1er septembre."
+      ],
+      "source": {
+        "questionId": 20714,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c2f3bdd18757074904a9f5c28ab6f25ef429b8ee21ca58ce624eb207fd67d27a.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Paul,\nJe t’écris du Canada. J’ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.\nBisous, Elsa",
+      "textHtml": "<p class=\"font-semibold italic mb-2\">Salut Paul,</p>\n<p class=\"mb-2\">Je t’écris du Canada. J’ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup ! En juin, nous suivons ensemble une formation en Italie. Je t’appelle bientôt.</p>\n<p class=\"font-semibold italic\">Bisous, Elsa</p>",
+      "images": [
+        "media/serie-01/q5.png"
+      ],
+      "question": "Quelle est la nationalité d'Elsa ?",
+      "options": {
+        "A": "Canadienne",
+        "B": "Espagnole",
+        "C": "Italienne",
+        "D": "Mexicaine"
+      },
+      "correct": "B",
+      "explanation": "Elsa dit que « l’Espagne me manque beaucoup » et qu’elle est contente de parler « ma langue » avec un étudiant mexicain, donc sa nationalité est espagnole.",
+      "justificationQuotes": [
+        "Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup !"
+      ],
+      "source": {
+        "questionId": 20715,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a0d70699c7d750f8cbd71bc289bf2596b319def34e646c260d7b7af447b2eb12.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine.\nVeuillez nous excuser pour le bruit.\nM. et Mme Garnier 7 avenue du Général Leclerc Appt. 307",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\">Nous avons prévu quelques réparations&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans l’appartement à la fin de la semaine.</span></p>\n  <p class=\"mb-4\">Veuillez nous excuser pour le bruit.</p><p class=\"mb-4\"><span style=\"text-align: center; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">M. et Mme Garnier 7 avenue du Général Leclerc Appt. 307</span></p>\n</div>",
+      "images": [
+        "media/serie-01/q6.png"
+      ],
+      "question": "Qu’est-ce que M. et Mme Garnier écrivent à leurs voisins ?",
+      "options": {
+        "A": "Ils vont bientôt déménager",
+        "B": "Ils vont faire des travaux",
+        "C": "Ils vont organiser une soirée",
+        "D": "Ils vont recevoir de la visite"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit : « Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine » et « Veuillez nous excuser pour le bruit ». Cela signifie qu’ils vont faire des travaux. L’option B est correcte.",
+      "justificationQuotes": [
+        "Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine.",
+        "Veuillez nous excuser pour le bruit."
+      ],
+      "source": {
+        "questionId": 20716,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6bd621417de4c208c8c33a8f4704b19b17972689be5205d0581fd2a800996888.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Chère Cathy,\nAprès six mois de travaux, Pierre et moi avons quitté la maison de ses parents et nous sommes enfin installés chez nous ! Nous fêtons l’évènement le dimanche 23 juin à partir de 19 h 30.\nJ’espère que tu pourras venir !\nLésa",
+      "textHtml": "<p class=\"font-semibold italic mb-3\">Chère Cathy,</p>\n<p class=\"mb-3\" style=\"text-align: justify;\">Après six mois de travaux, Pierre et moi avons quitté la maison de ses parents et nous sommes enfin installés chez nous ! Nous fêtons l’évènement le dimanche 23 juin à partir de 19 h 30.</p>\n<p class=\"mb-3\">J’espère que tu pourras venir !</p>\n<p class=\"font-semibold italic\">Lésa</p>",
+      "images": [
+        "media/serie-01/q7.png"
+      ],
+      "question": "Qu’est-ce que Lésa va fêter ?",
+      "options": {
+        "A": "La retraite de ses parents",
+        "B": "Son anniversaire de mariage",
+        "C": "Un nouveau logement",
+        "D": "Une création d’entreprise"
+      },
+      "correct": "C",
+      "explanation": "Lésa écrit qu’après six mois de travaux, ils se sont enfin installés chez eux et qu’ils fêtent cet événement. Il s’agit donc de leur installation dans un nouveau logement.",
+      "justificationQuotes": [
+        "Après six mois de travaux, Pierre et moi avons quitté la maison de ses parents et nous sommes enfin installés chez nous !",
+        "Nous fêtons l’évènement le dimanche 23 juin à partir de 19 h 30."
+      ],
+      "source": {
+        "questionId": 20717,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d7117033dbc981eac8102a5ba77957c73c48a0caa90e9e8e6870ecf41f6debe2.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Un poste est libre dans votre association ?\nLe site www.place-publique.fr vous propose de publier une annonce. Envoyez-nous la description du poste, le salaire et vos coordonnées. Votre annonce sera visible pendant un mois.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold underline mb-3\" style=\"text-align: justify;\">Un poste est libre dans votre association ?</p>\n  <p style=\"text-align: justify;\">Le site www.place-publique.fr vous propose de publier une annonce. Envoyez-nous la description du poste, le salaire et vos coordonnées. Votre annonce sera visible pendant un mois.</p>\n</div>",
+      "images": [
+        "media/serie-01/q8.png"
+      ],
+      "question": "Que peuvent faire les associations sur ce site Internet ?",
+      "options": {
+        "A": "Offrir des emplois",
+        "B": "Participer à un forum",
+        "C": "Présenter leur action",
+        "D": "Trouver de l’argent"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que le site propose de « publier une annonce » pour un « poste libre » dans une association. Les associations peuvent donc y proposer/offrir des emplois. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Le site www.place-publique.fr vous propose de publier une annonce.",
+        "Envoyez-nous la description du poste, le salaire et vos coordonnées."
+      ],
+      "source": {
+        "questionId": 20718,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7b34240138bdc2d900d1d23ee8adff7a7bfa1d1c7f79bfbc1928d700be6a8b3b.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame,\nNous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur. Merci de nous l’adresser par courrier postal ou sous format électronique.\nCordialement,\nLe service financier",
+      "textHtml": "<p class=\"font-semibold mb-2\">Madame,</p>\n<p class=\"mb-2\" style=\"text-align: justify;\">Nous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel). Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur. Merci de nous l’adresser par courrier postal ou sous format électronique.</p>\n<p class=\"mb-2\">Cordialement,</p>\n<p class=\"text-right font-semibold\">Le service financier</p>",
+      "images": [
+        "media/serie-01/q9.png"
+      ],
+      "question": "Quel document doit fournir la femme ?",
+      "options": {
+        "A": "Un document professionnel.",
+        "B": "Un titre de transport.",
+        "C": "Une enveloppe timbrée",
+        "D": "Une somme d’argent."
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que, en plus du ticket de carte bancaire, le service financier a besoin « d’une attestation de votre employeur ». Il s’agit donc d’un document professionnel.",
+      "justificationQuotes": [
+        "Vous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur."
+      ],
+      "source": {
+        "questionId": 20719,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2c5a717fe60cc252528d9e22fe270e98c81b53f702d9a28edbcddc3ec3a987c3.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Semaine du 6 au 10 septembre :\nLe restaurant universitaire vous propose des recettes régionales variées au tarif normal.\nRendez-vous de 11h15 à 13h dans la salle du premier étage.\nBon appétit !",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-2\" style=\"text-align: justify;\">Semaine du 6 au 10 septembre :</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Le restaurant universitaire vous propose des recettes régionales variées au tarif normal.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Rendez-vous de 11h15 à 13h dans la salle du premier étage.</p>\n  <p style=\"text-align: justify;\">Bon appétit !</p>\n</div>",
+      "images": [
+        "media/serie-01/q10.png"
+      ],
+      "question": "Que propose le restaurant du 6 au 10 septembre ?",
+      "options": {
+        "A": "Des cours de cuisine",
+        "B": "Des menus différents",
+        "C": "Des plats à emporter",
+        "D": "Des tickets bon marché"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que le restaurant universitaire « propose des recettes régionales variées au tarif normal » du 6 au 10 septembre. Cela correspond à l’idée de menus différents. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Le restaurant universitaire vous propose des recettes régionales variées au tarif normal."
+      ],
+      "source": {
+        "questionId": 20720,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4fd92289de4c1dc7afd0852bb9a60fd44d9ec9a30d0c8a001062398ffb22dc67.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous voulez faire connaître votre entreprise ?\nNous vous proposons de très bons prix pour\nmettre une annonce sur notre site Internet.\nEnvoyez-nous votre texte, nous vous contacterons\npour vous informer sur nos prix.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold underline mb-3\">Vous voulez faire connaître votre entreprise ?</p>\n  <p class=\"mb-2\">Nous vous proposons de très bons prix pour</p>\n  <p class=\"mb-2\">mettre une annonce sur notre site Internet.</p>\n  <p class=\"mb-2\">Envoyez-nous votre texte, nous vous contacterons</p>\n  <p>pour vous informer sur nos prix.</p>\n</div>",
+      "images": [
+        "media/serie-01/q11.png"
+      ],
+      "question": "Que propose cette annonce aux entreprises ?",
+      "options": {
+        "A": "Un service de création de sites.",
+        "B": "Une aide informatique rapide.",
+        "C": "Une formation sur internet.",
+        "D": "Une publicité à faible coût."
+      },
+      "correct": "D",
+      "explanation": "L’annonce propose de « mettre une annonce sur notre site Internet » à « de très bons prix ». Elle offre donc aux entreprises une publicité à faible coût.",
+      "justificationQuotes": [
+        "Nous vous proposons de très bons prix pour",
+        "mettre une annonce sur notre site Internet."
+      ],
+      "source": {
+        "questionId": 20721,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fe24fcd786ba3ce44fc5a5588f29a2925a2e65f391d9d141b4b821f610bb65d4.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "La librairie des Orgues à Paris a récolté 9000 euros de ses clients afin de financer son déménagement. Un résultat inespéré qui a permis à la librairie de s’agrandir. Lors de l’inauguration, la libraire a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">La librairie des Orgues à Paris a récolté 9000 euros de ses clients afin de financer son déménagement. Un résultat inespéré qui a permis à la librairie de s’agrandir. Lors de l’inauguration, la libraire a offert un verre à ses généreux donateurs. En fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.</p>",
+      "images": [
+        "media/serie-01/q12.png"
+      ],
+      "question": "Pourquoi la librairie a-t-elle récolté de l’argent ?",
+      "options": {
+        "A": "Pour acheter des meubles de bibliothèque",
+        "B": "Pour organiser un concours de lecture",
+        "C": "Pour ouvrir un salon de thé littéraire",
+        "D": "Pour s’installer dans un local plus vaste"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que la librairie a récolté 9000 euros « afin de financer son déménagement » et que cela « a permis à la librairie de s’agrandir ». Cela correspond à l’idée de s’installer dans un local plus vaste.",
+      "justificationQuotes": [
+        "La librairie des Orgues à Paris a récolté 9000 euros de ses clients afin de financer son déménagement.",
+        "Un résultat inespéré qui a permis à la librairie de s’agrandir."
+      ],
+      "source": {
+        "questionId": 20722,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1628fe15d1ac4130ed98c6b204b2311ee3f0881082407f47faf309459103f5a3.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Madame Guilbert,\nL’imprimante de mon bureau ne fonctionne pas. Mes consultations commencent demain à 14 h. Pourriez-vous commander rapidement du papier et de l’encre, s’il vous plaît ?\nMerci\nDocteur Philippe",
+      "textHtml": "<p class=\"font-bold italic mb-2\">Madame Guilbert,</p>\n<p class=\"mb-2\">L’imprimante de mon bureau ne fonctionne pas. Mes consultations commencent demain à 14 h. Pourriez-vous commander rapidement du papier et de l’encre, s’il vous plaît ?</p>\n<p class=\"mb-2\">Merci</p>\n<p class=\"text-right font-bold italic\">Docteur Philippe</p>",
+      "images": [
+        "media/serie-01/q13.png"
+      ],
+      "question": "Que doit faire Madame Guilbert ?",
+      "options": {
+        "A": "Acheter du matériel",
+        "B": "Appeler un réparateur",
+        "C": "Imprimer un document",
+        "D": "Noter un rendez-vous"
+      },
+      "correct": "A",
+      "explanation": "Le docteur Philippe demande à Madame Guilbert de commander rapidement du papier et de l’encre. Elle doit donc acheter/commander du matériel. Les autres options ne correspondent pas au message.",
+      "justificationQuotes": [
+        "Pourriez-vous commander rapidement du papier et de l’encre, s’il vous plaît ?"
+      ],
+      "source": {
+        "questionId": 20723,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/728e72c46704326a1cf8ee8378fcd82e016ab8ebadd74f692a676859d225e085.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Cher Paul,\nJe suis désolée de t’avoir laissé sans nouvelle. Je pensais t’écrire de Fès, mais notre séjour ne s’est pas déroulé comme nous l’espérions. Nous avons passé trois nuits supplémentaires à Tanger à cause d’un problème technique sur une de nos lignes touristiques. Nous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca, car nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident. Nous rentrons demain à Paris.\nBises\nMathilde",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-2\">Cher Paul,</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Je suis désolée de t’avoir laissé sans nouvelle. Je pensais t’écrire de Fès, mais notre séjour ne s’est pas déroulé comme nous l’espérions. Nous avons passé trois nuits supplémentaires à Tanger à cause d’un problème technique sur une de nos lignes touristiques. Nous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca, car nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident. Nous rentrons demain à Paris.</p>\n  <p class=\"mb-2\">Bises</p>\n  <p class=\"text-right font-semibold italic\">Mathilde</p>\n</div>",
+      "images": [
+        "media/serie-01/q14.png"
+      ],
+      "question": "Dans quelle ville se trouve Mathilde d’après cette lettre ?",
+      "options": {
+        "A": "Fès",
+        "B": "Casablanca",
+        "C": "Marrakech",
+        "D": "Tanger"
+      },
+      "correct": "C",
+      "explanation": "Mathilde dit qu’ils ont annulé le rendez-vous à Casablanca parce qu’ils ont dû se rendre à Marrakech pour régler les frais de l’incident. Elle s’y trouve donc au moment de la lettre.",
+      "justificationQuotes": [
+        "Nous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca, car nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident."
+      ],
+      "source": {
+        "questionId": 20724,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6116e1c94fb21eb1a4eb518e558215edd0fc4a2e85184d7d1b0ef4b59b3dd000.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Olivier Pollet, co-fondateur d’Escursia, veut développer le tourisme scientifique. C’est un tourisme permettant de découvrir et d’apprendre sur la nature, la faune et la flore, au cours de treks ou de randonnées guidées par des accompagnateurs scientifiques professionnels désirant faire partager leurs connaissances. Ces séjours sont ouverts à tous les publics et, pour y prendre part, il ne faut pas nécessairement disposer d’une excellente condition physique, il faut juste une pointe de curiosité et le sens de l’observation.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Olivier Pollet, co-fondateur d’Escursia, veut développer le tourisme scientifique. C’est un tourisme permettant de découvrir et d’apprendre sur la nature, la faune et la flore, au cours de treks ou de randonnées guidées par des accompagnateurs scientifiques professionnels désirant faire partager leurs connaissances. Ces séjours sont ouverts à tous les publics et, pour y prendre part, il ne faut pas nécessairement disposer d’une excellente condition physique, il faut juste une pointe de curiosité et le sens de l’observation.</p>",
+      "images": [
+        "media/serie-01/q15.png"
+      ],
+      "question": "Quelle est la particularité du tourisme scientifique ?",
+      "options": {
+        "A": "Il fait observer la nature de façon différente",
+        "B": "Il aide au développement de la recherche",
+        "C": "Il nécessite un bon entrainement sportif",
+        "D": "Il s’adresse à des spécialistes passionnés"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que le tourisme scientifique permet de découvrir et d’apprendre sur la nature, la faune et la flore avec des accompagnateurs scientifiques. Il est ouvert à tous et ne demande pas une excellente condition physique. Donc A est la bonne réponse ; B, C et D contredisent ou dépassent le texte.",
+      "justificationQuotes": [
+        "C’est un tourisme permettant de découvrir et d’apprendre sur la nature, la faune et la flore, au cours de treks ou de randonnées guidées par des accompagnateurs scientifiques professionnels désirant faire partager leurs connaissances."
+      ],
+      "source": {
+        "questionId": 20725,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/28d941eea2ae5f6ee1624c7d279dfe224f644df20aa27c0233e34b8f1d863c50.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Les gardes-chasse d’Orly ont lancé une campagne de capture des lapins vivant sur l’aéroport, afin de les expatrier vers le sud de la France, dont la faune et la flore ont été dévastées par les grands incendies de l’été dernier. Le lapin élevé au kérosène va donc se refaire une santé auprès des romarins et des thyms de Provence. On connaît des riverains qui aimeraient bien être des petits lapins !",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Les gardes-chasse d’Orly ont lancé une campagne de capture des lapins vivant sur l’aéroport, afin de les expatrier vers le sud de la France, dont la faune et la flore ont été dévastées par les grands incendies de l’été dernier. Le lapin élevé au kérosène va donc se refaire une santé auprès des romarins et des thyms de Provence. On connaît des riverains qui aimeraient bien être des petits lapins !</p>",
+      "images": [
+        "media/serie-01/q16.png"
+      ],
+      "question": "Qu’est-il arrivé aux lapins de l’aéroport d’Orly ?",
+      "options": {
+        "A": "On les a tués afin de les manger",
+        "B": "On les a attrapés et emmenés ailleurs",
+        "C": "On les a chassés de l’aéroport",
+        "D": "On les a soignés et relâchés"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit qu’une « campagne de capture » a été lancée « afin de les expatrier vers le sud de la France ». Donc les lapins ont été attrapés puis emmenés ailleurs. La bonne réponse est B.",
+      "justificationQuotes": [
+        "Les gardes-chasse d’Orly ont lancé une campagne de capture des lapins vivant sur l’aéroport, afin de les expatrier vers le sud de la France,"
+      ],
+      "source": {
+        "questionId": 20726,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/17b6b239bfca6978d47d7e8042692c56441385bfb8721b68a5f42f4e09a171ae.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Il y a beaucoup d’avantages démontrés par les faits à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci.\nLa qualité de vie, celle des formations dispensées même si elles sont souvent chères, la situation géographique et l’ouverture internationale du pays...\nDu côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p class=\"text-left\" style=\"text-align: justify;\">Il y a beaucoup d’avantages démontrés par les faits à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">La qualité de vie, celle des formations dispensées même si elles sont souvent chères, la situation géographique et l’ouverture internationale du pays...</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Du côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.</p>\n</div>",
+      "images": [
+        "media/serie-01/q17.png"
+      ],
+      "question": "Quel avantage présente l’enseignement supérieur dans ce pays ?",
+      "options": {
+        "A": "Le choix des matières est vaste.",
+        "B": "Le nombre d'étudiants est limité.",
+        "C": "Le prix des études est peu élevé.",
+        "D": "L'enseignement est d'un bon niveau."
+      },
+      "correct": "D",
+      "explanation": "Le texte cite parmi les avantages « la qualité des formations dispensées », ce qui correspond à un bon niveau d’enseignement. Les autres options contredisent ou ne figurent pas dans le texte : les études sont souvent chères, toutes les filières ne sont pas représentées, et rien n’est dit sur le nombre d’étudiants.",
+      "justificationQuotes": [
+        "La qualité de vie, celle des formations dispensées même si elles sont souvent chères, la situation géographique et l’ouverture internationale du pays..."
+      ],
+      "source": {
+        "questionId": 20727,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7f714794bd9ca0b89b9be88cbfa96343bc9c420ef8e468cc0bb07af74bb89ac8.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "On croyait leur métier en voie de disparition et pourtant le nombre de secrétaires a doublé en vingt ans. Ceux qui avaient dit que l’informatique les remplacerait se sont trompés. Au contraire, elles n’ont jamais été aussi recherchées. Leurs tâches classiques ont tendance à diminuer au profit de nouvelles responsabilités. Elles sont de moins en moins rattachées à une seule personne, mais à une équipe. Toutefois, malgré l’importance qu’elles ont prise, elles souffrent toujours d’un certain manque de reconnaissance",
+      "textHtml": "<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">On croyait leur métier en voie de disparition et pourtant le nombre de secrétaires a doublé en vingt ans. Ceux qui avaient dit que l’informatique les remplacerait se sont trompés. Au contraire, elles n’ont jamais été aussi recherchées. Leurs tâches classiques ont tendance à diminuer au profit de nouvelles responsabilités. Elles sont de moins en moins rattachées à une seule personne, mais à une équipe. Toutefois, malgré l’importance qu’elles ont prise, elles souffrent toujours d’un certain manque de reconnaissance</p>\n</div>",
+      "images": [
+        "media/serie-01/q18.png"
+      ],
+      "question": "Aujourd’hui, quel est l’inconvénient du métier de secrétaire ?",
+      "options": {
+        "A": "La quantité de travail est importante",
+        "B": "Le rôle est peu valorisé",
+        "C": "Les postes sont supprimés",
+        "D": "Les tâches sont limitées"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que « malgré l’importance qu’elles ont prise, elles souffrent toujours d’un certain manque de reconnaissance ». Cela signifie que leur rôle est peu valorisé. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Toutefois, malgré l’importance qu’elles ont prise, elles souffrent toujours d’un certain manque de reconnaissance"
+      ],
+      "source": {
+        "questionId": 20728,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e24e9f01b61c1d7759473e8893df1b4b3c931f4a663bc456038ec5d47b6381af.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "L’anglais est arrivé au vingtième siècle, à la première place du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité. Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">L’anglais est arrivé au vingtième siècle, à la première place du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité. Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.</p>",
+      "images": [
+        "media/serie-01/q19.png"
+      ],
+      "question": "Que dit-on de la langue anglaise dans cet article ?",
+      "options": {
+        "A": "Elle doit devenir la langue de l’administration publique",
+        "B": "Elle peut perdre son statut de langue dominante",
+        "C": "Elle restera la langue privilégiée dans le commerce",
+        "D": "Elle va provoquer la disparition de langues minoritaires"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’anglais est actuellement la langue internationale dominante, mais que « cette situation a des limites » et qu’il devra faire face à la progression d’autres langues. Cela signifie qu’elle peut perdre sa position dominante. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir."
+      ],
+      "source": {
+        "questionId": 20729,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a4f7db2f302df96cbcd592eb1bb6f90563b8ac3decceb92635436f8e72e2c24c.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Job d’été, la première expérience\nQuand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier. Il faut montrer qu’on a vraiment envie de décrocher un job. Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation. Pour un employeur, c’est ce qui reste souvent le critère le plus important.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold underline mb-2\">Job d’été, la première expérience</p>\n</div>\n<div class=\"space-y-1 text-left\">\n  <p style=\"text-align: justify;\">Quand une entreprise fait appel pour la première fois à un jeune,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">elle n’a pas d’attente vis-à-vis de ses compétences professionnelles,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">c’est donc sur son comportement que vont se porter ses critères&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’évaluation. Même saisonnier. Il faut montrer qu’on a vraiment&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">envie de décrocher un job. Les jeunes sans expérience ont tout&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">intérêt à parler de leur passion et à démontrer leur motivation.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Pour un employeur, c’est ce qui reste souvent le critère le plus&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">important.</span></p>\n</div>",
+      "images": [
+        "media/serie-01/q20.png"
+      ],
+      "question": "Selon l’article, que faut-il faire pour trouver un job d’été ?",
+      "options": {
+        "A": "Exposer l’ensemble de ses qualités professionnelles",
+        "B": "Faire la preuve de son désir de travailler",
+        "C": "Parler avec enthousiasme de ses projets de formation",
+        "D": "Parler des emplois qu’on a déjà occupés"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’entreprise n’attend pas de compétences professionnelles chez un jeune sans expérience, mais évalue surtout son comportement, sa motivation et son envie de décrocher un job. Il faut donc faire la preuve de son désir de travailler.",
+      "justificationQuotes": [
+        "Il faut montrer qu’on a vraiment envie de décrocher un job.",
+        "Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation."
+      ],
+      "source": {
+        "questionId": 20730,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3183e53e7a1b5b32e620cc80ac307bca7e7c63d46e4c2a677fb2dee3eac38fe8.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international. Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine. Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « Grand chef ». Il rentabilisera vite cet investissement en s’autoproclamant élève de, car les marques des grands chefs ne cessent de prendre de la valeur.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">\n  Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international. Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine. Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « Grand chef ». Il rentabilisera vite cet investissement en s’autoproclamant élève de, car les marques des grands chefs ne cessent de prendre de la valeur.\n</p>",
+      "images": [
+        "media/serie-01/q21.png"
+      ],
+      "question": "Qu’apprend-on sur les grands chefs ?",
+      "options": {
+        "A": "Leur conception de la cuisine est passée de mode.",
+        "B": "Leur créativité leur assure une célébrité mondiale.",
+        "C": "Leur nom s’est transformé en label de prestige.",
+        "D": "Leurs établissements sont cotés en bourse."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que « les marques des grands chefs ne cessent de prendre de la valeur » et qu’un jeune cuisinier peut se présenter comme « élève de » pour en tirer profit. Cela montre que leur nom est devenu un véritable label de prestige. Les autres options ne sont pas affirmées par le texte.",
+      "justificationQuotes": [
+        "Il rentabilisera vite cet investissement en s’autoproclamant élève de, car les marques des grands chefs ne cessent de prendre de la valeur."
+      ],
+      "source": {
+        "questionId": 20731,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f857d119ee0ac0a5043c51ca5cb356087f1df1d989fc1597f251ce5991c74911.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Non, Maupassant n’est pas qu’un écrivain pour les cours de français. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité. Et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel... Du pain bénit pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\">Non, Maupassant n’est pas qu’un écrivain pour les cours de français. Comme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité. Et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel... Du pain bénit pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy.</p>\n</div>",
+      "images": [
+        "media/serie-01/q22.png"
+      ],
+      "question": "Que présente l’auteur de l’article ?",
+      "options": {
+        "A": "Des adaptations télévisées de Maupassant",
+        "B": "Des programmes d’études littéraires",
+        "C": "Une exposition consacrée à Maupassant",
+        "D": "Un ouvrage critique récemment paru"
+      },
+      "correct": "A",
+      "explanation": "Le texte présente « Chez Maupassant », décrit comme « une collection de huit téléfilms tirés des contes et nouvelles du grand Guy ». Il s’agit donc d’adaptations télévisées de Maupassant.",
+      "justificationQuotes": [
+        "Du pain bénit pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy."
+      ],
+      "source": {
+        "questionId": 20732,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fe13696f4c0990dcfd02c04c786b3acd9c55a765c3ddd852b3298743cfa888e0.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Elle devait être démolie et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ne verra finalement pas le jour. La Ville et le diocèse ont pris la décision de conserver l’église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d’un élément important du patrimoine nantais. Des travaux d’urgence vont être réalisés avant le lancement d’un véritable programme de restauration et de mise en valeur du bâtiment.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\">Elle devait être démolie et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ne verra finalement pas le jour. La Ville et le diocèse ont pris la décision de conserver l’église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d’un élément important du patrimoine nantais. Des travaux d’urgence vont être réalisés avant le lancement d’un véritable programme de restauration et de mise en valeur du bâtiment.</p>\n</div>",
+      "images": [
+        "media/serie-01/q23.png"
+      ],
+      "question": "Selon cet article, quelle décision a été prise ?",
+      "options": {
+        "A": "Bâtir une église identique dans le quartier",
+        "B": "Débuter le réaménagement du boulevard",
+        "C": "Entreprendre une rénovation du lieu",
+        "D": "Réhabiliter les logements sociaux existants"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que la Ville et le diocèse ont décidé de conserver l’église Sainte-Madeleine et que des travaux d’urgence puis un programme de restauration seront réalisés. Cela correspond à l’idée d’entreprendre une rénovation du lieu.",
+      "justificationQuotes": [
+        "La Ville et le diocèse ont pris la décision de conserver l’église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d’un élément important du patrimoine nantais.",
+        "Des travaux d’urgence vont être réalisés avant le lancement d’un véritable programme de restauration et de mise en valeur du bâtiment."
+      ],
+      "source": {
+        "questionId": 20733,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6f27052ac9b33d81f1da5209fd14c115238b4b8e12a9d1ca6a0b94eae1979596.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "L’insecte pourrait devenir une solution économique à notre appétit de protéines. Vous attrapez trois grillons déshydratés et les enfournez dans votre bouche : vous voilà mangeur d’insectes. Vous contribuez à la préservation des ressources. En effet, il faut 10 kg de céréales pour produire 1 kg de bœuf ou 9 kg d’insectes. La demande mondiale de protéines va doubler et les insectes, c’est riche en protéines. Depuis l’an dernier, la communauté européenne subventionne les projets de recherche dans ce secteur. Les grands groupes alimentaires s’intéressent au sujet, mais attendent que les citoyens soient psychologiquement prêts.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p>L’insecte pourrait devenir une solution économique à notre appétit de protéines. Vous attrapez trois grillons déshydratés et les enfournez dans votre bouche : vous voilà mangeur d’insectes. Vous contribuez à la préservation des ressources. En effet, il faut 10 kg de céréales pour produire 1 kg de bœuf ou 9 kg d’insectes. La demande mondiale de protéines va doubler et les insectes, c’est riche en protéines. Depuis l’an dernier, la communauté européenne subventionne les projets de recherche dans ce secteur. Les grands groupes alimentaires s’intéressent au sujet, mais attendent que les citoyens soient psychologiquement prêts.</p>\n</div>",
+      "images": [
+        "media/serie-01/q24.png"
+      ],
+      "question": "Qu’apprend-on sur la production d’insectes ?",
+      "options": {
+        "A": "C’est une réponse à des besoins alimentaires accrus",
+        "B": "Des recherches remettent en cause l’intérêt nutritif",
+        "C": "Elle s’avère moins rentable que les cultures de céréales",
+        "D": "Les citoyens exigent des garanties sanitaires"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que la demande mondiale de protéines va doubler et que les insectes, riches en protéines, pourraient constituer une solution économique. Cela montre que leur production répond à des besoins alimentaires croissants. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "La demande mondiale de protéines va doubler et les insectes, c’est riche en protéines."
+      ],
+      "source": {
+        "questionId": 20734,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9f5304ae28ae62f3f7ff45890a1ff3ca21b5f9e2665a9048b2ca47de6f1b0350.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.\nPourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés.",
+      "textHtml": "<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.</p>\n  <p style=\"text-align: justify;\">Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés.</p>\n</div>",
+      "images": [
+        "media/serie-01/q25.png"
+      ],
+      "question": "Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?",
+      "options": {
+        "A": "Les producteurs évitent de prendre des risques.",
+        "B": "Les réalisateurs sont à la recherche d'idées neuves.",
+        "C": "Les scénaristes font preuve d'une imagination limitée.",
+        "D": "Les spectateurs privilégient les créations classiques."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que l’industrie cinématographique « hésite à investir dans du neuf » et préfère « les valeurs sûres des succès passés ». Le journaliste constate donc que les producteurs évitent de prendre des risques.",
+      "justificationQuotes": [
+        "Et l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés."
+      ],
+      "source": {
+        "questionId": 20735,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fae081437aa8bac8d79750696f4ed905e6b3e59aa72a2ccbf5fc355a67f416e1.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Le droit à l’oubli sur internet est fondamental. Aujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des informations personnelles que nous avons oubliées ou que nous souhaitons oublier. Or l’oubli, autant que la mémoire, est essentiel à l’humain pour être capable d’agir et de fonctionner dans le présent. Un spécialiste de la question propose une solution. Si les gens ont envie de sauvegarder des informations les concernant, ils y attacheront une date d’expiration. Les citoyens doivent choisir eux-mêmes ce qui, de leurs informations personnelles, sera retenu ou effacé ; cela ne doit pas résulter du choix de grosses sociétés ou de gouvernements.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Le droit à l’oubli sur internet est fondamental. Aujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des informations personnelles que nous avons oubliées ou que nous souhaitons oublier.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Or l’oubli, autant que la mémoire, est essentiel à l’humain pour être capable d’agir et de fonctionner dans le présent. Un spécialiste de la question propose une solution. Si les gens ont envie de sauvegarder des informations les concernant, ils y attacheront une date d’expiration.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Les citoyens doivent choisir eux-mêmes ce qui, de leurs informations personnelles, sera retenu ou effacé ; cela ne doit pas résulter du choix de grosses sociétés ou de gouvernements.</span></p>\n</div>",
+      "images": [
+        "media/serie-01/q26.png"
+      ],
+      "question": "Pourquoi le droit à l’oubli sur internet est-il important ?",
+      "options": {
+        "A": "Pour aider à faire le deuil du passé",
+        "B": "Pour alléger le stockage des données",
+        "C": "Pour faire obstacle aux multinationales",
+        "D": "Pour rester maitre de sa vie privée"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que le droit à l’oubli est important parce qu’internet expose des informations personnelles et que les citoyens doivent choisir eux-mêmes ce qui est retenu ou effacé. Cela correspond à l’idée de rester maître de sa vie privée.",
+      "justificationQuotes": [
+        "Aujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des informations personnelles que nous avons oubliées ou que nous souhaitons oublier.",
+        "Les citoyens doivent choisir eux-mêmes ce qui, de leurs informations personnelles, sera retenu ou effacé ; cela ne doit pas résulter du choix de grosses sociétés ou de gouvernements."
+      ],
+      "source": {
+        "questionId": 20736,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8c600a60bb9dca2275330de139eda90c60570f9c46ecf8e87315b84ad3f6b1be.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique Nord a été multipliée par cent en quarante ans. Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de se multiplier dans le Pacifique Nord. Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique Nord a été multipliée par cent en quarante ans. Ce constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques. La gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau. Cet insecte est en train de se multiplier dans le Pacifique Nord. Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique.</p>",
+      "images": [
+        "media/serie-01/q27.png"
+      ],
+      "question": "Quel danger représentent ces déchets ?",
+      "options": {
+        "A": "Un obstacle pour les bateaux de pêche.",
+        "B": "Un réchauffement dramatique des eaux.",
+        "C": "Un risque d’intoxication des populations du Pacifique.",
+        "D": "Une diminution de la diversité de la faune océanique."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les déchets plastiques favorisent la multiplication de certaines espèces, ce qui risque de déséquilibrer l’écosystème du Pacifique. Cela correspond à une diminution de la biodiversité/faune océanique. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Si la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique."
+      ],
+      "source": {
+        "questionId": 20737,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/05847c156c7a65586abf6dd907219bf88a86a09f8a63260d1491a3642cddfa1d.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Les jeunes du lycée professionnel hôtelier Paul-Valéry ont des idées. Afin de pallier la faiblesse des moyens de l’Éducation nationale pour financer leurs voyages d’études, ils n’arrêtent pas de mobiliser les bonnes volontés à coups d’initiatives originales et qui font mouche. Après l’exemple donné par les terminales de restauration qui proposent un repas « tout citron » pour un voyage d’études à Barcelone, c’est au tour des élèves de 2nde de battre le rappel. Ceux-ci bénéficieront des retombées d’un vide grenier, organisé par le Lions club, pour boucler le budget de leur voyage d’études en Corse à la rentrée.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Les jeunes du lycée professionnel hôtelier Paul-Valéry ont des idées. Afin de pallier la faiblesse des moyens de l’Éducation nationale pour financer leurs voyages d’études, ils n’arrêtent pas de mobiliser les bonnes volontés à coups d’initiatives originales et qui font mouche. Après l’exemple donné par les terminales de restauration qui proposent un repas « tout citron » pour un voyage d’études à Barcelone, c’est au tour des élèves de 2nde de battre le rappel. Ceux-ci bénéficieront des retombées d’un vide grenier, organisé par le Lions club, pour boucler le budget de leur voyage d’études en Corse à la rentrée.</p>",
+      "images": [
+        "media/serie-01/q28.png"
+      ],
+      "question": "Quel est l’objectif des élèves de 2nde ?",
+      "options": {
+        "A": "Élaborer le budget de leur voyage à Barcelone",
+        "B": "Gagner de l’argent pour payer leur séjour",
+        "C": "Montrer aux autres classes leurs talents culinaires",
+        "D": "Soutenir le futur projet des élèves de terminale"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que les élèves de 2nde profiteront des retombées d’un vide-grenier « pour boucler le budget de leur voyage d’études en Corse ». Leur objectif est donc de récolter de l’argent pour financer leur séjour. A concerne Barcelone et les terminales, C et D ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ceux-ci bénéficieront des retombées d’un vide grenier, organisé par le Lions club, pour boucler le budget de leur voyage d’études en Corse à la rentrée."
+      ],
+      "source": {
+        "questionId": 20738,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a3114c5fd26a8467053622536e86a113109bcb6bd26f9e15aa8e4da3c4e8a28f.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient.\nComment l’auraient-ils su ? Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies. La nourriture n’était plus que des formes, et des couleurs. Les yeux dévoraient les couleurs rouge, blanche, verte, orange, les yeux avaient faim de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.",
+      "textHtml": "<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient.</p>\n  <p style=\"text-align: justify;\">Comment l’auraient-ils su ? Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies. La nourriture n’était plus que des formes, et des couleurs. Les yeux dévoraient les couleurs rouge, blanche, verte, orange, les yeux avaient faim de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.</p>\n</div>",
+      "images": [
+        "media/serie-01/q29.png"
+      ],
+      "question": "Dans cet extrait, qu’apprend-on sur les acheteurs ?",
+      "options": {
+        "A": "Ils donnent l’impression de vénérer les produits.",
+        "B": "Ils ont l’air éblouis par le gigantisme des magasins.",
+        "C": "Ils paraissent manipulés par une force supérieure",
+        "D": "Ils semblent perdus dans le labyrinthe des rayons"
+      },
+      "correct": "C",
+      "explanation": "L’extrait montre que les acheteurs n’agissent plus vraiment par eux-mêmes : « Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains ». Ils paraissent donc dominés ou manipulés par une force extérieure. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Ce n’étaient pas eux qui saisissaient la marchandise.",
+        "C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies."
+      ],
+      "source": {
+        "questionId": 20739,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6dd056e355f82fa8b82ca890113ef35c08b90d4e9cb8a5968f9898679b53f06f.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (...) Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies. Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (...) Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies. Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.</p>",
+      "images": [
+        "media/serie-01/q30.png"
+      ],
+      "question": "Qu’ont découvert les scientifiques concernant le manque de sommeil ?",
+      "options": {
+        "A": "La gestion du stress est difficile",
+        "B": "La santé est mise en péril",
+        "C": "Le corps est moins réactif",
+        "D": "Le système génétique est affecté"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que « le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes ». Cela montre que le système génétique est affecté. Les autres options sont soit trop vagues, soit non affirmées clairement par le texte.",
+      "justificationQuotes": [
+        "Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies."
+      ],
+      "source": {
+        "questionId": 20740,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9bca4b5d7d76b3cbab7831d0a795d3baef8b38a91ac411fe469f36f5b977c28a.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Solitude, conflit avec les parents, difficultés scolaires... Les adolescents peuvent se confier sur des sites spécialisés où leur parole sera prise en compte. Fil Santé jeune a vu ses visites augmenter de 313 % ces dernières années. De l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion.\nL’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par le professionnel. Le réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Solitude, conflit avec les parents, difficultés scolaires... Les adolescents peuvent se confier sur des sites spécialisés où leur parole sera prise en compte. Fil Santé jeune a vu ses visites augmenter de 313 % ces dernières années. De l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion.</p>\n  <p style=\"text-align: justify;\">L’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par le professionnel. Le réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.</p>\n</div>",
+      "images": [
+        "media/serie-01/q31.png"
+      ],
+      "question": "À quelle difficulté se heurtent les spécialistes ?",
+      "options": {
+        "A": "L’absence totale des signes visuels du langage",
+        "B": "L’opposition des familles à leurs interventions",
+        "C": "La nécessité de modérer le ton des échanges",
+        "D": "Les nombreuses remarques des participants"
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que « les regards et les gestes ne peuvent être pris en compte par le professionnel ». Cela correspond à la difficulté liée à l’absence des signes visuels du langage. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "L’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par le professionnel."
+      ],
+      "source": {
+        "questionId": 20741,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c1080c5f0cee55bd0cc9dcaee776f587d585a5f83e2584463a9330ebe9bbbf2c.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Méthode originale, la psychologie narrative propose les clés d’un nouvel art de vivre pour renoncer définitivement aux comportements susceptibles de brider notre propension au bonheur ! Cette pratique, loin de vanter le bienfait de vaines chimères, repose sur une prise de conscience : celle que le monde tel que je le pense n’est pas tel que je le vis. Le travestissement de la réalité est incessant. Il y a d’un côté la réalité des faits, et de l’autre, ma représentation, explique Yves Alexandre Thalmann. Avec notre cerveau, nous passons notre temps à organiser les liens de cause à effet de façon à ce que ça prenne une signification à nos yeux. Or, selon le psychologue, la manière dont nous appréhendons les choses détermine davantage notre qualité de vie que les événements eux-mêmes. À ce titre, nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable.",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Méthode originale, la psychologie narrative propose les clés d’un nouvel art de vivre pour renoncer définitivement aux comportements susceptibles de brider notre propension au bonheur ! Cette pratique, loin de vanter le bienfait de vaines chimères, repose sur une prise de conscience : celle que le monde tel que je le pense n’est pas tel que je le vis.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Le travestissement de la réalité est incessant. Il y a d’un côté la réalité des faits, et de l’autre, ma représentation, explique Yves Alexandre Thalmann. Avec notre cerveau, nous passons notre temps à organiser les liens de cause à effet de façon à ce que ça prenne une signification à nos yeux.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Or, selon le psychologue, la manière dont nous appréhendons les choses détermine davantage notre qualité de vie que les événements eux-mêmes. À ce titre, nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable.</span></p>",
+      "images": [
+        "media/serie-01/q32.png"
+      ],
+      "question": "Comment la perception des événements permet-elle d’accéder au bonheur ?",
+      "options": {
+        "A": "Si on les prend en compte avec lucidité",
+        "B": "Si on les remodèle à travers l’Imagination",
+        "C": "Si on modifie la façon dont on les perçoit",
+        "D": "Si on recherche leur signification profonde"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que « la manière dont nous appréhendons les choses détermine davantage notre qualité de vie que les événements eux-mêmes ». Donc, l’accès au bonheur passe par un changement de perception des événements. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Or, selon le psychologue, la manière dont nous appréhendons les choses détermine davantage notre qualité de vie que les événements eux-mêmes.",
+        "À ce titre, nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable."
+      ],
+      "source": {
+        "questionId": 20742,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cea7528050b67f3753554c6f4770810af63b116caae335c5923efc24f9beb84a.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "<< Le Fait du Roi >>\nun roman d’A. Thonon.\nC’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de raconter l’intrigue de ce roman tant elle est simple et sans surprise. L’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-normal underline mb-1\">&lt;&lt; Le Fait du Roi &gt;&gt;</p>\n  <p class=\"font-normal underline mb-2\">un roman d’A. Thonon.</p>\n</div>\n<p class=\"text-left\" style=\"text-align: justify;\">C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison… Rien ne sert de raconter l’intrigue de ce roman tant elle est simple et sans surprise. L’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.</p>",
+      "images": [
+        "media/serie-01/q33.png"
+      ],
+      "question": "Sur quel point porte la critique négative faite à ce livre ?",
+      "options": {
+        "A": "La description du personnage",
+        "B": "La longueur du texte",
+        "C": "La qualité de l’écriture",
+        "D": "Le déroulement des évènements"
+      },
+      "correct": "D",
+      "explanation": "La critique négative porte sur l’intrigue : elle est dite « simple et sans surprise ». En revanche, l’écriture est jugée « piquante et agréable » et le personnage principal a « une certaine profondeur ».",
+      "justificationQuotes": [
+        "Rien ne sert de raconter l’intrigue de ce roman tant elle est simple et sans surprise."
+      ],
+      "source": {
+        "questionId": 20743,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d4cad2930a1b01ce7b23e703c70ab67ff56a46466e4a118782bf6b0e1601920a.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l’aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux. Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la journée d’une famille. Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Monsieur et Madame Martin n’ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l’aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux. Une illustration exhumée d’un manuel des années 1950 ? Non, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la journée d’une famille. Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »</p>\n</div>",
+      "images": [
+        "media/serie-01/q34.png"
+      ],
+      "question": "Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés dans la classe de sa fille ?",
+      "options": {
+        "A": "Ils correspondent à des programmes scolaires obsolètes",
+        "B": "Ils méconnaissent l’existence des familles recomposées",
+        "C": "Ils présentent un partage sexiste des tâches dans le couple",
+        "D": "Ils se moquent du quotidien des personnes sans emploi"
+      },
+      "correct": "C",
+      "explanation": "Le texte décrit un exercice « ultra-stéréotypé » où le mari travaille tandis que la femme fait le ménage, les courses et la cuisine. Virginie Sassoon y voit une « violence symbolique ». Elle est donc choquée parce que l’exercice montre une répartition sexiste des tâches dans le couple.",
+      "justificationQuotes": [
+        "Quand Monsieur se rend au travail, Madame manie l’aspirateur.",
+        "Quand il est au bureau, elle achète des surgelés au supermarché.",
+        "Quand il se cale devant la télé, l’épouse modèle se colle aux fourneaux.",
+        "« Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »"
+      ],
+      "source": {
+        "questionId": 20744,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/562d2d6535c5e68d9ce774b3ca9e550160590a2e146babda62be50ddd6e5bf33.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Des chercheurs mettent en doute l’idée répandue, que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : Sujet, Verbe, Objet pour certaines langues ; Sujet, Objet, Verbe pour d’autres. Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes. Si les descriptions verbales différaient dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventées par des locuteurs sourds.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Des chercheurs mettent en doute l’idée répandue, que la langue que nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : Sujet, Verbe, Objet pour certaines langues ; Sujet, Objet, Verbe pour d’autres. Leurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes. Si les descriptions verbales différaient dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventées par des locuteurs sourds.</p>",
+      "images": [
+        "media/serie-01/q35.png"
+      ],
+      "question": "Quel est le résultat de l’expérience présentée dans cet article ?",
+      "options": {
+        "A": "Les gestes révèleraient systématiquement la langue maternelle des locuteurs",
+        "B": "Il existerait un ordre universel de la pensée, indépendant de l’ordre linguistique",
+        "C": "Il y aurait autant de façons de penser que de structures de langue différentes",
+        "D": "Les structures des langues seraient dépendantes de notre expérience du monde"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que, malgré des ordres de mots différents selon les langues à l’oral, les descriptions en gestes suivent toutes le même ordre sujet-objet-verbe. Cela suggère un ordre commun, indépendant de la structure linguistique propre à chaque langue.",
+      "justificationQuotes": [
+        "Si les descriptions verbales différaient dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventées par des locuteurs sourds."
+      ],
+      "source": {
+        "questionId": 20745,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6c74b499eeee8e02e8493ce3a20d06643d82d66d909faebe88d0b91cf4c356db.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire aux masculins. Pour le reste, circulez, il n’y a presque rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire, les call-girls de mafiosi. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire aux masculins. Pour le reste, circulez, il n’y a presque rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire, les call-girls de mafiosi. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.</p>",
+      "images": [
+        "media/serie-01/q36.png"
+      ],
+      "question": "Quel constat est dressé sur les jeux vidéo ?",
+      "options": {
+        "A": "La quasi-absence d’héroïnes",
+        "B": "L’appel constant à la violence",
+        "C": "L’atténuation des clichés",
+        "D": "L’uniformité des scénarios"
+      },
+      "correct": "A",
+      "explanation": "Le texte souligne qu’il est très difficile de trouver un personnage principal féminin dans les jeux vidéo, à part quelques exceptions comme Lara Croft. Le constat dressé est donc la quasi-absence d’héroïnes.",
+      "justificationQuotes": [
+        "En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo.",
+        "Pour le reste, circulez, il n’y a presque rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire, les call-girls de mafiosi."
+      ],
+      "source": {
+        "questionId": 20746,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0be377cb5994ddd5368cd090bcc631197d0b286e5f18288caf1a11eb933bc187.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Les technologies de l’information et de la communication (TIC) sont de plus en plus utilisées et adoptées de façon variable par les établissements d’enseignement supérieur à travers le monde. Les TIC apparaissent autant comme une prestation en présence sur le campus que comme un enseignement ouvert et à distance. Les actions de l'UNESCO se concentrent sur l’aide aux États membres afin de développer des politiques durables dans le domaine des TIC dans l’enseignement supérieur. Les plans d’action et les investissements positifs en matière de TIC sont clairement bénéfiques pour les institutions d’enseignement supérieur (IES), même si les TIC n’ont pas remplacé les modes d’apprentissage ou d’enseignement classiques telles que les salles de classe.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Les technologies de l’information et de la communication (TIC) sont de plus en plus utilisées et adoptées de façon variable par les établissements d’enseignement supérieur à travers le monde. Les TIC apparaissent autant comme une prestation en présence sur le campus que comme un enseignement ouvert et à distance. Les actions de l'UNESCO se concentrent sur l’aide aux États membres afin de développer des politiques durables dans le domaine des TIC dans l’enseignement supérieur. Les plans d’action et les investissements positifs en matière de TIC sont clairement bénéfiques pour les institutions d’enseignement supérieur (IES), même si les TIC n’ont pas remplacé les modes d’apprentissage ou d’enseignement classiques telles que les salles de classe.</p>\n</div>",
+      "images": [
+        "media/serie-01/q37.png"
+      ],
+      "question": "Pourquoi peut-on dire que l’UNESCO est active dans le domaine des TIC ?",
+      "options": {
+        "A": "Parce qu’elle finance les programmes de développement des TIC",
+        "B": "Parce qu’elle organise des débats entre États membres sur les TIC",
+        "C": "Parce qu’elle sensibilise les établissements d’enseignement aux TIC",
+        "D": "Parce qu’elle habilite des formateurs à l’utilisation des TIC"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 20747,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/698d143cd1d0ff90a3e243c4553e70abe9f62d7ce228eed3e31eeaab92cf70da.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde ! Pour certains, c’est même la condition du bien-être professionnel. Si cette idée évoquait jadis une petite entreprise conservatrice, transmise de père en fils, aujourd’hui, travailler en famille relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; et surtout, besoin de réaliser ses projets plutôt que ceux des autres. Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes. Ce sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres. Aujourd’hui, la création d’une entreprise est plus souvent motivée par le désir d’assurer un travail à ses enfants ou d’échapper à des structures jugées déshumanisantes.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\">Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde ! Pour certains, c’est même la condition du bien-être professionnel. Si cette idée évoquait jadis une petite entreprise conservatrice, transmise de père en fils, aujourd’hui, travailler en famille relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; et surtout, besoin de réaliser ses projets plutôt que ceux des autres. Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes. Ce sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres. Aujourd’hui, la création d’une entreprise est plus souvent motivée par le désir d’assurer un travail à ses enfants ou d’échapper à des structures jugées déshumanisantes.</p>",
+      "images": [
+        "media/serie-01/q38.png"
+      ],
+      "question": "Que permet la structure d’entreprise présentée ?",
+      "options": {
+        "A": "De concrétiser des objectifs personnels",
+        "B": "De fonctionner dans un cadre innovant",
+        "C": "De limiter la répartition des gains",
+        "D": "De renforcer les liens entre les générations"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que travailler en famille répond surtout au « besoin de réaliser ses projets plutôt que ceux des autres ». Cela correspond à l’idée de concrétiser des objectifs personnels. Les autres propositions ne sont pas affirmées dans le texte.",
+      "justificationQuotes": [
+        "Critères retenus : confiance, valeurs et goûts communs ; et surtout, besoin de réaliser ses projets plutôt que ceux des autres."
+      ],
+      "source": {
+        "questionId": 20748,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/69abc32cddaba58ec12a4eeb90d519fcfa09363a935dcc9165225100f45f54fb.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Le contrôle, en toute matière, aboutit à pervertir l’action... Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie, et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites et autres abominations.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Le contrôle, en toute matière, aboutit à pervertir l’action... Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle. Le contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale. Le diplôme donne à la société un fantôme de garantie, et aux diplômés des fantômes de droits. Le diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée. C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites et autres abominations.</p>\n</div>",
+      "images": [
+        "media/serie-01/q39.png"
+      ],
+      "question": "Que soutient l’auteur de ce texte à propos du contrôle ?",
+      "options": {
+        "A": "Il contribue à améliorer les méthodes d’apprentissage",
+        "B": "Il est indispensable pour accéder au monde professionnel",
+        "C": "Il permet de certifier les compétences réelles d’un candidat",
+        "D": "Il perturbe le processus d’acquisition des connaissances"
+      },
+      "correct": "D",
+      "explanation": "L’auteur affirme que le contrôle « pervertit l’action » : au lieu d’apprendre réellement, on cherche à prévoir et contourner le contrôle. Il critique aussi le diplôme comme une fausse garantie, ce qui montre que le contrôle nuit à l’acquisition authentique des connaissances. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Le contrôle, en toute matière, aboutit à pervertir l’action...",
+        "Dès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle.",
+        "C’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs, l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites et autres abominations."
+      ],
+      "source": {
+        "questionId": 20749,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/33080b1b3cb8711a340a09fb3f3fcc9c9f0acc5a6c89ba39d890df1319f2ab5c.png"
+      }
+    }
+  ]
+}

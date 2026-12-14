@@ -117,6 +117,22 @@ run(async () => {
   if (embedded.nextF) writeFileSync(path.join(OUT, 'next_f-flight.txt'), embedded.nextF);
   if (embedded.nextData) writeFileSync(path.join(OUT, '__NEXT_DATA__.json'), embedded.nextData);
   writeFileSync(path.join(OUT, 'embedded-summary.json'), JSON.stringify(embedded, null, 2));
+  await snapshot(page, 'intro');
+
+  // Cookie banner: decline non-essential cookies.
+  const refuse = page.getByRole('button', { name: /tout refuser/i }).first();
+  if (await refuse.isVisible().catch(() => false)) await refuse.click();
+
+  // Start screen → "Commencer l'épreuve".
+  phase = 'start';
+  const start = page.getByRole('button', { name: /commencer/i }).first();
+  if (await start.isVisible().catch(() => false)) {
+    console.log('→ Clic sur "Commencer l\'épreuve"');
+    await start.click();
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.waitForTimeout(2500);
+  }
+  writeFileSync(path.join(OUT, 'q1-text.txt'), await page.innerText('body'));
   await snapshot(page, 'q1');
 
   const q1Options = await visibleOptionTexts(page);
@@ -126,11 +142,14 @@ run(async () => {
   phase = 'nav';
   for (let n = 2; n <= 4; n++) {
     const next = page.getByRole('button', { name: /suivant/i }).first();
-    if (!(await next.isVisible().catch(() => false))) {
-      console.log('  Bouton "Suivant" introuvable, arrêt de la navigation.');
-      break;
+    if (!(await next.isEnabled().catch(() => false))) {
+      console.log('  "Suivant" désactivé (il faut répondre d\'abord) : navigation via la grille.');
+      const cell = page.getByRole('button', { name: new RegExp(`^${n}$`) }).first();
+      if (!(await cell.isEnabled().catch(() => false))) break;
+      await cell.click();
+    } else {
+      await next.click();
     }
-    await next.click();
     await politeDelay();
     await snapshot(page, `q${n}`);
   }
