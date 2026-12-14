@@ -14,7 +14,9 @@
       "points": 3,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-29/q1.png"
+      ],
       "question": "",
       "options": {
         "A": "À un cours de pâtisserie.",
@@ -36,7 +38,9 @@
       "points": 3,
       "text": "Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ? Pourquoi ne pas vivre chez une personne âgée pendant vos études ? Plus d'informations sur jeunes.gouv.fr.",
       "textHtml": "<div class=\"text-center font-bold leading-relaxed py-8\"><p>Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres&nbsp;? Pourquoi ne pas vivre chez une personne âgée pendant vos études&nbsp;? Plus d'informations sur <span style=\"color:#0ea5e9;text-decoration:underline\">jeunes.gouv.fr</span>.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q2.png"
+      ],
       "question": "Que propose le site jeunes.gouv.fr ?",
       "options": {
         "A": "D’acheter un appartement.",
@@ -60,7 +64,9 @@
       "points": 3,
       "text": "Chers élèves,\nAttention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30. M. Rutherford vous attendra dans la même salle.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-4\">Chers élèves,</p><p style=\"text-align: justify;\">Attention&nbsp;! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30. M. Rutherford vous attendra dans la même salle.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q3.png"
+      ],
       "question": "Qu’est-ce qui est annoncé ?",
       "options": {
         "A": "Un changement de lieu.",
@@ -84,7 +90,9 @@
       "points": 3,
       "text": "Salut à tous,\nCaroline déménage dans deux semaines à Genève. Elle organise une fête pour son départ.\nVous êtes d'accord pour lui offrir un bouquet de fleurs ?\nJ'attends votre réponse,\nPatrice",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold\">Salut à tous,</p><p>Caroline déménage dans deux semaines à Genève. Elle organise une fête pour son départ.</p><p>Vous êtes d'accord pour lui offrir un bouquet de fleurs&nbsp;?</p><p>J'attends votre réponse,</p><p class=\"font-semibold\">Patrice</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q4.png"
+      ],
       "question": "Que propose Patrice ?",
       "options": {
         "A": "A. D’acheter un cadeau.",
@@ -108,7 +116,9 @@
       "points": 9,
       "text": "Salut Paul,\nJe t’écris du Canada. J’ai rencontré un étudiant mexicain.\nJe suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup !\nEn juin, nous suivons ensemble une formation en Italie.\nJe t’appelle bientôt.\nBisous,\nElsa",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold\">Salut Paul,</p><p>Je t’écris du Canada. J’ai rencontré un étudiant mexicain.</p><p>Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup&nbsp;!</p><p>En juin, nous suivons ensemble une formation en Italie.</p><p>Je t’appelle bientôt.</p><div class=\"space-y-2 pt-2\"><p>Bisous,</p><p class=\"font-semibold\">Elsa</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q5.png"
+      ],
       "question": "Quelle est la nationalité d’Elsa ?",
       "options": {
         "A": "Canadienne",
@@ -132,7 +142,9 @@
       "points": 9,
       "text": "Salut Samira.\nLa fête du cinéma commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche. Réponds-moi vite !\nLali",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-normal\">Salut Samira.</p><p style=\"text-align: justify;\">La fête du cinéma commence samedi prochain, ça t’intéresse&nbsp;? Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche. Réponds-moi vite&nbsp;!</p><p class=\"font-bold\">Lali</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q6.png"
+      ],
       "question": "Que veut faire Lali ?",
       "options": {
         "A": "Aller à un anniversaire.",
@@ -157,7 +169,9 @@
       "points": 9,
       "text": "L’association des Bretons vous offre une « Soirée musicale irlandaise », vendredi 10 novembre à 20 h 30. À la fin du spectacle, une vente de boissons sera organisée et vous pourrez goûter des spécialités d’Irlande.",
       "textHtml": "<div class=\"text-left\"><p style=\"text-align: justify;\">L’association des Bretons vous offre une <span class=\"font-bold\">«&nbsp;Soirée musicale irlandaise&nbsp;»</span>, vendredi 10 novembre à 20 h 30. À la fin du spectacle, une vente de boissons sera organisée et vous pourrez goûter des spécialités d’Irlande.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q7.png"
+      ],
       "question": "Qu’est-ce que propose cette association ?",
       "options": {
         "A": "Un concert gratuit",
@@ -181,7 +195,9 @@
       "points": 9,
       "text": "Devenez reporter pour le mensuel de notre ville !\nEnvoyez-nous votre article sur les thèmes suivants : vie du quartier, sport, cuisine, poésie…\nS'il est sélectionné, il sera publié le mois prochain.\nNotre contact : publications@nanterre.fr",
       "textHtml": "<div class=\"text-left space-y-6\"><p class=\"font-bold\">Devenez reporter pour le mensuel de notre ville&nbsp;!</p><p style=\"text-align: justify;\">Envoyez-nous votre article sur les thèmes suivants&nbsp;: vie du quartier, sport, cuisine, poésie…</p><p style=\"text-align: justify;\">S'il est sélectionné, il sera publié le mois prochain.</p><p>Notre contact&nbsp;: <span class=\"font-bold\" style=\"color:#0ea5e9;text-decoration:underline\">publications@nanterre.fr</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q8.png"
+      ],
       "question": "Qui a écrit cette proposition ?",
       "options": {
         "A": "Un journal.",
@@ -206,7 +222,9 @@
       "points": 9,
       "text": "De : René Duroc\nÀ : Louise Armand\nObjet : M. Lambera\nMessage :\nSalut Louise !\nJ’ai bien reçu ton mot, pas de problème. On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.\nCordialement,\nRené Duroc.",
       "textHtml": "<div class=\"space-y-6\">\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">De :</span> René Duroc</p>\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">À :</span> Louise Armand</p>\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Objet :</span> M. Lambera</p>\n  <div class=\"space-y-4\">\n    <p class=\"font-bold\" style=\"text-align: justify;\">Message :</p>\n    <p style=\"text-align: justify;\">Salut Louise !</p>\n    <p style=\"text-align: justify;\">J’ai bien reçu ton mot, pas de problème. On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.</p>\n    <p style=\"text-align: justify;\">Cordialement,</p>\n    <p class=\"font-bold\" style=\"text-align: justify;\">René Duroc.</p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q9.png"
+      ],
       "question": "Pourquoi est-ce que René Duroc écrit à Louise ?",
       "options": {
         "A": "Il accepte de l’aider.",
@@ -230,7 +248,9 @@
       "points": 9,
       "text": "L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. Tous les parents d'élèves sont invités.\nCe sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions.\nLa direction de l’école J. Monnet",
       "textHtml": "<div class=\"text-left space-y-6\"><p style=\"text-align: justify;\">L’école Jean Monnet organise sa «&nbsp;<span class=\"font-bold\">Journée portes ouvertes</span>&nbsp;» samedi prochain, de <span class=\"font-bold\">9 h 00 à 16 h 00</span>. Tous les parents d'élèves sont invités.</p><p style=\"text-align: justify;\">Ce sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions.</p><p class=\"font-bold\">La direction de l’école J. Monnet</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q10.png"
+      ],
       "question": "Que pourront faire les parents pendant cette journée ?",
       "options": {
         "A": "Dialoguer avec le personnel enseignant.",
@@ -254,7 +274,9 @@
       "points": 15,
       "text": "Aux habitants de la résidence\nLes Lilas\nLe gestionnaire de la résidence rappelle aux habitants que les travaux prévus dans le logement de Madame BERTRAND commenceront le 15 avril. Afin que les ouvriers de l'entreprise puissent travailler facilement, il vous est demandé de garer vos voitures sur l'aire de stationnement installée de l'autre côté de la rue pendant la durée des travaux. Vous ne devez en aucun cas laisser vos véhicules devant l'entrée de la résidence.\nNous vous remercions de votre compréhension.",
       "textHtml": "<div class=\"border-4 border-black px-6 py-4 text-center mb-4\"><p class=\"font-bold italic mb-2\">Aux habitants de la résidence</p><p class=\"font-bold italic\">Les Lilas</p></div><div class=\"text-left\"><p style=\"text-align: justify;\">Le gestionnaire de la résidence rappelle aux habitants que les travaux prévus dans le logement de Madame BERTRAND commenceront le <span class=\"font-bold italic\">15 avril.</span> Afin que les ouvriers de l'entreprise puissent travailler facilement, il vous est demandé de garer vos voitures sur l'aire de stationnement installée de l'autre côté de la rue pendant la durée des travaux. Vous ne devez en aucun cas laisser vos véhicules devant l'entrée de la résidence.</p><p class=\"font-bold italic pt-2\">Nous vous remercions de votre compréhension.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q11.png"
+      ],
       "question": "Qu'annonce ce courrier aux habitants de la résidence ?",
       "options": {
         "A": "L'agrandissement d'un parking.",
@@ -278,7 +300,9 @@
       "points": 15,
       "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d'activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous <span class=\"font-semibold italic\">«&nbsp;Avenir Jeunesse&nbsp;»</span>. Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d'activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.</p>",
-      "images": [],
+      "images": [
+        "media/serie-29/q12.png"
+      ],
       "question": "Quel était le but de l'événement « Avenir Jeunesse » ?",
       "options": {
         "A": "Accueillir les étudiants étrangers.",
@@ -303,7 +327,9 @@
       "points": 15,
       "text": "Un salon automobile est un lieu de rêve, mais pas le salon de cette année.\nVoici mon classement des modèles les plus laids :\n• La V210 : un aspirateur sur quatre roues.\n• La Tata Aria : pas chère, mais pas belle non plus.\n• Le cabriolet Aurus : plus large que haut.\nVivement l'année prochaine !",
       "textHtml": "<div class=\"space-y-6 text-left\"><p>Un salon automobile est un lieu de rêve, mais pas le salon de cette année.</p><p>Voici mon classement des modèles les plus laids&nbsp;:</p><ol class=\"space-y-6 font-semibold\" style=\"list-style-type: decimal; list-style-position: inside; padding-left: 0;\"><li style=\"display: list-item;\"><span class=\"italic\">La V210</span> <span class=\"font-normal not-italic\">: un aspirateur sur quatre roues.</span></li><li style=\"display: list-item;\"><span class=\"italic\">La Tata Aria</span> <span class=\"font-normal not-italic\">: pas chère, mais pas belle non plus.</span></li><li style=\"display: list-item;\"><span class=\"italic\">Le cabriolet Aurus</span> <span class=\"font-normal not-italic\">: plus large que haut.</span></li></ol><p>Vivement l'année prochaine&nbsp;!</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q13.png"
+      ],
       "question": "Quel est le problème de ces voitures ?",
       "options": {
         "A": "Leur couleur",
@@ -329,7 +355,9 @@
       "points": 15,
       "text": "Martine,\nC'est d'accord, nous pouvons faire une fête chez moi samedi prochain. Il y aura 15 personnes. C'est dommage, Ali ne peut pas venir, il est parti à la montagne. Est-ce que tu peux acheter les boissons ? Je m'occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.\nMerci, à samedi.\nRomuald,",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-4\">Martine,</p><p class=\"mb-4\" style=\"text-align: justify;\">C'est d'accord, nous pouvons faire une fête chez moi samedi prochain. Il y aura 15 personnes. C'est dommage, Ali ne peut pas venir, il est parti à la montagne. Est-ce que tu peux acheter les boissons&nbsp;? Je m'occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.</p><p class=\"mb-4\">Merci, à samedi.</p><p class=\"font-bold italic\">Romuald,</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q14.png"
+      ],
       "question": "Que doit faire Martine ?",
       "options": {
         "A": "Apporter à boire.",
@@ -353,7 +381,9 @@
       "points": 15,
       "text": "Vous pensez qu'il est un peu fou de partir en bateau avec des enfants ? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d'une croisière par an. « Des vacances où on déconnecte à l'instant même où on pose le pied sur le pont », dit Clément. « Une vie en contact permanent avec la nature, l'océan, les côtes sauvages, les dauphins... » rajoute Marine.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Vous pensez qu'il est un peu fou de partir en bateau avec des enfants&nbsp;? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d'une croisière par an. «&nbsp;Des vacances où on déconnecte à l'instant même où on pose le pied sur le pont&nbsp;», dit Clément. «&nbsp;Une vie en contact permanent avec la nature, l'océan, les côtes sauvages, les dauphins...&nbsp;» rajoute Marine.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q15.png"
+      ],
       "question": "Selon Marine et Clément, que permettent des vacances en bateau ?",
       "options": {
         "A": "De faire du sport et de rencontrer des personnes.",
@@ -378,7 +408,9 @@
       "points": 15,
       "text": "C'est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, c'est le salon bio le plus important en Europe.\nPourtant, si l'Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n'est pas championne en la matière !\nL'année dernière, l'agriculture biologique concernait seulement 4 % de la production française... On parle toujours plus du bio qu'on ne le consomme.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">C'est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, c'est le salon bio le plus important en Europe.</p><p style=\"text-align: justify;\">Pourtant, si l'Europe produit la plus grande part de raisin bio, avec 88&nbsp;% des surfaces biologiques dans le monde, la France n'est pas championne en la matière&nbsp;!</p><p style=\"text-align: justify;\">L'année dernière, l'agriculture biologique concernait seulement 4&nbsp;% de la production française... On parle toujours plus du bio qu'on ne le consomme.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q16.png"
+      ],
       "question": "Quelle est la situation du marché français dans la culture du raisin biologique ?",
       "options": {
         "A": "La France compte de nombreux producteurs qui exportent peu.",
@@ -403,7 +435,9 @@
       "points": 15,
       "text": "Vous n'avez plus le courage d'ouvrir un magazine, vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports...\nAlors, retrouvez le plaisir de la lecture différemment. Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens. Vous suivez ainsi l'actualité et vous continuez à vous informer. Retrouvez nos offres sur notre site Internet.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-4\" style=\"text-align: justify;\">Vous n'avez plus le courage d'ouvrir un magazine, vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports...</p><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">A</span>lors, retrouvez le plaisir de la lecture différemment. Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens. Vous suivez ainsi l'actualité et vous continuez à vous informer. Retrouvez nos offres sur notre site Internet.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q17.png"
+      ],
       "question": "Que propose cet éditeur ?",
       "options": {
         "A": "Des enregistrements sonores d'articles de journaux.",
@@ -427,7 +461,9 @@
       "points": 15,
       "text": "RAPPEL\nPour un tri efficace des ordures, ne jetez dans les poubelles jaunes que les petits cartons tels que paquets de céréales ou de produits laitiers. Les couvercles de ces poubelles ont un trou de la taille des cartons et ne peuvent pas être ouverts complètement, afin d'éviter le mélange des ordures. Les gros cartons vont avec les ordures ménagères. Les poubelles sont vidées tous les mardis.",
       "textHtml": "<div class=\"text-center font-bold mb-4\" style=\"text-align: justify;\">RAPPEL</div><div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Pour un tri efficace des ordures, ne jetez dans les poubelles jaunes que les petits cartons tels que paquets de céréales ou de produits laitiers. Les couvercles de ces poubelles ont un trou de la taille des cartons et ne peuvent pas être ouverts complètement, afin d'éviter le mélange des ordures. Les gros cartons vont avec les ordures ménagères. Les poubelles sont vidées tous les mardis.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q18.png"
+      ],
       "question": "À quoi faut-il faire attention en triant les déchets ?",
       "options": {
         "A": "À leur couleur.",
@@ -452,7 +488,9 @@
       "points": 15,
       "text": "Recherche de partenaire pour un projet collaboratif par Internet.\nPour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.\nTitre Comparaison des constellations entre les hémisphères nord et sud\nPersonne responsable Sandrine Grun\nAdresse électronique sandrine.grun@collegerenoir.fr\nPays d'origine France\nDomaine concerné astronomie/sciences de l'espace\nDescription un groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires. Ces élèves recherchent un groupe d'élèves situé dans l'hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.",
       "textHtml": "<div class=\"text-left space-y-4\"><p class=\"font-semibold italic\">Recherche de partenaire pour un projet collaboratif par Internet.</p><p style=\"text-align: justify;\">Pour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.</p><p><span class=\"font-semibold italic\">Titre</span> <span class=\"font-semibold italic\">Comparaison des constellations entre les hémisphères nord et sud</span></p><p><span class=\"font-semibold italic\">Personne responsable</span> Sandrine Grun</p><p><span class=\"font-semibold italic\">Adresse électronique</span> <span style=\"color:#0ea5e9;text-decoration:underline\">sandrine.grun@collegerenoir.fr</span></p><p><span class=\"font-semibold italic\">Pays d'origine</span> France</p><p><span class=\"font-semibold italic\">Domaine concerné</span> astronomie/sciences de l'espace</p><p style=\"text-align: justify;\">Description un groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires. Ces élèves recherchent un groupe d'élèves situé dans l'hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q19.png"
+      ],
       "question": "En quoi consiste le projet décrit dans cette annonce ?",
       "options": {
         "A": "Participer à un concours international d'astronomie.",
@@ -476,7 +514,9 @@
       "points": 21,
       "text": "De : Camping << Les Barques >>\nÀ : Madame Baril\nObjet : Réservation\nMadame,\nSuite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.\nMerci de confirmer rapidement votre venue.\nJe vous rappelle que les réservations se font uniquement par Internet.\nCordialement,\nLa direction du camping << Les Barques >>",
       "textHtml": "<div class=\"space-y-6 text-left\"><p><span class=\"font-bold\">De&nbsp;:</span> Camping &lt;&lt; Les Barques &gt;&gt;</p><p><span class=\"font-bold\">À&nbsp;:</span> Madame Baril</p><p><span class=\"font-bold\">Objet&nbsp;:</span> Réservation</p><p class=\"font-bold\">Madame,</p><p style=\"text-align: justify;\">Suite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.</p><p style=\"text-align: justify;\">Merci de confirmer rapidement votre venue.</p><p style=\"text-align: justify;\">Je vous rappelle que les réservations se font uniquement par Internet.</p><p>Cordialement,</p><p class=\"font-bold\">La direction du camping &lt;&lt; Les Barques &gt;&gt;</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q20.png"
+      ],
       "question": "Que doit faire madame Baril ?",
       "options": {
         "A": "Envoyer un courriel.",
@@ -500,7 +540,9 @@
       "points": 21,
       "text": "Théo, la poupée « inter-affective ». Théo a deux ans. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d'électronique et de capteurs pour interagir avec l'enfant. Ainsi, Théo dort lorsqu'il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. Sa voix numérisée est d'un naturel confondant. Surtout, il s'adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.",
       "textHtml": "<div class=\"text-left\"><p style=\"text-align: justify;\"><span class=\"font-bold italic\">Théo, la poupée «&nbsp;inter-affective&nbsp;».</span> <span class=\"font-normal\">Théo a deux ans.</span> Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d'électronique et de capteurs pour interagir avec l'enfant. Ainsi, Théo dort lorsqu'il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. Sa voix numérisée est d'un naturel confondant. Surtout, il s'adapte aux capacités de jeux de chaque enfant&nbsp;: plus il manifestera son désir de jouer, plus le jouet sera réactif.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q21.png"
+      ],
       "question": "La voix numérisée de Théo est d'un « naturel confondant », ce qui signifie qu'elle",
       "options": {
         "A": "A un timbre qui n’existe pas naturellement",
@@ -524,7 +566,9 @@
       "points": 21,
       "text": "La décision du gouvernement d'abattre 40 loups a fait grincer les dents d'un grand nombre d'organisations non gouvernementales. L'espèce est en effet sur la liste rouge des animaux en voie d'extinction de l'Office National de la Chasse et de la Faune Sauvage. Selon une étude scientifique récente, la disparition du loup dans le parc de Yellowstone aux États-Unis a perturbé tout un écosystème. Certaines espèces consommatrices d'arbres et d'arbustes que le canidé chassait ont proliféré au point de menacer la végétation. De surcroît, le loup aurait d'autres bienfaits : prédateur opportuniste, il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu'il traque.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>a décision du gouvernement d'abattre 40 loups a fait grincer les dents d'un grand nombre d'organisations non gouvernementales. L'espèce est en effet sur la liste rouge des animaux en voie d'extinction de l'Office National de la Chasse et de la Faune Sauvage. Selon une étude scientifique récente, la disparition du loup dans le parc de Yellowstone aux États-Unis a perturbé tout un écosystème. Certaines espèces consommatrices d'arbres et d'arbustes que le canidé chassait ont proliféré au point de menacer la végétation. De surcroît, le loup aurait d'autres bienfaits&nbsp;: prédateur opportuniste, il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu'il traque.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q22.png"
+      ],
       "question": "Qu'apprend-on sur les loups ?",
       "options": {
         "A": "Ils ont de moins en moins d'espace naturel.",
@@ -550,7 +594,9 @@
       "points": 21,
       "text": "Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquaient dans la navigation marchande ou la Royale. Et les femmes, restées seules sur l’île, labouraient la terre.\n« Qui voit Ouessant voit son sang », prétend le dicton marin.\nLa légende populaire a doté d’une sinistre réputation cette « île d’épouvante », qui faisait trembler les capitaines tant les tempêtes y sont violentes, les eaux traîtresses et les écueils sournois.\nPour protéger les côtes, furent institués les fameux rails au large d’Ouessant. Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes.\nEt fort heureusement, la carte des naufrages a perdu de son actualité.",
       "textHtml": "<div class=\"text-left font-normal space-y-6\"><p style=\"text-align: justify;\">Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquaient dans la navigation marchande ou la Royale. Et les femmes, restées seules sur l’île, labouraient la terre.</p><p style=\"text-align: justify;\">«&nbsp;Qui voit Ouessant voit son sang&nbsp;», prétend le dicton marin.</p><p style=\"text-align: justify;\">La légende populaire a doté d’une sinistre réputation cette «&nbsp;île d’épouvante&nbsp;», qui faisait trembler les capitaines tant les tempêtes y sont violentes, les eaux traîtresses et les écueils sournois.</p><p style=\"text-align: justify;\">Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant. Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes.</p><p style=\"text-align: justify;\">Et fort heureusement, la carte des naufrages a perdu de son actualité.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q23.png"
+      ],
       "question": "À quelle évolution le texte fait-il référence ?",
       "options": {
         "A": "Le nombre de courants dangereux a diminué.",
@@ -575,7 +621,9 @@
       "points": 21,
       "text": "Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion des circuits courts. Ces nouveaux moyens de paiement complémentaires de l'euro se veulent aussi des outils de réappropriation de l'économie locale par les habitants. Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion des circuits courts. Ces nouveaux moyens de paiement complémentaires de l'euro se veulent aussi des outils de réappropriation de l'économie locale par les habitants. Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q24.png"
+      ],
       "question": "Selon cet article, quel intérêt présentent les monnaies locales ?",
       "options": {
         "A": "Elles concurrencent le marché numérique.",
@@ -600,7 +648,9 @@
       "points": 21,
       "text": "Le ministère de l'Éducation nationale\nprépare une campagne promotionnelle afin\nde revaloriser le métier d'enseignant.\nEn effet, s'il a supprimé des milliers de postes ces dernières années, il peine cependant à embaucher des professeurs. La présidente de la première organisation syndicale enseignante du pays ne décolère pas. « Le ministère prend le problème à l'envers. Ce n'est pas en faisant de la communication que nous rendrons le métier d'enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignants quand on leur supprime leur formation ? » Pour elle, l'attractivité du métier passe aussi par une revalorisation de la paie. Or, le gouvernement a annoncé un gel des salaires dans la fonction publique.",
       "textHtml": "<div class=\"text-center font-bold text-white bg-black py-5 px-4 mb-4\">\n  <p class=\"mb-2\" style=\"text-align: center;\">Le ministère de l'Éducation nationale</p>\n  <p class=\"mb-2\" style=\"text-align: center;\">prépare une campagne promotionnelle afin</p>\n  <p style=\"text-align: center;\">de revaloriser le métier d'enseignant.</p>\n</div>\n<div class=\"font-normal text-left leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\">En effet, s'il a supprimé des milliers de postes ces dernières années, il peine cependant à embaucher des professeurs. La présidente de la première organisation syndicale enseignante du pays ne décolère pas. « Le ministère prend le problème à l'envers. Ce n'est pas en faisant de la communication que nous rendrons le métier d'enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignants quand on leur supprime leur formation ? » Pour elle, l'attractivité du métier passe aussi par une revalorisation de la paie. Or, le gouvernement a annoncé un gel des salaires dans la fonction publique.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q25.png"
+      ],
       "question": "Comment rendre le métier d'enseignant plus attirant ?",
       "options": {
         "A": "En limitant la part de l'apprentissage pratique.",
@@ -624,7 +674,9 @@
       "points": 21,
       "text": "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>elon plusieurs scientifiques, les nouvelles solutions «&nbsp;écologiques&nbsp;», comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites «&nbsp;vertes&nbsp;» est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q26.png"
+      ],
       "question": "Que pense l'auteur des nouvelles solutions écologiques ?",
       "options": {
         "A": "Il déconseille au grand public de les adopter.",
@@ -649,7 +701,9 @@
       "points": 21,
       "text": "Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l'écran publicitaire géant installé à la station Bellecour, j'ai été sidéré. Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2m² sur les quais, peut être fier de lui. Il se félicite d'ailleurs, sur son site Internet, de « susciter encore plus d'émotion ». Générer des sentiments, de la peur ou de la joie, c'est s'assurer que le message publicitaire aura plus d'impact. Il pourra alors vendre plus cher aux marques le droit d'accaparer toujours plus notre attention.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l'écran publicitaire géant installé à la station Bellecour, j'ai été sidéré. Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2m² sur les quais, peut être fier de lui. Il se félicite d'ailleurs, sur son site Internet, de «&nbsp;susciter encore plus d'émotion&nbsp;». Générer des sentiments, de la peur ou de la joie, c'est s'assurer que le message publicitaire aura plus d'impact. Il pourra alors vendre plus cher aux marques le droit d'accaparer toujours plus notre attention.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q27.png"
+      ],
       "question": "Quelle est l'attitude de l'auteur vis-à-vis de cette campagne publicitaire ?",
       "options": {
         "A": "Il critique son concept.",
@@ -675,7 +729,9 @@
       "points": 21,
       "text": "Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m'en vais et je pense que vous devriez me rejoindre... ». La journaliste Kelly H. annonçait trois choses : qu'elle démissionnait après une longue carrière dans un prestigieux quotidien, qu'elle devenait professeure de mathématiques et qu'elle créait une fondation pour encourager d'anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant faites quelque chose de plus important ! Enseignez ! ». En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l'engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m'en vais et je pense que vous devriez me rejoindre... ». La journaliste Kelly H. annonçait trois choses : qu'elle démissionnait après une longue carrière dans un prestigieux quotidien, qu'elle devenait professeure de mathématiques et qu'elle créait une fondation pour encourager d'anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant faites quelque chose de plus important ! Enseignez ! ». En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l'engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q28.png"
+      ],
       "question": "Quelle est la nouvelle priorité de Kelly H ?",
       "options": {
         "A": "Changer la façon de gérer des équipes.",
@@ -700,7 +756,9 @@
       "points": 21,
       "text": "- En tant que philosophe, que répondez-vous à ceux qui s'inquiètent de voir évoluer les jeunes dans l'univers virtuel des nouvelles technologies ?\n- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres. Cet organe évolue, de la même façon qu'il avait déjà révélé des capacités nouvelles lorsqu'on est passé de l'oral à l'écrit. Que faisaient nos neurones avant l'invention de l'écriture ? Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant. C'est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.",
       "textHtml": "<div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">- En tant que philosophe, que répondez-vous à ceux qui s'inquiètent de voir évoluer les jeunes dans l'univers virtuel des nouvelles technologies&nbsp;?</p><p style=\"text-align: justify;\">- Rendez-vous compte que la culture est à la portée de chacun&nbsp;! Quel progrès&nbsp;! On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres. Cet organe évolue, de la même façon qu'il avait déjà révélé des capacités nouvelles lorsqu'on est passé de l'oral à l'écrit. Que faisaient nos neurones avant l'invention de l'écriture&nbsp;? Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant. C'est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q29.png"
+      ],
       "question": "Quel est l'avis de ce philosophe concernant les nouvelles technologies ?",
       "options": {
         "A": "Elles détruisent les cellules du cerveau.",
@@ -726,7 +784,9 @@
       "points": 26,
       "text": "Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…) Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies. Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p data-start=\"105\" data-end=\"678\" style=\"text-align: justify; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><b>N</b>e pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…) Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies. Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q30.png"
+      ],
       "question": "Qu'est-ce que les scientifiques ont découvert concernant le manque de sommeil ?",
       "options": {
         "A": "La gestion du stress est difficile.",
@@ -750,7 +810,9 @@
       "points": 26,
       "text": "Il ne viendrait à personne l'idée d'entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités.",
       "textHtml": "<div class=\"flex items-start\"><div class=\"self-stretch mr-2 rounded\" style=\"width: 10px; background: #d1d5db;\"></div><div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\">Il ne viendrait à personne l'idée d'entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q31.png"
+      ],
       "question": "Que constate l'auteur de l'article ?",
       "options": {
         "A": "C'est la photographie qui est la forme d'art la moins valorisée.",
@@ -776,7 +838,9 @@
       "points": 26,
       "text": "Au début de l'adolescence, vers 11-12 ans, les enfants aspirent à l'autonomie. C'est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale, mais aussi que les risques d'excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à une position d'accompagnement ».\nLe docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.",
       "textHtml": "<div class=\"flex items-start\"><div class=\"self-stretch mr-2 bg-black\" style=\"width: 4px;\"></div><div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">Au début de l'adolescence, vers 11-12 ans, les enfants aspirent à l'autonomie. C'est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale, mais aussi que les risques d'excès se profilent. «&nbsp;Les parents doivent abandonner leur position de prescription et passer à une position d'accompagnement&nbsp;».</p><p style=\"text-align: justify;\">Le docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges. «&nbsp;Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique&nbsp;» conseille-t-il.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q32.png"
+      ],
       "question": "Que préconise le médecin aux parents ?",
       "options": {
         "A": "De participer à l'exploration du monde numérique.",
@@ -801,7 +865,9 @@
       "points": 26,
       "text": "Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste :\n« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Ile-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation. Et donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau. »",
       "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">C</span>ertains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste&nbsp;:</p><p style=\"text-align: justify;\">«&nbsp;La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Ile-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation. Et donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau.&nbsp;»</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q33.png"
+      ],
       "question": "D'après ces spécialistes, quel est le fond du problème de la gratuité des transports ?",
       "options": {
         "A": "L'absence de modèle comparatif de mobilité.",
@@ -825,7 +891,9 @@
       "points": 26,
       "text": "L'apprentissage en Europe\nÀ l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l'éducation.\nCela signifie que les établissements n'ont pas pu se détacher d'une structure trop rigide : ils fondent leurs ressources d'enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d'espaces d'apprentissage très spécifiques. Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-4\" style=\"text-align: justify;\">L'apprentissage en Europe</p><p class=\"mb-3\" style=\"text-align: justify;\">À l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l'éducation.</p><p class=\"mb-3\" style=\"text-align: justify;\">Cela signifie que les établissements n'ont pas pu se détacher d'une structure trop rigide : ils fondent leurs ressources d'enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d'espaces d'apprentissage très spécifiques. Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q34.png"
+      ],
       "question": "Que présente l'auteur de l'article ?",
       "options": {
         "A": "Des méthodes innovantes sur l'usage des TIC.",
@@ -851,7 +919,9 @@
       "points": 26,
       "text": "La génération Y, ce sont les 20-30 ans qui ont grandi avec les nouvelles technologies. Phénomène de société, ils sont ultra-connectés et surfent sur les réseaux sociaux, disposant de compétences que ne détenaient pas leurs aînés. Une autre caractéristique les rassemble, la précarité au travail : 25% des jeunes sont au chômage, d'autres ont des emplois temporaires. Conséquence : on les présente comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l'autorité. Pourtant, cette précarité aurait du bon : elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises. Cependant, des sociologues ont montré qu'il est très difficile de distinguer l'effet d'âge de l'effet période économique sur les attitudes au travail.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-semibold italic\">La génération Y,</span> ce sont les 20-30 ans qui ont grandi avec les nouvelles technologies. Phénomène de société, ils sont ultra-connectés et surfent sur les réseaux sociaux, disposant de compétences que ne détenaient pas leurs aînés. Une autre caractéristique les rassemble, la précarité au travail&nbsp;: 25% des jeunes sont au chômage, d'autres ont des emplois temporaires. Conséquence&nbsp;: on les présente comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l'autorité. Pourtant, cette précarité aurait du bon&nbsp;: elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises. Cependant, des sociologues ont montré qu'il est très difficile de distinguer l'effet d'âge de l'effet période économique sur les attitudes au travail.</p>",
-      "images": [],
+      "images": [
+        "media/serie-29/q35.png"
+      ],
       "question": "D'après ce texte, de quelle qualité serait dotée la génération Y ?",
       "options": {
         "A": "Un esprit créatif dans le secteur des technologies Internet.",
@@ -875,7 +945,9 @@
       "points": 33,
       "text": "J'ai commencé ma vie comme je la finirai sans doute : au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout ; défense était faite de les épousseter sauf une fois l'an, avant la rentrée d'octobre. Je ne savais pas encore lire que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ces objets culturels avec une dextérité d'officiant. Je l'ai vu mille fois se lever d'un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d'un coup sec à la bonne page.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">J'ai commencé ma vie comme je la finirai sans doute&nbsp;: au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout&nbsp;; défense était faite de les épousseter sauf une fois l'an, avant la rentrée d'octobre. Je ne savais pas encore lire que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ces objets culturels avec une dextérité d'officiant. Je l'ai vu mille fois se lever d'un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d'un coup sec à la bonne page.</p>",
-      "images": [],
+      "images": [
+        "media/serie-29/q36.png"
+      ],
       "question": "Que fait l'écrivain dans cet extrait ?",
       "options": {
         "A": "Il revit des souvenirs lointains dans le bureau de la maison familiale.",
@@ -900,7 +972,9 @@
       "points": 33,
       "text": "L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).\nCe nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre. Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures.\nAu travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.",
       "textHtml": "<div class=\"flex items-start\"><div class=\"w-4 bg-black self-stretch mr-2\"></div><div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).</p><p style=\"text-align: justify;\">Ce nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre. Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures.</p><p style=\"text-align: justify;\">Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q37.png"
+      ],
       "question": "Quel est l'objectif de cette université ?",
       "options": {
         "A": "Attirer davantage d'étudiants brillants.",
@@ -924,7 +998,9 @@
       "points": 33,
       "text": "Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre&nbsp;: rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman <span class=\"italic\">Pars avec lui</span> est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q38.png"
+      ],
       "question": "D'après la critique, quel est l'atout principal du roman d'Agnès Ledig ?",
       "options": {
         "A": "L'alternance entre le comique et le drame.",
@@ -949,7 +1025,9 @@
       "points": 33,
       "text": "Une époque inimaginable pour un enfant d'aujourd'hui : ce temps où les parents n'avaient pas Internet et leur progéniture, pas de portable.\nLes parents les plus au fait s'informaient sur le monde une, voire deux fois par jour. Maintenant nous savons qu'il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l'autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d'opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.",
       "textHtml": "<div class=\"border-t-2 border-b-2 border-black py-6 space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Une époque inimaginable pour un enfant d'aujourd'hui&nbsp;: ce temps où les parents n'avaient pas Internet et leur progéniture, pas de portable.</p><p style=\"text-align: justify;\">Les parents les plus au fait s'informaient sur le monde une, voire deux fois par jour. Maintenant nous savons qu'il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l'autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d'opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-29/q39.png"
+      ],
       "question": "Que constate ce journaliste ?",
       "options": {
         "A": "La dégradation des relations sociales à cause d’Internet.",

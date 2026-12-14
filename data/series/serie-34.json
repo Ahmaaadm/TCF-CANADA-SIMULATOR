@@ -14,7 +14,9 @@
       "points": 3,
       "text": "RENCONTRES INTERCULTURELLES\nASSOCIATION DEUX RIVES\n27-28 novembre\nFaites connaissance avec des gens\ndu monde entier et découvrez\nd'autres cultures !\nAu programme : musique, repas,\nexpositions...\n15 € - 10 € (moins de 25 ans)\nInscrivez-vous avant le 15 novembre\nVenez nombreux !",
       "textHtml": "<div class=\"text-left italic font-normal space-y-4\">\n  <p class=\"font-semibold text-center\">RENCONTRES INTERCULTURELLES</p>\n  <p class=\"font-semibold text-center\">ASSOCIATION DEUX RIVES</p>\n  <p>27-28 novembre</p>\n  <p>Faites connaissance avec des gens</p>\n  <p>du monde entier et découvrez</p>\n  <p>d'autres cultures&nbsp;!</p>\n  <p>Au programme&nbsp;: musique, repas,</p>\n  <p>expositions...</p>\n  <p>15&nbsp;€ - 10&nbsp;€ (moins de 25 ans)</p>\n  <p>Inscrivez-vous avant le 15 novembre</p>\n  <p class=\"font-semibold\">Venez nombreux&nbsp;!</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q1.png"
+      ],
       "question": "Que propose cette association ?",
       "options": {
         "A": "D'apprendre une nouvelle langue.",
@@ -36,7 +38,9 @@
       "points": 3,
       "text": "Apprenez une langue étrangère\nsans aller en classe !\nL'école Lingua Mobile vous offre plusieurs solutions modernes : vous pouvez suivre vos cours par Internet, depuis chez vous ou de votre bureau.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Apprenez une langue étrangère<br>sans aller en classe !</p><p style=\"text-align: justify;\">L'école Lingua Mobile vous offre plusieurs solutions modernes&nbsp;: vous pouvez suivre vos cours par Internet, depuis chez vous ou de votre bureau.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q2.png"
+      ],
       "question": "Quelle est la spécialité de Lingua Mobile ?",
       "options": {
         "A": "Ses leçons à distance.",
@@ -58,7 +62,9 @@
       "points": 3,
       "text": "Nouveau message\nMonsieur,\nLe docteur Perez vous attend jeudi à 9 h. Merci d'arriver 15 minutes avant avec la liste des médicaments que vous prenez. Si vous ne pouvez pas venir, merci de prendre contact avec nous.\nLe secrétariat médical.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold italic\">Nouveau message</p><p class=\"font-bold italic\">Monsieur,</p><p style=\"text-align: justify;\">Le docteur Perez vous attend jeudi à 9 h. Merci d'arriver 15 minutes avant avec la liste des médicaments que vous prenez. Si vous ne pouvez pas venir, merci de prendre contact avec nous.</p><p class=\"italic font-light\">Le secrétariat médical.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q3.png"
+      ],
       "question": "Quel est le but de ce message ?",
       "options": {
         "A": "Demander de téléphoner.",
@@ -82,7 +88,9 @@
       "points": 3,
       "text": "Bonjour Sophie,\nJe ne pourrai pas venir à notre soirée cinéma. Ma fille est malade, je dois rester à la maison. Si tu veux, Kevin est disponible. Je peux lui donner ma place.\nMartine.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Bonjour Sophie,</p><p style=\"text-align: justify;\">Je ne pourrai pas venir à notre soirée cinéma. Ma fille est malade, je dois rester à la maison. Si tu veux, Kevin est disponible. Je peux lui donner ma place.</p><p class=\"font-semibold italic\">Martine.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q4.png"
+      ],
       "question": "Pourquoi est-ce que Martine envoie un message à Sophie ?",
       "options": {
         "A": "Pour annuler un dîner.",
@@ -107,7 +115,9 @@
       "points": 9,
       "text": "Sophie et ses parents sont très heureux de vous annoncer la naissance d'Adrien, le 7 mai dernier.",
       "textHtml": "<p class=\"italic font-semibold text-left\" style=\"text-align: justify;\">Sophie et ses parents sont très heureux de vous annoncer la naissance d'Adrien, le 7 mai dernier.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q5.png"
+      ],
       "question": "Qui écrit ce message ?",
       "options": {
         "A": "Les amis d'Adrien.",
@@ -131,7 +141,9 @@
       "points": 9,
       "text": "Couleurs d'automne\nVous avez des idées pour proposer des plats originaux en choisissant des produits de saison, une décoration et des couleurs qui rappellent l'automne\nInscrivez-vous au Parcours des chefs en remplissant le formulaire joint.",
       "textHtml": "<div class=\"space-y-6\"><p class=\"text-center font-semibold italic\">Couleurs d'automne</p><div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">Vous avez des idées pour proposer des plats originaux en choisissant des produits de saison, une décoration et des couleurs qui rappellent l'automne</p><p style=\"text-align: justify;\">Inscrivez-vous au Parcours des chefs en remplissant le formulaire joint.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q6.png"
+      ],
       "question": "Qu'est-ce qui est organisé ?",
       "options": {
         "A": "Un atelier de peinture.",
@@ -155,7 +167,9 @@
       "points": 9,
       "text": "Vous avez peur en avion ?\nVous n'êtes pas le seul ! Les statistiques montrent qu'un quart des passagers sont inquiets quand ils prennent l'avion ! L'avion n'est pas un jeu ! Des stages peuvent vous aider à monter dans un avion sans avoir peur ! Pour en savoir plus, contactez Airplus au 09 48 36 22 11.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Vous avez peur en avion ?</p><p style=\"text-align: justify;\">Vous n'êtes pas le seul&nbsp;! Les statistiques montrent qu'un quart des passagers sont inquiets quand ils prennent l'avion&nbsp;! L'avion n'est pas un jeu&nbsp;! Des stages peuvent vous aider à monter dans un avion sans avoir peur&nbsp;! Pour en savoir plus, contactez Airplus au <span class=\"font-bold\"><span style=\"white-space:nowrap\">09 48 36 22 11</span>.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q7.png"
+      ],
       "question": "Que propose la société Airplus?",
       "options": {
         "A": "Des avions",
@@ -179,7 +193,9 @@
       "points": 9,
       "text": "Martine\nJe ne connaissais pas www.lamode.com\nmais sur un forum, j'ai lu des avis positifs.\nAlors, je suis allée sur le site et j'ai trouvé une\njolie robe pas chère du tout. Je l'ai\ncommandée et je l'ai portée 5 jours après. Je\nsuis ravie.",
       "textHtml": "<div class=\"pt-8\">\n  <div class=\"border-t border-sky-300 pt-8 pb-10\">\n    <p class=\"font-semibold italic mb-8\">Martine</p>\n    <div class=\"space-y-8 font-normal text-left\">\n      <p>Je ne connaissais pas <span class=\"font-semibold italic\">www.lamode.com</span></p>\n      <p>mais sur un forum, j'ai lu des avis positifs.</p>\n      <p>Alors, je suis allée sur le site et j'ai trouvé une</p>\n      <p>jolie robe pas chère du tout. Je l'ai</p>\n      <p>commandée et je l'ai portée 5 jours après. Je</p>\n      <p>suis ravie.</p>\n    </div>\n    <div class=\"border-b border-sky-300 mt-10\"></div>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q8.png"
+      ],
       "question": "Qu'explique cette personne ?",
       "options": {
         "A": "Comment elle a acheté un article en ligne.",
@@ -204,7 +220,9 @@
       "points": 9,
       "text": "Noël approche\nPour que vos colis arrivent avant les fêtes,\nnous vous proposons de les transporter en\nmode express.\nRenseignez-vous auprès de nos conseillers\nou rendez-vous directement au guichet.",
       "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold italic mb-8\">Noël approche</p>\n  <p class=\"mb-8\">Pour que vos colis arrivent avant les fêtes,</p>\n  <p class=\"mb-8\">nous vous proposons de les transporter en</p>\n  <p class=\"mb-10\">mode express.</p>\n  <p class=\"font-bold italic mb-6\">Renseignez-vous auprès de nos conseillers</p>\n  <p class=\"font-bold italic\">ou rendez-vous directement au guichet.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q9.png"
+      ],
       "question": "À quoi sert ce service ?",
       "options": {
         "A": "À acheter des cadeaux",
@@ -228,7 +246,9 @@
       "points": 9,
       "text": "L'Union européenne va offrir une « Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.",
       "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">L'Union européenne va offrir une <span class=\"font-bold italic\">«&nbsp;Carte Jeunes&nbsp;»</span> aux étudiants du continent qui ont vingt ans cette année. Pendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q10.png"
+      ],
       "question": "Qu'est-ce qui est proposé aux jeunes Européens ?",
       "options": {
         "A": "Des visites de musées.",
@@ -252,7 +272,9 @@
       "points": 15,
       "text": "Message\nDaniel,\nMonsieur Dubois a appelé pendant votre déjeuner. Il ne peut pas venir au rendez-vous vendredi. Il préfère vous voir la semaine prochaine pour discuter du dossier. Vous devez lui envoyer un courriel demain avant 17h00 pour confirmer.\nSarah.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"italic font-semibold\">Message</p><p class=\"italic font-semibold\">Daniel,</p><p style=\"text-align: justify;\">Monsieur Dubois a appelé pendant votre déjeuner. Il ne peut pas venir au rendez-vous vendredi. Il préfère vous voir la semaine prochaine pour discuter du dossier. Vous devez lui envoyer un courriel demain avant 17h00 pour confirmer.</p><p class=\"italic font-semibold\">Sarah.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q11.png"
+      ],
       "question": "Que doit faire Daniel demain ?",
       "options": {
         "A": "Aller déjeuner avec monsieur Dubois.",
@@ -276,7 +298,9 @@
       "points": 15,
       "text": "Un salon automobile est un lieu de rêve mais pas\nle salon de cette année-là.\nVoici mon classement des modèles les plus laids :\n• La V210 : un aspirateur sur quatre roues.\n• La Tata Aria : pas chère mais pas belle non plus.\n• Le cabriolet Aurus : plus large que haut.\nVivement l'année prochaine !",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-8\" style=\"text-align: justify;\">Un salon automobile est un lieu de rêve mais pas</p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">le salon de cette année-là.</p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">Voici mon classement des modèles les plus laids :</p>\n  <ol class=\"list-decimal pl-10 mb-8 space-y-6\">\n    <li style=\"text-align: justify;\"><span class=\"font-bold italic\">La V210</span> : un aspirateur sur quatre roues.</li>\n    <li style=\"text-align: justify;\"><span class=\"font-bold italic\">La Tata Aria</span> : pas chère mais pas belle non plus.</li>\n    <li style=\"text-align: justify;\"><span class=\"font-bold italic\">Le cabriolet Aurus</span> : plus large que haut.</li>\n  </ol>\n  <p class=\"font-light italic\" style=\"text-align: justify;\">Vivement l'année prochaine !</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q12.png"
+      ],
       "question": "Quel est le problème de ces voitures ?",
       "options": {
         "A": "Leur couleur",
@@ -303,7 +327,9 @@
       "points": 15,
       "text": "Qu'ils soient étudiants ou salariés, de nombreux jeunes sont confrontés à des problèmes de logement. Pendant ce temps, des retraités vivent dans une maison devenue trop grande pour eux, souvent seuls. Faire se rencontrer ces générations, c'est l’objectif de l'association Lien qui recherche des retraités qui ont chez eux une chambre pour accueillir un jeune entre 18 et 25 ans. En contrepartie, le jeune peut effectuer ....",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Qu'ils soient étudiants ou salariés, de nombreux jeunes sont confrontés à des problèmes de logement. Pendant ce temps, des retraités vivent dans une maison devenue trop grande pour eux, souvent seuls. Faire se rencontrer ces générations, c'est l’objectif de l'association Lien qui recherche des retraités qui ont chez eux une chambre pour accueillir un jeune entre <span class=\"font-bold\">18</span> et <span class=\"font-bold italic\">25 ans</span>. En contrepartie, le jeune peut effectuer ....</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q13.png"
+      ],
       "question": "Quel est l’objectif de l’association Lien ?",
       "options": {
         "A": "Centraliser les demandes de location des retraités",
@@ -327,7 +353,9 @@
       "points": 15,
       "text": "Plusieurs types de cours de natation proposés\ndans les piscines de la ville pour enfants et adultes toute l'année sauf pendant les vacances scolaires. Il n'y a pas besoin de réserver. Les tarifs dépendent des activités mais ils comprennent systématiquement le coût de l'entrée à la piscine et au sauna. Après les cours, vous pourrez nager librement.",
       "textHtml": "<div class=\"flex items-start gap-6\"><div class=\"w-6 self-stretch bg-gradient-to-r from-blue-200 via-sky-400 to-blue-700\" style=\"text-align: justify;\"></div><div class=\"italic font-semibold text-left leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Plusieurs types de cours de natation proposés</p><p style=\"text-align: justify;\">dans les piscines de la ville pour enfants et adultes toute l'année sauf pendant les vacances scolaires. Il n'y a pas besoin de réserver. Les tarifs dépendent des activités mais ils comprennent systématiquement le coût de l'entrée à la piscine et au sauna. Après les cours, vous pourrez nager librement.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q14.png"
+      ],
       "question": "Qu'est-ce que l'on apprend sur les cours de natation proposés ?",
       "options": {
         "A": "Ils doivent être réservés à l’avance.",
@@ -351,7 +379,9 @@
       "points": 15,
       "text": "Parce que c'est important de rendre curieux et de faire rire, le théâtre Aktéon met en place toute l'année des séances scolaires sur demande.\nAu jour et à l'heure que vous souhaitez, vous pouvez assister avec votre classe à un spectacle privé dans votre établissement ! De nombreux collégiens et lycéens en ont profité l'an dernier.\nAprès le spectacle, l'équipe artistique propose d'échanger sur la pièce avec les élèves. Des rencontres toujours ... parfois drôles !\nSource : brochure.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #bae6fd, #0284c7); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"font-semibold italic text-left space-y-3\"><p style=\"text-align: justify;\">Parce que c'est important de rendre curieux et de faire rire, le théâtre Aktéon met en place toute l'année des séances scolaires sur demande.</p><p style=\"text-align: justify;\">Au jour et à l'heure que vous souhaitez, vous pouvez assister avec votre classe à un spectacle privé dans votre établissement&nbsp;! De nombreux collégiens et lycéens en ont profité l'an dernier.</p><p style=\"text-align: justify;\">Après le spectacle, l'équipe artistique propose d'échanger sur la pièce avec les élèves. Des rencontres toujours ... parfois drôles&nbsp;!</p><p style=\"text-align: justify;\">Source&nbsp;: brochure.</p></div></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q15.png"
+      ],
       "question": "Que propose cette annonce ?",
       "options": {
         "A": "Accueillir le théâtre à l’école.",
@@ -375,7 +405,9 @@
       "points": 15,
       "text": "Chère Sarah, je suis de retour à la montagne. Les vacances étaient géniales : cette année, nous avons pris le train jusqu'à La Rochelle, puis nous avons pris un bateau jusqu'à l'île de Ré. Nous y avons passé toute la semaine. On s'est déplacé à vélo, on a pêché et ramassé des coquillages. C'était magnifique.Je t'embrasse.\nPamela.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"text-left leading-relaxed space-y-4\"><p style=\"text-align: justify;\"><span class=\"font-bold italic\">Chère Sarah,</span> je suis de retour à la montagne. Les vacances étaient géniales&nbsp;: cette année, nous avons pris le train jusqu'à La Rochelle, puis nous avons pris un bateau jusqu'à l'île de Ré. Nous y avons passé toute la semaine. On s'est déplacé à vélo, on a pêché et ramassé des coquillages. C'était magnifique.<span class=\"font-bold italic\">Je t'embrasse.</span></p><p class=\"text-right font-light italic\">Pamela.</p></div></div><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q16.png"
+      ],
       "question": "Où est-ce que Pamela a passé ses vacances ?",
       "options": {
         "A": "À la montagne.",
@@ -399,7 +431,9 @@
       "points": 15,
       "text": "Internet est entré dans les habitudes de consommation, et aucun secteur ne semble pouvoir échapper à cette pratique sauf peut-être le milieu pharmaceutique. Aujourd'hui, les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet. Car le médicament n'est pas une simple marchandise, et la personne qui entre dans une pharmacie n'y cherche pas seulement un remède, mais un accompagnement et une assurance à la fois de sécurité et de santé.",
       "textHtml": "<p class=\"text-left font-normal italic leading-relaxed\" style=\"text-align: justify;\">Internet est entré dans les habitudes de consommation, et aucun secteur ne semble pouvoir échapper à cette pratique sauf peut-être le milieu pharmaceutique. Aujourd'hui, les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet. Car le médicament n'est pas une simple marchandise, et la personne qui entre dans une pharmacie n'y cherche pas seulement un remède, mais un accompagnement et une assurance à la fois de sécurité et de santé.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q17.png"
+      ],
       "question": "Qu'apprend-on sur l’achat de médicaments en ligne ?",
       "options": {
         "A": "C’est une pratique courante.",
@@ -423,7 +457,9 @@
       "points": 15,
       "text": "L'expérience « cours le matin, sport l’après-midi », qui a commencé à la rentrée, concerne 7000 élèves, dans 120 lycées. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l'an dernier ». Ils semblent avoir meilleur appétit et « ils parlent plus de leurs activités avec leurs parents ». Il n'y a pas « d'influence sur la concentration ou les résultats scolaires »",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-normal\">L'expérience </span><span class=\"font-bold italic\">« cours le matin, sport l’après-midi »</span><span class=\"font-normal\">, qui a commencé à la rentrée, concerne </span><span class=\"font-bold italic\">7000 élèves</span><span class=\"font-normal\">, dans </span><span class=\"font-bold italic\">120 lycées</span><span class=\"font-normal\">. Les parents affirment que « la santé de leur enfant a peu varié par rapport à l'an dernier ». Ils semblent avoir meilleur appétit et « ils parlent plus de leurs activités avec leurs parents ». Il n'y a pas « d'influence sur la concentration ou les résultats scolaires »</span></p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q18.png"
+      ],
       "question": "Quels sont les effets de cette expérience ?",
       "options": {
         "A": "Les échanges en famille s'améliorent.",
@@ -447,7 +483,9 @@
       "points": 15,
       "text": "Recherche de partenaire pour un projet collaboratif par Internet.\nPour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.\nComparaison des constellations entre les hémisphères nord et sud\nSandrine Grun\nsandrine.grun@collegerenoir.fr\nFrance\nastronomie/sciences de l'espace\nUn groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires. Ces élèves recherchent un groupe d'élèves situé dans l'hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.\nSource : http://prof-inet.cslaval.qc.ca/",
       "textHtml": "<div class=\"space-y-3 text-left\">\n  <p>Recherche de partenaire pour un projet collaboratif par Internet.<br>Pour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.</p>\n  <div class=\"space-y-1\">\n    <p>Comparaison des constellations entre les hémisphères nord et sud</p>\n    <p>Sandrine Grun</p>\n    <p class=\"font-bold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">sandrine.grun@collegerenoir.fr</span></p>\n    <p>France</p>\n    <p>astronomie/sciences de l'espace</p>\n  </div>\n  <p>Un groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires. Ces élèves recherchent un groupe d'élèves situé dans l'hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.</p>\n  <p class=\"italic\">Source&nbsp;: <span style=\"color:#0ea5e9;text-decoration:underline\">http://prof-inet.cslaval.qc.ca/</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q19.png"
+      ],
       "question": "En quoi consiste le projet décrit dans cette annonce ?",
       "options": {
         "A": "Participer à un concours international d'astronomie.",
@@ -471,7 +509,9 @@
       "points": 21,
       "text": "Situé au cœur d'un jardin tropical et en bordure d'une\ngrande plage de sable fin, le Coralia est un hôtel-club de\ndernière génération, confortable et convivial.\nComplet et bien équipé, il satisfera les familles comme les\nsportifs. Vous pourrez pratiquer tous les sports nautiques et\nvous détendre dans nos salles de musculation et de fitness.\nSon magnifique restaurant vous accueillera jusque très tard\ndans la nuit.\nL'un des rares hôtels de la région à proposer une animation\n100 % francophone.",
       "textHtml": "<div class=\"text-center font-normal space-y-8 leading-relaxed\"><p style=\"text-align: justify;\">Situé au cœur d'un jardin tropical et en bordure d'une</p><p style=\"text-align: justify;\">grande plage de sable fin, le Coralia est un hôtel-club de</p><p style=\"text-align: justify;\">dernière génération, confortable et convivial.</p><p style=\"text-align: justify;\">Complet et bien équipé, il satisfera les familles comme les</p><p style=\"text-align: justify;\">sportifs. Vous pourrez pratiquer tous les sports nautiques et</p><p style=\"text-align: justify;\">vous détendre dans nos salles de musculation et de fitness.</p><p style=\"text-align: justify;\">Son magnifique restaurant vous accueillera jusque très tard</p><p style=\"text-align: justify;\">dans la nuit.</p><p style=\"text-align: justify;\">L'un des rares hôtels de la région à proposer une <span class=\"italic font-light\">animation</span></p><p style=\"text-align: justify;\"><span class=\"italic font-light\">100 % francophone.</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q20.png"
+      ],
       "question": "Que propose cet hôtel ?",
       "options": {
         "A": "Un club pour les jeunes enfants.",
@@ -495,7 +535,9 @@
       "points": 21,
       "text": "Ralentissement du traitement de l’information, baisse de l'attention et de notre mémorisation à court terme... Avec l'âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d'interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.",
       "textHtml": "<p style=\"text-align: justify;\" class=\"text-left leading-relaxed\"><span style=\"float: left; font-size: 3.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">R</span>alentissement du traitement de l’information, baisse de l'attention et de notre mémorisation à court terme... Avec l'âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d'interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q21.png"
+      ],
       "question": "Quel est l’objectif des conseils donnés dans cet article ?",
       "options": {
         "A": "Améliorer les capacités physiques",
@@ -519,7 +561,9 @@
       "points": 21,
       "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d'un genre inédit : coiffés d'un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d'algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l'est aussi !",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"italic font-normal text-left leading-relaxed\"><p style=\"text-align: justify;\">En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d'un genre inédit&nbsp;: coiffés d'un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d'algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l'est aussi&nbsp;!</p></div></div><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q22.png"
+      ],
       "question": "Quel est le rôle des participants à cette expérience ?",
       "options": {
         "A": "Effectuer un calcul.",
@@ -543,7 +587,9 @@
       "points": 21,
       "text": "Hier soir, lors du dernier concert du festival de jazz\norganisé par la ville de Nancy, une chanteuse\nlorraine, Mell, a enthousiasmé le public lors de la\npremière partie.\nÀ tel point que le groupe prévu ensuite a dû décaler\nson horaire. En effet, lorsque la chanteuse a quitté la\nscène, la salle, noire de monde, s'est mise à hurler\nafin de l'empêcher de partir.",
       "textHtml": "<div class=\"text-left font-normal italic space-y-6\">\n  <p style=\"text-align: justify;\">Hier soir, lors du dernier concert du festival de jazz</p>\n  <p style=\"text-align: justify;\">organisé par la ville de Nancy, une chanteuse</p>\n  <p style=\"text-align: justify;\">lorraine, Mell, a enthousiasmé le public lors de la</p>\n  <p style=\"text-align: justify;\">première partie.</p>\n  <p style=\"text-align: justify;\">À tel point que le groupe prévu ensuite a dû décaler</p>\n  <p style=\"text-align: justify;\">son horaire. En effet, lorsque la chanteuse a quitté la</p>\n  <p style=\"text-align: justify;\">scène, la salle, noire de monde, s'est mise à hurler</p>\n  <p style=\"text-align: justify;\">afin de l'empêcher de partir.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q23.png"
+      ],
       "question": "Comment le public a-t-il réagi lors du concert de Mell ?",
       "options": {
         "A": "Il a acclamé de toutes ses forces la chanteuse.",
@@ -567,7 +613,9 @@
       "points": 21,
       "text": "La crèche Tanger a rouvert ses portes.\nAprès un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ses capacités d’accueil ont été augmentées. Elle reçoit à présent 52 enfants. Un passage permet aux <<grands>> d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.",
       "textHtml": "<div class=\"text-center font-bold mb-6\" style=\"text-align: center;\">La crèche Tanger a rouvert ses portes.</div><p class=\"font-normal leading-relaxed mb-4\" style=\"text-align: justify;\">Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de <span class=\"font-bold\">3 mois à 3 ans</span>. Elle a été complètement réaménagée et ses capacités d’accueil ont été augmentées. Elle reçoit à présent <span class=\"font-bold\">52 enfants</span>. Un passage permet aux <span class=\"font-bold\">&lt;&lt;grands&gt;&gt;</span> d’accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q24.png"
+      ],
       "question": "Pourquoi la crèche était-elle en travaux ?",
       "options": {
         "A": "Pour accueillir des enfants plus âgés.",
@@ -591,7 +639,9 @@
       "points": 21,
       "text": "Le problème des grandes associations caritatives, c'est qu'elles n'ont pas de relation de proximité avec le public. Le Comité de la charte rétablit ce lien et redonne confiance aux donateurs grâce à une charte de déontologie et à la nomination d'un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour donner confiance, il faut effectuer un travail pédagogique ???? des donateurs et leur donner des informations sur les moyens dont disposent les associations : elles fonctionnent bien entendu, avec des bénévoles, mais également avec ????, et ceux-ci doivent être correctement rémunérés pour fournir un travail de qualité.",
       "textHtml": "<p class=\"text-left font-normal italic leading-relaxed\" style=\"text-align: justify;\">Le problème des grandes associations caritatives, c'est qu'elles n'ont pas de relation de proximité avec le public. Le Comité de la charte rétablit ce lien et redonne confiance aux donateurs grâce à une charte de déontologie et à la nomination d'un censeur auprès de chaque organisation membre. Le système fonctionne comme un label&nbsp;: il faut se soumettre à ses contraintes. Pour donner confiance, il faut effectuer un travail pédagogique&nbsp;???? des donateurs et leur donner des informations sur les moyens dont disposent les associations&nbsp;: elles fonctionnent bien entendu, avec des bénévoles, mais également avec&nbsp;????, et ceux-ci doivent être correctement rémunérés pour fournir un travail de qualité.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q25.png"
+      ],
       "question": "Quel est l’objectif du Comité de la Charte ?",
       "options": {
         "A": "Rationaliser la gestion des associations.",
@@ -615,7 +665,9 @@
       "points": 21,
       "text": "Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d'un père, d'une mère, la place d'un enfant... Et quand chacun veut les mettre en application, il se heurte à celles de l'autre et ça crée des disputes dans le couple. C'est inévitable, tout à fait normal et il n'y a pas à s'en inquiéter. On peut parfaitement éduquer son enfant sans être d'accord sur tout, à une condition : que les parents s'entendent sur les valeurs fondamentales qu'ils veulent lui donner et qu'ils respectent les méthodes éducatives de l'autre même s'ils ne les approuvent pas.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"italic font-semibold text-left leading-relaxed\"><p style=\"text-align: justify;\">Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d'un père, d'une mère, la place d'un enfant... Et quand chacun veut les mettre en application, il se heurte à celles de l'autre et ça crée des disputes dans le couple. C'est inévitable, tout à fait normal et il n'y a pas à s'en inquiéter. On peut parfaitement éduquer son enfant sans être d'accord sur tout, à une condition&nbsp;: que les parents s'entendent sur les valeurs fondamentales qu'ils veulent lui donner et qu'ils respectent les méthodes éducatives de l'autre même s'ils ne les approuvent pas.</p></div></div><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q26.png"
+      ],
       "question": "Selon cet article, que doivent faire les parents en matière d'éducation ?",
       "options": {
         "A": "Dialoguer avec leurs enfants.",
@@ -639,7 +691,9 @@
       "points": 21,
       "text": "La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l'installation de commerces et d'ateliers d'artistes sur les axes centraux de la ville.\nCette solution favorise la mixité des usages. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ville-dortoir et décidée à préserver l'identité artistique de la ville, la municipalité entend soutenir l'installation de ces activités en rez-de-chaussée.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"italic font-semibold text-left leading-relaxed space-y-4\"><p style=\"text-align: justify;\">La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l'installation de commerces et d'ateliers d'artistes sur les axes centraux de la ville.</p><p style=\"text-align: justify;\">Cette solution favorise la mixité des usages. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ville-dortoir et décidée à préserver l'identité artistique de la ville, la municipalité entend soutenir l'installation de ces activités en rez-de-chaussée.</p></div></div><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q27.png"
+      ],
       "question": "Quel est l’objectif de la politique urbaine de Montreuil ?",
       "options": {
         "A": "Développer la mixité sociale dans les quartiers.",
@@ -664,7 +718,9 @@
       "points": 21,
       "text": "La désillusion de la jeunesse française d'aujourd'hui est un fait préoccupant. Elle est surtout due à la crise internationale, qui réduit les offres d'emploi, fait pression sur les salaires et raréfie les possibilités de promotion. Mais on peut également l'attribuer à un conflit de générations larvé : il oppose la classe d'âge des « baby-boomers », devenus aujourd'hui « papy boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La désillusion de la jeunesse française d'aujourd'hui est un fait préoccupant. Elle est surtout due à la crise internationale, qui réduit les offres d'emploi, fait pression sur les salaires et raréfie les possibilités de promotion. Mais on peut également l'attribuer à un conflit de générations larvé&nbsp;: il oppose la classe d'âge des <span class=\"font-semibold italic\">«&nbsp;baby-boomers&nbsp;»</span>, devenus aujourd'hui <span class=\"italic\">«&nbsp;papy boomers&nbsp;»</span> triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q28.png"
+      ],
       "question": "D’où provient la désillusion des jeunes en France ?",
       "options": {
         "A": "De la concurrence des autres générations.",
@@ -688,7 +744,9 @@
       "points": 21,
       "text": "Deux mondes s'affrontent : ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire :\nl'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.\nD'après Libération.fr",
       "textHtml": "<div class=\"text-left italic font-normal leading-relaxed space-y-3\"><p style=\"text-align: justify;\">Deux mondes s'affrontent&nbsp;: ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire&nbsp;:</p><p style=\"text-align: justify;\">l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.</p><p class=\"text-right\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">Libération.fr</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q29.png"
+      ],
       "question": "Que défend le journaliste ?",
       "options": {
         "A": "L'accès universel à des aliments bon marché.",
@@ -712,7 +770,9 @@
       "points": 26,
       "text": "Chaque année, le 10 août, les habitants de l'île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l'église de Saint Laurent, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de convier la population à un grand festin composé des meilleurs plats créoles. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l'Auberge de la Vieille Tour, construite autour d'un moulin à vent du XVIIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour goûter au vrai parfum des Antilles.",
       "textHtml": "<p class=\"font-normal italic text-left leading-relaxed\" style=\"text-align: justify;\"><span>Chaque année, le 10 août, les habitants de l'île de la Guadeloupe se retrouvent à Pointe-à-Pitre pour célébrer Saint Laurent, leur patron. Après une grande messe donnée à l'église de Saint Laurent, une procession de cuisinières vêtues de leurs plus beaux madras sillonne la ville avant de convier la population à un grand festin composé des meilleurs plats créoles. Située dans le village du Gosier, à proximité de Pointe-à-Pitre, l'Auberge de la Vieille Tour, construite autour d'un moulin à vent du XVIIIe siècle, sera un lieu de séjour idéal pour assister à cette manifestation haute en couleur et pour goûter au vrai parfum des Antilles.</span></p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q30.png"
+      ],
       "question": "La célébration de saint Laurent à Pointe-à-Pitre...",
       "options": {
         "A": "Consiste en un grand événement religieux",
@@ -736,7 +796,9 @@
       "points": 26,
       "text": "Il ne viendrait à personne l'idée d'entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités.",
       "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #a5f3fc, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"font-normal italic text-left leading-relaxed\"><p style=\"text-align: justify;\">Il ne viendrait à personne l'idée d'entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités.</p></div></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q31.png"
+      ],
       "question": "Que constate l’auteur de l’article ?",
       "options": {
         "A": "C'est la photographie qui est la forme d'art la moins valorisée.",
@@ -760,7 +822,9 @@
       "points": 26,
       "text": "",
       "textHtml": null,
-      "images": [],
+      "images": [
+        "media/serie-34/q32.png"
+      ],
       "question": "",
       "options": {
         "A": "Développer leur esprit critique.",
@@ -782,7 +846,9 @@
       "points": 26,
       "text": "En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L'apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l'origine de l'augmentation des cas de syndrome d'épuisement professionnel : c'est le mal du siècle et pourtant, il n'est pas encore reconnu. Les salariés, prisonniers de l'idéologie ambiante, s'imaginent trop souvent, quand ils craquent, qu'un collègue plus solide qu'eux aurait été capable de résister. Mais cela s'avère faux la plupart du temps. Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d'utilité publique.\nD'après capital.fr",
       "textHtml": "<div class=\"italic font-medium text-left leading-relaxed space-y-4\"><p style=\"text-align: justify;\">En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L'apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l'origine de l'augmentation des cas de syndrome d'épuisement professionnel&nbsp;: c'est le mal du siècle et pourtant, il n'est pas encore reconnu. Les salariés, prisonniers de l'idéologie ambiante, s'imaginent trop souvent, quand ils craquent, qu'un collègue plus solide qu'eux aurait été capable de résister. Mais cela s'avère faux la plupart du temps. Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d'utilité publique.</p><p class=\"font-light\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">capital.fr</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q33.png"
+      ],
       "question": "Quel constat est dressé à propos de ce syndrome ?",
       "options": {
         "A": "Il inquiète les patrons de sociétés.",
@@ -806,7 +872,9 @@
       "points": 26,
       "text": "Je ne connais pas son prénom mais il y a, dans les Alpes, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine.\nElle chantera peut-être, à condition que vous ne l'applaudissiez pas, pour vous permettre de ressentir l'acoustique d'un cirque rocheux. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium.\nBref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l'écorce terrestre.",
       "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\"><p>Je ne connais pas son prénom mais il y a, dans les Alpes, une personne à la verve savoureuse. Elle émaille la visite des gravures rupestres, dont les plus anciennes datent du Néolithique, de remises en perspective sur les prémices préhistoriques du capitalisme et de la domination masculine.</p><p>Elle chantera peut-être, à condition que vous ne l'applaudissiez pas, pour vous permettre de ressentir l'acoustique d'un cirque rocheux. Elle vous proposera aussi de vous allonger et de fermer les yeux pour percevoir les vibrations du sol, riche en uranium.</p><p>Bref, elle guidera les êtres minuscules que vous êtes à travers les plis grandioses de l'écorce terrestre.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q34.png"
+      ],
       "question": "Qui est la personne décrite ?",
       "options": {
         "A": "Dans un centre de relaxation",
@@ -831,7 +899,9 @@
       "points": 26,
       "text": "Un cabinet de conseil en énergie annonce que des coupures de courant sont à prévoir cet hiver dans l'Hexagone. En effet, l’Allemagne, qui approvisionne la France en électricité, ne sera plus capable de faire face à la demande en raison de la fermeture de certains de ses réacteurs nucléaires. Le gouvernement pourrait appeler au civisme des Français, leur demandant de modérer la consommation électrique des foyers, qui atteint des pics quotidiens autour de 19 h. Pourtant, la France possède l'un des plus grands parcs nucléaires du monde, mais elle exporte la quasi-totalité de l'énergie produite\nD’après www.gro.fr",
       "textHtml": "<div class=\"italic font-semibold text-left leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Un cabinet de conseil en énergie annonce que des coupures de courant sont à prévoir cet hiver dans l'Hexagone. En effet, l’Allemagne, qui approvisionne la France en électricité, ne sera plus capable de faire face à la demande en raison de la fermeture de certains de ses réacteurs nucléaires. Le gouvernement pourrait appeler au civisme des Français, leur demandant de modérer la consommation électrique des foyers, qui atteint des pics quotidiens autour de 19 h. Pourtant, la France possède l'un des plus grands parcs nucléaires du monde, mais elle exporte la quasi-totalité de l'énergie produite</p><p class=\"font-light\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">www.gro.fr</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q35.png"
+      ],
       "question": "Pourquoi y'a-t-il des risques de coupures de courant ?",
       "options": {
         "A": "Parce que des tests sur les réacteurs nucléaires sont en cours.",
@@ -855,7 +925,9 @@
       "points": 33,
       "text": "Dans l'intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l'on peut comprendre qu'une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot « ensemble » est une arme souvent victorieuse. Les stratégies de développement durable ont ainsi plus de chances de succès si elles sont harmonisées. Pour commencer, cherchons à nous rapprocher, en tant qu'Européens, pour mener de front la transition économique et la transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.\n– Hubert Reeves",
       "textHtml": "<div class=\"italic font-semibold text-left leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Dans l'intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l'on peut comprendre qu'une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot «&nbsp;ensemble&nbsp;» est une arme souvent victorieuse. Les stratégies de développement durable ont ainsi plus de chances de succès si elles sont harmonisées. Pour commencer, cherchons à nous rapprocher, en tant qu'Européens, pour mener de front la transition économique et la transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.</p><p class=\"font-light\">– Hubert Reeves</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q36.png"
+      ],
       "question": "Quel point de vue défend l’auteur ?",
       "options": {
         "A": "L'écologie est avant tout une affaire d'État.",
@@ -879,7 +951,9 @@
       "points": 33,
       "text": "Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l'influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore. À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements, ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisinaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants, les animaux s'arrêtaient ou se déplaçaient au pas du loisir, au gré de la soif, au goût du hasard.\nJoseph Kessel, Le Lion.",
       "textHtml": "<div class=\"italic font-semibold text-left leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l'influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore. À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements, ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisinaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants, les animaux s'arrêtaient ou se déplaçaient au pas du loisir, au gré de la soif, au goût du hasard.</p><p class=\"font-light\">Joseph Kessel, <span class=\"italic\">Le Lion</span>.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q37.png"
+      ],
       "question": "Quelle phrase résume exactement cet extrait de roman ?",
       "options": {
         "A": "Je ressentais pleinement l'anxiété des bêtes.",
@@ -903,7 +977,9 @@
       "points": 33,
       "text": "À Julien, qui nous interroge sur l'emploi du franglais dans notre magazine, nous pouvons assurer que nous cherchons à éviter les anglicismes, sans toutefois pouvoir les éradiquer. Les réactions de nos lecteurs nous confortent dans notre vigilance, mais nous considérons aussi qu'il est important de s'exprimer dans un langage commun.\nOr, dans ce langage commun, des mots étrangers ont trouvé leur place. Pour être compris de tous, il est parfois plus logique de parler de check-list que d'une liste d'actions à cocher... Et, en comparaison à bien d'autres publications, la présence de si peu d'anglicismes dans nos colonnes devrait réjouir ?",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8 italic font-semibold leading-relaxed\"><div class=\"space-y-4\"><p style=\"text-align: justify;\">À Julien, qui nous interroge sur&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l'emploi du franglais dans notre&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">magazine, nous pouvons&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">assurer que nous cherchons à&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">éviter les anglicismes, sans&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">toutefois pouvoir les éradiquer.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Les réactions de nos lecteurs&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nous confortent dans notre&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vigilance, mais nous&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">considérons aussi qu'il est&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">important de s'exprimer dans un&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">langage commun.</span></p></div><div class=\"border-l-4 border-sky-500 pl-8 space-y-4\"><p style=\"text-align: justify;\">Or, dans ce langage commun,&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">des mots étrangers ont trouvé&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">leur place. Pour être compris de&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">tous, il est parfois plus logique&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de parler de check-list que d'une&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">liste d'actions à cocher... Et, en&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">comparaison à bien d'autres&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">publications, la présence de si&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">peu d'anglicismes dans nos&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">colonnes devrait réjouir ?</span></p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-34/q38.png"
+      ],
       "question": "Quel est le point de vue de l’équipe de rédaction du magazine ?",
       "options": {
         "A": "Il faut accepter l’évolution d'une langue.",
@@ -927,7 +1003,9 @@
       "points": 33,
       "text": "Aujourd'hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l'origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l'absence des mères- de plus en plus souvent actives et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et épuisent les enfants. Elles n'en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité. Un phénomène qui s'entretient par l'expansion constante de l'offre ainsi que par la surenchère qui s'instaure entre les foyers.",
       "textHtml": "<p class=\"text-left font-semibold italic leading-relaxed\" style=\"text-align: justify;\">Aujourd'hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l'origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l'absence des mères- de plus en plus souvent actives et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et épuisent les enfants. Elles n'en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité. Un phénomène qui s'entretient par l'expansion constante de l'offre ainsi que par la surenchère qui s'instaure entre les foyers.</p>",
-      "images": [],
+      "images": [
+        "media/serie-34/q39.png"
+      ],
       "question": "Que veulent faire les parents ?",
       "options": {
         "A": "Améliorer les résultats scolaires.",

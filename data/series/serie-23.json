@@ -14,7 +14,9 @@
       "points": 3,
       "text": "Heures d’ouverture du service consulaire :\nLe service consulaire est ouvert au public les lundis, mercredis et jeudis de 8h30 à 14 et les mardis et vendredis de 14h30 à 18h",
       "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Heures d’ouverture du service consulaire&nbsp;:</p>\n  <p>Le service consulaire est ouvert au public les lundis, mercredis et jeudis de 8h30 à 14 et les mardis et vendredis de 14h30 à 18h</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q1.png"
+      ],
       "question": "Quand le service est-il fermé au public ?",
       "options": {
         "A": "Le lundi matin.",
@@ -38,7 +40,9 @@
       "points": 3,
       "text": "Urgent ! Je cherche une maison à louer pour\nles vacances d’été dans le centre-ville.\nLaetitia : 07 08 09 80 90",
       "textHtml": "<div class=\"space-y-8 text-left\">\n  <p><span class=\"font-bold\">Urgent !</span> Je cherche une maison à louer pour</p>\n  <p>les vacances d’été dans le centre-ville.</p>\n  <p><span class=\"font-bold\">Laetitia : 07 08 09 80 90</span></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q2.png"
+      ],
       "question": "Qu’est-ce que Laetitia veut faire ?",
       "options": {
         "A": "Habiter à la compagne.",
@@ -63,7 +67,9 @@
       "points": 3,
       "text": "De : Société BALY INFORMATIQUE\nÀ : Monsieur Lefort\nObjet : Printemps des conférences – Lyon\nMonsieur,\nUne voiture de notre société va vous attendre à votre arrivée à l’aéroport (porte F) pour vous conduire au Palais des Congrès.\nCordialement,\nMme Deor",
       "textHtml": "<div class=\"space-y-4 text-left\">\n  <p>De : Société BALY INFORMATIQUE</p>\n  <p>À : Monsieur Lefort</p>\n  <p><b>Objet : Printemps des conférences – Lyon</b></p>\n  <p>Monsieur,</p>\n  <p class=\"leading-relaxed\">Une voiture de notre société va vous attendre à votre arrivée à l’aéroport (porte F) pour vous conduire au Palais des Congrès.</p>\n  <p>Cordialement,</p>\n  <p><b>Mme Deor</b></p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q3.png"
+      ],
       "question": "Comment est-ce que M. Lefort va aller au Palais des Congrès ?",
       "options": {
         "A": "Avec Mme Deor.",
@@ -87,7 +93,9 @@
       "points": 3,
       "text": "Prière de ne pas toucher à la photocopieuse\nLe réparateur arrive demain à la première heure. En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable.\nMerci,\nLe directeur.",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"font-semibold\">Prière de ne pas toucher à la photocopieuse</p>\n  <p>Le réparateur arrive demain à la première heure. En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable.</p>\n  <p>Merci,</p>\n  <p class=\"italic\">Le directeur.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q4.png"
+      ],
       "question": "Qui va faire les photocopies pendant que la photocopieuse est en réparation ?",
       "options": {
         "A": "La comptable.",
@@ -111,7 +119,9 @@
       "points": 9,
       "text": "FÊTE DE LA MUSIQUE\nÀ PARIS LE 21 JUIN\nBillet unique, 2,5 €, utilisable sans limite du 21 juin à 20 heures au 22 juin à 7 heures.",
       "textHtml": "<div class=\"text-center font-normal space-y-6\">\n  <p>FÊTE DE LA MUSIQUE</p>\n  <p>À PARIS LE 21 JUIN</p>\n  <p>Billet unique, 2,5&nbsp;€, utilisable sans limite du 21 juin à 20 heures au 22 juin à 7 heures.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q5.png"
+      ],
       "question": "Ce billet est utilisable...",
       "options": {
         "A": "Une journée.",
@@ -135,7 +145,9 @@
       "points": 9,
       "text": "Fred,\nJe ne pourrai pas venir comme prévu, mais cela sera une prochaine fois... J’ai beaucoup de travail en ce moment. Peut-être dans quinze jours ? J’aurai du temps libre !\nÀ bientôt !\nPaul",
       "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p>Fred,</p>\n  <p style=\"text-align: justify;\">Je ne pourrai pas venir comme prévu, mais cela sera une prochaine fois... J’ai beaucoup de travail en ce moment. Peut-être dans quinze jours&nbsp;? J’aurai du temps libre&nbsp;!</p>\n  <p>À bientôt&nbsp;!</p>\n  <p>Paul</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q6.png"
+      ],
       "question": "Qu’apprend-t-on sur Paul ?",
       "options": {
         "A": "Il est très occupé.",
@@ -159,7 +171,9 @@
       "points": 9,
       "text": "Chers tous,\nDemain, c’est la journée sans voiture, alors faites un geste pour la nature et venez donc au bureau à pied, à vélo, en rollers, en bus, en tram, à cheval... !\nPaul, Services généreux",
       "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p>Chers tous,</p>\n  <p style=\"text-align: justify;\">Demain, c’est la journée sans voiture, alors faites un geste pour la nature et venez donc au bureau à pied, à vélo, en rollers, en bus, en tram, à cheval...&nbsp;!</p>\n  <p>Paul, Services généreux</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q7.png"
+      ],
       "question": "À qui s’adresse Paul ?",
       "options": {
         "A": "À ses amis.",
@@ -183,7 +197,9 @@
       "points": 9,
       "text": "France 2 – soirée\n20.00 Journal télévisé\n20.40 Météo\n20.55 Mission estivale\nJeu. Première émission de l’été, avec un coureur automobile, un pilote moto, un animateur de télévision. L’équipe jouera au profit d’une association qui aide au développement des villages fleuris historiques.\n22.35 Plus d’humour\nCe magazine divertissant rend compte de la création humoristique actuelle, passée et future, dans tous les domaines (cinéma, télévision, publicité, édition, etc.).\n0.40 Journal de la nuit",
       "textHtml": "<div class=\"font-normal text-left space-y-4\">\n  <p class=\"font-bold\">France 2 – soirée</p>\n  <p class=\"font-bold\">20.00 Journal télévisé</p>\n  <p class=\"font-bold\">20.40 Météo</p>\n  <p class=\"font-bold\">20.55 Mission estivale</p>\n  <p class=\"ml-12\" style=\"text-align: justify;\">Jeu. Première émission de l’été, avec un coureur automobile, un pilote moto, un animateur de télévision. L’équipe jouera au profit d’une association qui aide au développement des villages fleuris historiques.</p>\n  <p class=\"font-bold\">22.35 Plus d’humour</p>\n  <p class=\"ml-12\" style=\"text-align: justify;\">Ce magazine divertissant rend compte de la création humoristique actuelle, passée et future, dans tous les domaines (cinéma, télévision, publicité, édition, etc.).</p>\n  <p class=\"font-bold\">0.40 Journal de la nuit</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q8.png"
+      ],
       "question": "D’après ce programme de télévision, quand peut-on regarder les informations ?",
       "options": {
         "A": "En cours de soirée.",
@@ -208,7 +224,9 @@
       "points": 9,
       "text": "Rendez-vous samedi pour un repas de quartier devant notre immeuble. Apportez vos chaises (il y aura des tables sur place), à boire et un plat salé ou sucré. Mireille et Pierre (3ème étage à gauche) organisent l’événement et peuvent répondre à vos questions.",
       "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Rendez-vous samedi pour un repas de quartier devant notre immeuble. Apportez vos chaises (il y aura des tables sur place), à boire et un plat salé ou sucré. Mireille et Pierre (3ème étage à gauche) organisent l’événement et peuvent répondre à vos questions.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q9.png"
+      ],
       "question": "Qu’est-ce qui est organisé ?",
       "options": {
         "A": "Un atelier de cuisine.",
@@ -232,7 +250,9 @@
       "points": 9,
       "text": "Information importante\nÀ cause de l’augmentation du nombre de vols de téléphones portables, vous ne pouvez plus les utiliser à l’intérieur du lycée.\nMerci de votre compréhension.\nLe directeur de l’établissement.",
       "textHtml": "<div class=\"text-center space-y-6\">\n  <p class=\"font-bold\">Information importante</p>\n  <p>À cause de l’augmentation du nombre de vols de téléphones portables, vous ne pouvez plus les utiliser à l’intérieur du lycée.</p>\n  <p>Merci de votre compréhension.</p>\n  <p>Le directeur de l’établissement.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q10.png"
+      ],
       "question": "Que dit ce texte sur l’utilisation des téléphones portables ?",
       "options": {
         "A": "Elle est autorisée.",
@@ -256,7 +276,9 @@
       "points": 15,
       "text": "Le Centre de Relations Client, c’est un numéro de téléphone pour parler avec des conseillers du lundi au vendredi de 8 h à 22 h, le samedi de 8 h à 18 h, et aussi pour accéder à un serveur vocal 7 jours sur 7 et 24 heures sur 24.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Le Centre de Relations Client, c’est un numéro de téléphone pour parler avec des conseillers du lundi au vendredi de 8 h à 22 h, le samedi de 8 h à 18 h, et aussi pour accéder à un serveur vocal 7 jours sur 7 et 24 heures sur 24.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q11.png"
+      ],
       "question": "Que faut-il faire pour joindre un conseiller ?",
       "options": {
         "A": "Consulter le serveur vocal.",
@@ -280,7 +302,9 @@
       "points": 15,
       "text": "Chère Marie,\nJe t’écris rapidement ce mot pour te prévenir que je ne pourrai, hélas, pas être parmi vous pour l’anniversaire de Théo. Je suis vraiment déçu ! Je pars pour des raisons professionnelles au Japon, à des milliers de kilomètres de toi ! Je serai de retour dans trois semaines et j’espère sincèrement que l’on pourra se voir alors, avec Théo. Nous pourrions également inviter Fred. Tu me manques.\nJe t’embrasse,\nPierre",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Chère Marie,</p>\n  <p style=\"text-align: justify;\">Je t’écris rapidement ce mot pour te prévenir que je ne pourrai, hélas, pas être parmi vous pour l’anniversaire de Théo. Je suis vraiment déçu&nbsp;! Je pars pour des raisons professionnelles au Japon, à des milliers de kilomètres de toi&nbsp;! Je serai de retour dans trois semaines et j’espère sincèrement que l’on pourra se voir alors, avec Théo. Nous pourrions également inviter Fred. Tu me manques.</p>\n  <p>Je t’embrasse,</p>\n  <p>Pierre</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q12.png"
+      ],
       "question": "Qu’est-ce que Pierre envoie à Marie ?",
       "options": {
         "A": "Un message d’excuse.",
@@ -305,7 +329,9 @@
       "points": 15,
       "text": "Objet : Entretien de vos locaux\nMonsieur le Directeur,\nConformément au devis (en pièce jointe) qui a reçu votre accord, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.\nLe chantier nécessite l’utilisation de produits à risque et d’un appareillage bruyant. Pour la sécurité et le confort de votre personnel, il serait préférable que les services du bâtiment concerné soient suspendus la journée du 20.\nMerci par avance de me faire part de votre avis sur ce point.\nCordialement.\nJacques Legendre\nChef du service d’entretien",
       "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-6\" style=\"text-align: justify;\">Objet : Entretien de vos locaux</p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">Monsieur le Directeur,</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Conformément au devis (en pièce jointe) qui a reçu votre accord, notre équipe interviendra le 20 juin prochain pour effectuer les opérations nécessaires dans l’aile droite du bâtiment principal de votre société.</p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">Le chantier nécessite l’utilisation de produits à risque et d’un appareillage bruyant. Pour la sécurité et le confort de votre personnel, il serait préférable que les services du bâtiment concerné soient suspendus la journée du 20.</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Merci par avance de me faire part de votre avis sur ce point.</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Cordialement.</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Jacques Legendre</p>\n  <p style=\"text-align: justify;\">Chef du service d’entretien</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q13.png"
+      ],
       "question": "Que demande Jacques Legendre au directeur ?",
       "options": {
         "A": "D’envoyer très rapidement le devis.",
@@ -330,7 +356,9 @@
       "points": 15,
       "text": "Le Festival Sourd Métrage est accessible à tous : traduction en langue des signes et films sous-titrés.\nCe festival de courts métrages présente des réalisateurs sourds. Tous les regards sont permis : fictions, documentaires, films d’animation... Tous les publics sont accueillis. Pendant trois jours, un espace « rencontre » est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu’entre le regard du jeune sourd derrière la caméra et des professionnels de l’image.",
       "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p style=\"text-align: justify;\">Le Festival Sourd Métrage est accessible à tous&nbsp;: traduction en langue des signes et films sous-titrés.</p>\n  <p style=\"text-align: justify;\">Ce festival de courts métrages présente des réalisateurs sourds. Tous les regards sont permis&nbsp;: fictions, documentaires, films d’animation... Tous les publics sont accueillis. Pendant trois jours, un espace «&nbsp;rencontre&nbsp;» est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu’entre le regard du jeune sourd derrière la caméra et des professionnels de l’image.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q14.png"
+      ],
       "question": "Quelle est la particularité de ce festival de cinéma ?",
       "options": {
         "A": "Il montre des documentaires sur les conditions de vie des sourds.",
@@ -354,7 +382,9 @@
       "points": 15,
       "text": "Cher Paul,\nJe suis désolée de t’avoir laissé sans nouvelles. Je pensais t’écrire de Fès, mais notre séjour ne s’est pas déroulé comme nous l’espérions.\nNous avons passé trois nuits supplémentaires à Tanger à cause d’un problème technique sur une de nos lignes touristiques.\nNous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca, car nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident. Nous rentrons demain à Paris.\nBises,\nMathilde",
       "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p>Cher Paul,</p>\n  <p style=\"text-align: justify;\">Je suis désolée de t’avoir laissé sans nouvelles. Je pensais t’écrire de Fès, mais notre séjour ne s’est pas déroulé comme nous l’espérions.</p>\n  <p style=\"text-align: justify;\">Nous avons passé trois nuits supplémentaires à Tanger à cause d’un problème technique sur une de nos lignes touristiques.</p>\n  <p style=\"text-align: justify;\">Nous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca, car nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident. Nous rentrons demain à Paris.</p>\n  <p>Bises,</p>\n  <p>Mathilde</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q15.png"
+      ],
       "question": "Dans quelle ville se trouve Mathilde d’après cette lettre ?",
       "options": {
         "A": "Casablanca.",
@@ -378,7 +408,9 @@
       "points": 15,
       "text": "Chère Andréa,\nHier, j’ai déjeuné avec des célibataires de mon quartier. C’était à 12h30 au restaurant corse près de l’église. On était 7 : on a bien mangé et bien ri. C’est vraiment une bonne idée pour se faire des amis : tu t’inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier.\nTu devrais essayer, c’est génial.\nLéa.",
       "textHtml": "<div class=\"text-left space-y-6\">\n  <p>Chère Andréa,</p>\n  <p style=\"text-align: justify;\">Hier, j’ai déjeuné avec des célibataires de mon quartier. C’était à 12h30 au restaurant corse près de l’église. On était 7&nbsp;: on a bien mangé et bien ri. C’est vraiment une bonne idée pour se faire des amis&nbsp;: tu t’inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier.</p>\n  <p style=\"text-align: justify;\">Tu devrais essayer, c’est génial.</p>\n  <p>Léa.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q16.png"
+      ],
       "question": "Qu’est-ce que Léa souhaite faire découvrir à son amie ?",
       "options": {
         "A": "Un centre de loisirs pour les habitants de son quartier.",
@@ -403,7 +435,9 @@
       "points": 15,
       "text": "Draisienne du XXIe siècle\nÀ 88 ans, Jacques Blosseville est le participant le plus âgé de la 110e édition du concours Lépine, qui récompense les inventeurs. Il a choisi de transformer la draisienne, un vélo sans pédales pour enfant inventé au début du XIXe siècle. « Il y a trois ans, j’ai commencé à me déplacer avec peine. On m’a proposé une canne, puis un fauteuil roulant, mais ça ne me convenait pas... La draisienne vous permet de ne pas avoir à supporter votre poids », explique le concurrent.",
       "textHtml": "<div class=\"text-center mb-6\"><p class=\"font-bold mb-6\" style=\"text-align: center;\">Draisienne du XXIe siècle</p></div><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">À 88 ans, Jacques Blosseville est le participant le plus âgé de la 110e édition du concours Lépine, qui récompense les inventeurs. Il a choisi de transformer la draisienne, un vélo sans pédales pour enfant inventé au début du XIXe siècle. « Il y a trois ans, j’ai commencé à me déplacer avec peine. On m’a proposé une canne, puis un fauteuil roulant, mais ça ne me convenait pas... La draisienne vous permet de ne pas avoir à supporter votre poids », explique le concurrent.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q17.png"
+      ],
       "question": "Dans quel but Jacques Blosseville a-t-il modernisé la draisienne ?",
       "options": {
         "A": "Pour éviter de conduire.",
@@ -428,7 +462,9 @@
       "points": 15,
       "text": "On demande rarement aux enfants ce qu’ils préfèrent manger.\n« Beaucoup d’aliments pour enfants sont testés par des adultes », explique le délégué régional du projet « DisMoiGoût ». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits. L’école agroalimentaire nantaise a ainsi entrepris de sonder les goûts des bambins et leur perception des aliments. Objectif : cerner plus subtilement leur profil alimentaire. Les résultats de cette étude devraient permettre, à terme, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur gôut.",
       "textHtml": "<div class=\"space-y-6\">\n  <div class=\"text-center\">\n    <p class=\"font-semibold\">On demande rarement aux enfants ce qu’ils préfèrent manger.</p>\n  </div>\n  <div class=\"text-left\">\n    <p style=\"text-align: justify;\">«&nbsp;Beaucoup d’aliments pour enfants sont testés par des adultes&nbsp;», explique le délégué régional du projet «&nbsp;DisMoiGoût&nbsp;». Leur avis intéresse pourtant ceux qui cherchent à développer des gammes de produits dédiés aux petits. L’école agroalimentaire nantaise a ainsi entrepris de sonder les goûts des bambins et leur perception des aliments. Objectif&nbsp;: cerner plus subtilement leur profil alimentaire. Les résultats de cette étude devraient permettre, à terme, d’élaborer des produits bons pour leur santé, c’est-à-dire conformes aux recommandations du Programme national de nutrition, mais aussi bons pour leur gôut.</p>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q18.png"
+      ],
       "question": "Quelle est la vocation du projet « DisMoiGoût » ?",
       "options": {
         "A": "Corriger les mauvaises habitudes alimentaires des enfants.",
@@ -453,7 +489,9 @@
       "points": 15,
       "text": "L’action du film se situe en Nouvelle-Angleterre, à la fin du XVIIIe siècle. Un jeune inspecteur de police ne jure que par la science et la logique et ne rate jamais une occasion de le faire savoir. Pour le mettre à l’épreuve, ses supérieurs l’envoient dans un petit village de fermiers d’origine hollandaise, théâtre de plusieurs meurtres étranges.",
       "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">L’action du film se situe en Nouvelle-Angleterre, à la fin du XVIIIe siècle. Un jeune inspecteur de police ne jure que par la science et la logique et ne rate jamais une occasion de le faire savoir. Pour le mettre à l’épreuve, ses supérieurs l’envoient dans un petit village de fermiers d’origine hollandaise, théâtre de plusieurs meurtres étranges.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q19.png"
+      ],
       "question": "Quel est le sujet du film présenté ?",
       "options": {
         "A": "L’arrivée d’une troupe de comédiens à la campagne.",
@@ -478,7 +516,9 @@
       "points": 21,
       "text": "Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.\nBien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine. Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « grand chef ». Il rentabilisera vite cet investissement en s’autoproclamant « élève de… », car les marques des grands chefs ne cessent de prendre de la valeur.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.</p>\n  <p style=\"text-align: justify;\">Bien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine. Aujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un «&nbsp;grand chef&nbsp;». Il rentabilisera vite cet investissement en s’autoproclamant «&nbsp;élève de…&nbsp;», car les marques des grands chefs ne cessent de prendre de la valeur.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q20.png"
+      ],
       "question": "Qu’apprend-on sur les grands chefs ?",
       "options": {
         "A": "Leur conception de la cuisine est passée de mode.",
@@ -502,7 +542,9 @@
       "points": 21,
       "text": "Paris, le 13 mars\nMadame, Monsieur,\nCe courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.\nAinsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.\nDans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.\nAndré Cellier",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"text-right mb-8\">Paris, le 13 mars</p>\n  <p class=\"mb-6\">Madame, Monsieur,</p>\n  <p class=\"mb-6 indent-8\" style=\"text-align: justify;\">Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.</p>\n  <p class=\"mb-6 indent-8\" style=\"text-align: justify;\">Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.</p>\n  <p class=\"mb-10 indent-8\" style=\"text-align: justify;\">Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.</p>\n  <p class=\"text-right\">André Cellier</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q21.png"
+      ],
       "question": "Quel est l’objet de la lettre de monsieur Cellier ?",
       "options": {
         "A": "Le remboursement de son article",
@@ -526,7 +568,9 @@
       "points": 21,
       "text": "L'enfant fréquente le musée par obligation, avec ses parents ou son instituteur. L’adulte le visite par plaisir.\nEntre les deux, rien. Chez l’ado, la perspective de franchir ses portes, même gratuitement, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace. Les jeunes deviennent aujourd’hui pour les musées une cible prioritaire. Mais les inciter à venir n’est pas facile.\nLa culture internet a bouleversé leur relation au savoir. Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. Le temps est venu de réfléchir à de nouvelles approches adaptées à ce public.",
       "textHtml": "<div class=\"text-left\">\n  <div class=\"flex items-start\">\n    <div class=\"leading-relaxed space-y-3\">\n      <p>L'enfant fréquente le musée par obligation, avec ses parents ou son instituteur. L’adulte le visite par plaisir.</p>\n      <p>Entre les deux, rien. Chez l’ado, la perspective de franchir ses portes, même gratuitement, provoque la nausée. Il préfère le spectacle d’une toile de cinéma ou le plongeon dans la toile du cyberespace. Les jeunes deviennent aujourd’hui pour les musées une cible prioritaire. Mais les inciter à venir n’est pas facile.</p>\n      <p>La culture internet a bouleversé leur relation au savoir. Les musées ne peuvent plus s’accrocher aux réseaux traditionnels de la transmission des connaissances. Le temps est venu de réfléchir à de nouvelles approches adaptées à ce public.</p>\n    </div>\n  </div>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q22.png"
+      ],
       "question": "Que suggère l’auteur pour attirer le jeune public au musée ?",
       "options": {
         "A": "D’analyser les moyens de séduire les jeunes.",
@@ -550,7 +594,9 @@
       "points": 21,
       "text": "Réparer un véhicule endommagé avec des pièces d’occasion recyclées, c’est désormais possible. Depuis le printemps dernier, l’expert d’une compagnie d’assurances peut en effet proposer à un assuré des pièces de réemploi. Ces pièces, issues de véhicules hors d’usage, accidentés ou arrivés en fin de vie, sont démontées, contrôlées et revendues à des réparateurs par des recycleurs agréés. Cette disposition est une alternative au neuf et répond à de nouvelles attentes. La récupération de pièces valides permet ainsi de prolonger leur longévité ainsi que celle d’autres véhicules avec un bénéfice économique, environnemental et social.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Réparer un véhicule endommagé avec des pièces d’occasion recyclées, c’est désormais possible. Depuis le printemps dernier, l’expert d’une compagnie d’assurances peut en effet proposer à un assuré des pièces de réemploi. Ces pièces, issues de véhicules hors d’usage, accidentés ou arrivés en fin de vie, sont démontées, contrôlées et revendues à des réparateurs par des recycleurs agréés. Cette disposition est une alternative au neuf et répond à de nouvelles attentes. La récupération de pièces valides permet ainsi de prolonger leur longévité ainsi que celle d’autres véhicules avec un bénéfice économique, environnemental et social.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q23.png"
+      ],
       "question": "D’après cet article, quel avantage présente l’utilisation de pièces recyclées ?",
       "options": {
         "A": "Elle donne l’assurance d’un dépannage rapide.",
@@ -574,7 +620,9 @@
       "points": 21,
       "text": "La Maison de compagne :\nCe restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorées dans un joli style provençal. On choisit même sa bouteille de vin à la cave, comme à la maison ! Malheureusement, bien que les plats proposés soient élaborés à partir de produits frais sélectionnés au marché, la cuisine reste une cuisine vue et revue, tellement prévisible qu'il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette campagne-là.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">La Maison de compagne&nbsp;:</p>\n  <p class=\"font-normal\" style=\"text-align: justify;\">Ce restaurant offre à sa clientèle un bel espace articulé en trois salles&nbsp;: cuisine, salle à manger et salon, décorées dans un joli style provençal. On choisit même sa bouteille de vin à la cave, comme à la maison&nbsp;! Malheureusement, bien que les plats proposés soient élaborés à partir de produits frais sélectionnés au marché, la cuisine reste une cuisine vue et revue, tellement prévisible qu'il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette campagne-là.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q24.png"
+      ],
       "question": "Sur quel point porte la critique négative faite à ce restaurant ?",
       "options": {
         "A": "L’originalité des plats.",
@@ -598,7 +646,9 @@
       "points": 21,
       "text": "Monsieur,\nLe règlement de votre facture du mois dernier ne nous est pas encore parvenu. Peut-être avez-vous effectué ce paiement très récemment ? Dans ce cas, nous vous en remercions et nous vous prions de ne pas tenir compte de ce courrier. S’il s’agit d’un simple oubli, adressez-nous votre règlement à l’aide du coupon-réponse. Pour toute autre raison, contactez rapidement votre conseiller clientèle. Il vous renseignera sur votre facture ainsi que sur les moyens de paiement.\nNous vous prions d’agréer, Monsieur, nos sincères salutations.\nLe responsable clientèle",
       "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-6\" style=\"text-align: justify;\">Monsieur,</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Le règlement de votre facture du mois dernier ne nous est pas encore parvenu. Peut-être avez-vous effectué ce paiement très récemment ? Dans ce cas, nous vous en remercions et nous vous prions de ne pas tenir compte de ce courrier. S’il s’agit d’un simple oubli, adressez-nous votre règlement à l’aide du coupon-réponse. Pour toute autre raison, contactez rapidement votre conseiller clientèle. Il vous renseignera sur votre facture ainsi que sur les moyens de paiement.</p>\n  <p class=\"mb-8\" style=\"text-align: justify;\">Nous vous prions d’agréer, Monsieur, nos sincères salutations.</p>\n  <p class=\"text-right\" style=\"text-align: justify;\">Le responsable clientèle</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q25.png"
+      ],
       "question": "Que contient ce courrier ?",
       "options": {
         "A": "Un rappel d’un impayé en cours.",
@@ -623,7 +673,9 @@
       "points": 21,
       "text": "L’éthique, nouveau critère d’attractivité.\nDiversité, handicap, éthique, développement durable… Autant de grands enjeux sociétaux englobés sous le terme de « responsabilité sociale de l’entreprise » (RSE). Suivant sa définition, la « RSE » repose sur trois piliers : les problématiques sociales, environnementales et économiques. En amont du marché du travail, les écoles n'échappent pas à ces obligations.\nLa RSE couvre les actions en faveur des lycéens issus de zones défavorisées, grâce à un tutorat proposé en classe de première et de terminale. Elle couvre aussi le champ humanitaire. Ses enjeux sont finalement proches des questions chères à la jeunesse. On comprend pourquoi les écoles, bien conscientes de l’attractivité exercée par la RSE, multiplient les initiatives dans le domaine.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\" style=\"text-align: justify;\">L’éthique, nouveau critère d’attractivité.</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Diversité, handicap, éthique, développement durable… Autant de grands enjeux sociétaux englobés sous le terme de « responsabilité sociale de l’entreprise » (RSE). Suivant sa définition, la « RSE » repose sur trois piliers : les problématiques sociales, environnementales et économiques. En amont du marché du travail, les écoles n'échappent pas à ces obligations.</p>\n  <p style=\"text-align: justify;\">La RSE couvre les actions en faveur des lycéens issus de zones défavorisées, grâce à un tutorat proposé en classe de première et de terminale. Elle couvre aussi le champ humanitaire. Ses enjeux sont finalement proches des questions chères à la jeunesse. On comprend pourquoi les écoles, bien conscientes de l’attractivité exercée par la RSE, multiplient les initiatives dans le domaine.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q26.png"
+      ],
       "question": "Comment le texte justifie-t-il l’attrait qu’exerce la RSE auprès des écoles ?",
       "options": {
         "A": "Elle favorise l’orientation des élèves après l’obtention du baccalauréat.",
@@ -648,7 +700,9 @@
       "points": 21,
       "text": "L’espoir des enfants\nMarguerite Barankiste est un exemple pour toutes les Burundaises.\nPour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont d’abord été financées par des organismes allemands. Puis, la renommée mondiale de la fondatrice est devenue le carburant de l’association. Aujourd’hui, elle voyage à travers le monde pour parler de son pays et de ses enfants, dans l’espoir d’obtenir des subventions.\nDésormais, l’aide extérieure soutient la plupart des projets. Elle a ainsi ouvert deux centres pour enfants et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.",
       "textHtml": "<div class=\"text-left\">\n  <h1 class=\"font-bold mb-8\" style=\"text-align: justify;\">L’espoir des enfants</h1>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Marguerite Barankiste est un exemple pour toutes les Burundaises.</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Pour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont d’abord été financées par des organismes allemands. Puis, la renommée mondiale de la fondatrice est devenue le carburant de l’association. Aujourd’hui, elle voyage à travers le monde pour parler de son pays et de ses enfants, dans l’espoir d’obtenir des subventions.</p>\n  <p style=\"text-align: justify;\">Désormais, l’aide extérieure soutient la plupart des projets. Elle a ainsi ouvert deux centres pour enfants et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q27.png"
+      ],
       "question": "Quel est le but des déplacements à l’étranger de Mme Barankitse ?",
       "options": {
         "A": "Obtenir de l’argent pour développer des centres d’accueil.",
@@ -673,7 +727,9 @@
       "points": 21,
       "text": "Écologique par nature, les solutions que nous proposons représentent un atout certain pour lutter contre les émissions de gaz à effet de serre. Audioconférence, visioconférence et messagerie vous évitent des déplacements inutiles, tout en vous permettant de contribuer à la préservation de la planète. En effet, une étude environnementale a calculé qu’en remplaçant 20 % des voyages d’affaires par des visioconférences, on économiserait 22 millions de tonnes de CO2 par an.\nEnsemble, agissons pour un monde plus vert !",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Écologique par nature, les solutions que nous proposons représentent un atout certain pour lutter contre les émissions de gaz à effet de serre. Audioconférence, visioconférence et messagerie vous évitent des déplacements inutiles, tout en vous permettant de contribuer à la préservation de la planète. En effet, une étude environnementale a calculé qu’en remplaçant 20&nbsp;% des voyages d’affaires par des visioconférences, on économiserait 22 millions de tonnes de CO2 par an.</p>\n  <p style=\"text-align: justify;\">Ensemble, agissons pour un monde plus vert&nbsp;!</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q28.png"
+      ],
       "question": "Que propose cette entreprise ?",
       "options": {
         "A": "Des outils de communication.",
@@ -697,7 +753,9 @@
       "points": 21,
       "text": "Aux débuts d’Internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin « Mon mari était absent, il passait tout son temps sur le chat », et j’en étais à tenter de visualiser ce triste état de fait lorsque je compris ma méprise : avoir confondu le chat, le félidé, avec le chat, la discussion sur Internet. Depuis ce jour, aucun progrès sur cette équivoque terrible de la langue, alors que l’usage informatique du mot souris démultiplie les sources de confusions. Le bon sens voudrait que la phonétique l’emporte et que l’on écrive « tchat ». Au lieu de cette solution évidente, le Petit Larousse a laissé entrer en 2004 dans le dictionnaire le monstrueux mot-valise « clavardage ».",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Aux débuts d’Internet, je me souviens d’avoir lu, éberluée, dans un magazine féminin «&nbsp;Mon mari était absent, il passait tout son temps sur le chat&nbsp;», et j’en étais à tenter de visualiser ce triste état de fait lorsque je compris ma méprise&nbsp;: avoir confondu le chat, le félidé, avec le chat, la discussion sur Internet. Depuis ce jour, aucun progrès sur cette équivoque terrible de la langue, alors que l’usage informatique du mot souris démultiplie les sources de confusions. Le bon sens voudrait que la phonétique l’emporte et que l’on écrive «&nbsp;tchat&nbsp;». Au lieu de cette solution évidente, le Petit Larousse a laissé entrer en 2004 dans le dictionnaire le monstrueux mot-valise «&nbsp;clavardage&nbsp;».</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q29.png"
+      ],
       "question": "Qu’est-ce qui dérange l’auteur de ce texte ?",
       "options": {
         "A": "L’abus d’anglicisme en langage informatique",
@@ -722,7 +780,9 @@
       "points": 26,
       "text": "Ils sont dix et ils sont “dys”. Comme dyslexiques, dysphasiques... âgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans une classe intégrée, entourés d’une équipe de professionnels. « Les enfants ne suivent pas une formation classique, mais, durant quatre ans, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise ».\nAu sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à certaines activités et projets en commun (cours de sport, sorties...)",
       "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Ils sont dix et ils sont “dys”. Comme dyslexiques, dysphasiques... âgés de 11 à 13 ans, ces enfants souffrant de troubles du langage sont accueillis depuis la rentrée au collège Petite-Lande dans une classe intégrée, entourés d’une équipe de professionnels. « Les enfants ne suivent pas une formation classique, mais, durant quatre ans, ils vont donc acquérir les bases scolaires, de l’autonomie au quotidien, et choisir une orientation professionnelle grâce à des stages en entreprise ».</p><p style=\"text-align: justify;\">Au sein du collège, ils peuvent fréquenter des jeunes de leur âge, participer à certaines activités et projets en commun (cours de sport, sorties...)</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q30.png"
+      ],
       "question": "Que peuvent faire ces jeunes grâce à ce projet ?",
       "options": {
         "A": "Guérir de leurs troubles du langage.",
@@ -746,7 +806,9 @@
       "points": 26,
       "text": "« Il faut te le dire en quelle langue ? » Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème, mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l’utilité.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">«&nbsp;Il faut te le dire en quelle langue&nbsp;?&nbsp;» Cette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante&nbsp;: nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l’idée ou le problème, mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l’utilité.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q31.png"
+      ],
       "question": "Que permet l’utilisation d’une langue autre que la langue maternelle ?",
       "options": {
         "A": "D’attirer l’attention de l’interlocuteur.",
@@ -771,7 +833,9 @@
       "points": 26,
       "text": "Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre afin de mieux le vendre. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût. On vous dit que les conservateurs ou antioxydants (sorbates, nitrites, sulfites...) servent à vous protéger de possibles intoxications bactériennes, mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Les additifs et conservateurs, ces poudres de perlimpinpin, rendent appétissant un produit médiocre afin de mieux le vendre. C’est le cas des colorants si la préparation est terne, des exhausteurs de goût de type glutamate si elle est fade, des agents de texture si elle est sans consistance, ou des arômes si elle est insipide ou a carrément mauvais goût. On vous dit que les conservateurs ou antioxydants (sorbates, nitrites, sulfites...) servent à vous protéger de possibles intoxications bactériennes, mais ils servent surtout à prolonger les dates limites de consommation, afin de laisser plus de temps aux industriels et aux supermarchés pour commercialiser leur marchandise.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q32.png"
+      ],
       "question": "Que critique cet article ?",
       "options": {
         "A": "Le dosage des produits chimiques dans les aliments.",
@@ -795,7 +859,9 @@
       "points": 26,
       "text": "En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des troubles professionnels : c’est le mal du siècle et pourtant, il n’est pas encore reconnu. Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.\nD’après capital.fr",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">En France, entre 200 000 et 500 000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des troubles professionnels : c’est le mal du siècle et pourtant, il n’est pas encore reconnu. Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.</p><p class=\"text-right italic\" style=\"text-align: justify;\">D’après capital.fr</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q33.png"
+      ],
       "question": "Quel constat est dressé à propos de ce syndrome ?",
       "options": {
         "A": "Il inquiète les patrons de sociétés.",
@@ -820,7 +886,9 @@
       "points": 26,
       "text": "Des chercheurs mettent en doute l’idée répandue que la langue dont nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues, sujet, objet et verbe pour d’autres. Leurs 40 sujets locuteurs d’anglais, d’espagnol, de mandarin ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes. Si les descriptions verbales diffèrent dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventées par des locuteurs sourds.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\" style=\"text-align: justify;\">\n  <span>Des chercheurs mettent en doute l’idée répandue que la langue dont nous parlons influence notre façon de penser. Ils présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues, sujet, objet et verbe pour d’autres. Leurs 40 sujets locuteurs d’anglais, d’espagnol, de mandarin ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes. Si les descriptions verbales diffèrent dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventées par des locuteurs sourds.</span>\n</p>",
-      "images": [],
+      "images": [
+        "media/serie-23/q34.png"
+      ],
       "question": "Quel est le résultat de l’article présenté par ce texte ?",
       "options": {
         "A": "Les gestes révèleraient systématiquement la langue maternelle des locuteurs.",
@@ -845,7 +913,9 @@
       "points": 26,
       "text": "Si la télévision est souvent critiquée pour sa distribution d’informations un peu floues, elle est aussi un remarquable éveilleur d’intérêt, quand, en plus d’un embryon de connaissances, elle donne le goût de le développer.\nIl en est ainsi par exemple de la lecture, dont elle est la plupart du temps un incomparable promoteur. Contrairement à trop d’idées reçues, la concurrence est très rare entre le petit écran et le livre, ne serait-ce que parce que leurs clientèles respectives sont différentes.\nCeux qui aiment lire ne sacrifient pas ce vice impuni à l’uniformité des habituels spectacles télévisés. Au contraire, après chaque émission littéraire, les chiffres de la vente des livres évoqués, ou ayant inspiré le spectacle, comblent toujours d’aise les éditeurs.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Si la télévision est souvent critiquée pour sa distribution d’informations un peu floues, elle est aussi un remarquable éveilleur d’intérêt, quand, en plus d’un embryon de connaissances, elle donne le goût de le développer.</p>\n  <p style=\"text-align: justify;\">Il en est ainsi par exemple de la lecture, dont elle est la plupart du temps un incomparable promoteur. Contrairement à trop d’idées reçues, la concurrence est très rare entre le petit écran et le livre, ne serait-ce que parce que leurs clientèles respectives sont différentes.</p>\n  <p style=\"text-align: justify;\">Ceux qui aiment lire ne sacrifient pas ce vice impuni à l’uniformité des habituels spectacles télévisés. Au contraire, après chaque émission littéraire, les chiffres de la vente des livres évoqués, ou ayant inspiré le spectacle, comblent toujours d’aise les éditeurs.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q35.png"
+      ],
       "question": "Que soutient l’auteur de ce texte concernant la télévision ?",
       "options": {
         "A": "C’est un vecteur de diffusion des œuvres littéraires.",
@@ -870,7 +940,9 @@
       "points": 33,
       "text": "Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a - presque - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Sexistes, les jeux vidéo&nbsp;? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n’y a - presque - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q36.png"
+      ],
       "question": "Quel constat est dressé sur les jeux vidéo ?",
       "options": {
         "A": "La quasi-absence d’héroïnes.",
@@ -895,7 +967,9 @@
       "points": 33,
       "text": "Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des « super-plants » avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.",
       "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des «&nbsp;super-plants&nbsp;» avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q37.png"
+      ],
       "question": "",
       "options": {
         "A": "La capacité des plantes à nettoyer les sols.",
@@ -920,7 +994,9 @@
       "points": 33,
       "text": "Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde ! Pour certains, c’est même la condition du bien-être professionnel.\nSi cette idée évoquait jadis une petite entreprise conservatrice, transmise « de père en fils », aujourd’hui, travailler en famille relève de réalités très différentes. Critères retenus : confiance, valeurs et goûts communs ; et surtout, besoin de réaliser ses projets plutôt que ceux des autres. Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes.\nCe sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres. Aujourd’hui, la création d’une entreprise est plus souvent motivée par le désir d’assurer un travail à ses enfants ou d’échapper à des structures jugées déshumanisantes.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-family: Georgia, 'Times New Roman', serif; font-size: 4.5rem; line-height: 0.8; padding-right: 0.5rem;\">T</span>ravailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde&nbsp;! Pour certains, c’est même la condition du bien-être professionnel.</p>\n  <p style=\"text-align: justify;\">Si cette idée évoquait jadis une petite entreprise conservatrice, transmise «&nbsp;de père en fils&nbsp;», aujourd’hui, travailler en famille relève de réalités très différentes. Critères retenus&nbsp;: confiance, valeurs et goûts communs&nbsp;; et surtout, besoin de réaliser ses projets plutôt que ceux des autres. Depuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales&nbsp;; et de plus en plus de créations sont le fait de femmes.</p>\n  <p style=\"text-align: justify;\">Ce sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres. Aujourd’hui, la création d’une entreprise est plus souvent motivée par le désir d’assurer un travail à ses enfants ou d’échapper à des structures jugées déshumanisantes.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q38.png"
+      ],
       "question": "Que permet la structure d’entreprise présentée ?",
       "options": {
         "A": "De concrétiser des objectifs personnels",
@@ -944,7 +1020,9 @@
       "points": 33,
       "text": "Panache et arrogance, élégance et futilité, galanterie et gauloiserie : s’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, l’esprit français tire son essence particulière du fragile équilibre entre ces oppositions. Amateur de grands principes, du coup de sang et de bons mots, c’est l’esprit français. Quoi que nous en disions, il nous obsède. Que nous exaltions le génie national ou l’exception culturelle, les racines ou l’universel, le particularisme local ou l’intérêt général, il ne s’agit toujours, au fond, que de lui. La mondialisation va-t-elle le dissoudre, et nous renvoyer au triste rang de pays ordinaire ?",
       "textHtml": "<div class=\"leading-relaxed text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-family: Georgia, 'Times New Roman', serif; font-size: 4.5rem; line-height: 0.8; padding-right: 0.5rem;\">P</span>anache et arrogance, élégance et futilité, galanterie et gauloiserie&nbsp;: s’il existe, et à condition que cette notion ait encore un sens à l’ère de la mondialisation, l’esprit français tire son essence particulière du fragile équilibre entre ces oppositions. Amateur de grands principes, du coup de sang et de bons mots, c’est l’esprit français. Quoi que nous en disions, il nous obsède. Que nous exaltions le génie national ou l’exception culturelle, les racines ou l’universel, le particularisme local ou l’intérêt général, il ne s’agit toujours, au fond, que de lui. La mondialisation va-t-elle le dissoudre, et nous renvoyer au triste rang de pays ordinaire&nbsp;?</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-23/q39.png"
+      ],
       "question": "Selon l’auteur, qu’est-ce que l’esprit français ?",
       "options": {
         "A": "Des attitudes contradictoires forgeant une identité.",

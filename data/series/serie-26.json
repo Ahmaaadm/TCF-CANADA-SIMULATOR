@@ -14,7 +14,9 @@
       "points": 3,
       "text": "La recette de mamie !\nSur la pâte, mettre des pommes coupées en morceaux avec du sucre\nAjouter un peu de beurre\nFaire cuire au four 30 minutes\nLa tarte est prête !",
       "textHtml": "<div class=\"space-y-6\"><h1 class=\"font-bold text-left\">La recette de mamie&nbsp;!</h1><div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Sur la pâte, mettre des pommes coupées en morceaux avec du sucre</p><p style=\"text-align: justify;\">Ajouter un peu de beurre</p><p style=\"text-align: justify;\">Faire cuire au four 30 minutes</p><p style=\"text-align: justify;\">La tarte est prête&nbsp;!</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q1.png"
+      ],
       "question": "Qu’est-ce qu’on fait avec cette recette ?",
       "options": {
         "A": "Un dessert.",
@@ -38,7 +40,9 @@
       "points": 3,
       "text": "Logement, études ou téléphone portable, tout coûte cher pour les jeunes à l’université. Alors 80 % des parents aident leurs enfants. Le père d’Hamza, 18 ans, calcule combien ça lui coûtera : environ 8 % de son salaire.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Logement, études ou téléphone portable, tout coûte cher pour les jeunes à l’université. Alors 80&nbsp;% des parents aident leurs enfants. Le père d’Hamza, 18 ans, calcule combien ça lui coûtera&nbsp;: environ 8&nbsp;% de son salaire.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q2.png"
+      ],
       "question": "Qu’est-ce que cet article dit sur les jeunes ?",
       "options": {
         "A": "Ils ont besoin de l’aide de leur famille.",
@@ -62,7 +66,9 @@
       "points": 3,
       "text": "Chers élèves,\nAttention ! À partir de la semaine prochaine, les cours d'anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12h30. M. Rutherford vous attendra dans la même salle.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-6\">Chers élèves,</p><p style=\"text-align: justify;\">Attention&nbsp;! À partir de la semaine prochaine, les cours d'anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12h30. M. Rutherford vous attendra dans la même salle.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q3.png"
+      ],
       "question": "Qu'est-ce qui est annoncé ?",
       "options": {
         "A": "Un changement de lieu.",
@@ -86,7 +92,9 @@
       "points": 3,
       "text": "La comédienne franco-suisse Pascale Rocard part tourner un film à Paris. Actrice et réalisatrice à succès, elle est aussi peintre et photographe.\nMère de deux enfants, elle vit en Suisse.",
       "textHtml": "<div class=\"space-y-10 font-normal text-left\"><div class=\"flex justify-between\"><span style=\"text-align: justify;\">La&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">comédienne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">franco-suisse&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Pascale Rocard part tourner un film à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Paris. Actrice et réalisatrice à succès,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">elle est aussi peintre et photographe.</span></span></div><div class=\"flex justify-between\"><span style=\"text-align: justify;\">Mère&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">deux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">enfants,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">elle&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vit&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">en&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Suisse.</span></span></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q4.png"
+      ],
       "question": "Que va faire Pascale Rocard ?",
       "options": {
         "A": "Avoir un bébé.",
@@ -110,7 +118,9 @@
       "points": 9,
       "text": "Camille,\nJe ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux. Viens déjeuner à la maison dimanche. Je pars bientôt en voyage, j'aimerais te voir avant mon départ.\nBises, Driss",
       "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">Camille,</p><div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Je ne peux pas te retrouver au concert ce soir, désolé. Mes enfants sont malades et je dois rester avec eux. Viens déjeuner à la maison dimanche. Je pars bientôt en voyage, j'aimerais te voir avant mon départ.</p></div><p class=\"font-bold text-left\">Bises, Driss</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q5.png"
+      ],
       "question": "Qu'est-ce que Driss propose à son amie ?",
       "options": {
         "A": "D’aller à un concert.",
@@ -134,7 +144,9 @@
       "points": 9,
       "text": "Chers parents,\nLes élèves de l’école du Centre sont heureux\nde vous inviter à voir la pièce\n« Vive les vacances »\nqu’ils ont écrite et qu’ils joueront pour vous\nle vendredi 9 mars\nà 19 heures.",
       "textHtml": "<div class=\"text-center\"><p class=\"mb-8\">Chers parents,</p><p class=\"mb-8\">Les élèves de l’école du Centre sont heureux</p><p class=\"mb-8\">de vous inviter à voir la pièce</p><p class=\"mb-8 font-bold italic\">«&nbsp;Vive les vacances&nbsp;»</p><p class=\"mb-8\">qu’ils ont écrite et qu’ils joueront pour vous</p><p class=\"mb-8 font-bold\">le vendredi 9 mars</p><p class=\"font-bold\">à 19 heures.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q6.png"
+      ],
       "question": "Qu’est-ce qu’on propose aux parents ?",
       "options": {
         "A": "De préparer un voyage.",
@@ -158,7 +170,9 @@
       "points": 9,
       "text": "Vous voulez rire ?\nDécouvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent parce qu’ils sont gais, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-6\">Vous voulez rire&nbsp;?</p><p style=\"text-align: justify;\">Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent parce qu’ils sont gais, aiment inventer des jeux et mettent souvent leurs parents en colère&nbsp;: comme tous les enfants&nbsp;!</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q7.png"
+      ],
       "question": "Comment sont les personnages de Mimiquette et Théophilou ?",
       "options": {
         "A": "Beaux.",
@@ -182,7 +196,9 @@
       "points": 9,
       "text": "GRANDE MARCHE POUR\nDÉFENDRE NOS EMPLOIS\nMARDI 12 JUIN\nVENEZ NOMBREUX\nDÉPART PLACE DES NATIONS DEVANT\nLE CENTRE DES CONGRÈS À 10 H.\nARRIVÉE PRÉVUE VERS MIDI DEVANT\nLA MAISON DES ENTREPRISES.\nBOULEVARD DES PLATANES.",
       "textHtml": "<div class=\"text-center font-normal\">\n  <div class=\"bg-black text-white font-bold py-10 mb-6\">\n    <p class=\"mb-2\">GRANDE MARCHE POUR</p>\n    <p class=\"mb-2\">DÉFENDRE NOS EMPLOIS</p>\n    <p>MARDI 12 JUIN</p>\n  </div>\n  <p class=\"font-bold mb-4\">VENEZ NOMBREUX</p>\n  <div class=\"bg-black h-10 mb-6\"></div>\n  <p class=\"mb-4\">DÉPART PLACE DES NATIONS DEVANT</p>\n  <p class=\"mb-4\">LE CENTRE DES CONGRÈS À 10 H.</p>\n  <p class=\"mb-4\">ARRIVÉE PRÉVUE VERS MIDI DEVANT</p>\n  <p class=\"mb-4\">LA MAISON DES ENTREPRISES.</p>\n  <p>BOULEVARD DES PLATANES.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q8.png"
+      ],
       "question": "Qu’annonce cette affiche ?",
       "options": {
         "A": "Un salon des entrepreneurs",
@@ -207,7 +223,9 @@
       "points": 9,
       "text": "• GRAND JEU JARDIMARCHÉ •\nVous pensez avoir le plus beau jardin ? Envoyez\nune photo à grandjeu@jardimarche.com.\nTrois gagnants recevront un chèque de 500\neuros valable dans tous nos magasins.",
       "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-8\">• GRAND JEU JARDIMARCHÉ •</p>\n  <p class=\"mb-8\">Vous pensez avoir le plus beau jardin ? Envoyez</p>\n  <p class=\"mb-8\">une photo à <span class=\"font-bold italic\">grandjeu@jardimarche.com</span>.</p>\n  <p class=\"mb-8\">Trois gagnants recevront un chèque de 500</p>\n  <p>euros valable dans tous nos magasins.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q9.png"
+      ],
       "question": "Que propose Jardimarché ?",
       "options": {
         "A": "D'acheter des plantes à bon prix.",
@@ -232,7 +250,9 @@
       "points": 9,
       "text": "Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?\nVenez rencontrer des chefs d'entreprise et connaître les formations existantes au Salon de l’entreprise, du 3 au 9 avril prochain.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-6\">Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement&nbsp;?</p><p style=\"text-align: justify;\">Venez rencontrer des chefs d'entreprise et connaître les formations existantes au Salon de l’entreprise, du 3 au 9 avril prochain.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q10.png"
+      ],
       "question": "Qu'est-ce qu'on peut faire dans ce salon ?",
       "options": {
         "A": "Participer à un stage de plusieurs jours.",
@@ -256,7 +276,9 @@
       "points": 15,
       "text": "À l'attention de tous les services :\nNous préparons une commande pour tous les bureaux.\nMerci de nous faire une liste : crayons, stylos, gommes, etc.\nAttention ! La commande d'encre et de papier d'imprimante est terminée.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold\">À l'attention de tous les services&nbsp;:</p><p class=\"font-normal\" style=\"text-align: justify;\">Nous préparons une commande pour tous les bureaux.</p><p class=\"font-normal\" style=\"text-align: justify;\">Merci de nous faire une liste&nbsp;: crayons, stylos, gommes, etc.</p><p class=\"font-normal\" style=\"text-align: justify;\">Attention&nbsp;! La commande d'encre et de papier d'imprimante est terminée.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q11.png"
+      ],
       "question": "Que doivent faire les employés du service ?",
       "options": {
         "A": "Acheter des articles de bureau.",
@@ -280,7 +302,9 @@
       "points": 15,
       "text": "Plus d'essence à la station-service : un exemple de ce que peuvent créer les réseaux sociaux.\nSamedi soir, dans une station-service de Pontivy, le prix de l'essence a chuté à la pompe, passant de 1,267 € à 1 €. Cette baisse de prix était due à un problème informatique survenu au moment de la fermeture, lorsque les pompes sont devenues automatisées. Les clients se sont passés le mot via le bouche-à-oreille, les SMS et l'utilisation de Facebook. Pendant la nuit, une file d'attente s'est constituée devant la pompe. Au matin, le réservoir de la station était vide.",
       "textHtml": "<div class=\"border-t-4 border-black pt-6\"><p class=\"font-bold text-left mb-6\">Plus d'essence à la station-service&nbsp;: un exemple de ce que peuvent créer les réseaux sociaux.</p><div class=\"border-t-4 border-black pt-6\"><p class=\"font-normal text-left leading-relaxed\" style=\"text-align: justify;\">Samedi soir, dans une station-service de Pontivy, le prix de l'essence a chuté à la pompe, passant de 1,267&nbsp;€ à 1&nbsp;€. Cette baisse de prix était due à un problème informatique survenu au moment de la fermeture, lorsque les pompes sont devenues automatisées. Les clients se sont passés le mot via le bouche-à-oreille, les SMS et l'utilisation de Facebook. Pendant la nuit, une file d'attente s'est constituée devant la pompe. Au matin, le réservoir de la station était vide.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q12.png"
+      ],
       "question": "Que s'est passé pour les habitants de Pontivy ?",
       "options": {
         "A": "Ils ont été invités à une fête en ville",
@@ -305,7 +329,9 @@
       "points": 15,
       "text": "Selon les résultats d'un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l'épicerie puis la viande. Pour les deux tiers des personnes interrogées, la santé est l'argument prioritaire, devant les considérations écologiques.\nCe bond de la vente des produits bio doit beaucoup à l'intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.\nCet appétit des Français a de quoi rassurer tous ceux qui pouvaient s'inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.",
       "textHtml": "<div class=\"space-y-6 text-center font-normal\"><p style=\"text-align: justify;\">Selon les résultats d'un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio. Avec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l'épicerie puis la viande. Pour les deux tiers des personnes interrogées, la santé est l'argument prioritaire, devant les considérations écologiques.</p><p style=\"text-align: justify;\">Ce bond de la vente des produits bio doit beaucoup à l'intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.</p><p style=\"text-align: justify;\">Cet appétit des Français a de quoi rassurer tous ceux qui pouvaient s'inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q13.png"
+      ],
       "question": "D'après ce texte, pourquoi les Français consomment-ils des produits bio ?",
       "options": {
         "A": "Pour éviter de tomber malades",
@@ -329,7 +355,9 @@
       "points": 15,
       "text": "Pierre, je suis sorti pour une urgence. Tu peux m’attendre au café au coin de la rue, c’est le plus sympa du quartier. Je serai de retour à la maison vers 19h. Désolé.\nDominique\nPS : mon téléphone est cassé !",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Pierre, je suis sorti pour une urgence. Tu peux m’attendre au café au coin de la rue, c’est le plus sympa du quartier. Je serai de retour à la maison vers 19h. Désolé.</p><p>Dominique</p><p><span class=\"font-bold\">PS</span>&nbsp;: mon téléphone est cassé&nbsp;!</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q14.png"
+      ],
       "question": "Qu’est-ce que Dominique explique à Pierre ?",
       "options": {
         "A": "Il a un rendez-vous à l’hôpital.",
@@ -353,7 +381,9 @@
       "points": 15,
       "text": "À l’attention de M. Deulyer\nNous avons bien reçu votre CV pour un poste de professeur de mathématiques dans notre école et nous vous en remercions. C’est avec intérêt que nous avons étudié votre dossier.\nMalheureusement, aucun poste n’est disponible pour le moment. Nous ne pouvons répondre favorablement à votre demande. Nous vous proposons de garder votre CV afin de vous recontacter dès qu’un poste correspondant à votre profil sera disponible.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-6\">À l’attention de M. Deulyer</p><p class=\"mb-4\" style=\"text-align: justify;\">Nous avons bien reçu votre CV pour un poste de professeur de mathématiques dans notre école et nous vous en remercions. C’est avec intérêt que nous avons étudié votre dossier.</p><p style=\"text-align: justify;\">Malheureusement, aucun poste n’est disponible pour le moment. Nous ne pouvons répondre favorablement à votre demande. Nous vous proposons de garder votre CV afin de vous recontacter dès qu’un poste correspondant à votre profil sera disponible.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q15.png"
+      ],
       "question": "Que reçoit M. Deulyer ?",
       "options": {
         "A": "Un rejet de candidature.",
@@ -378,7 +408,9 @@
       "points": 15,
       "text": "La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu'un architecte est associé au projet, le concours a pour objectif d'imaginer le Paris de demain en innovant.\n« Faire autrement, explique l'adjoint en charge de l'urbanisme, c'est utiliser la matière de manière responsable pour consommer moins de matières premières, choisir de bons matériaux, tendre vers le zéro déchet, produire en co-construction la ville avec les citoyens en s’inspirant des idées qu'ils proposent ».",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-6\" style=\"text-align: justify;\">La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu'un architecte est associé au projet, le concours a pour objectif d'imaginer le Paris de demain en innovant.</p><p style=\"text-align: justify;\">«&nbsp;Faire autrement, explique l'adjoint en charge de l'urbanisme, c'est utiliser la matière de manière responsable pour consommer moins de matières premières, choisir de bons matériaux, tendre vers le zéro déchet, produire en co-construction la ville avec les citoyens en s’inspirant des idées qu'ils proposent&nbsp;».</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q16.png"
+      ],
       "question": "Que propose la mairie de Paris au public ?",
       "options": {
         "A": "De développer des projets collectifs pour la ville.",
@@ -403,7 +435,9 @@
       "points": 15,
       "text": "Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie...), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne, les effectifs des entreprises ayant investi dans cette technologie. De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie...), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne, les effectifs des entreprises ayant investi dans cette technologie. De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.</p>",
-      "images": [],
+      "images": [
+        "media/serie-26/q17.png"
+      ],
       "question": "Selon cet article, quelle est l’une des possibilités offertes par l’intelligence artificielle ?",
       "options": {
         "A": "Baisser les salaires.",
@@ -427,7 +461,9 @@
       "points": 15,
       "text": "L’AGRICULTURE BIOLOGIQUE, TOUT LE MONDE EN VEUT, MAIS L’AGRICULTURE FRANÇAISE LA BOUDE. 64 % des Français ont acheté bio au moins une fois. Devant l’insuffisance de certaines productions, notamment de fruits et légumes, il faut importer 32 % des produits labellisés. Le bio en France ne concerne qu’un million d’hectares.\nD’ambitieux objectifs ont été fixés mais le ministre de l’Agriculture s’est contenté de viser un doublement des surfaces d’ici à la fin du quinquennat. « Ces objectifs sont modestes, mais atteignables au moins », indique le président de la Fédération nationale d’agriculture biologique (FNAB) .",
       "textHtml": "<div class=\"text-left\"><p class=\"mb-4\" style=\"text-align: justify;\"><span class=\"font-bold\">L’AGRICULTURE BIOLOGIQUE, TOUT LE MONDE EN VEUT, MAIS L’AGRICULTURE FRANÇAISE LA BOUDE.</span> 64&nbsp;% des Français ont acheté bio au moins une fois. Devant l’insuffisance de certaines productions, notamment de fruits et légumes, il faut importer 32&nbsp;% des produits labellisés. Le bio en France ne concerne qu’un million d’hectares.</p><p style=\"text-align: justify;\">D’ambitieux objectifs ont été fixés mais le ministre de l’Agriculture s’est contenté de viser un doublement des surfaces d’ici à la fin du quinquennat. «&nbsp;Ces objectifs sont modestes, mais atteignables au moins&nbsp;», indique le président de la Fédération nationale d’agriculture biologique <span class=\"font-bold\">(FNAB)</span> .</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q18.png"
+      ],
       "question": "Quel est l’objectif des mesures gouvernementales en matière d’agriculture biologique ?",
       "options": {
         "A": "Exporter davantage de produits biologiques nationaux.",
@@ -452,7 +488,9 @@
       "points": 15,
       "text": "L'exposition des sculptures de César s'est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d'œuvres de l'artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">L'exposition des sculptures de César s'est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d'œuvres de l'artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.</p>",
-      "images": [],
+      "images": [
+        "media/serie-26/q19.png"
+      ],
       "question": "Qu'est-ce qu'on apprend sur cette exposition ?",
       "options": {
         "A": "C'est un succès.",
@@ -476,7 +514,9 @@
       "points": 21,
       "text": "Dora Bruder, publié en 1997, est considéré comme l'un des meilleurs romans de Patrick Modiano. L'écrivain aime fouiller l'histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir :\n« On recherche une jeune fille, Dora Bruder, 15 ans - 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »\nModiano va alors s'attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.",
       "textHtml": "<div class=\"space-y-6 text-left\">\n  <p style=\"text-align: justify;\"><span class=\"font-semibold italic\">Dora Bruder,</span> publié en 1997, est considéré comme l'un des meilleurs romans de Patrick Modiano. L'écrivain aime fouiller l'histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir :</p>\n  <p style=\"text-align: justify;\">« On recherche une jeune fille, Dora Bruder, 15 ans - 1m55, visage ovale, yeux gris marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »</p>\n  <p style=\"text-align: justify;\">Modiano va alors s'attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q20.png"
+      ],
       "question": "Que fait l'écrivain dans cet extrait ?",
       "options": {
         "A": "Il cite un extrait d’une œuvre de Modiano",
@@ -501,7 +541,9 @@
       "points": 21,
       "text": "Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la Ville de Paris recueille l'avis des usagers et des riverains.\nLe traditionnel banc en fonte et bois a-t-il encore de l'avenir au milieu de ce mobilier futuriste ?",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la Ville de Paris recueille l'avis des usagers et des riverains.</p><p class=\"italic\" style=\"text-align: justify;\">Le traditionnel banc en fonte et bois a-t-il encore de l'avenir au milieu de ce mobilier futuriste&nbsp;?</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q21.png"
+      ],
       "question": "Quelle est l'originalité de ce projet ?",
       "options": {
         "A": "La priorité donnée à l'aspect écologique.",
@@ -525,7 +567,9 @@
       "points": 21,
       "text": "Le smartphone participe à l'entretien d'un lien pathologique de plus en plus répandu, le désir de mainmise des parents sur les adolescents. La crise d'adolescence confronte les parents au désir d'autonomie de l'adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu'ils lâchent prise et fassent confiance à leur enfant. Mais de plus en plus de parents souhaitent que leur ado reste à la maison. Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Le smartphone participe à l'entretien d'un lien pathologique de plus en plus répandu, le désir de mainmise des parents sur les adolescents. La crise d'adolescence confronte les parents au désir d'autonomie de l'adolescent, et les oblige à faire le deuil de leur position de parent. Cela suppose qu'ils lâchent prise et fassent confiance à leur enfant. Mais de plus en plus de parents souhaitent que leur ado reste à la maison. Le smartphone, qui permet de rester en lien avec ses copains, arrange donc les parents.</p>",
-      "images": [],
+      "images": [
+        "media/serie-26/q22.png"
+      ],
       "question": "Quel constat fait l'auteur à propos des smartphones ?",
       "options": {
         "A": "Ils éloignent les jeunes du monde des adultes.",
@@ -550,7 +594,9 @@
       "points": 21,
       "text": "Changer de métier : évitez les aléas !\nChanger de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s'orienter pour la recherche d'un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies. Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-6\">Changer de métier&nbsp;: évitez les aléas&nbsp;!</p><p style=\"text-align: justify;\">Changer de métier ne doit pas être une décision prise à la légère. Il est important de prendre le temps de déterminer avec précision les raisons qui vous poussent à vouloir faire ce choix. Il est essentiel de bien s'orienter pour la recherche d'un nouveau travail, surtout si vous êtes dans le flou par rapport à vos envies. Faire le point sur vos compétences vous permettra de déterminer vers quels secteurs vous pouvez vous diriger. Avoir conscience de vos compétences sera également un plus au moment de vous vendre à un employeur potentiel.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q23.png"
+      ],
       "question": "Que conseille cet article à ceux qui désirent changer de métier ?",
       "options": {
         "A": "D'élargir leurs perspectives professionnelles.",
@@ -574,7 +620,9 @@
       "points": 21,
       "text": "Une usine textile transformée en musée, un moulin converti en chambres d'hôtes, une gare devenue centrale de production d'énergie... Certains architectes ne manquent pas d'imagination. Et il leur en faut, car leur objectif n'est pas simplement de rénover des bâtiments usés par le temps, mais d'imaginer de nouveaux projets à partir de ce qui reste et qui est volontairement laissé en l'état. À leurs yeux, c'est une façon de conserver l'histoire et de garder des traces de bâtiments qui étaient destinés à disparaître.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Une usine textile transformée en musée, un moulin converti en chambres d'hôtes, une gare devenue centrale de production d'énergie... Certains architectes ne manquent pas d'imagination. Et il leur en faut, car leur objectif n'est pas simplement de rénover des bâtiments usés par le temps, mais d'imaginer de nouveaux projets à partir de ce qui reste et qui est volontairement laissé en l'état. À leurs yeux, c'est une façon de conserver l'histoire et de garder des traces de bâtiments qui étaient destinés à disparaître.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q24.png"
+      ],
       "question": "En quoi le travail de ces architectes est-il original ?",
       "options": {
         "A": "Ils élaborent de nouvelles techniques.",
@@ -599,7 +647,9 @@
       "points": 21,
       "text": "LES HYPERMARCHÉS ONT 50 ANS\nSouvenir d’un internaute.\nL'ébahissement, tout d'abord en découvrant ces magasins géants, ensuite la sensation d’être sans points de repère, la tendance à acheter à tort et à travers. Et l'euphorie, en analysant à la maison le résultat des emplettes, convaincu d'avoir gagné le gros lot, avant de regarder la facture... Le lendemain, on fait ses emplettes chez les commerçants habituels, où, bien sûr, on est accueilli avec des « Bonjour, M. X. comment va le fiston ? », ou « Dites donc, une superbe bavette, ça vous tente ? ».\nAujourd'hui, ni bonjour, ni merci, on vous passe devant à la caisse, on achète des produits sans savoir ce qu'ils contiennent... Et quand on ressort dans la rue, on remarque: « T'as vu, le boucher a fermé. »",
       "textHtml": "<div class=\"space-y-4\"><h1 class=\"font-bold text-left\">LES HYPERMARCHÉS ONT 50 ANS</h1><p class=\"font-light italic text-left\">Souvenir d’un internaute.</p><p class=\"text-left\" style=\"text-align: justify;\">L'ébahissement, tout d'abord en découvrant ces magasins géants, ensuite la sensation d’être sans points de repère, la tendance à acheter à tort et à travers. Et l'euphorie, en analysant à la maison le résultat des emplettes, convaincu d'avoir gagné le gros lot, avant de regarder la facture... Le lendemain, on fait ses emplettes chez les commerçants habituels, où, bien sûr, on est accueilli avec des «&nbsp;Bonjour, M. X. comment va le fiston&nbsp;?&nbsp;», ou «&nbsp;Dites donc, une superbe bavette, ça vous tente&nbsp;?&nbsp;».</p><p class=\"text-left\" style=\"text-align: justify;\">Aujourd'hui, ni bonjour, ni merci, on vous passe devant à la caisse, on achète des produits sans savoir ce qu'ils contiennent... Et quand on ressort dans la rue, on remarque: «&nbsp;T'as vu, le boucher a fermé.&nbsp;»</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q25.png"
+      ],
       "question": "Quel est le constat de l'auteur ?",
       "options": {
         "A": "Les courses représentent pour les ménages un budget en augmentation.",
@@ -623,7 +673,9 @@
       "points": 21,
       "text": "FILM DOCUMENTAIRE\n« TISSEUSES DE RÊVES »\nMères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent sans autonomie financière, ni reconnaissance de leur talent. Elles veulent farouchement s'arracher à leur condition et offrir études et avenir à leurs enfants. D'Essaouira sur la côte atlantique, leur parviennent les nouvelles de femmes, semblables à elles, qui ont créé des coopératives de production d'huile d'Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.",
       "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">FILM DOCUMENTAIRE</p><p class=\"italic text-left\">«&nbsp;TISSEUSES DE RÊVES&nbsp;»</p><div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Mères, filles, grand-mères, une poignée de femmes berbères travaillent dur aux tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent sans autonomie financière, ni reconnaissance de leur talent. Elles veulent farouchement s'arracher à leur condition et offrir études et avenir à leurs enfants. D'Essaouira sur la côte atlantique, leur parviennent les nouvelles de femmes, semblables à elles, qui ont créé des coopératives de production d'huile d'Argan et changé leurs vies. Taaborth et Erkia partent en exploratrices et éblouies, rapportent à leurs sœurs les images de ce premier voyage hors de leurs montagnes et un espoir.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q26.png"
+      ],
       "question": "De quoi traite le documentaire sur les femmes berbères ?",
       "options": {
         "A": "De l'éducation des plus jeunes.",
@@ -648,7 +700,9 @@
       "points": 21,
       "text": "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>elon plusieurs scientifiques, les nouvelles solutions «&nbsp;écologiques&nbsp;», comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites «&nbsp;vertes&nbsp;» est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q27.png"
+      ],
       "question": "Que pense l'auteur des nouvelles solutions écologiques ?",
       "options": {
         "A": "Il déconseille au grand public de les adopter.",
@@ -673,7 +727,9 @@
       "points": 21,
       "text": "Les conséquences de l'analphabétisme sont profondes, au point qu'elles peuvent mettre la vie en danger. Elles s'enracinent dans le refus d'un droit humain fondamental : le droit à l'éducation. À l'échelle de la société, dénier le droit à l'éducation c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationales. En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes. L'analphabétisme prive également l'individu d'autres joies, comme celles de la culture et de l'art en général.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Les conséquences de l'analphabétisme sont profondes, au point qu'elles peuvent mettre la vie en danger. Elles s'enracinent dans le refus d'un droit humain fondamental&nbsp;: le droit à l'éducation. À l'échelle de la société, dénier le droit à l'éducation c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationales. En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes. L'analphabétisme prive également l'individu d'autres joies, comme celles de la culture et de l'art en général.</p>",
-      "images": [],
+      "images": [
+        "media/serie-26/q28.png"
+      ],
       "question": "Selon ce texte, que favorise le respect du droit à l'éducation ?",
       "options": {
         "A": "La constitution d'une culture nationale.",
@@ -698,7 +754,9 @@
       "points": 21,
       "text": "L'association « Savoir-faire et expérience » a huit ans.\nSa philosophie : une personne handicapée n'est pas forcément une personne en fauteuil roulant. Et, de la même manière qu'il y a de nombreuses formes de handicap, il existe une multitude de métiers et de postes qui peuvent leur correspondre.\nC'est pourquoi cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s'engager dans cette voie.\nC'est dans ce but qu'elle œuvre pour l'ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu'enfin, on regarde le savoir-faire et l'expérience avant le handicap.",
       "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">L'association «&nbsp;Savoir-faire et expérience&nbsp;» a huit ans.</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Sa philosophie&nbsp;: une personne handicapée n'est pas forcément une personne en fauteuil roulant. Et, de la même manière qu'il y a de nombreuses formes de handicap, il existe une multitude de métiers et de postes qui peuvent leur correspondre.</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">C'est pourquoi cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s'engager dans cette voie.</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">C'est dans ce but qu'elle œuvre pour l'ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu'enfin, on regarde le savoir-faire et l'expérience avant le handicap.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q29.png"
+      ],
       "question": "Quelle est la mission de l'association Savoir-faire et expérience ?",
       "options": {
         "A": "Faire évoluer les mentalités au sujet du handicap au travail.",
@@ -723,7 +781,9 @@
       "points": 26,
       "text": "Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.\nDes spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari. Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.",
       "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-4\" style=\"text-align: justify;\">Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.</p><p class=\"font-normal\" style=\"text-align: justify;\">Des spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari. Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q30.png"
+      ],
       "question": "À quelle conclusion aboutit cette expérience ?",
       "options": {
         "A": "Ce sont les violons récents qui sont les plus estimés.",
@@ -747,7 +807,9 @@
       "points": 26,
       "text": "Les organisateurs du festival Rock Werchter envisagent de le déplacer dans la région de Limbourg. Cette perspective inquiète le maire de la ville de Rotselaar, où le festival se tient depuis 1975.\n« La question d'un déménagement pèse sur la plaine du festival, comme un nuage sombre, a affirmé le maire. Toutes les personnes impliquées dans le festival s'interrogent sur leur avenir. C'est très ennuyeux pour les professionnels du spectacle de la région qui s'investissent depuis des années et qui risquent d'être renvoyés. J'espère que la clarté sera faite rapidement. Moi-même, je ne vois pas pourquoi le festival devrait déménager, cela se passe très bien ici. Il est même prévu de réviser le plan d'aménagement du territoire pour permettre d'accueillir plus de podiums et plus de monde. »",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-4\" style=\"text-align: justify;\">Les organisateurs du festival Rock Werchter envisagent de le déplacer dans la région de Limbourg. Cette perspective inquiète le maire de la ville de Rotselaar, où le festival se tient depuis 1975.</p><p style=\"text-align: justify;\">«&nbsp;La question d'un déménagement pèse sur la plaine du festival, comme un nuage sombre, a affirmé le maire. Toutes les personnes impliquées dans le festival s'interrogent sur leur avenir. C'est très ennuyeux pour les professionnels du spectacle de la région qui s'investissent depuis des années et qui risquent d'être renvoyés. J'espère que la clarté sera faite rapidement. Moi-même, je ne vois pas pourquoi le festival devrait déménager, cela se passe très bien ici. Il est même prévu de réviser le plan d'aménagement du territoire pour permettre d'accueillir plus de podiums et plus de monde.&nbsp;»</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q31.png"
+      ],
       "question": "Qu'est-ce qui inquiète le maire dans le projet d'évolution du festival ?",
       "options": {
         "A": "La multiplication des nuisances sonores sur la commune.",
@@ -771,7 +833,9 @@
       "points": 26,
       "text": "La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables. Jusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union. Toutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie. Pour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent. L’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.</p>",
-      "images": [],
+      "images": [
+        "media/serie-26/q32.png"
+      ],
       "question": "Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union Européenne ?",
       "options": {
         "A": "Pour bénéficier des aides financières de l’Union.",
@@ -795,7 +859,9 @@
       "points": 26,
       "text": "L'apprentissage en Europe\nÀ l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l'éducation. Cela signifie que les établissements n'ont pas pu se détacher d'une structure trop rigide : ils fondent leurs ressources d'enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d'espaces d'apprentissage très spécifiques. Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle.",
       "textHtml": "<div class=\"text-left\"><h1 class=\"font-bold mb-6\">L'apprentissage en Europe</h1><p style=\"text-align: justify;\">À l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l'éducation. Cela signifie que les établissements n'ont pas pu se détacher d'une structure trop rigide&nbsp;: ils fondent leurs ressources d'enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d'espaces d'apprentissage très spécifiques. Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q33.png"
+      ],
       "question": "Que présente l'auteur de l'article ?",
       "options": {
         "A": "Des méthodes innovantes sur l'usage des TIC.",
@@ -822,7 +888,9 @@
       "points": 26,
       "text": "De plus en plus de scientifiques s'intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d'aider les bébés touchés par des troubles. Au-delà, l'ambition est de découvrir les racines de l'intelligence humaine : pourquoi l'homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l'espace.\nPendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n'importe quel animal ou même que les adultes.",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-6\" style=\"text-align: justify;\">De plus en plus de scientifiques s'intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d'aider les bébés touchés par des troubles. Au-delà, l'ambition est de découvrir les racines de l'intelligence humaine&nbsp;: pourquoi l'homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l'espace.</p><p style=\"text-align: justify;\">Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche&nbsp;: le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n'importe quel animal ou même que les adultes.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q34.png"
+      ],
       "question": "Qu'apprend-on sur le cerveau humain ?",
       "options": {
         "A": "Sa structure est identique chez l'homme et l'animal.",
@@ -848,7 +916,9 @@
       "points": 26,
       "text": "Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n'est pas stimulée, cette force peut s'éteindre. C'est la mission de l'école que de sensibiliser les élèves aux grands textes classiques.\nMalheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu'ils sont réservés à l'élite. Alors qu'au contraire, l'école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">J</span>e suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n'est pas stimulée, cette force peut s'éteindre. C'est la mission de l'école que de sensibiliser les élèves aux grands textes classiques.</p><p style=\"text-align: justify;\">Malheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu'ils sont réservés à l'élite. Alors qu'au contraire, l'école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q35.png"
+      ],
       "question": "Selon l'auteur de ce texte, quelle ambition devraient avoir les enseignants ?",
       "options": {
         "A": "Aborder des œuvres réputées difficiles avec leurs élèves.",
@@ -873,7 +943,9 @@
       "points": 33,
       "text": "Côté (BD)\nAdaptée d'un polar de Pierre Siniac, la bande dessinée « Le secret de l'étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans. L'album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin, sachant que plusieurs dénouements sont",
       "textHtml": "<div class=\"text-left\">\n  <h1 class=\"font-bold mb-8\" style=\"text-align: justify;\">Côté (BD)</h1>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Adaptée d'un polar de Pierre Siniac, la bande dessinée « Le secret de l'étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans. L'album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin, sachant que plusieurs dénouements sont</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q36.png"
+      ],
       "question": "Quelle est la particularité de cette BD ?",
       "options": {
         "A": "Elle a été adaptée pour la télévision",
@@ -897,7 +969,9 @@
       "points": 33,
       "text": "Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs.\nIl se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des « super-plantes » avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.\nD’après Fruits et abeilles",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-4\" style=\"text-align: justify;\">Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs.</p><p class=\"mb-4\" style=\"text-align: justify;\">Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des «&nbsp;super-plantes&nbsp;» avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.</p><p>D’après <span class=\"italic\">Fruits et abeilles</span></p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q37.png"
+      ],
       "question": "Sur quel point porte le scepticisme du journaliste ?",
       "options": {
         "A": "La capacité des plantes à nettoyer les sols.",
@@ -922,7 +996,9 @@
       "points": 33,
       "text": "Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette, victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\" style=\"text-align: justify;\"><span>Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette, victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman&nbsp;<span class=\"italic\">Pars avec lui</span> est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.</span></p>",
-      "images": [],
+      "images": [
+        "media/serie-26/q38.png"
+      ],
       "question": "D'après la critique, quel est l'atout principal du roman d'Agnès Ledig ?",
       "options": {
         "A": "L'alternance entre le comique et le drame.",
@@ -947,7 +1023,9 @@
       "points": 33,
       "text": "Les jeux vidéo sont souvent la hantise des parents craignant qu'ils éloignent leurs enfants de la vie réelle et notamment de la scolarité. À contre-courant, une expérience qui vise à utiliser ces jeux pour ramener à l'école les « décrocheurs scolaires » vient de commencer à Bordeaux.\nLe choix des jeux vidéo est une idée intéressante, parce qu'elle inscrit l'école dans l'univers de jeunes qui ont souvent l'impression que cette dernière se situe sur une planète à laquelle ils n'ont pas accès. Pour autant, en matière de décrochage scolaire, il n'y a pas de gadget miracle : un outil n'est efficace que s'il s'inscrit dans le cadre d'une prise en charge des causes profondes du décrochage de chaque élève.",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-6\" style=\"text-align: justify;\">Les jeux vidéo sont souvent la hantise des parents craignant qu'ils éloignent leurs enfants de la vie réelle et notamment de la scolarité. À contre-courant, une expérience qui vise à utiliser ces jeux pour ramener à l'école les «&nbsp;décrocheurs scolaires&nbsp;» vient de commencer à Bordeaux.</p><p style=\"text-align: justify;\">Le choix des jeux vidéo est une idée intéressante, parce qu'elle inscrit l'école dans l'univers de jeunes qui ont souvent l'impression que cette dernière se situe sur une planète à laquelle ils n'ont pas accès. Pour autant, en matière de décrochage scolaire, il n'y a pas de gadget miracle&nbsp;: un outil n'est efficace que s'il s'inscrit dans le cadre d'une prise en charge des causes profondes du décrochage de chaque élève.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-26/q39.png"
+      ],
       "question": "Qu'exprime l'auteur de cet article à propos des jeux vidéo à l'école ?",
       "options": {
         "A": "Ils permettraient à des adolescents de renouer avec elle.",

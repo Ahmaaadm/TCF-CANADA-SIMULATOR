@@ -14,7 +14,9 @@
       "points": 3,
       "text": "Salut Hamza,\nÇa y est ! J'ai commencé mon tour du monde ! Je viens d'arriver à Montréal, il fait très beau et l'hôtel est génial ! Je pars aux États-Unis jeudi ! J'espère que tout va bien au bureau.\nBises.\nAntoine",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\">Salut Hamza,</p><p style=\"text-align: justify;\">Ça y est&nbsp;! J'ai commencé mon tour du monde&nbsp;! Je viens d'arriver à Montréal, il fait très beau et l'hôtel est génial&nbsp;! Je pars aux États-Unis jeudi&nbsp;! J'espère que tout va bien au bureau.</p><p>Bises.</p><p class=\"font-bold italic\">Antoine</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q1.png"
+      ],
       "question": "De quoi parle ce message ?",
       "options": {
         "A": "D'un déménagement.",
@@ -38,7 +40,9 @@
       "points": 3,
       "text": "Le musée cherche un guide. Vous aimez la peinture, la sculpture et vous êtes disponible le week-end entre 14h et 20h.\nPour plus d'informations, allez sur notre site Internet. Si vous êtes intéressé(e), envoyez votre CV à\ndirection@musee.maville.com.",
       "textHtml": "<div class=\"text-center leading-relaxed\"><p class=\"mb-4\">Le musée cherche un guide. Vous aimez la peinture, la sculpture et vous êtes disponible le week-end entre 14h et 20h.</p><p class=\"mb-4\">Pour plus d'informations, allez sur notre site Internet. Si vous êtes intéressé(e), envoyez votre CV à</p><p class=\"font-bold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">direction@musee.maville.com</span>.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q2.png"
+      ],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "Des informations culturelles.",
@@ -63,7 +67,9 @@
       "points": 3,
       "text": "Lyon, le 22 juin 2011\nMadame,\nSuite à votre courrier du 17 juin dernier, je vous envoie le catalogue de nos produits.\nTrès cordialement,\nSophie Leloux\nService clientèle",
       "textHtml": "<div class=\"text-left\"><p class=\"font-bold text-right mb-6\">Lyon, le 22 juin 2011</p><p class=\"mb-6\">Madame,</p><p class=\"mb-6\" style=\"text-align: justify;\">Suite à votre courrier du 17 juin dernier, je vous envoie le catalogue de nos produits.</p><p class=\"mb-6\">Très cordialement,</p><div class=\"text-right font-bold\"><p class=\"mb-2\">Sophie Leloux</p><p>Service clientèle</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q3.png"
+      ],
       "question": "Pourquoi est-ce que Sophie Leloux écrit cette lettre ?",
       "options": {
         "A": "Elle cherche une vendeuse.",
@@ -87,7 +93,9 @@
       "points": 3,
       "text": "PARTICIPEZ À NOTRE\nGRAND JEU !\nREMPLISSEZ UN FORMULAIRE À\nL'ACCUEIL DU MAGASIN. 10 CLIENTS\nSERONT SÉLECTIONNÉS. ILS\nGAGNERONT UN SUPER CADEAU\nPOUR LEUR CUISINE !\nLISTE DES CADEAUX DISPONIBLE\nSUR WWW.GRANDJEU.FR",
       "textHtml": "<div class=\"text-center\">\n  <div class=\"inline-block bg-slate-200 px-8 py-6 mb-4\">\n    <p class=\"font-semibold italic\">PARTICIPEZ À NOTRE</p>\n    <p class=\"font-semibold italic\">GRAND JEU !</p>\n  </div>\n  <p class=\"mb-2\">REMPLISSEZ UN FORMULAIRE À</p>\n  <p class=\"mb-2\">L'ACCUEIL DU MAGASIN. 10 CLIENTS</p>\n  <p class=\"mb-2\">SERONT SÉLECTIONNÉS. ILS</p>\n  <p class=\"mb-2\">GAGNERONT UN SUPER CADEAU</p>\n  <p class=\"mb-2\">POUR LEUR CUISINE !</p>\n  <p class=\"mb-4\">LISTE DES CADEAUX DISPONIBLE</p>\n  <p class=\"font-semibold italic\">SUR WWW.GRANDJEU.FR</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q4.png"
+      ],
       "question": "Que faut-il faire pour participer à ce jeu ?",
       "options": {
         "A": "Compléter une fiche.",
@@ -112,7 +120,9 @@
       "points": 9,
       "text": "Antoine, s'il te plaît, viens dans mon bureau après la réunion.\nMerci,\nLudovic",
       "textHtml": "<div class=\"flex flex-col justify-between h-full py-6\">\n  <div>\n    <p class=\"font-normal text-left mb-6\">Antoine, s'il te plaît, viens dans&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mon bureau après la réunion.</span></p>\n    <p class=\"font-normal text-left\">Merci,</p>\n  </div>\n  <p class=\"font-light italic text-right mt-8\">Ludovic</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q5.png"
+      ],
       "question": "Que doit faire Antoine ?",
       "options": {
         "A": "Apporter un document.",
@@ -136,7 +146,9 @@
       "points": 9,
       "text": "Chère Corinne,\nÀ partir de la semaine prochaine, le magasin Zoreilles n'ouvrira plus le samedi matin. C'est dommage. Par contre, il ouvrira le vendredi jusqu'à 22 heures. C'est parfait pour nous ! Est-ce que tu veux y faire un tour avec moi vendredi prochain ?\nNathalie.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Chère Corinne,</p><p style=\"text-align: justify;\">À partir de la semaine prochaine, le magasin Zoreilles n'ouvrira plus le samedi matin. C'est dommage. Par contre, il ouvrira le vendredi jusqu'à 22 heures. C'est parfait pour nous&nbsp;! Est-ce que tu veux y faire un tour avec moi vendredi prochain&nbsp;?</p><p class=\"font-light italic\">Nathalie.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q6.png"
+      ],
       "question": "Que veut faire Nathalie avec Corinne ?",
       "options": {
         "A": "Aller dans une boutique.",
@@ -160,7 +172,9 @@
       "points": 9,
       "text": "GRANDE MARCHE POUR\nDÉFENDRE NOS EMPLOIS\nMARDI 12 JUIN\nVENEZ NOMBREUX !\nDÉPART PLACE DES NATIONS. DEVANT\nLE CENTRE DES CONGRÈS À 10 H.\nARRIVÉE PRÉVUE VERS MIDI DEVANT\nLA MAISON DES ENTREPRISES,\nBOULEVARD DES PLATANES.",
       "textHtml": "<div class=\"text-center\">\n  <div class=\"bg-black text-white font-bold border-4 border-blue-600 px-6 py-8 mb-3\">\n    <p class=\"mb-6\">GRANDE MARCHE POUR</p>\n    <p class=\"mb-6\">DÉFENDRE NOS EMPLOIS</p>\n    <p>MARDI 12 JUIN</p>\n  </div>\n  <p class=\"italic mb-2\">VENEZ NOMBREUX !</p>\n  <div class=\"bg-black h-12 mb-4\"></div>\n  <p class=\"mb-3\">DÉPART PLACE DES NATIONS. DEVANT</p>\n  <p class=\"mb-3\">LE CENTRE DES CONGRÈS À 10 H.</p>\n  <p class=\"mb-3\">ARRIVÉE PRÉVUE VERS MIDI DEVANT</p>\n  <p class=\"mb-3\">LA MAISON DES ENTREPRISES,</p>\n  <p>BOULEVARD DES PLATANES.</p>\n</div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q7.png"
+      ],
       "question": "Qu'annonce cette affiche ?",
       "options": {
         "A": "Un salon des entrepreneurs",
@@ -185,7 +199,9 @@
       "points": 9,
       "text": "Pour la fête de fin d'année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle !\nParticipez à la fête : venez avec des gâteaux, des boissons et votre bonne humeur !",
       "textHtml": "<div class=\"grid grid-cols-2 gap-6 items-start\"><div class=\"pr-4 border-r border-black\"><p class=\"text-left font-normal\">Pour la fête de fin d'année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle&nbsp;!</p></div><div class=\"pl-4\"><p class=\"text-left font-normal\">Participez à la fête&nbsp;: venez avec des gâteaux, des boissons et votre bonne humeur&nbsp;!</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q8.png"
+      ],
       "question": "Que peuvent apporter les parents ?",
       "options": {
         "A": "De la nourriture.",
@@ -209,7 +225,9 @@
       "points": 9,
       "text": "Bonjour Madame Grange,\nJe vous confirme notre rendez-vous de demain. Je viendrai vous chercher à l'aéroport. Nous irons ensuite manger au restaurant. Enfin, nous rencontrerons les responsables de l'entreprise à 14h pour signer le contrat.\nÀ demain,\nMadame Dire",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold\">Bonjour Madame Grange,</p><p style=\"text-align: justify;\">Je vous confirme notre rendez-vous de demain. Je viendrai vous chercher à l'aéroport. Nous irons ensuite manger au restaurant. Enfin, nous rencontrerons les responsables de l'entreprise à 14h pour signer le contrat.</p><p>À demain,</p><p class=\"font-bold italic\">Madame Dire</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q9.png"
+      ],
       "question": "Pourquoi est-ce que Madame Dire écrit à Madame Grange ?",
       "options": {
         "A": "Pour lui annoncer un projet.",
@@ -236,7 +254,9 @@
       "points": 9,
       "text": "Semaine du 6 au 10 septembre :\nLe restaurant universitaire vous propose des recettes régionales variées au tarif normal. Rendez-vous de 11 h 15 à 13 h dans la salle du premier étage.\nBon appétit !",
       "textHtml": "<div class=\"text-center\"><p class=\"font-bold mb-6\">Semaine du 6 au 10 septembre&nbsp;:</p><p class=\"mb-6\">Le restaurant universitaire vous propose des recettes régionales variées au tarif normal. Rendez-vous de <span class=\"italic\">11 h 15 à 13 h</span> dans la salle du premier étage.</p><p class=\"font-bold italic\">Bon appétit&nbsp;!</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q10.png"
+      ],
       "question": "Que propose le restaurant du 6 au 10 septembre ?",
       "options": {
         "A": "Des cours de cuisine.",
@@ -260,7 +280,9 @@
       "points": 15,
       "text": "JE M'OCCUPE DE MON CHIEN\nLes chiens, comme les humains, n'aiment pas lorsqu'il fait très chaud. Il faut alors les rafraîchir, par exemple leur donner à boire ou les doucher, et préférer les promenades du matin ou du soir.",
       "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold italic\">JE M'OCCUPE DE MON CHIEN</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Les chiens, comme les humains, n'aiment pas lorsqu'il fait très chaud. Il faut alors les rafraîchir, par exemple leur donner à boire ou les doucher, et préférer les promenades du matin ou du soir.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q11.png"
+      ],
       "question": "Qu'est-ce que cet article conseille pour les chiens ?",
       "options": {
         "A": "De les doucher tous les jours.",
@@ -285,7 +307,9 @@
       "points": 15,
       "text": "CuisineAZ.com vous propose de gagner des appareils de cuisine qui facilitent la vie ! N'hésitez pas, allez sur notre site, c'est gratuit ! Bonne chance !",
       "textHtml": "<div class=\"text-center font-normal\"><p><span class=\"font-bold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">CuisineAZ.com</span></span> vous propose de gagner des appareils de cuisine qui facilitent la vie&nbsp;! N'hésitez pas, allez sur notre site, c'est gratuit&nbsp;! Bonne chance&nbsp;!</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q12.png"
+      ],
       "question": "Qu'est-ce que cette annonce propose ?",
       "options": {
         "A": "De participer à un jeu.",
@@ -310,7 +334,9 @@
       "points": 15,
       "text": "Pierre, je suis sorti pour une urgence. Tu peux m'attendre au café au coin de la rue, c'est le plus sympa du quartier. Je serai de retour à la maison vers 19h. Désolé\nDominique\nPS : Mon téléphone est cassé !",
       "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\"><span class=\"font-bold italic\">Pierre,</span> je suis sorti pour une urgence. Tu peux m'attendre au café au coin de la rue, c'est le plus sympa du quartier. Je serai de retour à la maison vers 19h. Désolé</p><p>Dominique</p><p>PS&nbsp;: Mon téléphone est cassé&nbsp;!</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q13.png"
+      ],
       "question": "Qu'est-ce que Dominique explique à Pierre ?",
       "options": {
         "A": "Il a un rendez-vous à l’hôpital.",
@@ -334,7 +360,9 @@
       "points": 15,
       "text": "Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n'avaient pas choisi la France l'an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi avec des taux de réservation dans les résidences de tourisme en hausse de 4% en Savoie et Haute-Savoie, dans les Alpes.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>es vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n'avaient pas choisi la France l'an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi avec des taux de réservation dans les résidences de tourisme en hausse de 4% en Savoie et Haute-Savoie, dans les Alpes.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q14.png"
+      ],
       "question": "Où les Français ont-ils préféré passer leurs vacances d'été ?",
       "options": {
         "A": "À l’étranger.",
@@ -358,7 +386,9 @@
       "points": 15,
       "text": "Au service des urgences de l'hôpital, nous recevons beaucoup de gens très angoissés, à qui il arrive des choses très traumatisantes. Quel que soit leur état, la gentillesse est sans conteste la meilleure façon de leur répondre. Il me serait impossible de gérer le stress et l'agressivité auxquels je suis sans cesse exposée sans adopter ce parti pris calme et souriant. La gentillesse est la réponse idéale, et même une compétence indispensable pour les médecins que nous sommes.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Au service des urgences de l'hôpital, nous recevons beaucoup de gens très angoissés, à qui il arrive des choses très traumatisantes. Quel que soit leur état, la gentillesse est sans conteste la meilleure façon de leur répondre. Il me serait impossible de gérer le stress et l'agressivité auxquels je suis sans cesse exposée sans adopter ce parti pris calme et souriant. La gentillesse est la réponse idéale, et même une compétence indispensable pour les médecins que nous sommes.</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q15.png"
+      ],
       "question": "Selon ce texte que doit faire un urgentiste ?",
       "options": {
         "A": "Accueillir les patients avec bienveillance.",
@@ -383,7 +413,9 @@
       "points": 15,
       "text": "LE VAL D'OISE C'EST NOUS\nLE MAGAZINE DU CONSEIL GÉNÉRAL\nFORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE\nC'EST QUOI ?\nPour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d'une orientation pertinente. Cela vise autant une approche du métier envisagé qu'une bonne connaissance des filières. Chaque année, quatre forums accueillant quelque 8000 collégiens sont organisés dans cette perspective. Ils s'inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives. Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d'orientation pour tirer le meilleur profit de rencontres avec des professionnels.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-bold text-left\">LE VAL D'OISE C'EST NOUS</p><p class=\"font-light italic text-left\">LE MAGAZINE DU CONSEIL GÉNÉRAL</p><p class=\"font-semibold italic text-left\">FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE</p><div class=\"space-y-2\"><p class=\"font-bold text-left\">C'EST QUOI&nbsp;?</p><p class=\"font-normal text-left\" style=\"text-align: justify;\">Pour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d'une orientation pertinente. Cela vise autant une approche du métier envisagé qu'une bonne connaissance des filières. Chaque année, quatre forums accueillant quelque 8000 collégiens sont organisés dans cette perspective. Ils s'inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives. Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d'orientation pour tirer le meilleur profit de rencontres avec des professionnels.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q16.png"
+      ],
       "question": "Que permettent ces forums aux collégiens ?",
       "options": {
         "A": "D'avoir rapidement un emploi.",
@@ -408,7 +440,9 @@
       "points": 15,
       "text": "Selon le docteur Michel L., spécialiste du sommeil à l’hôpital de l’Hôtel-Dieu à Montréal, « on ne sait pas encore à quoi sert exactement le sommeil ». Mais on sait au moins que dormir permet au cerveau et au corps de fonctionner de manière optimale : le sommeil répond à un besoin de récupération physique et intellectuelle.\nÀ signaler que le sommeil de début de nuit est plus réparateur.",
       "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\"><span class=\"font-semibold italic\">Selon le docteur Michel L.,</span> spécialiste du sommeil à l’hôpital de l’Hôtel-Dieu à Montréal, «&nbsp;on ne sait pas encore à quoi sert exactement le sommeil&nbsp;». Mais on sait au moins que dormir permet au cerveau et au corps de fonctionner de manière optimale&nbsp;: le sommeil répond à un besoin de récupération physique et intellectuelle.</p><p style=\"text-align: justify;\">À signaler que le sommeil de début de nuit est plus réparateur.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q17.png"
+      ],
       "question": "Quel titre correspond le mieux à cet article ?",
       "options": {
         "A": "Dormir ou pas ?",
@@ -432,7 +466,9 @@
       "points": 15,
       "text": "Congé parental\nIl est question de changer les règles du congé parental, aide versée aux parents interrompant leur activité après la naissance d'un enfant jusqu'à ses trois ans.\nEn effet, une étude souligne que l'extension de la mesure aux familles de deux enfants a fait chuter l'activité générale des mères de deux enfants et\nque le chômage ou les emplois précaires sont plus fréquents chez celles qui se sont arrêtées de travailler. L'idée serait de doubler le montant de cette aide en limitant sa durée à un an au lieu de trois.\nAutre proposition : à partir du troisième enfant, les employeurs seraient incités à garantir aux salariées une reprise d'activité dans des conditions fixées à l'avance.",
       "textHtml": "<div class=\"mb-4\"><p class=\"font-semibold italic mb-4\">Congé parental</p><div class=\"grid grid-cols-2 gap-8\"><div><p class=\"mb-4\" style=\"text-align: justify;\">Il est question de changer les règles du congé parental, aide versée aux parents interrompant leur activité après la naissance d'un enfant jusqu'à ses trois ans.</p><p style=\"text-align: justify;\">En effet, une étude souligne que l'extension de la mesure aux familles de deux enfants a fait chuter l'activité générale des mères de deux enfants et</p></div><div><p class=\"mb-4\" style=\"text-align: justify;\">que le chômage ou les emplois précaires sont plus fréquents chez celles qui se sont arrêtées de travailler. L'idée serait de doubler le montant de cette aide en limitant sa durée à un an au lieu de trois.</p><p style=\"text-align: justify;\">Autre proposition&nbsp;: à partir du troisième enfant, les employeurs seraient incités à garantir aux salariées une reprise d'activité dans des conditions fixées à l'avance.</p></div></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q18.png"
+      ],
       "question": "Quel serait l'objectif d'une réforme du congé parental ?",
       "options": {
         "A": "Allonger la durée du congé parental.",
@@ -457,7 +493,9 @@
       "points": 15,
       "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite celle d'un artiste américain qui veut photographier des paysans dévêtus -, « Normandie nue » aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète.\nParfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
       "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Il y a quelque chose de rare dans «&nbsp;Normandie nue&nbsp;»&nbsp;: ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite celle d'un artiste américain qui veut photographier des paysans dévêtus -, «&nbsp;Normandie nue&nbsp;» aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète.</p><p style=\"text-align: justify;\">Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q19.png"
+      ],
       "question": "Quelle est l'opinion du journaliste sur le film « Normandie nue » ?",
       "options": {
         "A": "Il est facile de s'identifier aux personnages.",
@@ -482,7 +520,9 @@
       "points": 21,
       "text": "En Provence et sur la Côte d'Azur, les campagnes sont jalonnées d'oliviers, d'orangers et autres pruniers dont les fruits ne sont jamais ramassés. À Grasse, l'association d'insertion Renouer a eu l'excellente idée de valoriser ces denrées pour s'auto-financer. Depuis 2012, la structure intervient dans les vergers de particuliers via des cueillettes dites solidaires. « Nous répertorions des parcelles laissées en friche et nous proposons aux propriétaires de ramasser les fruits à leur place » précise Sophie Allain, bénévole qui coordonne l'opération. Tous les ans, l'action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l'initiative.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p class=\"leading-relaxed\" style=\"text-align: justify;\">En Provence et sur la Côte d'Azur, les campagnes sont jalonnées d'oliviers, d'orangers et autres pruniers dont les fruits ne sont jamais ramassés. À Grasse, l'association d'insertion Renouer a eu l'excellente idée de valoriser ces denrées pour s'auto-financer. Depuis 2012, la structure intervient dans les vergers de particuliers via des cueillettes dites solidaires. «&nbsp;Nous répertorions des parcelles laissées en friche et nous proposons aux propriétaires de ramasser les fruits à leur place&nbsp;» précise Sophie Allain, bénévole qui coordonne l'opération. Tous les ans, l'action mobilise entre 10 et 15 employés en insertion ainsi que des citoyens séduits par la dimension à la fois sociale et écologique de l'initiative.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q20.png"
+      ],
       "question": "Quelle est l’activité de cette association ?",
       "options": {
         "A": "Elle cultive des espaces verts abandonnés",
@@ -507,7 +547,9 @@
       "points": 21,
       "text": "Ralentissement du traitement de l'information, baisse de l'attention et de notre mémorisation à court terme...\nAvec l'âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d'interactions avec les autres et également de cultiver des activités associatives ou sportives par exemple.",
       "textHtml": "<div class=\"text-left\"><p class=\"mb-4 leading-relaxed\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">R</span>alentissement du traitement de l'information, baisse de l'attention et de notre mémorisation à court terme...</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Avec l'âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d'interactions avec les autres et également de cultiver des activités associatives ou sportives par exemple.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q21.png"
+      ],
       "question": "Quel est l'objectif des conseils donnés dans cet article ?",
       "options": {
         "A": "Améliorer les capacités physiques",
@@ -532,7 +574,9 @@
       "points": 21,
       "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit&nbsp;: coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi&nbsp;!</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q22.png"
+      ],
       "question": "Quel est le rôle des participants à cette expérience ?",
       "options": {
         "A": "Effectuer un calcul.",
@@ -556,7 +600,9 @@
       "points": 21,
       "text": "Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman. En vingt ans, il a écrit près de mille cent titres. C'est un touche-à-tout : il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière. Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie. Je me suis lassé de la médecine. Mais j'écris mes romans avec toute la passion que j'avais pour la chirurgie », explique-t-il.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman. En vingt ans, il a écrit près de mille cent titres. C'est un touche-à-tout&nbsp;: il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière. Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie. Je me suis lassé de la médecine. Mais j'écris mes romans avec toute la passion que j'avais pour la chirurgie&nbsp;», explique-t-il.</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q23.png"
+      ],
       "question": "Quelle est la particularité de cet écrivain ?",
       "options": {
         "A": "Il a écrit une œuvre abondante et variée.",
@@ -581,7 +627,9 @@
       "points": 21,
       "text": "Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion des circuits courts.\nCes nouveaux moyens de paiement complémentaires de l'euro se veulent aussi\ndes outils de réappropriation de l'économie locale par les habitants. Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8 leading-relaxed\"><div><p class=\"mb-4\" style=\"text-align: justify;\">Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion des circuits courts.</p><p style=\"text-align: left;\">Ces nouveaux moyens de paiement complémentaires de l'euro se veulent aussi</p></div><div><p class=\"mb-4\" style=\"text-align: justify;\">des outils de réappropriation de l'économie locale par les habitants. Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q24.png"
+      ],
       "question": "Selon cet article, quel intérêt présentent les monnaies locales ?",
       "options": {
         "A": "Elles concurrencent le marché numérique.",
@@ -606,7 +654,9 @@
       "points": 21,
       "text": "Programme d'exception\n« C'est un endroit calme comme un village. La mairie n'est qu'à 200 mètres et, autour, tous les commerces et services dont on peut rêver sont accessibles, sans avoir besoin d'emprunter sa voiture. Inutile d'aller bien loin pour une promenade puisque le parc Étienne est à proximité de la résidence. Qui croirait que nous sommes à quelques minutes seulement de Paris ? »,\nC'est ainsi que l'architecte décrit le lieu où il va construire deux bâtiments modernes cette année.",
       "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic\">Programme d'exception</p><p class=\"leading-relaxed text-left\" style=\"text-align: justify;\">«&nbsp;C'est un endroit calme comme un village. La mairie n'est qu'à 200 mètres et, autour, tous les commerces et services dont on peut rêver sont accessibles, sans avoir besoin d'emprunter sa voiture. Inutile d'aller bien loin pour une promenade puisque le parc Étienne est à proximité de la résidence. Qui croirait que nous sommes à quelques minutes seulement de Paris&nbsp;?&nbsp;»,</p><p class=\"leading-relaxed text-left\" style=\"text-align: justify;\">C'est ainsi que l'architecte décrit le lieu où il va construire deux bâtiments modernes cette année.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q25.png"
+      ],
       "question": "Quelle sera la particularité de ce projet immobilier ?",
       "options": {
         "A": "Il sera éloigné des magasins.",
@@ -630,7 +680,9 @@
       "points": 21,
       "text": "C'est un fait majeur dans l'histoire du français : la France est devenue minoritaire en nombre de locuteurs dans le monde francophone. Ce qui vaut mieux que de faire partie des 2 000 langues qui, par les hasards de l'histoire et des rapports de force, risquent d'avoir disparu d'ici à la fin du siècle. En revanche, nous allons devoir abandonner certaines de nos postures traditionnelles. Et ce pour une raison simple : le français ne dépend pas seulement d'une élite intellectuelle, écrivains, enseignants ou académiciens, mais surtout de ses locuteurs. Aussi la langue va-t-elle nécessairement s'ouvrir davantage. Il semble acquis en tout cas que l'origine de la norme va se déplacer des rives de la Seine au vaste monde, sachant qu'il s'agit là d'un enrichissement et non d'une perte.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">C'est un fait majeur dans l'histoire du français&nbsp;: la France est devenue minoritaire en nombre de locuteurs dans le monde francophone. Ce qui vaut mieux que de faire partie des 2 000 langues qui, par les hasards de l'histoire et des rapports de force, risquent d'avoir disparu d'ici à la fin du siècle. En revanche, nous allons devoir abandonner certaines de nos postures traditionnelles. Et ce pour une raison simple&nbsp;: le français ne dépend pas seulement d'une élite intellectuelle, écrivains, enseignants ou académiciens, mais surtout de ses locuteurs. Aussi la langue va-t-elle nécessairement s'ouvrir davantage. Il semble acquis en tout cas que l'origine de la norme va se déplacer des rives de la Seine au vaste monde, sachant qu'il s'agit là d'un enrichissement et non d'une perte.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q26.png"
+      ],
       "question": "Comment l'auteur voit-il l'évolution du français ?",
       "options": {
         "A": "Elle est dépendante de décisions politiques.",
@@ -655,7 +707,9 @@
       "points": 21,
       "text": "Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe. Maîtriser l'exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c'est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris. Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe. Maîtriser l'exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c'est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris. Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile.</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q27.png"
+      ],
       "question": "Quel est l'objectif de la ville de Paris ?",
       "options": {
         "A": "Améliorer la puissance de la réception.",
@@ -681,7 +735,9 @@
       "points": 21,
       "text": "Initiée dans les années 1960, la bataille contre les mauvaises herbes n'a jamais cessé. Depuis, les sols, en plus d'être labourés à outrance, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines... Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre. Présente sur la couche supérieure de la terre, elle est composée de microbes, d'insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Initiée dans les années 1960, la bataille contre les mauvaises herbes n'a jamais cessé. Depuis, les sols, en plus d'être labourés à outrance, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines... Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre. Présente sur la couche supérieure de la terre, elle est composée de microbes, d'insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q28.png"
+      ],
       "question": "Quel est l'objectif de Claude Bourguignon ?",
       "options": {
         "A": "Démontrer les dégâts des méthodes de culture intensive.",
@@ -705,7 +761,9 @@
       "points": 21,
       "text": "Dans les villes françaises, les arbres ont poussé tout l'hiver ! Insatiables capteurs de CO2, ils sont surtout de puissants climatiseurs. Devant l'urgence, il faudrait en planter partout, dans les moindres interstices. Et vite. Depuis des années, l'Organisation Mondiale de la Santé recommande un verdissement maximum des villes, insistant sur l'action de la nature quant à la réduction potentielle de l'exposition à la pollution de l'air, au bruit et à la chaleur excessive. Mais sur le terrain, la mise en œuvre de tels programmes ne coule pas de source. Le temps des politiques n'est pas le temps de l'arbre. Pour qu'il rende pleinement les services qu'on attend de lui, il lui faut des dizaines d'années, un accès à l'eau, de l'espace, des congénères, un environnement écologique...",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Dans les villes françaises, les arbres ont poussé tout l'hiver&nbsp;! Insatiables capteurs de CO2, ils sont surtout de puissants climatiseurs. Devant l'urgence, il faudrait en planter partout, dans les moindres interstices. Et vite. Depuis des années, l'Organisation Mondiale de la Santé recommande un verdissement maximum des villes, insistant sur l'action de la nature quant à la réduction potentielle de l'exposition à la pollution de l'air, au bruit et à la chaleur excessive. Mais sur le terrain, la mise en œuvre de tels programmes ne coule pas de source. Le temps des politiques n'est pas le temps de l'arbre. Pour qu'il rende pleinement les services qu'on attend de lui, il lui faut des dizaines d'années, un accès à l'eau, de l'espace, des congénères, un environnement écologique...</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q29.png"
+      ],
       "question": "Que pense ce journaliste de l'arborisation des villes ?",
       "options": {
         "A": "Elle a peu d'action sur le dérèglement climatique.",
@@ -727,7 +785,9 @@
       "points": 26,
       "text": "Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.\nDes spécialistes ont voulu le vérifier par une petite expérience. Ils ont demandé à des participants de fermer les yeux et d'écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari. Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.",
       "textHtml": "<div class=\"text-left\"><p class=\"italic font-semibold mb-4\" style=\"text-align: justify;\">Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.</p><p class=\"font-normal\" style=\"text-align: justify;\">Des spécialistes ont voulu le vérifier par une petite expérience. Ils ont demandé à des participants de fermer les yeux et d'écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari. Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q30.png"
+      ],
       "question": "À quelle conclusion aboutit cette expérience ?",
       "options": {
         "A": "Ce sont les violons récents qui sont les plus estimés.",
@@ -751,7 +811,9 @@
       "points": 26,
       "text": "Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports. L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien.\nL’acteur majeur de ce phénomène est l’agriculture, responsable à 80% des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1.6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à sa raréfaction, voire à sa disparition.",
       "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p class=\"mb-4\" style=\"text-align: justify;\">Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports. L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien.</p><p style=\"text-align: justify;\">L’acteur majeur de ce phénomène est l’agriculture, responsable à 80% des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1.6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à sa raréfaction, voire à sa disparition.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q31.png"
+      ],
       "question": "Selon cet article, sur quoi la déforestation a-t-elle un impact ?",
       "options": {
         "A": "Sur l’industrie des bois rares.",
@@ -775,7 +837,9 @@
       "points": 26,
       "text": "Le numérique bouleverse profondément l'enseignement, mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n'existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques.\nL'enseignant est alors celui qui va expliquer qu'il existe plusieurs versions d'une même chose et que savoir, c'est se confronter à l'incertitude et non réciter bêtement des connaissances.",
       "textHtml": "<div class=\"text-left leading-relaxed\"><p class=\"mb-4\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>e numérique bouleverse profondément l'enseignement, mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle&nbsp;: personne ne sait et, nulle part, il n'existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques.</p><p style=\"text-align: justify;\">L'enseignant est alors celui qui va expliquer qu'il existe plusieurs versions d'une même chose et que savoir, c'est se confronter à l'incertitude et non réciter bêtement des connaissances.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q32.png"
+      ],
       "question": "Selon Marcel Gauchet, quel va être le rôle de l'enseignant auprès des élèves ?",
       "options": {
         "A": "Développer leur esprit critique.",
@@ -799,7 +863,9 @@
       "points": 26,
       "text": "« Le programme de mobilité Erasmus n'est plus réservé aux étudiants », explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d'un grand appel d'air. La demande progresse, et l'offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup. Si le programme Erasmus+ pour les enseignants semble\ntrès apprécié de ceux qui y participent, il souffre néanmoins d'un vrai déficit de notoriété. On le découvre souvent par hasard ou à la faveur d'une rencontre. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l'étranger restent complexes à mettre en œuvre car très chronophages.",
       "textHtml": "<div class=\"grid grid-cols-2 gap-8\"><div style=\"padding-right: 1.5rem;\"><p style=\"text-align: justify;\">« Le programme de mobilité Erasmus n'est plus réservé aux étudiants », explique Sophie Roque, enseignante. Peu répandu, le programme Erasmus+ pour les enseignants bénéficie depuis quelques années d'un grand appel d'air. La demande progresse, et l'offre de mobilité aussi. Le système éducatif finlandais et les formations en anglais attirent beaucoup. Si le programme Erasmus+ pour les enseignants semble</p></div><div style=\"border-left: 3px solid #000; padding-left: 1.5rem;\"><p style=\"text-align: justify;\">très apprécié de ceux qui y participent, il souffre néanmoins d'un vrai déficit de notoriété. On le découvre souvent par hasard ou à la faveur d'une rencontre. Franck Le Cars, délégué académique, confirme que le bouche-à-oreille entre enseignants est le meilleur moyen de développer le dispositif. Il souligne également que ces mobilités à l'étranger restent complexes à mettre en œuvre car très chronophages.</p></div></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q33.png"
+      ],
       "question": "Qu'apprend-on sur le programme Erasmus+ ?",
       "options": {
         "A": "Il est méconnu du public visé.",
@@ -824,7 +890,9 @@
       "points": 26,
       "text": "De plus en plus de scientifiques s'intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d'aider les bébés touchés par des troubles. Au-delà, l'ambition est de découvrir les racines de l'intelligence humaine : pourquoi l'homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l'espace.\nPendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n'importe quel animal ou même que les adultes.",
       "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-6\" style=\"text-align: justify;\">De plus en plus de scientifiques s'intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d'aider les bébés touchés par des troubles. Au-delà, l'ambition est de découvrir les racines de l'intelligence humaine&nbsp;: pourquoi l'homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l'espace.</p><p style=\"text-align: justify;\">Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche&nbsp;: le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n'importe quel animal ou même que les adultes.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q34.png"
+      ],
       "question": "Qu'apprend-on sur le cerveau humain ?",
       "options": {
         "A": "Sa structure est identique chez l'homme et l'animal.",
@@ -850,7 +918,9 @@
       "points": 26,
       "text": "Il faut se rendre à l'évidence : le « jour » n'est plus l'unité de temps d'un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille » - perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n'y trouver que ce qu'ils savent déjà.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Il faut se rendre à l'évidence&nbsp;: le «&nbsp;jour&nbsp;» n'est plus l'unité de temps d'un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les «&nbsp;news&nbsp;» des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme «&nbsp;le journal de la veille&nbsp;» - perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n'y trouver que ce qu'ils savent déjà.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q35.png"
+      ],
       "question": "Quelle est la position de l’auteur de l’article ?",
       "options": {
         "A": "Il conteste la fiabilité des sources d’internet.",
@@ -876,7 +946,9 @@
       "points": 33,
       "text": "Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n'y a presque rien d'autre à voir, si l'on balaye d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
       "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Sexistes, les jeux vidéo&nbsp;? Peut-être que oui, peut-être que non. En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n'y a presque rien d'autre à voir, si l'on balaye d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q36.png"
+      ],
       "question": "Quel constat est dressé sur les jeux vidéo ?",
       "options": {
         "A": "La quasi-absence d’héroïnes.",
@@ -901,7 +973,9 @@
       "points": 33,
       "text": "La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.",
       "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du «&nbsp;roman national&nbsp;» français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.</p></div>",
-      "images": [],
+      "images": [
+        "media/serie-27/q37.png"
+      ],
       "question": "Selon l’article, que fait Dominique Barthélemy ?",
       "options": {
         "A": "Il analyse l'établissement d'une dynastie royale.",
@@ -925,7 +999,9 @@
       "points": 33,
       "text": "Le trois-mâts d'exploration La Boudeuse\nva reprendre le large pour une nouvelle\nmission à caractère scientifique.\nLe voilier va mettre le cap en septembre prochain sur l'Amérique du Sud et ses grands fleuves. Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d'État aux Transports et à l'Écologie. Cette « lettre de mission » de la République assigne à l'équipage un audacieux programme concernant la protection de l'environnement.",
       "textHtml": "<div class=\"text-center mb-3\">\n  <p class=\"font-semibold italic mb-2\">Le trois-mâts d'exploration La Boudeuse</p>\n  <p class=\"font-semibold italic mb-2\">va reprendre le large pour une nouvelle</p>\n  <p class=\"font-semibold italic\">mission à caractère scientifique.</p>\n</div>\n<p class=\"text-left mb-2\" style=\"text-align: justify;\">Le voilier va mettre le cap en septembre prochain sur l'Amérique du Sud et ses grands fleuves. Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d'État aux Transports et à l'Écologie. Cette « lettre de mission » de la République assigne à l'équipage un audacieux programme concernant la protection de l'environnement.</p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q38.png"
+      ],
       "question": "Selon l'article, que va faire l'équipage du voilier La Boudeuse ?",
       "options": {
         "A": "Former des scientifiques à la prévention des risques écologiques.",
@@ -950,7 +1026,9 @@
       "points": 33,
       "text": "De plus en plus d'agriculteurs sont la cible d'accusations sévères de la part de leur voisinage ou d'organisations de défense des animaux. La plupart reconnaissent que la critique est légitime et que leurs modes d'exploitation sont perfectibles. Mais, ils sont mis en cause de manière massive et généralisée, ce qui revient à contester en bloc leurs façons de travailler, leur utilité sociale et leur existence. Les jeunes comme les vieux, les prospères comme les plus fragiles, ceux qui ont choisi l'agriculture biologique comme ceux qui sont restés en conventionnel : tous disent souffrir, à des degrés divers, de ce discrédit qui s'ajoute à leurs difficultés habituelles, financières notamment.",
       "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-2\"><span class=\"block mb-2\" style=\"text-align: justify;\">De plus en plus d'agriculteurs sont la cible d'accusations sévères de la part de leur voisinage ou d'organisations de défense des animaux. La plupart reconnaissent que la critique est légitime et que leurs modes d'exploitation sont perfectibles. Mais, ils sont mis en cause de manière massive et généralisée, ce qui revient à contester en bloc leurs façons de travailler, leur utilité sociale et leur existence. Les jeunes comme les vieux, les prospères comme les plus fragiles, ceux qui ont choisi l'agriculture biologique comme ceux qui sont restés en conventionnel : tous disent souffrir, à des degrés divers, de ce discrédit qui s'ajoute à leurs difficultés habituelles, financières notamment.</span></p>",
-      "images": [],
+      "images": [
+        "media/serie-27/q39.png"
+      ],
       "question": "Que répondent les agriculteurs face aux critiques ?",
       "options": {
         "A": "Ils défendent les pratiques traditionnelles.",
