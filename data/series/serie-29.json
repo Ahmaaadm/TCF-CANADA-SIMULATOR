@@ -1,0 +1,972 @@
+{
+  "id": "serie-29",
+  "number": 29,
+  "title": "Série 29",
+  "sourceSlug": "comprehension-ecrite-test-29",
+  "sourceSeriesId": 667,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:39:57.647Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "",
+      "options": {
+        "A": "À un cours de pâtisserie.",
+        "B": "À un déjeuner chez un ami.",
+        "C": "À une fête d’anniversaire.",
+        "D": "À une sortie en discothèque."
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25042,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/583c147378b2844d2e1e0aedb33e832d7de56437a8dbaef38f6b2aa21b9b7fe8.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ? Pourquoi ne pas vivre chez une personne âgée pendant vos études ? Plus d'informations sur jeunes.gouv.fr.",
+      "textHtml": "<div class=\"text-center font-bold leading-relaxed py-8\"><p>Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres&nbsp;? Pourquoi ne pas vivre chez une personne âgée pendant vos études&nbsp;? Plus d'informations sur <span style=\"color:#0ea5e9;text-decoration:underline\">jeunes.gouv.fr</span>.</p></div>",
+      "images": [],
+      "question": "Que propose le site jeunes.gouv.fr ?",
+      "options": {
+        "A": "D’acheter un appartement.",
+        "B": "D’habiter avec quelqu’un.",
+        "C": "De rencontrer ses voisins.",
+        "D": "De visiter son quartier."
+      },
+      "correct": "B",
+      "explanation": "Le texte propose aux étudiants de « vivre chez une personne âgée pendant vos études ». Cela correspond à l’idée d’habiter avec quelqu’un. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Pourquoi ne pas vivre chez une personne âgée pendant vos études ?"
+      ],
+      "source": {
+        "questionId": 22155,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/29a72f674e1f3f768bafbb874a2832f617d1acb26456d751d872c8bb30ebd728.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Chers élèves,\nAttention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30. M. Rutherford vous attendra dans la même salle.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-4\">Chers élèves,</p><p style=\"text-align: justify;\">Attention&nbsp;! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30. M. Rutherford vous attendra dans la même salle.</p></div>",
+      "images": [],
+      "question": "Qu’est-ce qui est annoncé ?",
+      "options": {
+        "A": "Un changement de lieu.",
+        "B": "Un nouvel horaire.",
+        "C": "Une absence de professeur.",
+        "D": "Une rencontre entre étudiants."
+      },
+      "correct": "B",
+      "explanation": "Le texte annonce que les cours d’anglais ne commenceront plus à 10 h 30 mais à 12 h 30, dans la même salle. Il s’agit donc d’un changement d’horaire.",
+      "justificationQuotes": [
+        "Attention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30."
+      ],
+      "source": {
+        "questionId": 22156,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/be8c80a0e70fd3ab91cd9443e54a43f8978762deec2f40c909f329439331f9f8.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut à tous,\nCaroline déménage dans deux semaines à Genève. Elle organise une fête pour son départ.\nVous êtes d'accord pour lui offrir un bouquet de fleurs ?\nJ'attends votre réponse,\nPatrice",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold\">Salut à tous,</p><p>Caroline déménage dans deux semaines à Genève. Elle organise une fête pour son départ.</p><p>Vous êtes d'accord pour lui offrir un bouquet de fleurs&nbsp;?</p><p>J'attends votre réponse,</p><p class=\"font-semibold\">Patrice</p></div>",
+      "images": [],
+      "question": "Que propose Patrice ?",
+      "options": {
+        "A": "A. D’acheter un cadeau.",
+        "B": "D’aider leur amie.",
+        "C": "D’inviter des copains.",
+        "D": "De partir en vacances."
+      },
+      "correct": "A",
+      "explanation": "Patrice demande si les autres sont d’accord pour offrir à Caroline « un bouquet de fleurs ». Il propose donc d’acheter un cadeau. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Vous êtes d'accord pour lui offrir un bouquet de fleurs ?"
+      ],
+      "source": {
+        "questionId": 22157,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a12f082e9941b33fed1f14dbe67f50d557b650f56526d000d21d8f00cd59d090.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Paul,\nJe t’écris du Canada. J’ai rencontré un étudiant mexicain.\nJe suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup !\nEn juin, nous suivons ensemble une formation en Italie.\nJe t’appelle bientôt.\nBisous,\nElsa",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold\">Salut Paul,</p><p>Je t’écris du Canada. J’ai rencontré un étudiant mexicain.</p><p>Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup&nbsp;!</p><p>En juin, nous suivons ensemble une formation en Italie.</p><p>Je t’appelle bientôt.</p><div class=\"space-y-2 pt-2\"><p>Bisous,</p><p class=\"font-semibold\">Elsa</p></div></div>",
+      "images": [],
+      "question": "Quelle est la nationalité d’Elsa ?",
+      "options": {
+        "A": "Canadienne",
+        "B": "Espagnole",
+        "C": "Italienne",
+        "D": "Mexicaine"
+      },
+      "correct": "B",
+      "explanation": "Elsa dit : « Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup ». Cela montre que sa langue est l’espagnol et qu’elle vient d’Espagne. La bonne réponse est donc B. Espagnole.",
+      "justificationQuotes": [
+        "Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup !"
+      ],
+      "source": {
+        "questionId": 22158,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0fe7afcfca5f2335417fb001acdefbbd6aec52a432510005cd0b4b6aff40d15e.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Samira.\nLa fête du cinéma commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche. Réponds-moi vite !\nLali",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-normal\">Salut Samira.</p><p style=\"text-align: justify;\">La fête du cinéma commence samedi prochain, ça t’intéresse&nbsp;? Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche. Réponds-moi vite&nbsp;!</p><p class=\"font-bold\">Lali</p></div>",
+      "images": [],
+      "question": "Que veut faire Lali ?",
+      "options": {
+        "A": "Aller à un anniversaire.",
+        "B": "Dîner avec son amie.",
+        "C": "Partir en week-end.",
+        "D": "Regarder des films."
+      },
+      "correct": "D",
+      "explanation": "Lali parle de « la fête du cinéma » et propose de choisir ce qu’elles iront voir samedi ou dimanche. Elle veut donc aller voir des films.",
+      "justificationQuotes": [
+        "La fête du cinéma commence samedi prochain, ça t’intéresse ?",
+        "Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche."
+      ],
+      "source": {
+        "questionId": 22159,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9ad337759068581fcdfa2c6492ce7a020be7bbf5b001d2dbb49dabbdc25070f8.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "L’association des Bretons vous offre une « Soirée musicale irlandaise », vendredi 10 novembre à 20 h 30. À la fin du spectacle, une vente de boissons sera organisée et vous pourrez goûter des spécialités d’Irlande.",
+      "textHtml": "<div class=\"text-left\"><p style=\"text-align: justify;\">L’association des Bretons vous offre une <span class=\"font-bold\">«&nbsp;Soirée musicale irlandaise&nbsp;»</span>, vendredi 10 novembre à 20 h 30. À la fin du spectacle, une vente de boissons sera organisée et vous pourrez goûter des spécialités d’Irlande.</p></div>",
+      "images": [],
+      "question": "Qu’est-ce que propose cette association ?",
+      "options": {
+        "A": "Un concert gratuit",
+        "B": "Un concours de chant",
+        "C": "Un concours de cuisine",
+        "D": "Un voyage à l’étranger"
+      },
+      "correct": "A",
+      "explanation": "Le texte indique que l’association « vous offre une Soirée musicale irlandaise », donc elle propose un spectacle/concert. Les autres options (concours, voyage) ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "L’association des Bretons vous offre une « Soirée musicale irlandaise », vendredi 10 novembre à 20 h 30."
+      ],
+      "source": {
+        "questionId": 22160,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ff6a29b9736273e7fbf44977da211b2d0c2c7b9ef68d0e6abe364ac775654127.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Devenez reporter pour le mensuel de notre ville !\nEnvoyez-nous votre article sur les thèmes suivants : vie du quartier, sport, cuisine, poésie…\nS'il est sélectionné, il sera publié le mois prochain.\nNotre contact : publications@nanterre.fr",
+      "textHtml": "<div class=\"text-left space-y-6\"><p class=\"font-bold\">Devenez reporter pour le mensuel de notre ville&nbsp;!</p><p style=\"text-align: justify;\">Envoyez-nous votre article sur les thèmes suivants&nbsp;: vie du quartier, sport, cuisine, poésie…</p><p style=\"text-align: justify;\">S'il est sélectionné, il sera publié le mois prochain.</p><p>Notre contact&nbsp;: <span class=\"font-bold\" style=\"color:#0ea5e9;text-decoration:underline\">publications@nanterre.fr</span></p></div>",
+      "images": [],
+      "question": "Qui a écrit cette proposition ?",
+      "options": {
+        "A": "Un journal.",
+        "B": "Un restaurant.",
+        "C": "Une association.",
+        "D": "Une école."
+      },
+      "correct": "A",
+      "explanation": "L’annonce dit : « Devenez reporter pour le mensuel de notre ville » et propose d’envoyer un article pour qu’il soit publié. Cela correspond à un journal, pas à un restaurant, une association ou une école.",
+      "justificationQuotes": [
+        "Devenez reporter pour le mensuel de notre ville !",
+        "S'il est sélectionné, il sera publié le mois prochain."
+      ],
+      "source": {
+        "questionId": 22161,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a0ed6d6798e64c0d4c7fb5f3cbba31bccd91a166e73f0ccb32f3ee401c3861ac.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "De : René Duroc\nÀ : Louise Armand\nObjet : M. Lambera\nMessage :\nSalut Louise !\nJ’ai bien reçu ton mot, pas de problème. On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.\nCordialement,\nRené Duroc.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">De :</span> René Duroc</p>\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">À :</span> Louise Armand</p>\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Objet :</span> M. Lambera</p>\n  <div class=\"space-y-4\">\n    <p class=\"font-bold\" style=\"text-align: justify;\">Message :</p>\n    <p style=\"text-align: justify;\">Salut Louise !</p>\n    <p style=\"text-align: justify;\">J’ai bien reçu ton mot, pas de problème. On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.</p>\n    <p style=\"text-align: justify;\">Cordialement,</p>\n    <p class=\"font-bold\" style=\"text-align: justify;\">René Duroc.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Pourquoi est-ce que René Duroc écrit à Louise ?",
+      "options": {
+        "A": "Il accepte de l’aider.",
+        "B": "Il cherche une information.",
+        "C": "Il l’invite à déjeuner.",
+        "D": "Il organise un entretien."
+      },
+      "correct": "A",
+      "explanation": "René écrit à Louise pour lui dire qu’il a bien reçu son message et qu’ils pourront vérifier ensemble le dossier de M. Lambera avant son rendez-vous. Il accepte donc de l’aider. L’option C mentionne midi à la cantine, mais ce n’est pas une invitation à déjeuner, seulement un moment pour en reparler.",
+      "justificationQuotes": [
+        "On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur."
+      ],
+      "source": {
+        "questionId": 22162,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/14aad2dbfab619cc4265101e673851baf8ab49ce5dcb79ff932adc9aef467a90.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "L’école Jean Monnet organise sa « Journée portes ouvertes » samedi prochain, de 9 h 00 à 16 h 00. Tous les parents d'élèves sont invités.\nCe sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions.\nLa direction de l’école J. Monnet",
+      "textHtml": "<div class=\"text-left space-y-6\"><p style=\"text-align: justify;\">L’école Jean Monnet organise sa «&nbsp;<span class=\"font-bold\">Journée portes ouvertes</span>&nbsp;» samedi prochain, de <span class=\"font-bold\">9 h 00 à 16 h 00</span>. Tous les parents d'élèves sont invités.</p><p style=\"text-align: justify;\">Ce sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions.</p><p class=\"font-bold\">La direction de l’école J. Monnet</p></div>",
+      "images": [],
+      "question": "Que pourront faire les parents pendant cette journée ?",
+      "options": {
+        "A": "Dialoguer avec le personnel enseignant.",
+        "B": "Écouter une présentation du directeur.",
+        "C": "Participer à une conférence sur l’éducation.",
+        "D": "Répondre à un questionnaire sur les cours."
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que cette journée sera « l’occasion de rencontrer les professeurs et l’équipe administrative » pour poser des questions. Les parents pourront donc dialoguer avec le personnel enseignant. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ce sera l’occasion de rencontrer les professeurs et l’équipe administrative qui se tient prête à répondre à vos questions."
+      ],
+      "source": {
+        "questionId": 22163,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/969aeb29526fbc60819957c27ab6d1f91181fb7dde7f23fb8cb0951eec2e0f2c.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Aux habitants de la résidence\nLes Lilas\nLe gestionnaire de la résidence rappelle aux habitants que les travaux prévus dans le logement de Madame BERTRAND commenceront le 15 avril. Afin que les ouvriers de l'entreprise puissent travailler facilement, il vous est demandé de garer vos voitures sur l'aire de stationnement installée de l'autre côté de la rue pendant la durée des travaux. Vous ne devez en aucun cas laisser vos véhicules devant l'entrée de la résidence.\nNous vous remercions de votre compréhension.",
+      "textHtml": "<div class=\"border-4 border-black px-6 py-4 text-center mb-4\"><p class=\"font-bold italic mb-2\">Aux habitants de la résidence</p><p class=\"font-bold italic\">Les Lilas</p></div><div class=\"text-left\"><p style=\"text-align: justify;\">Le gestionnaire de la résidence rappelle aux habitants que les travaux prévus dans le logement de Madame BERTRAND commenceront le <span class=\"font-bold italic\">15 avril.</span> Afin que les ouvriers de l'entreprise puissent travailler facilement, il vous est demandé de garer vos voitures sur l'aire de stationnement installée de l'autre côté de la rue pendant la durée des travaux. Vous ne devez en aucun cas laisser vos véhicules devant l'entrée de la résidence.</p><p class=\"font-bold italic pt-2\">Nous vous remercions de votre compréhension.</p></div>",
+      "images": [],
+      "question": "Qu'annonce ce courrier aux habitants de la résidence ?",
+      "options": {
+        "A": "L'agrandissement d'un parking.",
+        "B": "La modernisation d'un bâtiment.",
+        "C": "La transformation d'un logement.",
+        "D": "Le déménagement d'une locataire."
+      },
+      "correct": "C",
+      "explanation": "Le courrier informe les habitants que des travaux vont commencer dans le logement de Madame Bertrand à partir du 15 avril. Il s’agit donc de travaux dans un logement, ce qui correspond à sa transformation. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Le gestionnaire de la résidence rappelle aux habitants que les travaux prévus dans le logement de Madame BERTRAND commenceront le 15 avril."
+      ],
+      "source": {
+        "questionId": 22164,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f8562ed89cd373b49abaf56cd20d17d0f0dc3595033796a1195dadd624f88969.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d'activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous <span class=\"font-semibold italic\">«&nbsp;Avenir Jeunesse&nbsp;»</span>. Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d'activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.</p>",
+      "images": [],
+      "question": "Quel était le but de l'événement « Avenir Jeunesse » ?",
+      "options": {
+        "A": "Accueillir les étudiants étrangers.",
+        "B": "Faciliter la recherche d’emploi.",
+        "C": "Préparer la rentrée universitaire.",
+        "D": "Présenter de nouvelles formations."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’objectif était de « favoriser la rencontre entre les entreprises qui recrutent et les élèves », avec possibilité de se renseigner et de déposer sa candidature. Cela correspond à faciliter la recherche d’emploi.",
+      "justificationQuotes": [
+        "Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.",
+        "Ces derniers ont pu se renseigner sur les différents secteurs d'activité et déposer leur candidature pour les postes qui les intéressent."
+      ],
+      "source": {
+        "questionId": 22165,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/32b4f13109ea9f44dee7ffbefbfa66cded3145d3305fbc64ab17e8d2df3bbdf7.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Un salon automobile est un lieu de rêve, mais pas le salon de cette année.\nVoici mon classement des modèles les plus laids :\n• La V210 : un aspirateur sur quatre roues.\n• La Tata Aria : pas chère, mais pas belle non plus.\n• Le cabriolet Aurus : plus large que haut.\nVivement l'année prochaine !",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p>Un salon automobile est un lieu de rêve, mais pas le salon de cette année.</p><p>Voici mon classement des modèles les plus laids&nbsp;:</p><ol class=\"space-y-6 font-semibold\" style=\"list-style-type: decimal; list-style-position: inside; padding-left: 0;\"><li style=\"display: list-item;\"><span class=\"italic\">La V210</span> <span class=\"font-normal not-italic\">: un aspirateur sur quatre roues.</span></li><li style=\"display: list-item;\"><span class=\"italic\">La Tata Aria</span> <span class=\"font-normal not-italic\">: pas chère, mais pas belle non plus.</span></li><li style=\"display: list-item;\"><span class=\"italic\">Le cabriolet Aurus</span> <span class=\"font-normal not-italic\">: plus large que haut.</span></li></ol><p>Vivement l'année prochaine&nbsp;!</p></div>",
+      "images": [],
+      "question": "Quel est le problème de ces voitures ?",
+      "options": {
+        "A": "Leur couleur",
+        "B": "Leur forme",
+        "C": "Leur prix",
+        "D": "Leur taille"
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte critique l’apparence des voitures : « les plus laids », « un aspirateur sur quatre roues », « pas belle », « plus large que haut ». Le problème principal est donc leur forme.",
+      "justificationQuotes": [
+        "Voici mon classement des modèles les plus laids :",
+        "La V210 : un aspirateur sur quatre roues.",
+        "Le cabriolet Aurus : plus large que haut."
+      ],
+      "source": {
+        "questionId": 22166,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/31721792642530cf65f991c0a3b9df89ab8c9e41fc039006c0052e53ef497f8c.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Martine,\nC'est d'accord, nous pouvons faire une fête chez moi samedi prochain. Il y aura 15 personnes. C'est dommage, Ali ne peut pas venir, il est parti à la montagne. Est-ce que tu peux acheter les boissons ? Je m'occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.\nMerci, à samedi.\nRomuald,",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-4\">Martine,</p><p class=\"mb-4\" style=\"text-align: justify;\">C'est d'accord, nous pouvons faire une fête chez moi samedi prochain. Il y aura 15 personnes. C'est dommage, Ali ne peut pas venir, il est parti à la montagne. Est-ce que tu peux acheter les boissons&nbsp;? Je m'occupe des desserts. Viens vers 19 heures, les autres arriveront à partir de 20 heures.</p><p class=\"mb-4\">Merci, à samedi.</p><p class=\"font-bold italic\">Romuald,</p></div>",
+      "images": [],
+      "question": "Que doit faire Martine ?",
+      "options": {
+        "A": "Apporter à boire.",
+        "B": "Préparer un gâteau.",
+        "C": "Contacter un ami.",
+        "D": "Animer la soirée."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « Est-ce que tu peux acheter les boissons ? Je m'occupe des desserts. » Martine doit donc apporter/acheter à boire. La bonne réponse est A.",
+      "justificationQuotes": [
+        "Est-ce que tu peux acheter les boissons ?"
+      ],
+      "source": {
+        "questionId": 22167,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/809f33ec1dd9d4373c6b3c1089a243071172b676b5ffa2b6994a4889fef5d596.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous pensez qu'il est un peu fou de partir en bateau avec des enfants ? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d'une croisière par an. « Des vacances où on déconnecte à l'instant même où on pose le pied sur le pont », dit Clément. « Une vie en contact permanent avec la nature, l'océan, les côtes sauvages, les dauphins... » rajoute Marine.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Vous pensez qu'il est un peu fou de partir en bateau avec des enfants&nbsp;? Clément, Marine et leurs deux filles de six et deux ans devraient vous inspirer. Tous les quatre ou à plusieurs familles, ils maintiennent le rythme d'une croisière par an. «&nbsp;Des vacances où on déconnecte à l'instant même où on pose le pied sur le pont&nbsp;», dit Clément. «&nbsp;Une vie en contact permanent avec la nature, l'océan, les côtes sauvages, les dauphins...&nbsp;» rajoute Marine.</p></div>",
+      "images": [],
+      "question": "Selon Marine et Clément, que permettent des vacances en bateau ?",
+      "options": {
+        "A": "De faire du sport et de rencontrer des personnes.",
+        "B": "De nager régulièrement et de manger du poisson.",
+        "C": "De se reposer et de découvrir le milieu marin.",
+        "D": "De vivre au calme et de se retrouver en famille."
+      },
+      "correct": "C",
+      "explanation": "L’option C est la meilleure. Clément parle de « déconnecter à l’instant même », ce qui évoque le repos, et Marine insiste sur le contact avec « la nature, l’océan, les côtes sauvages, les dauphins », donc la découverte du milieu marin. Les autres options ajoutent des idées non mentionnées dans le texte.",
+      "justificationQuotes": [
+        "« Des vacances où on déconnecte à l'instant même où on pose le pied sur le pont », dit Clément.",
+        "« Une vie en contact permanent avec la nature, l'océan, les côtes sauvages, les dauphins... » rajoute Marine."
+      ],
+      "source": {
+        "questionId": 22168,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/43352a30933ecb46c481c08b10ff14b416c142ec38baff4845e36face20d2329.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "C'est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, c'est le salon bio le plus important en Europe.\nPourtant, si l'Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n'est pas championne en la matière !\nL'année dernière, l'agriculture biologique concernait seulement 4 % de la production française... On parle toujours plus du bio qu'on ne le consomme.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">C'est en France que se tient le salon du raisin biologique. Avec 600 professionnels venus de quarante pays, c'est le salon bio le plus important en Europe.</p><p style=\"text-align: justify;\">Pourtant, si l'Europe produit la plus grande part de raisin bio, avec 88&nbsp;% des surfaces biologiques dans le monde, la France n'est pas championne en la matière&nbsp;!</p><p style=\"text-align: justify;\">L'année dernière, l'agriculture biologique concernait seulement 4&nbsp;% de la production française... On parle toujours plus du bio qu'on ne le consomme.</p></div>",
+      "images": [],
+      "question": "Quelle est la situation du marché français dans la culture du raisin biologique ?",
+      "options": {
+        "A": "La France compte de nombreux producteurs qui exportent peu.",
+        "B": "La France demeure une petite productrice sur le plan européen.",
+        "C": "La France fournit une part importante de la production mondiale.",
+        "D": "La France parvient tout juste à répondre à sa demande nationale."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la France « n'est pas championne » et que l'agriculture biologique ne concernait que 4 % de la production française. Cela montre une place relativement modeste. L’option B est donc la plus conforme au texte.",
+      "justificationQuotes": [
+        "Pourtant, si l'Europe produit la plus grande part de raisin bio, avec 88 % des surfaces biologiques dans le monde, la France n'est pas championne en la matière !",
+        "L'année dernière, l'agriculture biologique concernait seulement 4 % de la production française..."
+      ],
+      "source": {
+        "questionId": 22169,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b06857c9e8bc38737f81df2d385e8a29fc692e6f85d349ef146ce2bae4454041.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous n'avez plus le courage d'ouvrir un magazine, vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports...\nAlors, retrouvez le plaisir de la lecture différemment. Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens. Vous suivez ainsi l'actualité et vous continuez à vous informer. Retrouvez nos offres sur notre site Internet.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-4\" style=\"text-align: justify;\">Vous n'avez plus le courage d'ouvrir un magazine, vous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports...</p><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">A</span>lors, retrouvez le plaisir de la lecture différemment. Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens. Vous suivez ainsi l'actualité et vous continuez à vous informer. Retrouvez nos offres sur notre site Internet.</p></div>",
+      "images": [],
+      "question": "Que propose cet éditeur ?",
+      "options": {
+        "A": "Des enregistrements sonores d'articles de journaux.",
+        "B": "Des extraits choisis de romans classiques",
+        "C": "Des publications résumées de contenus de sites web.",
+        "D": "Des sélections de répliques de théâtres célèbres"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que « Socrate Éditions transforme la presse écrite en presse audio ». Cela correspond à des enregistrements sonores d’articles de journaux. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Socrate Éditions transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens."
+      ],
+      "source": {
+        "questionId": 22170,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9159499924b83c646612632fc6dfb1124bd4e88a876d1da6bdbd1e047c660079.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "RAPPEL\nPour un tri efficace des ordures, ne jetez dans les poubelles jaunes que les petits cartons tels que paquets de céréales ou de produits laitiers. Les couvercles de ces poubelles ont un trou de la taille des cartons et ne peuvent pas être ouverts complètement, afin d'éviter le mélange des ordures. Les gros cartons vont avec les ordures ménagères. Les poubelles sont vidées tous les mardis.",
+      "textHtml": "<div class=\"text-center font-bold mb-4\" style=\"text-align: justify;\">RAPPEL</div><div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Pour un tri efficace des ordures, ne jetez dans les poubelles jaunes que les petits cartons tels que paquets de céréales ou de produits laitiers. Les couvercles de ces poubelles ont un trou de la taille des cartons et ne peuvent pas être ouverts complètement, afin d'éviter le mélange des ordures. Les gros cartons vont avec les ordures ménagères. Les poubelles sont vidées tous les mardis.</p></div>",
+      "images": [],
+      "question": "À quoi faut-il faire attention en triant les déchets ?",
+      "options": {
+        "A": "À leur couleur.",
+        "B": "À leur dimension.",
+        "C": "À leur emballage.",
+        "D": "À leur quantité."
+      },
+      "correct": "B",
+      "explanation": "Le texte précise qu’il faut mettre seulement les petits cartons dans les poubelles jaunes, tandis que les gros cartons vont avec les ordures ménagères. Il faut donc faire attention à la dimension des déchets.",
+      "justificationQuotes": [
+        "Pour un tri efficace des ordures, ne jetez dans les poubelles jaunes que les petits cartons tels que paquets de céréales ou de produits laitiers.",
+        "Les gros cartons vont avec les ordures ménagères."
+      ],
+      "source": {
+        "questionId": 22171,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8701b307a3c86c8941e9cd4c1d000078c065e0f96d47427a3896598123b00735.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Recherche de partenaire pour un projet collaboratif par Internet.\nPour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.\nTitre Comparaison des constellations entre les hémisphères nord et sud\nPersonne responsable Sandrine Grun\nAdresse électronique sandrine.grun@collegerenoir.fr\nPays d'origine France\nDomaine concerné astronomie/sciences de l'espace\nDescription un groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires. Ces élèves recherchent un groupe d'élèves situé dans l'hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.",
+      "textHtml": "<div class=\"text-left space-y-4\"><p class=\"font-semibold italic\">Recherche de partenaire pour un projet collaboratif par Internet.</p><p style=\"text-align: justify;\">Pour inscrire votre classe à ce projet, communiquez directement avec la personne responsable ou suivez la consigne indiquée, selon le cas.</p><p><span class=\"font-semibold italic\">Titre</span> <span class=\"font-semibold italic\">Comparaison des constellations entre les hémisphères nord et sud</span></p><p><span class=\"font-semibold italic\">Personne responsable</span> Sandrine Grun</p><p><span class=\"font-semibold italic\">Adresse électronique</span> <span style=\"color:#0ea5e9;text-decoration:underline\">sandrine.grun@collegerenoir.fr</span></p><p><span class=\"font-semibold italic\">Pays d'origine</span> France</p><p><span class=\"font-semibold italic\">Domaine concerné</span> astronomie/sciences de l'espace</p><p style=\"text-align: justify;\">Description un groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires. Ces élèves recherchent un groupe d'élèves situé dans l'hémisphère sud, parlant français. Ils voudraient commencer le projet entre élèves à la rentrée de septembre. Mais le travail entre professeurs pourrait commencer avant.</p></div>",
+      "images": [],
+      "question": "En quoi consiste le projet décrit dans cette annonce ?",
+      "options": {
+        "A": "Participer à un concours international d'astronomie.",
+        "B": "Réaliser une étude d'observation des astres.",
+        "C": "Se joindre à une formation d'enseignants en sciences.",
+        "D": "Suivre un cours de rattrapage en sciences physiques."
+      },
+      "correct": "B",
+      "explanation": "Le projet consiste à comparer les constellations des hémisphères nord et sud et à étudier leur histoire, dans le cadre de l’astronomie. L’option B est la plus proche. Les autres options parlent d’un concours, d’une formation d’enseignants ou d’un cours de rattrapage, ce qui n’apparaît pas dans le texte.",
+      "justificationQuotes": [
+        "Description un groupe d'élèves participant à un atelier d'astronomie avec leur professeur de sciences physiques souhaiterait comparer les constellations des hémisphères nord et sud et étudier leurs histoires."
+      ],
+      "source": {
+        "questionId": 22172,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/706e8116294e330367f1c5f9268a7394e26ba677554175306b838a5639c4cff3.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "De : Camping << Les Barques >>\nÀ : Madame Baril\nObjet : Réservation\nMadame,\nSuite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.\nMerci de confirmer rapidement votre venue.\nJe vous rappelle que les réservations se font uniquement par Internet.\nCordialement,\nLa direction du camping << Les Barques >>",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p><span class=\"font-bold\">De&nbsp;:</span> Camping &lt;&lt; Les Barques &gt;&gt;</p><p><span class=\"font-bold\">À&nbsp;:</span> Madame Baril</p><p><span class=\"font-bold\">Objet&nbsp;:</span> Réservation</p><p class=\"font-bold\">Madame,</p><p style=\"text-align: justify;\">Suite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.</p><p style=\"text-align: justify;\">Merci de confirmer rapidement votre venue.</p><p style=\"text-align: justify;\">Je vous rappelle que les réservations se font uniquement par Internet.</p><p>Cordialement,</p><p class=\"font-bold\">La direction du camping &lt;&lt; Les Barques &gt;&gt;</p></div>",
+      "images": [],
+      "question": "Que doit faire madame Baril ?",
+      "options": {
+        "A": "Envoyer un courriel.",
+        "B": "Payer sa réservation.",
+        "C": "Refaire une demande.",
+        "D": "Téléphoner à la direction."
+      },
+      "correct": "A",
+      "explanation": "Le message demande à Madame Baril de confirmer rapidement sa venue et précise que les réservations se font uniquement par Internet. Parmi les options proposées, envoyer un courriel est la réponse la plus correcte.",
+      "justificationQuotes": [
+        "Je vous rappelle que les réservations se font uniquement par Internet."
+      ],
+      "source": {
+        "questionId": 22173,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9adb1d2c2d02bd3221f9637d25446211c392dcb320e9fd3bc915c34a05356738.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Théo, la poupée « inter-affective ». Théo a deux ans. Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d'électronique et de capteurs pour interagir avec l'enfant. Ainsi, Théo dort lorsqu'il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. Sa voix numérisée est d'un naturel confondant. Surtout, il s'adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.",
+      "textHtml": "<div class=\"text-left\"><p style=\"text-align: justify;\"><span class=\"font-bold italic\">Théo, la poupée «&nbsp;inter-affective&nbsp;».</span> <span class=\"font-normal\">Théo a deux ans.</span> Il mesure 52 cm et communique spontanément avec sa maman. Lancé par Berchet, ce robot est bourré d'électronique et de capteurs pour interagir avec l'enfant. Ainsi, Théo dort lorsqu'il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. Sa voix numérisée est d'un naturel confondant. Surtout, il s'adapte aux capacités de jeux de chaque enfant&nbsp;: plus il manifestera son désir de jouer, plus le jouet sera réactif.</p></div>",
+      "images": [],
+      "question": "La voix numérisée de Théo est d'un « naturel confondant », ce qui signifie qu'elle",
+      "options": {
+        "A": "A un timbre qui n’existe pas naturellement",
+        "B": "Se confond avec la voix de l’enfant qui joue",
+        "C": "Enregistre et reproduit les voix entendues",
+        "D": "imite à la perfection la voix d'un enfant."
+      },
+      "correct": "D",
+      "explanation": "L’expression « d’un naturel confondant » signifie que la voix paraît très naturelle, presque impossible à distinguer d’une vraie voix d’enfant. L’option D correspond le mieux à cette idée. Les autres options ne sont pas indiquées par le texte.",
+      "justificationQuotes": [
+        "Sa voix numérisée est d'un naturel confondant."
+      ],
+      "source": {
+        "questionId": 22174,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ccfd1b7cb769bdd6eb8bc36f1e29ad95420a323496afbd3fa2fd17bdf35f380c.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "La décision du gouvernement d'abattre 40 loups a fait grincer les dents d'un grand nombre d'organisations non gouvernementales. L'espèce est en effet sur la liste rouge des animaux en voie d'extinction de l'Office National de la Chasse et de la Faune Sauvage. Selon une étude scientifique récente, la disparition du loup dans le parc de Yellowstone aux États-Unis a perturbé tout un écosystème. Certaines espèces consommatrices d'arbres et d'arbustes que le canidé chassait ont proliféré au point de menacer la végétation. De surcroît, le loup aurait d'autres bienfaits : prédateur opportuniste, il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu'il traque.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>a décision du gouvernement d'abattre 40 loups a fait grincer les dents d'un grand nombre d'organisations non gouvernementales. L'espèce est en effet sur la liste rouge des animaux en voie d'extinction de l'Office National de la Chasse et de la Faune Sauvage. Selon une étude scientifique récente, la disparition du loup dans le parc de Yellowstone aux États-Unis a perturbé tout un écosystème. Certaines espèces consommatrices d'arbres et d'arbustes que le canidé chassait ont proliféré au point de menacer la végétation. De surcroît, le loup aurait d'autres bienfaits&nbsp;: prédateur opportuniste, il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu'il traque.</p></div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les loups ?",
+      "options": {
+        "A": "Ils ont de moins en moins d'espace naturel.",
+        "B": "Ils permettent de protéger la biodiversité.",
+        "C": "Ils représentent un danger exagéré.",
+        "D": "Ils sont décimés par la maladie."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que la disparition du loup perturbe l’écosystème, menace la végétation et que le loup favorise la vigueur des espèces en éliminant les proies les plus fragiles. On apprend donc qu’il aide à protéger l’équilibre naturel et la biodiversité. La bonne réponse est B.",
+      "justificationQuotes": [
+        "Selon une étude scientifique récente, la disparition du loup dans le parc de Yellowstone aux États-Unis a perturbé tout un écosystème.",
+        "Certaines espèces consommatrices d'arbres et d'arbustes que le canidé chassait ont proliféré au point de menacer la végétation.",
+        "De surcroît, le loup aurait d'autres bienfaits : prédateur opportuniste, il cible les proies les plus fragiles ou en mauvaise santé favorisant ainsi la vigueur des espèces qu'il traque."
+      ],
+      "source": {
+        "questionId": 22175,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/87e4b4b1fe430a7fadce3ca1657f6e70a3268490cfb8af918363934b6ac2a337.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquaient dans la navigation marchande ou la Royale. Et les femmes, restées seules sur l’île, labouraient la terre.\n« Qui voit Ouessant voit son sang », prétend le dicton marin.\nLa légende populaire a doté d’une sinistre réputation cette « île d’épouvante », qui faisait trembler les capitaines tant les tempêtes y sont violentes, les eaux traîtresses et les écueils sournois.\nPour protéger les côtes, furent institués les fameux rails au large d’Ouessant. Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes.\nEt fort heureusement, la carte des naufrages a perdu de son actualité.",
+      "textHtml": "<div class=\"text-left font-normal space-y-6\"><p style=\"text-align: justify;\">Marins au long cours depuis le XVIIIe siècle, les hommes d’Ouessant embarquaient dans la navigation marchande ou la Royale. Et les femmes, restées seules sur l’île, labouraient la terre.</p><p style=\"text-align: justify;\">«&nbsp;Qui voit Ouessant voit son sang&nbsp;», prétend le dicton marin.</p><p style=\"text-align: justify;\">La légende populaire a doté d’une sinistre réputation cette «&nbsp;île d’épouvante&nbsp;», qui faisait trembler les capitaines tant les tempêtes y sont violentes, les eaux traîtresses et les écueils sournois.</p><p style=\"text-align: justify;\">Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant. Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes.</p><p style=\"text-align: justify;\">Et fort heureusement, la carte des naufrages a perdu de son actualité.</p></div>",
+      "images": [],
+      "question": "À quelle évolution le texte fait-il référence ?",
+      "options": {
+        "A": "Le nombre de courants dangereux a diminué.",
+        "B": "La cartographie moderne a progressé.",
+        "C": "Le guidage des navires s’est modernisé.",
+        "D": "Le métier de marin a disparu."
+      },
+      "correct": "C",
+      "explanation": "Le texte évoque la mise en place des « rails » maritimes et de la « tour-radar » construite au début des années 80 pour surveiller ces routes. Cela renvoie à une modernisation du guidage et de la surveillance des navires. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Pour protéger les côtes, furent institués les fameux rails au large d’Ouessant.",
+        "Édifiée au début des années 80, la tour-radar assure la surveillance de ces autoroutes maritimes."
+      ],
+      "source": {
+        "questionId": 22176,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2b338827fbbb003aebe66fe5aa19dd7ac10c4b71d859fb6d77e0b36f1b7097f1.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion des circuits courts. Ces nouveaux moyens de paiement complémentaires de l'euro se veulent aussi des outils de réappropriation de l'économie locale par les habitants. Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Plus de trente monnaies locales circulent en France, la plupart sont créées et pilotées par des groupes de citoyens. En version papier ou exclusivement numériques, elles dessinent une nouvelle carte économique des villes, fondée sur le développement local des entreprises et la promotion des circuits courts. Ces nouveaux moyens de paiement complémentaires de l'euro se veulent aussi des outils de réappropriation de l'économie locale par les habitants. Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques. Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète.</p></div>",
+      "images": [],
+      "question": "Selon cet article, quel intérêt présentent les monnaies locales ?",
+      "options": {
+        "A": "Elles concurrencent le marché numérique.",
+        "B": "Elles contribuent à protéger l'environnement.",
+        "C": "Elles favorisent l'épargne des citoyens.",
+        "D": "Elles sécurisent les modes de paiement."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que les monnaies locales encouragent des comportements plus écologiques et orientent les consommateurs vers des acteurs plus respectueux de la planète. Cela correspond à l’idée qu’elles contribuent à protéger l’environnement. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Si leurs effets sur l'environnement sont moins mesurables que les impacts économiques et sociaux, les monnaies locales restent des outils intéressants pour encourager l'adoption de comportements plus écologiques.",
+        "Elles orientent ainsi le consommateur vers des acteurs économiques plus respectueux de la planète."
+      ],
+      "source": {
+        "questionId": 22177,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/931dfc14f716d7d8f8eda93e76c892f81bc57000041e90392aa59586c47a3a72.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Le ministère de l'Éducation nationale\nprépare une campagne promotionnelle afin\nde revaloriser le métier d'enseignant.\nEn effet, s'il a supprimé des milliers de postes ces dernières années, il peine cependant à embaucher des professeurs. La présidente de la première organisation syndicale enseignante du pays ne décolère pas. « Le ministère prend le problème à l'envers. Ce n'est pas en faisant de la communication que nous rendrons le métier d'enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignants quand on leur supprime leur formation ? » Pour elle, l'attractivité du métier passe aussi par une revalorisation de la paie. Or, le gouvernement a annoncé un gel des salaires dans la fonction publique.",
+      "textHtml": "<div class=\"text-center font-bold text-white bg-black py-5 px-4 mb-4\">\n  <p class=\"mb-2\" style=\"text-align: center;\">Le ministère de l'Éducation nationale</p>\n  <p class=\"mb-2\" style=\"text-align: center;\">prépare une campagne promotionnelle afin</p>\n  <p style=\"text-align: center;\">de revaloriser le métier d'enseignant.</p>\n</div>\n<div class=\"font-normal text-left leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\">En effet, s'il a supprimé des milliers de postes ces dernières années, il peine cependant à embaucher des professeurs. La présidente de la première organisation syndicale enseignante du pays ne décolère pas. « Le ministère prend le problème à l'envers. Ce n'est pas en faisant de la communication que nous rendrons le métier d'enseignant attractif, proteste la syndicaliste. Comment donner envie aux étudiants de devenir enseignants quand on leur supprime leur formation ? » Pour elle, l'attractivité du métier passe aussi par une revalorisation de la paie. Or, le gouvernement a annoncé un gel des salaires dans la fonction publique.</p>\n</div>",
+      "images": [],
+      "question": "Comment rendre le métier d'enseignant plus attirant ?",
+      "options": {
+        "A": "En limitant la part de l'apprentissage pratique.",
+        "B": "En rendant compréhensibles les décisions politiques.",
+        "C": "En renouvelant les perspectives d'évolution.",
+        "D": "En révisant les conditions de rémunération."
+      },
+      "correct": "D",
+      "explanation": "La syndicaliste affirme que l’attractivité du métier passe par une « revalorisation de la paie ». Cela correspond à une révision des conditions de rémunération. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Pour elle, l'attractivité du métier passe aussi par une revalorisation de la paie."
+      ],
+      "source": {
+        "questionId": 22178,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/06f81b74bff4138c216e329fa31d01cc9e40a5177126c51271ff642506a74c8a.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>elon plusieurs scientifiques, les nouvelles solutions «&nbsp;écologiques&nbsp;», comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites «&nbsp;vertes&nbsp;» est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.</p></div>",
+      "images": [],
+      "question": "Que pense l'auteur des nouvelles solutions écologiques ?",
+      "options": {
+        "A": "Il déconseille au grand public de les adopter.",
+        "B": "Il estime qu'elles sont insuffisamment promues.",
+        "C": "Il remet en question leurs retombées positives.",
+        "D": "Il révèle qu'elles contribuent au déclin industriel."
+      },
+      "correct": "C",
+      "explanation": "L’auteur explique que les solutions « écologiques » comme la voiture électrique accroissent l’activité économique, sont énergivores à produire et subissent un « effet rebond ». Il met donc en doute leurs bénéfices écologiques réels. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement.",
+        "Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique."
+      ],
+      "source": {
+        "questionId": 22179,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fc6e13945fab4b12252848272bc0967947e1f3b69b634d225435445274c3243f.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l'écran publicitaire géant installé à la station Bellecour, j'ai été sidéré. Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2m² sur les quais, peut être fier de lui. Il se félicite d'ailleurs, sur son site Internet, de « susciter encore plus d'émotion ». Générer des sentiments, de la peur ou de la joie, c'est s'assurer que le message publicitaire aura plus d'impact. Il pourra alors vendre plus cher aux marques le droit d'accaparer toujours plus notre attention.",
+      "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l'écran publicitaire géant installé à la station Bellecour, j'ai été sidéré. Le publicitaire, qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2m² sur les quais, peut être fier de lui. Il se félicite d'ailleurs, sur son site Internet, de «&nbsp;susciter encore plus d'émotion&nbsp;». Générer des sentiments, de la peur ou de la joie, c'est s'assurer que le message publicitaire aura plus d'impact. Il pourra alors vendre plus cher aux marques le droit d'accaparer toujours plus notre attention.</p></div>",
+      "images": [],
+      "question": "Quelle est l'attitude de l'auteur vis-à-vis de cette campagne publicitaire ?",
+      "options": {
+        "A": "Il critique son concept.",
+        "B": "Il dénonce son coût élevé.",
+        "C": "Il doute de son efficacité.",
+        "D": "Il prédit son échec."
+      },
+      "correct": "A",
+      "explanation": "L’auteur emploie un ton très critique : « j'ai été sidéré », « se faire racoler », « accaparer toujours plus notre attention ». Il condamne donc le principe même de cette campagne publicitaire, et non son coût, son efficacité ou son échec.",
+      "justificationQuotes": [
+        "Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler.",
+        "En découvrant l'écran publicitaire géant installé à la station Bellecour, j'ai été sidéré.",
+        "Il pourra alors vendre plus cher aux marques le droit d'accaparer toujours plus notre attention."
+      ],
+      "source": {
+        "questionId": 22180,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/746db71d73727846048e7f5c3fd5d8c796ba8a971ae7a60bc7904ec2861f0fe8.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m'en vais et je pense que vous devriez me rejoindre... ». La journaliste Kelly H. annonçait trois choses : qu'elle démissionnait après une longue carrière dans un prestigieux quotidien, qu'elle devenait professeure de mathématiques et qu'elle créait une fondation pour encourager d'anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant faites quelque chose de plus important ! Enseignez ! ». En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l'engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m'en vais et je pense que vous devriez me rejoindre... ». La journaliste Kelly H. annonçait trois choses : qu'elle démissionnait après une longue carrière dans un prestigieux quotidien, qu'elle devenait professeure de mathématiques et qu'elle créait une fondation pour encourager d'anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant faites quelque chose de plus important ! Enseignez ! ». En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l'engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.</p></div>",
+      "images": [],
+      "question": "Quelle est la nouvelle priorité de Kelly H ?",
+      "options": {
+        "A": "Changer la façon de gérer des équipes.",
+        "B": "Compenser le manque de formateurs.",
+        "C": "Réussir au sein d'une société.",
+        "D": "Transmettre des connaissances."
+      },
+      "correct": "D",
+      "explanation": "Kelly H. quitte le journalisme pour devenir professeure de mathématiques et créer une fondation afin d’encourager d’anciens entrepreneurs à devenir enseignants. Sa nouvelle priorité est donc d’enseigner, c’est-à-dire transmettre des connaissances.",
+      "justificationQuotes": [
+        "La journaliste Kelly H. annonçait trois choses : qu'elle démissionnait après une longue carrière dans un prestigieux quotidien, qu'elle devenait professeure de mathématiques et qu'elle créait une fondation pour encourager d'anciens entrepreneurs à devenir enseignants.",
+        "« Vous avez eu une carrière à succès. Maintenant faites quelque chose de plus important ! Enseignez ! »"
+      ],
+      "source": {
+        "questionId": 22181,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/30445b24c8d6fae500aa1e22144fc7f06cd2d5935e28a091a030176ad847f627.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "- En tant que philosophe, que répondez-vous à ceux qui s'inquiètent de voir évoluer les jeunes dans l'univers virtuel des nouvelles technologies ?\n- Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres. Cet organe évolue, de la même façon qu'il avait déjà révélé des capacités nouvelles lorsqu'on est passé de l'oral à l'écrit. Que faisaient nos neurones avant l'invention de l'écriture ? Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant. C'est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">- En tant que philosophe, que répondez-vous à ceux qui s'inquiètent de voir évoluer les jeunes dans l'univers virtuel des nouvelles technologies&nbsp;?</p><p style=\"text-align: justify;\">- Rendez-vous compte que la culture est à la portée de chacun&nbsp;! Quel progrès&nbsp;! On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres. Cet organe évolue, de la même façon qu'il avait déjà révélé des capacités nouvelles lorsqu'on est passé de l'oral à l'écrit. Que faisaient nos neurones avant l'invention de l'écriture&nbsp;? Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant. C'est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.</p></div>",
+      "images": [],
+      "question": "Quel est l'avis de ce philosophe concernant les nouvelles technologies ?",
+      "options": {
+        "A": "Elles détruisent les cellules du cerveau.",
+        "B": "Elles développent la mémoire à court terme.",
+        "C": "Elles modifient nos processus cognitifs.",
+        "D": "Elles provoquent la disparition de l’écriture."
+      },
+      "correct": "C",
+      "explanation": "Le philosophe explique que les nouvelles technologies « n'activent pas les mêmes régions du cerveau que les livres » et que « le cerveau évolue ». Il affirme donc qu’elles transforment les facultés cognitives, pas qu’elles détruisent le cerveau, améliorent seulement la mémoire à court terme, ni qu’elles fassent disparaître l’écriture.",
+      "justificationQuotes": [
+        "On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres.",
+        "Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant.",
+        "Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue."
+      ],
+      "source": {
+        "questionId": 22182,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/19eb1ee4e70d6908f3ebee7d3c4191bc3aac9361cfedd1f13191c05f1f63f416.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Ne pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…) Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies. Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p data-start=\"105\" data-end=\"678\" style=\"text-align: justify; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><b>N</b>e pas assez dormir plusieurs nuits de suite perturbe, tout le monde s’en rend compte. Ce qui est moins visible, c’est comment cela affecte notre santé. (…) Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies. Mais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que les scientifiques ont découvert concernant le manque de sommeil ?",
+      "options": {
+        "A": "La gestion du stress est difficile.",
+        "B": "La santé est mise en péril.",
+        "C": "Le corps est moins réactif.",
+        "D": "Le système génétique est affecté."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que « le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes ». Cela signifie que le système génétique est affecté. Les autres options sont trop générales ou non affirmées clairement par le texte.",
+      "justificationQuotes": [
+        "Des scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies."
+      ],
+      "source": {
+        "questionId": 22183,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2dd019f7abb197fd30462280d0c969b9f125bc6b71587f690b022d1c8c0305eb.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Il ne viendrait à personne l'idée d'entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités.",
+      "textHtml": "<div class=\"flex items-start\"><div class=\"self-stretch mr-2 rounded\" style=\"width: 10px; background: #d1d5db;\"></div><div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\">Il ne viendrait à personne l'idée d'entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités.</p></div></div>",
+      "images": [],
+      "question": "Que constate l'auteur de l'article ?",
+      "options": {
+        "A": "C'est la photographie qui est la forme d'art la moins valorisée.",
+        "B": "Il y a peu d'événements culturels consacrés à la photographie.",
+        "C": "Les photographies sont commercialisées à bas prix.",
+        "D": "N'importe qui peut s'improviser photographe."
+      },
+      "correct": "A",
+      "explanation": "L’auteur constate que, contrairement au cinéma ou au théâtre, la photographie est souvent exposée gratuitement et que les photographes ne sont pas rémunérés. Cela montre une moindre valorisation de cet art et de ses auteurs. Les autres options ne sont pas évoquées dans le texte.",
+      "justificationQuotes": [
+        "De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions.",
+        "D'autant plus que, dans la majorité des cas, il est admis qu'aucun budget ni aucun droit d'auteur ne soient prévus pour le photographe.",
+        "Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n'offusque personne dès lors qu'il s'agit du photographe, pourtant producteur de la matière première de ces activités."
+      ],
+      "source": {
+        "questionId": 22184,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d9cc35084c83df7bd3a66ff3d9272667a61a617bb068f78019b1282978c771c6.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Au début de l'adolescence, vers 11-12 ans, les enfants aspirent à l'autonomie. C'est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale, mais aussi que les risques d'excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à une position d'accompagnement ».\nLe docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.",
+      "textHtml": "<div class=\"flex items-start\"><div class=\"self-stretch mr-2 bg-black\" style=\"width: 4px;\"></div><div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">Au début de l'adolescence, vers 11-12 ans, les enfants aspirent à l'autonomie. C'est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale, mais aussi que les risques d'excès se profilent. «&nbsp;Les parents doivent abandonner leur position de prescription et passer à une position d'accompagnement&nbsp;».</p><p style=\"text-align: justify;\">Le docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges. «&nbsp;Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique&nbsp;» conseille-t-il.</p></div></div>",
+      "images": [],
+      "question": "Que préconise le médecin aux parents ?",
+      "options": {
+        "A": "De participer à l'exploration du monde numérique.",
+        "B": "De restreindre le temps consacré aux jeux vidéo.",
+        "C": "De sélectionner des contenus adaptés aux enfants.",
+        "D": "De surveiller la navigation des jeunes sur la toile."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les parents doivent passer d’une position de prescription à une position d’accompagnement, en explorant avec leur enfant les jeux et sa manière de circuler sur Internet, voire en jouant avec lui. Cela correspond à l’option A.",
+      "justificationQuotes": [
+        "Le docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges.",
+        "« Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il."
+      ],
+      "source": {
+        "questionId": 22185,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/de5d25b86e677d003e9db06f79498d04b950fe55874e301a359c2c7e6a08c7d3.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste :\n« La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Ile-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation. Et donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau. »",
+      "textHtml": "<div class=\"text-left space-y-4\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">C</span>ertains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste&nbsp;:</p><p style=\"text-align: justify;\">«&nbsp;La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l’Ile-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation. Et donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau.&nbsp;»</p></div>",
+      "images": [],
+      "question": "D'après ces spécialistes, quel est le fond du problème de la gratuité des transports ?",
+      "options": {
+        "A": "L'absence de modèle comparatif de mobilité.",
+        "B": "La déresponsabilisation des usagers.",
+        "C": "Le déficit provoqué par son financement.",
+        "D": "Le risque de saturation des réseaux."
+      },
+      "correct": "D",
+      "explanation": "Les spécialistes expliquent que le vrai problème n’est pas d’abord le financement, mais le fait que les grands réseaux ne sont pas conçus pour absorber l’augmentation de fréquentation liée à la gratuité. Il s’agit donc du risque de saturation des réseaux.",
+      "justificationQuotes": [
+        "En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation."
+      ],
+      "source": {
+        "questionId": 22186,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b014993cede411315fc5c487e3b8e0d6d881e13cce30a721282c9ef6c1e11683.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "L'apprentissage en Europe\nÀ l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l'éducation.\nCela signifie que les établissements n'ont pas pu se détacher d'une structure trop rigide : ils fondent leurs ressources d'enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d'espaces d'apprentissage très spécifiques. Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-4\" style=\"text-align: justify;\">L'apprentissage en Europe</p><p class=\"mb-3\" style=\"text-align: justify;\">À l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare. Les établissements travaillent encore selon un modèle ancien de l'éducation.</p><p class=\"mb-3\" style=\"text-align: justify;\">Cela signifie que les établissements n'ont pas pu se détacher d'une structure trop rigide : ils fondent leurs ressources d'enseignement sur des manuels, ont peu recours aux connaissances mises à leur portée grâce à la mondialisation et travaillent au sein d'espaces d'apprentissage très spécifiques. Les établissements appliquent toujours une philosophie plus caractéristique du XIXe siècle (industriel) que du XXIe siècle (informationnel). L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle.</p></div>",
+      "images": [],
+      "question": "Que présente l'auteur de l'article ?",
+      "options": {
+        "A": "Des méthodes innovantes sur l'usage des TIC.",
+        "B": "Des pistes de recherche sur l'apprentissage.",
+        "C": "Un état des lieux des ressources pédagogiques.",
+        "D": "Une analyse du contexte socio-éducatif actuel."
+      },
+      "correct": "D",
+      "explanation": "L’auteur décrit la situation actuelle de l’enseignement en Europe : faible usage des TIC, modèle éducatif ancien, structure rigide et décalage entre écoles, enseignants et étudiants. Il s’agit donc d’une analyse du contexte socio-éducatif actuel, et non de méthodes innovantes, de pistes de recherche ou d’un simple inventaire de ressources.",
+      "justificationQuotes": [
+        "À l'heure actuelle, l'utilisation des nouvelles technologies de l'information et de la communication (TIC) dans les salles de classe est rare.",
+        "Les établissements travaillent encore selon un modèle ancien de l'éducation.",
+        "L'enseignement se caractérise actuellement par des établissements du XIXe siècle dans lesquels des enseignants du XXe siècle travaillent auprès d'étudiants du XXIe siècle."
+      ],
+      "source": {
+        "questionId": 22187,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/842fd59edb8fe97680567926c2d964bcfc23cf9ddbb8763747aa75a730c5d036.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "La génération Y, ce sont les 20-30 ans qui ont grandi avec les nouvelles technologies. Phénomène de société, ils sont ultra-connectés et surfent sur les réseaux sociaux, disposant de compétences que ne détenaient pas leurs aînés. Une autre caractéristique les rassemble, la précarité au travail : 25% des jeunes sont au chômage, d'autres ont des emplois temporaires. Conséquence : on les présente comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l'autorité. Pourtant, cette précarité aurait du bon : elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises. Cependant, des sociologues ont montré qu'il est très difficile de distinguer l'effet d'âge de l'effet période économique sur les attitudes au travail.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-semibold italic\">La génération Y,</span> ce sont les 20-30 ans qui ont grandi avec les nouvelles technologies. Phénomène de société, ils sont ultra-connectés et surfent sur les réseaux sociaux, disposant de compétences que ne détenaient pas leurs aînés. Une autre caractéristique les rassemble, la précarité au travail&nbsp;: 25% des jeunes sont au chômage, d'autres ont des emplois temporaires. Conséquence&nbsp;: on les présente comme sans illusions, peu impliqués au travail, individualistes et réfractaires à l'autorité. Pourtant, cette précarité aurait du bon&nbsp;: elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises. Cependant, des sociologues ont montré qu'il est très difficile de distinguer l'effet d'âge de l'effet période économique sur les attitudes au travail.</p>",
+      "images": [],
+      "question": "D'après ce texte, de quelle qualité serait dotée la génération Y ?",
+      "options": {
+        "A": "Un esprit créatif dans le secteur des technologies Internet.",
+        "B": "Une grande autonomie dans le domaine professionnel.",
+        "C": "Une aptitude étonnante à savoir se mettre en avant.",
+        "D": "Un esprit de solidarité avec les personnes sans emploi."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la précarité « pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises ». Cela renvoie à une forme d’autonomie dans le travail. Les autres options ne sont pas affirmées dans le texte.",
+      "justificationQuotes": [
+        "Pourtant, cette précarité aurait du bon : elle pousserait la génération Y à se prendre en charge plus que ses aînés, en créant ses propres entreprises."
+      ],
+      "source": {
+        "questionId": 22188,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/94a30289e706c4f6ea6eb9b41c03628156d5c5f6d72144da2430186993a5ed36.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "J'ai commencé ma vie comme je la finirai sans doute : au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout ; défense était faite de les épousseter sauf une fois l'an, avant la rentrée d'octobre. Je ne savais pas encore lire que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ces objets culturels avec une dextérité d'officiant. Je l'ai vu mille fois se lever d'un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d'un coup sec à la bonne page.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">J'ai commencé ma vie comme je la finirai sans doute&nbsp;: au milieu des livres. Dans le bureau de mon grand-père, il y en avait partout&nbsp;; défense était faite de les épousseter sauf une fois l'an, avant la rentrée d'octobre. Je ne savais pas encore lire que, déjà, je les révérais. Je les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire. Mon grand-père maniait ces objets culturels avec une dextérité d'officiant. Je l'ai vu mille fois se lever d'un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d'un coup sec à la bonne page.</p>",
+      "images": [],
+      "question": "Que fait l'écrivain dans cet extrait ?",
+      "options": {
+        "A": "Il revit des souvenirs lointains dans le bureau de la maison familiale.",
+        "B": "Il se rappelle une pièce de travail poussiéreuse interdite aux enfants.",
+        "C": "Il raconte son apprentissage de la lecture auprès de son grand-père",
+        "D": "Il évoque ses rentrées scolaires alors qu’il ne savait pas encore lire"
+      },
+      "correct": "A",
+      "explanation": "L’extrait est un souvenir d’enfance : l’écrivain évoque le bureau de son grand-père, les livres et la façon dont il les admirait. A correspond le mieux. B ajoute l’idée d’un lieu « interdit aux enfants », non dite. C parle d’un apprentissage de la lecture, absent ici. D déforme le passage : la rentrée d’octobre n’est qu’un repère pour le dépoussiérage.",
+      "justificationQuotes": [
+        "Dans le bureau de mon grand-père, il y en avait partout ; défense était faite de les épousseter sauf une fois l'an, avant la rentrée d'octobre.",
+        "Je l'ai vu mille fois se lever d'un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d'un coup sec à la bonne page."
+      ],
+      "source": {
+        "questionId": 22189,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9a9d8e1a380d04d6f1c9e9f4124a32501c50225ba1a263ce3a79ad3843518e37.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).\nCe nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre. Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures.\nAu travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.",
+      "textHtml": "<div class=\"flex items-start\"><div class=\"w-4 bg-black self-stretch mr-2\"></div><div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).</p><p style=\"text-align: justify;\">Ce nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre. Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures.</p><p style=\"text-align: justify;\">Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.</p></div></div>",
+      "images": [],
+      "question": "Quel est l'objectif de cette université ?",
+      "options": {
+        "A": "Attirer davantage d'étudiants brillants.",
+        "B": "Être à la pointe de la technologie.",
+        "C": "Ouvrir ses cours à un public élargi.",
+        "D": "Proposer des disciplines inédites."
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C. Le texte insiste sur « l'accès à un enseignement supérieur qualitatif pour le plus grand nombre » et sur la réussite « pour tous ses étudiants ». L’objectif est donc d’élargir l’accès à l’université à un public plus large.",
+      "justificationQuotes": [
+        "Ce nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre."
+      ],
+      "source": {
+        "questionId": 22190,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/461928f6bd87c6cad58478a73687b33ba4303c06a6b33b91ed5ef3dd21f075f9.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.",
+      "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre&nbsp;: rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman <span class=\"italic\">Pars avec lui</span> est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.</p></div>",
+      "images": [],
+      "question": "D'après la critique, quel est l'atout principal du roman d'Agnès Ledig ?",
+      "options": {
+        "A": "L'alternance entre le comique et le drame.",
+        "B": "L'atmosphère énigmatique et inquiétante.",
+        "C": "La présentation de particularités régionales.",
+        "D": "L'émancipation des héros au cours du récit."
+      },
+      "correct": "D",
+      "explanation": "La critique insiste surtout sur le fait que « l’histoire se fait peu à peu libération et rédemption » et que l’auteure offre à ses personnages « un espoir, un bonheur encore possible ». L’atout principal mis en avant est donc l’émancipation/libération des héros au fil du récit. Les autres options ne correspondent pas à l’idée centrale.",
+      "justificationQuotes": [
+        "Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché.",
+        "Ainsi l'histoire se fait-elle peu à peu libération et rédemption."
+      ],
+      "source": {
+        "questionId": 22191,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/829a74f767b6ea5e428e3a5b8a4900b7811eb129a4ef2de5a110d98026286ea4.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Une époque inimaginable pour un enfant d'aujourd'hui : ce temps où les parents n'avaient pas Internet et leur progéniture, pas de portable.\nLes parents les plus au fait s'informaient sur le monde une, voire deux fois par jour. Maintenant nous savons qu'il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l'autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d'opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.",
+      "textHtml": "<div class=\"border-t-2 border-b-2 border-black py-6 space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Une époque inimaginable pour un enfant d'aujourd'hui&nbsp;: ce temps où les parents n'avaient pas Internet et leur progéniture, pas de portable.</p><p style=\"text-align: justify;\">Les parents les plus au fait s'informaient sur le monde une, voire deux fois par jour. Maintenant nous savons qu'il va mal tout le temps. Chaque seconde, une mauvaise nouvelle tombe de l'autre bout du globe dans notre smartphone. En quelques années, nous avons basculé dans un nouveau monde. Plus grand, immense même, tissé de rencontres improbables et d'opportunités fabuleuses, mais aussi surpeuplé de contrées hostiles et de tribus numériques agressives. Notre nouvelle vie est absolument excitante, vertigineuse même. Mais, justement, il tient à nous de dompter ce vertige.</p></div>",
+      "images": [],
+      "question": "Que constate ce journaliste ?",
+      "options": {
+        "A": "La dégradation des relations sociales à cause d’Internet.",
+        "B": "La multiplication des sources d’information.",
+        "C": "La nocivité des écrans sur le développement des enfants.",
+        "D": "La recrudescence d’informations mensongères."
+      },
+      "correct": "B",
+      "explanation": "Le journaliste souligne qu’avant, on s’informait une ou deux fois par jour, alors que maintenant les nouvelles arrivent en continu via le smartphone. Il constate donc la multiplication et l’omniprésence des sources/flux d’information. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Les parents les plus au fait s'informaient sur le monde une, voire deux fois par jour.",
+        "Chaque seconde, une mauvaise nouvelle tombe de l'autre bout du globe dans notre smartphone."
+      ],
+      "source": {
+        "questionId": 22192,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ac2b6c332a3d057aa4d02e5cec1182c15b4ba52c9f1b4b60be42d297857cbd6a.png"
+      }
+    }
+  ]
+}

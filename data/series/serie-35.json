@@ -1,0 +1,945 @@
+{
+  "id": "serie-35",
+  "number": 35,
+  "title": "Série 35",
+  "sourceSlug": "comprehension-ecrite-test-35",
+  "sourceSeriesId": 684,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:40:30.422Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Sophie,\nTu es jolie, intelligente, merveilleuse.\nJe t'aime ! Marions-nous !\nRobert",
+      "textHtml": "<div class=\"italic font-normal space-y-8 text-left\"><p class=\"font-bold\">Sophie,</p><p>Tu es jolie, intelligente, merveilleuse.</p><div class=\"flex justify-between items-end\"><p>Je t'aime&nbsp;! Marions-nous&nbsp;!</p><p class=\"font-bold\">Robert</p></div></div>",
+      "images": [],
+      "question": "Pourquoi Robert écrit à Sophie ?",
+      "options": {
+        "A": "Pour lui demander d'être sa femme",
+        "B": "Pour lui donner du courage",
+        "C": "Pour lui offrir un emploi",
+        "D": "Pour lui proposer un voyage"
+      },
+      "correct": "A",
+      "explanation": "Robert écrit « Je t’aime ! Marions-nous ! ». Il demande donc à Sophie de devenir sa femme. L’option A est correcte.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22817,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7e359a6fbbc276c8643fcf7763e6b05e1327d7e48f571b842bc561203e556df9.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut tout le monde, Camilo est né. Le bébé et la maman vont bien. Ils vous attendent dans la chambre 335 au 3e étage.\nGabin.",
+      "textHtml": "<div style=\"background: linear-gradient(to right, #cfe8fb, #0b3d91); padding: 2.5rem 2rem; border-radius: 2px;\"><div style=\"color: #000;\"><div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Salut tout le monde, Camilo est né. Le bébé et la maman vont bien. Ils vous attendent dans la chambre 335 au 3e étage.</p><p class=\"font-bold italic\">Gabin.</p></div></div></div>",
+      "images": [],
+      "question": "Où est Camilo ?",
+      "options": {
+        "A": "À la maison",
+        "B": "À l'hôpital",
+        "C": "À l’hôtel",
+        "D": "Au bureau"
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte parle du bébé et de la maman dans la chambre 335 au 3e étage, ce qui indique un hôpital.",
+      "justificationQuotes": [
+        "Ils vous attendent dans la chambre 335 au 3e étage."
+      ],
+      "source": {
+        "questionId": 22818,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/30e733807707c015ab0a06459bb8c82f1649286de7e2e1e0926a44807f5e580f.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Ne jetez pas vos vieux jouets, livres, ou vêtements d'enfants !\nL'association « Un Noël pour tous » les offre en cadeau à des enfants pour les fêtes de fin d'année.\nVous pouvez les apporter tous les mercredis matin à la mairie.",
+      "textHtml": "<div style=\"display: flex; flex-direction: column; gap: 2rem;\"><div style=\"border-top: 3px solid #000000; width: 92%; margin: 0 auto;\"></div><div><div class=\"text-center italic font-semibold space-y-6\"><p>Ne jetez pas vos vieux jouets, livres, ou vêtements d'enfants&nbsp;!</p><p>L'association «&nbsp;Un Noël pour tous&nbsp;» les offre en cadeau à des enfants pour les fêtes de fin d'année.</p><p>Vous pouvez les apporter tous les mercredis matin à la mairie.</p></div></div><div style=\"border-top: 3px solid #000000; width: 92%; margin: 0 auto;\"></div></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette association propose ?",
+      "options": {
+        "A": "D'échanger des livres",
+        "B": "De donner des cadeaux",
+        "C": "De réparer des jouets",
+        "D": "De vendre des vêtements"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l'association « Un Noël pour tous » offre ces objets « en cadeau à des enfants ». Elle propose donc de donner des cadeaux. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22819,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e1b6f9e8da5c2286caede82e979e87754919b7c0d632a3f02d00252477bdba8.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous n'avez pas pu voyager pendant la grève ?\nVous pouvez demander le remboursement de votre billet de train sur notre site Internet à l'adresse : « www.montrain.fr ». Vous recevrez un virement sur votre compte en banque. Pour un remboursement en espèces, allez à un guichet dans une gare. Il n'y aura pas de remboursement par chèques ou par carte bancaire.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Vous n'avez pas pu voyager pendant la grève&nbsp;?</p><p style=\"text-align: justify;\">Vous pouvez demander le remboursement de votre billet de train sur notre site Internet à l'adresse&nbsp;: «&nbsp;<span style=\"color:#0ea5e9;text-decoration:underline\">www.montrain.fr</span>&nbsp;». Vous recevrez un virement sur votre compte en banque. Pour un remboursement en espèces, allez à un guichet dans une gare. Il n'y aura pas de remboursement par chèques ou par carte bancaire.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette annonce explique ?",
+      "options": {
+        "A": "Comment envoyer un don aux conducteurs",
+        "B": "Comment faire un paiement en ligne.",
+        "C": "Comment modifier un forfait de transport",
+        "D": "Comment récupérer de l’argent"
+      },
+      "correct": "D",
+      "explanation": "L’annonce explique la procédure de remboursement d’un billet de train après une grève : sur Internet, par virement bancaire, ou en espèces au guichet. Elle indique donc comment récupérer de l’argent.",
+      "justificationQuotes": [
+        "Vous pouvez demander le remboursement de votre billet de train sur notre site Internet à l'adresse : « www.montrain.fr »."
+      ],
+      "source": {
+        "questionId": 22820,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7bc40f0ca4fde15c12d1e92f71ee4e074ea2e3ed94949d7adb5d3538208b2d06.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Les silences du Général\nDécouvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h. Un documentaire étonnant, suivi de la diffusion du film L'Armée des ombres réalisé par Jean-Pierre Melville.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Les silences du Général</p><p style=\"text-align: justify;\">Découvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h. Un documentaire étonnant, suivi de la diffusion du film L'Armée des ombres réalisé par Jean-Pierre Melville.</p></div>",
+      "images": [],
+      "question": "Quel média va donner des informations sur le général de Gaulle ?",
+      "options": {
+        "A": "L'Internet",
+        "B": "La presse",
+        "C": "La radio",
+        "D": "La télévision"
+      },
+      "correct": "D",
+      "explanation": "Le texte annonce une diffusion « sur Politike, la chaîne », avec un horaire précis (« vendredi à 20 h ») et un documentaire suivi d’un film. Il s’agit donc de la télévision.",
+      "justificationQuotes": [
+        "Découvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h."
+      ],
+      "source": {
+        "questionId": 22821,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/13e945f29d857ff695ee74ece255cf9cba9827bef2a8f96b1bb73704515adf5d.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Samira,\nLa fête du cinéma commence samedi prochain, ça t'intéresse ? Viens chez moi après le travail vendredi, on choisira ce qu'on ira voir samedi ou dimanche. Réponds-moi vite !\nLali",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Salut Samira,</p><p style=\"text-align: justify;\">La fête du cinéma commence samedi prochain, ça t'intéresse&nbsp;? Viens chez moi après le travail vendredi, on choisira ce qu'on ira voir samedi ou dimanche. Réponds-moi vite&nbsp;!</p><p class=\"font-semibold italic\">Lali</p></div>",
+      "images": [],
+      "question": "Que veut faire Lali ?",
+      "options": {
+        "A": "Aller à un anniversaire",
+        "B": "Diner avec son amie",
+        "C": "Partir en week-end",
+        "D": "Regarder des films"
+      },
+      "correct": "D",
+      "explanation": "Lali parle de « la fête du cinéma », propose de choisir ce qu’elles iront voir samedi ou dimanche. Elle veut donc regarder des films.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22822,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bef65294d892edf24ba0c93b07f9f18181535b959d003ff273a00e45e23fb904.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Dimanche 21 mai,\nvenez faire connaissance\navec les HABITANTS DU QUARTIER !!\nL'association « Immeubles en fête » vous donne\nrendez-vous vers midi. Apportez un plat et une\nboisson et partageons-les ensemble !\nAnimation : tennis de table à 15 h, place de la\nVICTOIRE.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-semibold italic mb-6\">Dimanche 21 mai,</p>\n  <p class=\"font-semibold italic mb-6\">venez faire connaissance</p>\n  <p class=\"font-semibold italic mb-8\">avec les HABITANTS DU QUARTIER !!</p>\n  <p class=\"mb-6\">L'association « Immeubles en fête » vous donne</p>\n  <p class=\"mb-6\">rendez-vous vers midi. Apportez un plat et une</p>\n  <p class=\"mb-8\">boisson et partageons-les ensemble !</p>\n  <p class=\"italic mb-4\">Animation : tennis de table à 15 h, place de la</p>\n  <p class=\"italic\">VICTOIRE.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que l'association “Immeubles en fête” propose ?",
+      "options": {
+        "A": "De cuisiner tous ensemble.",
+        "B": "De faire un repas entre voisins.",
+        "C": "De s'inscrire à des activités.",
+        "D": "De visiter de nouveaux logements."
+      },
+      "correct": "B",
+      "explanation": "Le texte invite les habitants du quartier à se retrouver vers midi, à apporter un plat et une boisson pour les partager ensemble. L’association propose donc un repas entre voisins.",
+      "justificationQuotes": [
+        "venez faire connaissance avec les HABITANTS DU QUARTIER !!",
+        "Apportez un plat et une boisson et partageons-les ensemble !"
+      ],
+      "source": {
+        "questionId": 22823,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/99f9dc6c063240489fe3310baef9f36e50c61238625654e2a402838502df2487.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "PREMIER FESTIVAL « TOUT EN MUSIQUE » DE STRASBOURG\nUne compétition de danse traditionnelle est organisée par la mairie de notre belle ville. Nous invitons les personnes intéressées à aller au centre culturel pour les inscriptions. Les gagnants partiront une semaine à Berlin.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">PREMIER FESTIVAL «&nbsp;TOUT EN MUSIQUE&nbsp;» DE STRASBOURG</p><p style=\"text-align: justify;\">Une compétition de danse traditionnelle est organisée par la mairie de notre belle ville. Nous invitons les personnes intéressées à aller au centre culturel pour les inscriptions. Les gagnants partiront une semaine à Berlin.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette affiche propose ?",
+      "options": {
+        "A": "Un événement à la mairie",
+        "B": "Un séjour touristique à Berlin",
+        "C": "Une compétition artistique",
+        "D": "Une formation à la musique"
+      },
+      "correct": "C",
+      "explanation": "L’affiche annonce « une compétition de danse traditionnelle » organisée dans le cadre d’un festival. Il s’agit donc d’une compétition artistique. Berlin est seulement la récompense des gagnants, pas l’objet principal de l’affiche.",
+      "justificationQuotes": [
+        "Une compétition de danse traditionnelle est organisée par la mairie de notre belle ville."
+      ],
+      "source": {
+        "questionId": 22824,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/20f67ed71bb47179e915b4a56fffd2a00a73175d26cab0998e24522198795a4b.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "À : slira@perso.fr\nObjet : Formation à l'informatique\nMademoiselle Brun,\nNous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que la présentation de vos diplômes est obligatoire.\nCordialement,\nMuriel Simonet",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p>À&nbsp;: <span class=\"font-semibold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">slira@perso.fr</span></span></p><p>Objet&nbsp;: <span class=\"font-semibold italic\">Formation à l'informatique</span></p><p class=\"font-semibold italic\">Mademoiselle Brun,</p><p style=\"text-align: justify;\">Nous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que la présentation de vos diplômes est obligatoire.</p><p>Cordialement,</p><p class=\"font-semibold italic\">Muriel Simonet</p></div>",
+      "images": [],
+      "question": "Que doit faire mademoiselle Brun ?",
+      "options": {
+        "A": "Apporter des documents",
+        "B": "Confirmer son inscription",
+        "C": "Remplir un formulaire",
+        "D": "Réserver un ordinateur"
+      },
+      "correct": "A",
+      "explanation": "Le message indique que son dossier est déjà enregistré et rappelle que « la présentation de vos diplômes est obligatoire ». Mademoiselle Brun doit donc apporter des documents, en particulier ses diplômes.",
+      "justificationQuotes": [
+        "Nous vous rappelons que la présentation de vos diplômes est obligatoire."
+      ],
+      "source": {
+        "questionId": 22825,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a808741487c9c62bb93f05b46d2f1b8c06a998f4360cc317f1aac0e2096cf2a7.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau message\nBonjour Alice,\nVotre facture d'électricité du mois de novembre est disponible sur Internet. Pour vous connecter à votre compte, consulter et régler votre facture, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.\nCordialement.\nL'entreprise Electrica.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><div class=\"inline-block border-2 border-black px-6 py-8 italic font-normal\">Nouveau message</div><p class=\"italic font-normal\">Bonjour Alice,</p><p style=\"text-align: justify;\">Votre facture d'électricité du mois de novembre est disponible sur Internet. Pour vous connecter à votre compte, consulter et régler votre facture, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.</p><p>Cordialement.</p><p class=\"italic font-semibold\">L'entreprise Electrica.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que ce message propose à Alice ?",
+      "options": {
+        "A": "Un paiement en ligne",
+        "B": "Un remboursement immédiat",
+        "C": "Une promotion spéciale",
+        "D": "Une réponse à une réclamation"
+      },
+      "correct": "A",
+      "explanation": "Le message informe Alice que sa facture d’électricité est disponible sur Internet et qu’elle peut la consulter et la régler en se connectant à son compte. Il propose donc un paiement en ligne.",
+      "justificationQuotes": [
+        "Pour vous connecter à votre compte, consulter et régler votre facture, utilisez votre numéro de client et le mot de passe reçu par message téléphonique."
+      ],
+      "source": {
+        "questionId": 22826,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bbbe450384a3afdf729d3e221c4f94c29bdf8506fdef02792b5f5ff3dfe0ec3e.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Étudiante donne cours d'anglais.\nRenseignements au 06 35 75 67 80.",
+      "textHtml": "<div class=\"text-center italic font-semibold\"><p class=\"mb-4\">Étudiante donne cours d'anglais.</p><div class=\"flex justify-center items-center gap-8 mb-4\"><div class=\"w-64 h-32 border border-gray-300 flex items-center justify-center\"><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/flag-us-q11-serie35-jsjdEKO5kvRVi0Av1JvdO7jgRSQvOw.png\" alt=\"drapeau américain\" style=\"max-width:100%; max-height:100%; object-fit:contain;\"></div><div class=\"w-64 h-32 border border-gray-300 flex items-center justify-center\"><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/flag-uk-q11-serie35-8FZym14oX3YiSt2QceaXtv0FNvzNOu.png\" alt=\"drapeau britannique\" style=\"max-width:100%; max-height:100%; object-fit:contain;\"></div></div><p>Renseignements au <span style=\"white-space:nowrap\"><span style=\"white-space:nowrap\">06 35 75 67 80</span></span>.</p></div>",
+      "images": [],
+      "question": "Que veut faire la jeune fille ?",
+      "options": {
+        "A": "Demander une information",
+        "B": "Enseigner une langue",
+        "C": "Étudier l’anglais",
+        "D": "Partir en voyage"
+      },
+      "correct": "B",
+      "explanation": "L’annonce dit : « Étudiante donne cours d’anglais ». Cela signifie que la jeune fille veut enseigner l’anglais. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Étudiante donne cours d'anglais."
+      ],
+      "source": {
+        "questionId": 22827,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/66925c6932bf7d1f90d190b548af4bf52c7eb1401e2a0ecf2d1784c34702d187.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années ? Rejoignez l'orchestre des agents de la ville de Rouen ! Les répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.",
+      "textHtml": "<div style=\"background: linear-gradient(to right, #cfe8fb, #0b3d91); padding: 2.5rem 2rem; border-radius: 2px;\"><div style=\"color: #000;\"><p class=\"text-left\" style=\"text-align: justify;\">Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années&nbsp;? Rejoignez l'orchestre des agents de la ville de Rouen&nbsp;! Les répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.</p></div></div>",
+      "images": [],
+      "question": "Qu'est-ce qui est proposé aux agents de la mairie ?",
+      "options": {
+        "A": "D'assister à un concert à Rouen",
+        "B": "De devenir membre de l'orchestre municipal.",
+        "C": "De suivre des cours de musique à la rentrée",
+        "D": "De visiter le conservatoire"
+      },
+      "correct": "B",
+      "explanation": "Le texte invite les agents de la ville de Rouen qui sont musiciens à « rejoindre l’orchestre des agents de la ville de Rouen ». Il s’agit donc de devenir membre de l’orchestre, et non d’assister à un concert, de suivre des cours ou de visiter le conservatoire.",
+      "justificationQuotes": [
+        "Rejoignez l'orchestre des agents de la ville de Rouen !"
+      ],
+      "source": {
+        "questionId": 22828,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b2d126a29af1edfac3182b5dd7e34c608d6805c009c6f968db90b8c2e161d3d2.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l'an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton...), on lui donne une monnaie qu'il peut échanger contre de l'argent réel.",
+      "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div style=\"background: linear-gradient(to right, #cfe8fb, #0b3d91); padding: 2.5rem 2rem; border-radius: 2px;\"><div style=\"color: #000;\"><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Un projet surprenant&nbsp;: José, 13 ans, a gagné le Prix du Climat l'an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton...), on lui donne une monnaie qu'il peut échanger contre de l'argent réel.</p></div></div></div><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div></div>",
+      "images": [],
+      "question": "De quoi parle cet article ?",
+      "options": {
+        "A": "D'une banque pour les mineurs",
+        "B": "D'une idée nouvelle de recyclage",
+        "C": "Des enfants qui doivent travailler",
+        "D": "Du problème créé par les déchets"
+      },
+      "correct": "B",
+      "explanation": "L’article présente le projet de José : une « banque écologique » où les enfants ramassent des déchets et reçoivent une monnaie échangeable contre de l’argent. Il s’agit donc d’une idée nouvelle de recyclage. Les autres options sont trop éloignées ou incomplètes.",
+      "justificationQuotes": [
+        "Il a imaginé une banque écologique dans son pays.",
+        "Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton...), on lui donne une monnaie qu'il peut échanger contre de l'argent réel."
+      ],
+      "source": {
+        "questionId": 22829,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9f145077118324f22dd680fec39376dbf811efa79b5f2c06eafd1dbfdeab4fd0.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Attention : la bibliothèque sera fermée l'après-midi\npour un mois pendant les travaux. Les réservations\nde livres sont possibles en ligne sur labiblio.fr. Vous\npouvez venir sur place seulement pour chercher ou\ndéposer vos livres entre 9 h et 12 h 30.\nLes inscriptions ne seront pas possibles.\nLa direction",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-6\"><span class=\"font-bold italic\">Attention :</span> la bibliothèque sera fermée l'après-midi</p>\n  <p class=\"mb-6\">pour un mois pendant les travaux. Les réservations</p>\n  <p class=\"mb-6\">de livres sont possibles en ligne sur labiblio.fr. Vous</p>\n  <p class=\"mb-6\">pouvez venir sur place seulement pour chercher ou</p>\n  <p class=\"mb-6\">déposer vos livres entre 9 h et 12 h 30.</p>\n  <p class=\"mb-6\">Les inscriptions ne seront pas possibles.</p>\n  <p><span class=\"font-bold italic\">La direction</span></p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qui est annoncé ?",
+      "options": {
+        "A": "De nouveaux horaires",
+        "B": "De nouveaux tarifs",
+        "C": "Un nouveau site Internet",
+        "D": "Une nouvelle adresse"
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce que la bibliothèque sera fermée l’après-midi pendant un mois et précise qu’on peut venir seulement entre 9 h et 12 h 30. Il s’agit donc de nouveaux horaires temporaires. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30."
+      ],
+      "source": {
+        "questionId": 22830,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7be0667c585c8845003d70909257cdec14ccc4e5d4b65f719af0462a42dc31c8.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI\nLe Grand Culturo c'est l'échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d'affiches, de tableaux ou d'instruments de musique... Les échanges se font sans intermédiaire et sans argent. Un rendez-vous culturel ouvert à tous et entièrement gratuit.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI</p><p style=\"text-align: justify;\">Le Grand Culturo c'est l'échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d'affiches, de tableaux ou d'instruments de musique... Les échanges se font sans intermédiaire et sans argent. Un rendez-vous culturel ouvert à tous et entièrement gratuit.</p></div>",
+      "images": [],
+      "question": "Que peut-on faire à cet événement ?",
+      "options": {
+        "A": "Acheter des produits bon marché",
+        "B": "Admirer des collections rares",
+        "C": "Obtenir des articles variés",
+        "D": "Rencontrer des artisans d'art"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que « Le Grand Culturo » permet l’échange entre particuliers de nombreux objets culturels (livres, DVD, jeux vidéo, instruments, etc.), sans argent. On peut donc y obtenir des articles variés. A est faux car il ne s’agit pas d’acheter, B et D ne sont pas mentionnés.",
+      "justificationQuotes": [
+        "Le Grand Culturo c'est l'échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d'affiches, de tableaux ou d'instruments de musique..."
+      ],
+      "source": {
+        "questionId": 22831,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3ac1039fea92ca4bf20d3ce6196c64da38916f4c649065e98c37f122158756fb.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu'un architecte est associé au projet, le concours a pour objectif d'imaginer le Paris de demain en innovant.\n« Faire autrement, explique l'adjoint en charge de l'urbanisme, c'est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, co-construire la ville avec les citoyens en s'inspirant des idées des riverains. »",
+      "textHtml": "<div class=\"italic font-normal leading-relaxed space-y-6\"><p class=\"text-left\" style=\"text-align: justify;\">La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu'un architecte est associé au projet, le concours a pour objectif d'imaginer le Paris de demain en innovant.</p><p class=\"text-left\" style=\"text-align: justify;\">«&nbsp;Faire autrement, explique l'adjoint en charge de l'urbanisme, c'est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, co-construire la ville avec les citoyens en s'inspirant des idées des riverains.&nbsp;»</p></div>",
+      "images": [],
+      "question": "Que propose la mairie de Paris au public ?",
+      "options": {
+        "A": "De développer des projets collectifs pour la ville",
+        "B": "De donner un avis sur les nouveaux bâtiments",
+        "C": "De participer à des débats sur l'environnement",
+        "D": "De visiter des expositions dans des lieux insolites"
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce « un concours mondial de créations urbaines innovantes », ouvert à tous, pour « imaginer le Paris de demain » et « co-construire la ville avec les citoyens ». Cela correspond à la proposition de développer des projets collectifs pour la ville. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ouvert à tous, professionnel ou citoyen, du moment qu'un architecte est associé au projet, le concours a pour objectif d'imaginer le Paris de demain en innovant."
+      ],
+      "source": {
+        "questionId": 22832,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/21a6b317e1f5e50cfe67364ed34e9d432ff9cb18a1769c3973357f5ba43e070d.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "DU 4 AU 26 JUIN VENEZ VISITER LE SALON DE L'AGRICULTURE À\nSTRASBOURG\n• ☒ Ateliers pour les adultes, balades avec des animaux pour les enfants.\n• ☒ Stands de nourriture et de boissons sur place.\n• ☒ Tarif spécial pour les groupes et les enfants de moins de 12 ans.\nInformations sur salon-agriculture-strasbourg.fr",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-8\">DU 4 AU 26 JUIN VENEZ VISITER LE SALON DE L'AGRICULTURE À</p>\n  <p class=\"font-semibold italic mb-8\">STRASBOURG</p>\n  <ul class=\"mb-8 space-y-6\">\n    <li>☒ Ateliers pour les adultes, balades avec des animaux pour les enfants.</li>\n    <li>☒ Stands de nourriture et de boissons sur place.</li>\n    <li>☒ Tarif spécial pour les groupes et les enfants de moins de 12 ans.</li>\n  </ul>\n  <p class=\"font-semibold italic\">Informations sur salon-agriculture-strasbourg.fr</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De découvrir un parc d'animation.",
+        "B": "De gagner un séjour en famille.",
+        "C": "De se promener dans une ferme.",
+        "D": "De visiter une grande exposition."
+      },
+      "correct": "D",
+      "explanation": "L’annonce invite à visiter le « Salon de l’agriculture à Strasbourg », avec ateliers, animations et stands sur place. Il s’agit donc d’une grande exposition/foire, pas d’un parc, d’un séjour à gagner, ni d’une simple promenade dans une ferme.",
+      "justificationQuotes": [
+        "DU 4 AU 26 JUIN VENEZ VISITER LE SALON DE L'AGRICULTURE À STRASBOURG"
+      ],
+      "source": {
+        "questionId": 22833,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bff472fc9f12f152db412d74e1de3d5fb0ff6548383da419d83972d6440f99da.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Mme Aline Vaquet\nGérante du service locations\nAgence Immo Paris\nTél.: 01 48 55 21 36\nChers locataires,\nComme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d'assurance responsabilité civile locataire pour l'année à venir. Ce document nous permettra de mettre à jour votre dossier. Si toutefois vous nous l'avez déjà adressée, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d'accepter nos sincères salutations.\nAline Vaquet",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Mme Aline Vaquet</p><p>Gérante du service locations</p><p>Agence Immo Paris</p><p>Tél.: <span style=\"white-space:nowrap\">01 48 55 21 36</span></p><p class=\"font-semibold italic\">Chers locataires,</p><p style=\"text-align: justify;\">Comme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d'assurance responsabilité civile locataire pour l'année à venir. Ce document nous permettra de mettre à jour votre dossier. Si toutefois vous nous l'avez déjà adressée, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d'accepter nos sincères salutations.</p><p class=\"text-right italic\">Aline Vaquet</p></div>",
+      "images": [],
+      "question": "Quel est l'objet de cette lettre ?",
+      "options": {
+        "A": "Communiquer une adresse",
+        "B": "Demander un justificatif",
+        "C": "Proposer une assurance",
+        "D": "Réclamer un paiement"
+      },
+      "correct": "B",
+      "explanation": "La lettre demande aux locataires d’envoyer leur nouvelle attestation d’assurance responsabilité civile locataire. Il s’agit donc de demander un justificatif. Les autres options ne correspondent pas au contenu du texte.",
+      "justificationQuotes": [
+        "Comme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d'assurance responsabilité civile locataire pour l'année à venir."
+      ],
+      "source": {
+        "questionId": 22834,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4c2403ec34475a92964e70268fa5e36fb800893db5d43d75d89c463573b6505a.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l'UNESCO. Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 d'apprentissage.",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">La ville de Clermont-Ferrand fait maintenant partie des «&nbsp;<span class=\"italic font-semibold\">villes apprenantes</span>&nbsp;» de l'UNESCO. Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 d'apprentissage.</p>",
+      "images": [],
+      "question": "Quel est le but des “villes apprenantes” ?",
+      "options": {
+        "A": "Créer des lieux d'échanges culturels",
+        "B": "Développer la formation continue",
+        "C": "Favoriser la mobilité professionnelle",
+        "D": "Standardiser les programmes scolaires"
+      },
+      "correct": "B",
+      "explanation": "Le texte précise que l’UNESCO aide des projets pour « une éducation de qualité tout au long de la vie ». Cela correspond à l’idée de développer la formation continue. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie."
+      ],
+      "source": {
+        "questionId": 22835,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bae1694a750832e14ee07620eba922307e44e404cc3d15743480f44efc0a12b1.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "C'est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme. « Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon.\nLe point d'orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d'un an. Ce restaurant gastronomique végétarien pourrait concourir à l'obtention d'une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.",
+      "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"text-left leading-relaxed space-y-3\"><p style=\"text-align: justify;\">C'est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens <span class=\"italic\">(voire végétaliens)</span> peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme. «&nbsp;Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante&nbsp;! Il existe de véritables alternatives aux plats carnés&nbsp;» assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon.</p><p style=\"text-align: justify;\">Le point d'orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d'un an. Ce restaurant gastronomique végétarien pourrait concourir à l'obtention d'une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.</p></div></div><div style=\"width: 6px; background: linear-gradient(to right, #93c5fd, #1d4ed8); border-radius: 999px; flex-shrink: 0; align-self: stretch;\"></div></div>",
+      "images": [],
+      "question": "Que constate l'auteur concernant la nouvelle tendance de la restauration lyonnaise ?",
+      "options": {
+        "A": "L'adaptation de l'offre culinaire à la mode actuelle",
+        "B": "La baisse de la qualité des établissements",
+        "C": "La disparition graduelle de la cuisine traditionnelle",
+        "D": "L'hostilité des critiques spécialisés locaux"
+      },
+      "correct": "A",
+      "explanation": "L’auteur constate que Lyon s’adapte à une nouvelle demande : les restaurants proposent désormais de vraies alternatives végétariennes et végétaliennes, originales et de qualité. Les autres options ne sont pas mentionnées ou contredisent le texte.",
+      "justificationQuotes": [
+        "Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux."
+      ],
+      "source": {
+        "questionId": 22836,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5ea410dc905c1b490cc3f0a663654bb1fac86d6ec7732c493ddd4c61c1d4e673.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Paris, le 13 mars\nMadame, Monsieur,\nCe courrier fait suite à mon achat d'un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre car j'ai finalement décidé d'acheter un appareil avec messagerie intégrée. Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque. Dans l'attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.\nAndré Cellier",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"text-right font-semibold italic\">Paris, le 13 mars</p><p class=\"font-semibold italic\">Madame, Monsieur,</p><p style=\"text-align: justify;\">Ce courrier fait suite à mon achat d'un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre car j'ai finalement décidé d'acheter un appareil avec messagerie intégrée. Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque. Dans l'attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.</p><p class=\"text-right font-semibold italic\">André Cellier</p></div>",
+      "images": [],
+      "question": "Quel est l'objet de la lettre de monsieur Cellier ?",
+      "options": {
+        "A": "Le remboursement de son article",
+        "B": "L’échange de son téléphone",
+        "C": "L’envoi de son téléphone par la poste",
+        "D": "Une réclamation sur son achat"
+      },
+      "correct": "A",
+      "explanation": "Monsieur Cellier explique qu’il veut rendre le téléphone acheté et demande « me restituer la somme de 80 euros ». L’objet de la lettre est donc le remboursement de son article, et non un échange, un envoi postal ou une réclamation sur un défaut.",
+      "justificationQuotes": [
+        "Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque."
+      ],
+      "source": {
+        "questionId": 22837,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c04b24d119caa25d2edd88cdfbebaa0dd8489d54ff274238fbed2f21190a8d5c.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Faire des horaires à rallonge, venir travailler même malade...\nDepuis quelques années, le présentéisme - une présence excessive au travail - s'étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d'heures qu'on y passe.\nFavorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l'on croit souvent, un salarié trop présent risque d'être moins efficace, car il s'épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé.",
+      "textHtml": "<div class=\"flex items-stretch gap-6\"><div class=\"w-2 bg-sky-400\" style=\"text-align: justify;\"></div><div class=\"flex-1\"><p class=\"mb-4 font-normal text-left\" style=\"text-align: justify;\">Faire des horaires à rallonge, venir travailler même malade...</p><p class=\"mb-4 font-normal text-left\" style=\"text-align: justify;\">Depuis quelques années, le présentéisme - une présence excessive au travail - s'étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d'heures qu'on y passe.</p><p class=\"font-normal text-left\" style=\"text-align: justify;\">Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l'on croit souvent, un salarié trop présent risque d'être moins efficace, car il s'épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé.</p></div></div>",
+      "images": [],
+      "question": "Qu'apprend-on sur le présentéisme ?",
+      "options": {
+        "A": "C'est un phénomène mondial",
+        "B": "Il influence la productivité des salariés",
+        "C": "On peut facilement le repérer",
+        "D": "Ses effets sont néfastes pour l'emploi"
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte explique qu’un salarié trop présent peut être « moins efficace », perdre sa concentration et être démotivé : le présentéisme influence donc la productivité. A est faux car le texte parle surtout d’une idée « typiquement française ». C est faux car le phénomène est « difficile à repérer ». D est faux : le texte dit qu’il est favorisé par la crainte de perdre son emploi, pas qu’il est néfaste pour l’emploi.",
+      "justificationQuotes": [
+        "Contrairement à ce que l'on croit souvent, un salarié trop présent risque d'être moins efficace, car il s'épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé."
+      ],
+      "source": {
+        "questionId": 22838,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1e4b06b74e60e5b3ba7414a98ea3ef242a68f478828655dcc8620f83dc92a1f1.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "En dix ans, le nombre de sources lumineuses sur la voie publique - panneaux publicitaires, lampadaires - a progressé en France de 30 %. Première conséquence de cette consommation électrique : 50 % de la population ne peut plus voir les étoiles. Seconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu'à épuisement la nuit sous les lampadaires ou meurent grillés.",
+      "textHtml": "<div class=\"space-y-6 font-normal text-left\"><p style=\"text-align: justify;\">En dix ans, le nombre de sources lumineuses sur la voie publique - panneaux publicitaires, lampadaires - a progressé en France de 30 %. Première conséquence de cette consommation électrique : 50 % de la population ne peut plus voir les étoiles. Seconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu'à épuisement la nuit sous les lampadaires ou meurent grillés.</p></div>",
+      "images": [],
+      "question": "Que déplore l'auteur du texte ?",
+      "options": {
+        "A": "La multiplication des éclairages publics",
+        "B": "La prolifération des insectes nocturnes",
+        "C": "La suppression des supports publicitaires",
+        "D": "Le montant élevé des frais d'électricité"
+      },
+      "correct": "A",
+      "explanation": "L’auteur critique l’augmentation de 30 % des sources lumineuses sur la voie publique et ses conséquences négatives : on voit moins les étoiles et les insectes disparaissent. La bonne réponse est donc A. La multiplication des éclairages publics.",
+      "justificationQuotes": [
+        "En dix ans, le nombre de sources lumineuses sur la voie publique - panneaux publicitaires, lampadaires - a progressé en France de 30 %."
+      ],
+      "source": {
+        "questionId": 22839,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9e24565df0af317dc59b49adb4a7576b04240d79e69e86eae3710436a2e548cf.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "C'est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ?\nEn France, l'État a bien décidé la mise en place d'un affichage simple, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d'un produit. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l'industrie agroalimentaire.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-semibold italic text-left\">C'est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ?</p>\n  <p class=\"text-left\">En France, l'État a bien décidé la mise en place d'un affichage simple, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d'un produit. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l'industrie agroalimentaire.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur l'affichage du Nutri-Score ?",
+      "options": {
+        "A": "Il est obligatoire sur les produits",
+        "B": "Il facilite la lecture des étiquettes",
+        "C": "II répond à une décision des fabricants",
+        "D": "II transforme l’organisation des rayons"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que le Nutri-Score est « un affichage simple » qui informe le consommateur avec « une lettre et une couleur » : il facilite donc la lecture/compréhension des étiquettes. A est faux car son utilisation est « facultative ». C est faux car la décision vient de l’État, même si l’usage repose sur le volontariat des industriels. D n’est pas mentionné.",
+      "justificationQuotes": [
+        "En France, l'État a bien décidé la mise en place d'un affichage simple, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d'un produit."
+      ],
+      "source": {
+        "questionId": 22840,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/165296cdc2fd94af013a3ac5bafd7a98041c28fc727ce254289e96c6c070ec9d.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l'école maternelle Rochechouart à Paris s'asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l'issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu'étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l'ordre s'ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d'où l'intérêt de commencer dès le plus jeune âge.",
+      "textHtml": "<div style=\"display: flex; flex-direction: column; gap: 2rem;\"><div style=\"border-top: 3px solid #6b4423; width: 92%; margin: 0 auto;\"></div><div><p class=\"text-left font-normal\" style=\"text-align: justify;\">Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l'école maternelle Rochechouart à Paris s'asseyent autour des tables du restaurant scolaire avec une nouvelle habitude&nbsp;: trier leurs déchets à l'issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu'étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l'ordre s'ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d'où l'intérêt de commencer dès le plus jeune âge.</p></div><div style=\"border-top: 3px solid #6b4423; width: 92%; margin: 0 auto;\"></div></div>",
+      "images": [],
+      "question": "Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?",
+      "options": {
+        "A": "Ils allègent la tâche du personnel de cantine",
+        "B": "Ils attendent le repas avec impatience",
+        "C": "Ils servent d'exemple aux élèves plus âgés",
+        "D": "Ils incitent leur entourage à les imiter"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les enfants « deviennent ainsi des ambassadeurs du tri » et que « les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison ». Cela montre qu’ils poussent leur entourage à faire pareil.",
+      "justificationQuotes": [
+        "Ils deviennent ainsi des ambassadeurs du tri.",
+        "Les parents risquent désormais de se faire rappeler à l'ordre s'ils ne trient pas leurs déchets à la maison."
+      ],
+      "source": {
+        "questionId": 22841,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1028c26df24b560c021127d09369fae6f6e423c280cb713088098d49635a68f3.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION\nLa consommation collaborative, basée sur l'échange, le partage, la location plutôt que la possession, n'est plus l'apanage de pionniers engagés. « Nous faisons face à un mouvement de fond, analyse le sociologue Erwan Lecoeur. Partager n'est pas nouveau. Mais cet acte, longtemps le fait d'une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, la consommation collaborative vient juste conforter une nouvelle façon d'appréhender la consommation. »\nD'après lemonde.fr",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION</p><p style=\"text-align: justify;\">La consommation collaborative, basée sur l'échange, le partage, la location plutôt que la possession, n'est plus l'apanage de pionniers engagés. «&nbsp;Nous faisons face à un mouvement de fond, analyse le sociologue Erwan Lecoeur. Partager n'est pas nouveau. Mais cet acte, longtemps le fait d'une minorité, est récupéré par des acteurs intermédiaires&nbsp;: entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques.&nbsp;» Faut-il y voir un effet de la crise&nbsp;? «&nbsp;Non, répond cet observateur, la consommation collaborative vient juste conforter une nouvelle façon d'appréhender la consommation.&nbsp;»</p><p class=\"text-right\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lemonde.fr</span></p></div>",
+      "images": [],
+      "question": "Que constate Erwan Lecoeur sur la consommation collaborative ?",
+      "options": {
+        "A": "Elle concerne une poignée de militants",
+        "B": "Elle consolide le système en place",
+        "C": "Elle répond aux tendances actuelles",
+        "D": "Elle résulte de difficultés économiques"
+      },
+      "correct": "C",
+      "explanation": "Erwan Lecoeur explique que la consommation collaborative n’est plus réservée à une minorité et qu’elle « vient juste conforter une nouvelle façon d’appréhender la consommation ». Cela correspond à l’idée qu’elle répond aux tendances actuelles. A et D sont contredites par le texte, et B déforme le sens.",
+      "justificationQuotes": [
+        "« Non, répond cet observateur, la consommation collaborative vient juste conforter une nouvelle façon d'appréhender la consommation. »"
+      ],
+      "source": {
+        "questionId": 22842,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4d379a2d56ed25b2d9b0e764579757e3b2d7e4fcedbb3b4f5d10dca764da38f5.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d'un résultat catastrophique pour le chiffre d'affaires des librairies l'an dernier - au point que l'on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu'est la rentrée littéraire en France..., l'édition a décidé, cette année, d'opter pour la sobriété : 524 nouveaux romans paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.\nOn est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.",
+      "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 1rem; background: linear-gradient(to right, #000000, #9ca3af, #f3f4f6); flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div><p style=\"text-align: justify;\" class=\"leading-tight\"><span style=\"float: left; font-size: 3.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">P</span>renant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d'un résultat catastrophique pour le chiffre d'affaires des librairies l'an dernier - au point que l'on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu'est la rentrée littéraire en France..., l'édition a décidé, cette année, d'opter pour la sobriété&nbsp;: 524 nouveaux romans paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.</p><p class=\"leading-tight\" style=\"text-align: justify;\">On est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.</p></div></div></div>",
+      "images": [],
+      "question": "Quelle est la particularité de la nouvelle rentrée littéraire ?",
+      "options": {
+        "A": "Des librairies menacent de fermer des boutiques",
+        "B": "La qualité des livres publiés est catastrophique.",
+        "C": "Le nombre d'ouvrages à paraître a diminué.",
+        "D": "Un éditeur refuse de participer à cette tradition."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que l’édition a choisi « la sobriété » avec 524 nouveaux romans, et précise qu’il s’agit de « la rentrée française la plus modeste en nombre de titres depuis vingt ans ». La particularité est donc une baisse du nombre d’ouvrages à paraître.",
+      "justificationQuotes": [
+        "On est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans."
+      ],
+      "source": {
+        "questionId": 22843,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b77701d35fca2b31c3fd3118718c40e6c60c804d0367cf72a0463faf70851d7e.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Au sein du groupe des 16-un rassemblement regroupant syndicats enseignants et représentants de parents d'élèves - l'idée d'une journée de grève n'a pas fait l'unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. « On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements au second degré. Résultat, une autre forme d'action est à l'étude comme « Les jeudis de l'éducation » : un rendez-vous hebdomadaire qui associerait familles et enseignants autour d'une réflexion sur le devenir de l'école.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Au sein du groupe des 16-un rassemblement regroupant syndicats enseignants et représentants de parents d'élèves - l'idée d'une journée de grève n'a pas fait l'unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. «&nbsp;On a la crainte de ne pas être assez nombreux&nbsp;», reconnaît le co-secrétaire général du Syndicat national des enseignements au second degré. Résultat, une autre forme d'action est à l'étude comme «&nbsp;Les jeudis de l'éducation&nbsp;»&nbsp;: un rendez-vous hebdomadaire qui associerait familles et enseignants autour d'une réflexion sur le devenir de l'école.</p>",
+      "images": [],
+      "question": "Sur quoi les avis de ces acteurs de l'éducation diffèrent ?",
+      "options": {
+        "A": "La mise en œuvre d'une action collective",
+        "B": "La mission des organisations professionnelles",
+        "C": "Le contenu des revendications présentées",
+        "D": "Les orientations pédagogiques à soutenir"
+      },
+      "correct": "A",
+      "explanation": "Les avis diffèrent sur l’idée d’organiser une journée de grève : le texte dit qu’elle « n’a pas fait l’unanimité » et qu’« une autre forme d’action est à l’étude ». Il s’agit donc de la mise en œuvre d’une action collective.",
+      "justificationQuotes": [
+        "Au sein du groupe des 16-un rassemblement regroupant syndicats enseignants et représentants de parents d'élèves - l'idée d'une journée de grève n'a pas fait l'unanimité."
+      ],
+      "source": {
+        "questionId": 22844,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/12b2cd8969239625bf55b5e20e11f7b858d203e46db47fd0917bebd7f8c439d1.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité ». « Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies », écrivent les chercheurs.\nD'après lemonde.fr",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition «&nbsp;aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité&nbsp;». «&nbsp;Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies&nbsp;», écrivent les chercheurs.</p><p class=\"text-right italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lemonde.fr</span></p></div>",
+      "images": [],
+      "question": "D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?",
+      "options": {
+        "A": "Les changements de climat",
+        "B": "Les méthodes de culture",
+        "C": "Les oiseaux prédateurs",
+        "D": "Les politiques publiques"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit : « Si les modes de production alimentaire ne changent pas, les insectes [...] s'engageront sur la voie de l'extinction ». Cela renvoie aux méthodes de culture. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies », écrivent les chercheurs."
+      ],
+      "source": {
+        "questionId": 22845,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3157f51d50a430a21d9c6ffeccfb33baa5b3255eb428ccbcb8b3579cc1fc0bd7.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "LES REQUINS N'ONT PAS FINI DE NOUS SURPRENDRE !\nTapis dans les fonds océaniques d'Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l'un foncé et l'autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue, la seule à subsister à une telle profondeur pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de motifs verts fluorescents auxquels ils sont particulièrement sensibles. « Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s'identifier », présume Jason Crawford, de l'université de Yale.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-6\">LES REQUINS N'ONT PAS FINI DE NOUS SURPRENDRE !</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Tapis dans les fonds océaniques d'Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l'un foncé et l'autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue, la seule à subsister à une telle profondeur pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de motifs verts fluorescents auxquels ils sont particulièrement sensibles. « Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s'identifier », présume Jason Crawford, de l'université de Yale.</p>\n</div>",
+      "images": [],
+      "question": "Quelle hypothèse font les chercheurs sur les requins-houle ?",
+      "options": {
+        "A": "Ils changent d'apparence en cas de danger",
+        "B": "Ils produisent une substance chimique nocive",
+        "C": "Ils se déplacent principalement en groupe",
+        "D": "Ils sont capables de se reconnaître entre eux"
+      },
+      "correct": "D",
+      "explanation": "Le texte indique que les motifs verts fluorescents « pourraient aider les individus à s'identifier ». Les chercheurs font donc l'hypothèse que les requins-houle peuvent se reconnaître entre eux. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "« Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s'identifier », présume Jason Crawford, de l'université de Yale."
+      ],
+      "source": {
+        "questionId": 22846,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/facdc28b37d97226dd1a35e051da3b6a8c7858b56a429d1ec23bf7b8061f625f.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Là où leurs prédécesseurs rêvaient d'un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d'expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l'obsolescence de leurs compétences et de leur diplôme, d'où leur sentiment de n'avoir rien à perdre.\nL'heure n'est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu'on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.\nD'après lesechos.fr",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Là où leurs prédécesseurs rêvaient d'un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d'expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l'obsolescence de leurs compétences et de leur diplôme, d'où leur sentiment de n'avoir rien à perdre.</p><p style=\"text-align: justify;\">L'heure n'est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu'on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.</p><p class=\"text-right italic font-normal\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lesechos.fr</span></p></div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les Millennials dans le monde du travail ?",
+      "options": {
+        "A": "Ils bouleversent les rapports d'autorité.",
+        "B": "Ils évitent les postes à responsabilité.",
+        "C": "Ils sont moins motivés que leurs ainés",
+        "D": "Ils tiennent à la stabilité de l'emploi."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les Millennials recherchent des expériences diversifiées, refusent la subordination classique et remettent en cause la hiérarchie pyramidale. Cela montre qu’ils transforment les rapports d’autorité au travail. Les autres options contredisent le texte ou ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "L'heure n'est plus à la relation de subordination, mais à la coopération."
+      ],
+      "source": {
+        "questionId": 22847,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/778e87ddb6360cce0b1e9f0641a1eba4b0052826427c2e6dc1226c720848c6b1.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Mon souci a toujours été d'inciter mes étudiants à ne pas s'enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa prison. C'est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu'on en parle une, que c'est une langue que l'on parle ». J'ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n'exister qu'avec une langue, qu'avec une culture, c'est se priver de liberté. En choisissant d'étudier une autre langue, on se donne une chance inouïe : tout d'un coup, on voit apparaître cette prison dans laquelle on vivait sans forcément s'en rendre compte.",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Mon souci a toujours été d'inciter mes étudiants à ne pas s'enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa prison. C'est à la fin de mon livre&nbsp;: <span class=\"italic font-semibold\">«&nbsp;Il faut parler deux</span> <span class=\"italic font-semibold\">langues au moins pour savoir qu'on en parle une, que c'est une</span> <span class=\"italic font-semibold\">langue que l'on parle&nbsp;»</span>. J'ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n'exister qu'avec une langue, qu'avec une culture, c'est se priver de liberté. En choisissant d'étudier une autre langue, on se donne une chance inouïe&nbsp;: tout d'un coup, on voit apparaître cette prison dans laquelle on vivait sans forcément s'en rendre compte.</p>",
+      "images": [],
+      "question": "Qu'explique cette personne sur l'apprentissage d'une langue étrangère ?",
+      "options": {
+        "A": "Il favorise un enrichissement lexical",
+        "B": "Il incite à entreprendre des voyages",
+        "C": "Il met à jour un enfermement ignoré",
+        "D": "Il permet d'élargir son réseau social"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’apprendre une autre langue permet de prendre conscience de la « prison » culturelle et linguistique dans laquelle on vivait sans le savoir. Cela correspond à l’idée de révéler un enfermement ignoré.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22848,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3325cfc9456f6879919f53526d91c8319280866ae8c5814919ed32353a12b430.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Le désintérêt pour la lecture d'un grand nombre d'enfants a plusieurs facteurs d'explication. D'abord, beaucoup d'enfants délaissent la lecture quand ils s'aperçoivent que d'autres élèves sont meilleurs qu'eux. Ensuite, c'est lorsque l'on demande à l'enfant non seulement de déchiffrer mais aussi de comprendre, qu'il lâche prise. Absence de compréhension rime en général avec manque de plaisir. Selon certains psychologues, si les enfants peinent à comprendre, c'est parce qu'ils ont des lacunes de culture générale. Or, celle-ci s'acquiert justement en lisant.\nComment sortir de ce cercle vicieux ? Les psychologues conseillent de mettre des livres en évidence à la maison et d'introduire, à l'école, des temps de lecture « plaisir », où chaque enfant peut se plonger dans l'ouvrage de son choix.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Le désintérêt pour la lecture d'un grand nombre d'enfants a plusieurs facteurs d'explication. D'abord, beaucoup d'enfants délaissent la lecture quand ils s'aperçoivent que d'autres élèves sont meilleurs qu'eux. Ensuite, c'est lorsque l'on demande à l'enfant non seulement de déchiffrer mais aussi de comprendre, qu'il lâche prise. Absence de compréhension rime en général avec manque de plaisir. Selon certains psychologues, si les enfants peinent à comprendre, c'est parce qu'ils ont des lacunes de culture générale. Or, celle-ci s'acquiert justement en lisant.</p><p style=\"text-align: justify;\">Comment sortir de ce cercle vicieux&nbsp;? Les psychologues conseillent de mettre des livres en évidence à la maison et d'introduire, à l'école, des temps de lecture «&nbsp;plaisir&nbsp;», où chaque enfant peut se plonger dans l'ouvrage de son choix.</p></div>",
+      "images": [],
+      "question": "Selon ce texte, quelle est l'une des raisons qui découragent les enfants de lire ?",
+      "options": {
+        "A": "La difficulté d'accéder au sens",
+        "B": "La pression exercée par la famille",
+        "C": "Les méthodes d'enseignement",
+        "D": "Les moqueries de leurs camarades"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que l’enfant « lâche prise » lorsqu’on lui demande non seulement de déchiffrer mais aussi de comprendre. Donc une raison du découragement est la difficulté à accéder au sens. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Ensuite, c'est lorsque l'on demande à l'enfant non seulement de déchiffrer mais aussi de comprendre, qu'il lâche prise."
+      ],
+      "source": {
+        "questionId": 22849,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ab2a8e59317e403d1747d2ed779203bc71955ac16875f1ce5b29a139fad29dd0.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Une surenchère médiatique accable le tourisme d'activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d'autres territoires. Il n'y a pas de « surtourisme ». Il n'y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. La cause ? L'appât du gain. Tous les maillons de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent leur part du gâteau sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d'or.\nD'après lemonde.fr",
+      "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 0.6rem; background: linear-gradient(to right, #000000, #9ca3af, #f3f4f6); flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Une surenchère médiatique accable le tourisme d'activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d'autres territoires. Il n'y a pas de «&nbsp;surtourisme&nbsp;». Il n'y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. La cause&nbsp;? L'appât du gain. Tous les maillons de la chaîne sont concernés&nbsp;: élus qui votent des plans de développement massifs, professionnels qui veulent leur part du gâteau sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d'or.</p><p class=\"text-right font-semibold italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">lemonde.fr</span></p></div></div><div style=\"width: 0.6rem; background: linear-gradient(to right, #000000, #9ca3af, #f3f4f6); flex-shrink: 0; align-self: stretch;\"></div></div>",
+      "images": [],
+      "question": "Que déplore l'auteur de cet article ?",
+      "options": {
+        "A": "La pénurie de logement liée à la présence des touristes",
+        "B": "L'avidité financière des acteurs du secteur touristique",
+        "C": "Le mépris des touristes pour les considérations écologiques",
+        "D": "L'exclusion des classes populaires des activités touristiques"
+      },
+      "correct": "B",
+      "explanation": "L’auteur critique surtout « l’appât du gain » et précise que tous les acteurs sont concernés : élus, professionnels et habitants. Il déplore donc l’avidité financière des acteurs du secteur touristique.",
+      "justificationQuotes": [
+        "La cause ? L'appât du gain.",
+        "Tous les maillons de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent leur part du gâteau sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d'or."
+      ],
+      "source": {
+        "questionId": 22850,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ed75bcd1952db1ae5758d24042e8ca5091c56a5911cdba1385e7376b49843864.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Côté BD\nAdaptée d'un polar de Pierre Siniac, la bande dessinée « Le secret de l'étrangleur » de Jacques Tardi est un succès. Sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.\nL'album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin, sachant que plusieurs dénouements sont possibles.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-12\"><div><p class=\"font-bold italic mb-6\" style=\"text-align: justify;\">Côté BD</p><p class=\"mb-6\" style=\"text-align: justify;\">Adaptée d'un polar de Pierre Siniac, la bande dessinée « Le secret de l'étrangleur » de Jacques Tardi est un succès. Sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.</p></div><div><p class=\"mb-6\" style=\"text-align: left;\">L'album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin, sachant que plusieurs dénouements sont possibles.</p></div></div>",
+      "images": [],
+      "question": "Quelle est la particularité de cette BD ?",
+      "options": {
+        "A": "Elle a été adaptée pour la télévision",
+        "B": "Elle s'inspire de la vie des jeunes",
+        "C": "La clé de l'énigme sera éditée plus tard",
+        "D": "L'auteur a imaginé différents scénarios"
+      },
+      "correct": "D",
+      "explanation": "La bonne réponse est D. Le texte précise que « plusieurs dénouements sont possibles », ce qui montre que l’auteur a imaginé différentes fins/scénarios. Les autres options ne correspondent pas au passage.",
+      "justificationQuotes": [
+        "En effet, il faut découper les dernières pages du livre pour en connaître la fin, sachant que plusieurs dénouements sont possibles."
+      ],
+      "source": {
+        "questionId": 22851,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9c783fc189285cc8db4dff5dd6b5a9eaec35f9d3138e3a63c529b1590dafe322.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » -nouveau podcast de France Culture- en décortique l'origine et les ramifications. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu'il ne s'agissait pas simplement de délires d'adolescents passionnés d'informatique dans une cave. Le complotisme n'est jamais innocent et son histoire explique beaucoup de notre époque ».\nEn s'appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d'un roman d'espionnage.",
+      "textHtml": "<div class=\"text-left leading-relaxed space-y-6\"><p style=\"text-align: justify;\">De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de «&nbsp;Mécaniques du complotisme&nbsp;» -nouveau podcast de France Culture- en décortique l'origine et les ramifications. Le présentateur, Roman Bornstein, nous explique&nbsp;: «&nbsp;Nous avons voulu autopsier un délire collectif et montrer qu'il ne s'agissait pas simplement de délires d'adolescents passionnés d'informatique dans une cave. Le complotisme n'est jamais innocent et son histoire explique beaucoup de notre époque&nbsp;».</p><p style=\"text-align: justify;\">En s'appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d'un roman d'espionnage.</p></div>",
+      "images": [],
+      "question": "Quel est le but de cette émission sur les théories du complot ?",
+      "options": {
+        "A": "Elle cherche à les identifier sur Internet",
+        "B": "Elle en explique les origines historiques",
+        "C": "Elle interviewe les personnes qui les propagent",
+        "D": "Elle montre leur importance chez les adolescents"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’émission « en décortique l’origine et les ramifications » et que « son histoire explique beaucoup de notre époque ». Le but est donc d’expliquer leurs origines, et non d’interviewer leurs auteurs, de seulement les repérer sur Internet, ou de montrer leur importance chez les adolescents.",
+      "justificationQuotes": [
+        "Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » -nouveau podcast de France Culture- en décortique l'origine et les ramifications."
+      ],
+      "source": {
+        "questionId": 22852,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b81e9c0cd599bd1904fa714c4f91c0acb9528762afa43d9784e69f5ce5cbcbba.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La bataille de Bouvines, remportée le <span class=\"italic\">27 juillet 1214</span> par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du <span class=\"italic\">«&nbsp;roman national&nbsp;»</span> français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.</p>",
+      "images": [],
+      "question": "Selon l'article, que fait Dominique Barthélemy ?",
+      "options": {
+        "A": "Il analyse l'établissement d'une dynastie royale.",
+        "B": "Il explique l’origine d’une légende médiévale.",
+        "C": "Il explore la construction identitaire des Français.",
+        "D": "Il renforce le mythe de la bataille de Bouvines."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que Dominique Barthélemy confronte les légendes à la réalité des faits et qu’« il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes ». Cela correspond à l’exploration de la construction identitaire des Français. A et B sont trop réductrices, et D est faux car il déconstruit le mythe au lieu de le renforcer.",
+      "justificationQuotes": [
+        "Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes."
+      ],
+      "source": {
+        "questionId": 22853,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1c83fcf73546fd6602734561854da73013b1ea7941375502db2dfbeed6f4841d.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu'en leur temps l'invention de l'écriture, puis celle de l'imprimerie. Les notions de temps et d'espace en sont transformées et les façons d'accéder à la connaissance profondément modifiées.\nÀ cet égard, chaque grande rupture dans l'histoire de l'humanité conduit à priver l'homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »). Pour chaque perte d'une part de mémoire et de capacité de traitement de l'information liée à la diffusion des technologies numériques, l'homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu'une faculté décuplée d'invention et de création.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu'en leur temps l'invention de l'écriture, puis celle de l'imprimerie. Les notions de temps et d'espace en sont transformées et les façons d'accéder à la connaissance profondément modifiées.</p>\n  <p style=\"text-align: justify;\">À cet égard, chaque grande rupture dans l'histoire de l'humanité conduit à priver l'homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »). Pour chaque perte d'une part de mémoire et de capacité de traitement de l'information liée à la diffusion des technologies numériques, l'homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu'une faculté décuplée d'invention et de création.</p>\n</div>",
+      "images": [],
+      "question": "Sur quoi Michel Serres attire-t-il l'attention ?",
+      "options": {
+        "A": "L'évolution des aptitudes mentales.",
+        "B": "La mondialisation de la recherche scientifique.",
+        "C": "La transformation des savoirs fondamentaux.",
+        "D": "Le maintien du patrimoine culturel."
+      },
+      "correct": "A",
+      "explanation": "Michel Serres souligne que chaque révolution fait à la fois perdre certaines facultés à l’homme et lui en fait gagner de nouvelles. Il attire donc l’attention sur l’évolution des aptitudes mentales liée à la révolution numérique.",
+      "justificationQuotes": [
+        "Pour chaque perte d'une part de mémoire et de capacité de traitement de l'information liée à la diffusion des technologies numériques, l'homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu'une faculté décuplée d'invention et de création."
+      ],
+      "source": {
+        "questionId": 22854,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/845cfd75d233cd7ba7cb8bb508967b05458f0dd4e8d5d9595eecf8edc281179e.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "L'histoire des sociétés humaines tourne autour de la recherche d'un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d'égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d'être à l'état de la société. Aucune élite ne peut se contenter de posséder davantage d'argent ou de pouvoir que les autres de façon explicitement arbitraire. De ce fait, l'organisation sociale est expliquée et justifiée par un discours sophistiqué. Ce discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d'hypocrisie.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">L'histoire des sociétés humaines tourne autour de la recherche d'un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d'égalité. Les êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d'être à l'état de la société. Aucune élite ne peut se contenter de posséder davantage d'argent ou de pouvoir que les autres de façon explicitement arbitraire. De ce fait, l'organisation sociale est expliquée et justifiée par un discours sophistiqué. Ce discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d'hypocrisie.</p></div>",
+      "images": [],
+      "question": "Qu'explique l'auteur sur les inégalités sociales ?",
+      "options": {
+        "A": "Elles diminuent dans toutes les organisations.",
+        "B": "Elles résultent du fonctionnement d'une société.",
+        "C": "Elles se combattent mieux avec de la sincérité.",
+        "D": "Elles se justifient par des arguments fallacieux."
+      },
+      "correct": "D",
+      "explanation": "L’auteur explique que l’organisation sociale, donc les inégalités qu’elle comporte, est justifiée par « un discours sophistiqué », reposant souvent sur « un mélange de sincérité et d’hypocrisie ». Cela correspond à l’idée d’arguments de justification peu honnêtes ou fallacieux. Les autres options ne sont pas affirmées dans le texte.",
+      "justificationQuotes": [
+        "De ce fait, l'organisation sociale est expliquée et justifiée par un discours sophistiqué.",
+        "Ce discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d'hypocrisie."
+      ],
+      "source": {
+        "questionId": 22855,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ec5d0bff9d6b63d806b34c8d662645d3c538997d08fe9925efdc46abc3167928.png"
+      }
+    }
+  ]
+}

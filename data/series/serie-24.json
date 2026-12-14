@@ -1,0 +1,973 @@
+{
+  "id": "serie-24",
+  "number": 24,
+  "title": "Série 24",
+  "sourceSlug": "comprehension-ecrite-test-24",
+  "sourceSeriesId": 660,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:39:28.948Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Chers amis,\nNous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille : il se nomme Adnen et a vu le jour le 1er septembre au matin.\nBien à vous,\nAlina et Paul",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p>Chers amis,</p>\n  <div class=\"space-y-4\">\n    <p style=\"text-align: left;\">Nous sommes heureux de vous annoncer&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’arrivée d’un nouveau membre dans&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">notre famille : il se nomme Adnen et a vu&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le jour le 1er septembre au matin.</span></p><p style=\"text-align: left;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Bien à vous,</span></p><p style=\"text-align: left;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Alina et Paul</span></p></div>\n</div>",
+      "images": [],
+      "question": "De quel évènement s’agit-il ?",
+      "options": {
+        "A": "D’un anniversaire.",
+        "B": "D’un décès.",
+        "C": "D’un mariage.",
+        "D": "D’une naissance."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte mentionne \"l'arrivée d'un nouveau membre dans notre famille\" et \"il se nomme\" avec une date. Ces indices indiquent clairement la naissance d'un bébé, pas un anniversaire, un décès ou un mariage.",
+      "justificationQuotes": [
+        "Nous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille : il se nomme Adnen et a vu le jour le 1er septembre au matin."
+      ],
+      "source": {
+        "questionId": 21881,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/84ba2dc6f67cd30d1995ff2cf41ff6290ce1f1e8a24701c6db26158dc1ea885c.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "« DRÔLE ET TRÈS BEAU ! »\n« DES ACTEURS MAGNIFIQUES ! »\n« À VOIR ABSOLUMENT ! »",
+      "textHtml": "<div class=\"text-center font-bold\">\n  <p class=\"mb-12\">«&nbsp;DRÔLE ET TRÈS BEAU&nbsp;!&nbsp;»</p>\n  <p class=\"mb-12\">«&nbsp;DES ACTEURS MAGNIFIQUES&nbsp;!&nbsp;»</p>\n  <p>«&nbsp;À VOIR ABSOLUMENT&nbsp;!&nbsp;»</p>\n</div>",
+      "images": [],
+      "question": "De quoi parle la critique ?",
+      "options": {
+        "A": "D’un concert.",
+        "B": "D’un film.",
+        "C": "D’un livre.",
+        "D": "D’un tableau."
+      },
+      "correct": "B",
+      "explanation": "Explication : Les citations \"DRÔLE ET TRÈS\", \"DES ACTEURS MAGNIFIQUES\", \"À VOIR ABSOLUMENT\" sont typiques des critiques de films. Les termes \"acteurs\" et \"à voir\" pointent spécifiquement vers le cinéma.",
+      "justificationQuotes": [
+        "« DES ACTEURS MAGNIFIQUES ! »"
+      ],
+      "source": {
+        "questionId": 21882,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b9359f3cc7d728c5f5cfb5483d62541371f65de710c5e2a967c2fd7c5546d117.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Évangélisa\nChoux\nParis-Brest\nÉclairs au café\nTartes aux pommes\nSur place ou à emporter. Faites votre choix !",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-bold\">Évangélisa</p>\n  <div class=\"space-y-2 font-normal\">\n    <p>Choux</p>\n    <p>Paris-Brest</p>\n    <p>Éclairs au café</p>\n    <p>Tartes aux pommes</p>\n  </div>\n  <p class=\"font-normal pt-2\">Sur place ou à emporter. Faites votre choix&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Que peut-on acheter à Évangélisa ?",
+      "options": {
+        "A": "Des billets de train.",
+        "B": "Des légumes.",
+        "C": "Des pâtisseries.",
+        "D": "Des vêtements."
+      },
+      "correct": "C",
+      "explanation": "Explication : La liste \"Choux\", \"Paris-Brest\", \"Éclairs au café\", \"Tartes aux pommes\" sont toutes des pâtisseries françaises classiques. L'établissement \"Évangelisa\" (probablement une pâtisserie) les vend \"sur place ou à emporter\".",
+      "justificationQuotes": [
+        "Paris-Brest",
+        "Éclairs au café",
+        "Tartes aux pommes"
+      ],
+      "source": {
+        "questionId": 21883,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/04493cec9b0295f04531be3cb0b552dfaaf7741b87096dc7254ff34b8897fb53.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Prière de n’emporter ni les draps de bain, ni les objets appartenant au bar de la chambre.\nNous vous remercions de votre compréhension.\nLa direction de l’hôtel",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"mb-6\">Prière de n’emporter ni les draps de bain, ni les objets appartenant au bar de la chambre.</p>\n  <p class=\"mb-6\">Nous vous remercions de votre compréhension.</p>\n  <p class=\"italic\">La direction de l’hôtel</p>\n</div>",
+      "images": [],
+      "question": "À qui est destinée cette annonce ?",
+      "options": {
+        "A": "Aux clients de l’hôtel.",
+        "B": "Au service de nettoyage.",
+        "C": "Au directeur de l’hôtel.",
+        "D": "Aux serveurs du bar."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le message, signé \"La direction de l'hôtel\", demande de ne pas emporter les draps et les objets du bar. Cette note informative est clairement destinée aux clients qui quittent l'établissement.",
+      "justificationQuotes": [
+        "Prière de n’emporter ni les draps de bain, ni les objets appartenant au bar de la chambre."
+      ],
+      "source": {
+        "questionId": 21884,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f1add2cbd58b951a9b7e73d4f1d3ced8bcc46d11a1e60c979ae0962ee032ea0b.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Prière de ne pas toucher à la photocopieuse\nLe réparateur arrive demain à la première heure. En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable.\nMerci\nLe directeur.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-4\">Prière de ne pas toucher à la photocopieuse</p>\n  <p class=\"mb-4\">Le réparateur arrive demain à la première heure. En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable.</p>\n  <p class=\"mb-2\">Merci</p>\n  <p class=\"italic\">Le directeur.</p>\n</div>",
+      "images": [],
+      "question": "Qui va faire les photocopies pendant que la photocopieuse est en réparation ?",
+      "options": {
+        "A": "La comptable.",
+        "B": "La secrétaire.",
+        "C": "Le directeur.",
+        "D": "Le réparateur."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le message, signé par le directeur, donne une instruction très claire : « En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable. »",
+      "justificationQuotes": [
+        "En attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable."
+      ],
+      "source": {
+        "questionId": 21885,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e31bd55f427ad08b51d3c369594818366bd56f10f4de788e22669cb0aaf8cc7.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "ASSOCIATION En route pour l’école\nPour 92 euros, aidez des enfants à aller à l’école !\nPour beaucoup d’entre eux, le collège est très loin : ils se lèvent très tôt et rentrent tard. Avec une bicyclette, ils pourraient y aller plus facilement. Faites un don à notre association pour leur offrir une bicyclette !",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\"><span class=\"font-normal\">ASSOCIATION </span><span class=\"font-bold italic\">En route pour l’école</span></p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Pour 92 euros, aidez des enfants à aller à l’école&nbsp;!</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Pour beaucoup d’entre eux, le collège est très loin&nbsp;: ils se lèvent très tôt et rentrent tard. Avec une bicyclette, ils pourraient y aller plus facilement. Faites un don à notre association pour leur offrir une bicyclette&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette association voudrait faire ?",
+      "options": {
+        "A": "Aider des familles en difficulté.",
+        "B": "Donner un vélo à des élèves.",
+        "C": "Ouvrir de nouveaux collèges.",
+        "D": "Réparer de vieilles bicyclettes."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'association demande un don de \"92 euros\" précisément pour \"offrir une bicyclette\" à des enfants qui ont un long trajet pour se rendre au collège. L'objectif est clair et spécifique.",
+      "justificationQuotes": [
+        "Faites un don à notre association pour leur offrir une bicyclette !"
+      ],
+      "source": {
+        "questionId": 21886,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/785188c09ef8f63e973add9b42eb6eeb11f2a4e3b62bcaac4f04e436335a1bfd.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Chers locataires,\nLa société « Ville propre » nous demande de faire plus attention quand on jette nos déchets. Il faut séparer le plastique et le carton et les mettre dans les poubelles jaunes. Vous pouvez jeter les autres déchets dans les poubelles grises.\nMerci,\nVotre gardien.",
+      "textHtml": "<div class=\"text-center font-normal\">\n  <p class=\"mb-4\">Chers locataires,</p>\n  <p class=\"mb-4\">La société «&nbsp;Ville propre&nbsp;» nous demande de faire plus attention quand on jette nos déchets. Il faut séparer le plastique et le carton et les mettre dans les poubelles jaunes. Vous pouvez jeter les autres déchets dans les poubelles grises.</p>\n  <p class=\"mb-4\">Merci,</p>\n  <p>Votre gardien.</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi est-ce que le concierge écrit aux locataires ?",
+      "options": {
+        "A": "Pour annoncer un changement de couleur des poubelles.",
+        "B": "Pour informer de l’ouverture du nouveau local poubelle.",
+        "C": "Pour présenter l’entreprise de tri des poubelles.",
+        "D": "Pour rappeler l’utilisation correcte des poubelles."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le gardien demande aux locataires de \"faire plus attention\" et de \"séparer le plastique et le carton\" en les mettant \"dans les poubelles jaunes\". Il rappelle donc les consignes de tri existantes.",
+      "justificationQuotes": [
+        "La société « Ville propre » nous demande de faire plus attention quand on jette nos déchets.",
+        "Il faut séparer le plastique et le carton et les mettre dans les poubelles jaunes.",
+        "Vous pouvez jeter les autres déchets dans les poubelles grises."
+      ],
+      "source": {
+        "questionId": 21887,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5fe1231b3798053eae6e4e4b2d94d392468abcab9c92f59ba05b3ca4fe0bc155.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Votre bibliothèque vous invite à venir écouter une sélection de CD à l’occasion du festival de musique.\n« Le printemps du Jazz »\nqui commence le mois prochain dans tout le département.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"mb-8\">Votre bibliothèque vous invite à venir écouter une sélection de CD à l’occasion du festival de musique.</p>\n  <p class=\"mb-8 font-semibold italic\">«&nbsp;Le printemps du Jazz&nbsp;»</p>\n  <p>qui commence le mois prochain dans tout le département.</p>\n</div>",
+      "images": [],
+      "question": "Que propose la bibliothèque ?",
+      "options": {
+        "A": "De découvrir une sélection de livres.",
+        "B": "De gagner des places pour un festival.",
+        "C": "De participer à une discussion sur le jazz.",
+        "D": "De passer un moment agréable en musique."
+      },
+      "correct": "D",
+      "explanation": "Explication : La bibliothèque invite à \"venir écouter une sélection de CD\" à l'occasion d'un festival de jazz. L'objectif est de profiter de la musique, pas de découvrir des livres, gagner des places ou participer à une discussion.",
+      "justificationQuotes": [
+        "Votre bibliothèque vous invite à venir écouter une sélection de CD à l’occasion du festival de musique."
+      ],
+      "source": {
+        "questionId": 21888,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/37285f91592250fa845b035eda5d55297897b53d469348ace072486d35edd681.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Le soin d’origine naturelle « Nuit sommeil » est étudié pour les peaux fragiles. Il corrige les signes de fatigue et réveille votre visage. Votre peau est parfaite, même en plein hiver.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">Le soin d’origine naturelle «&nbsp;Nuit sommeil&nbsp;» est étudié pour les peaux fragiles. Il corrige les signes de fatigue et réveille votre visage. Votre peau est parfaite, même en plein hiver.</p>",
+      "images": [],
+      "question": "Qu’est-ce que « Nuit Sommeil » ?",
+      "options": {
+        "A": "Un savon pour le corps.",
+        "B": "Un shampoing aux herbes.",
+        "C": "Une boisson pour dormir.",
+        "D": "Une crème de beauté."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le produit \"Nuit Soin\" est décrit comme étant pour les \"peaux fragiles\", qu'il \"corrige\" et dont il \"réveille le visage\". Ces caractéristiques correspondent à une crème de nuit, un type de soin pour le visage.",
+      "justificationQuotes": [
+        "Le soin d’origine naturelle « Nuit sommeil » est étudié pour les peaux fragiles.",
+        "Il corrige les signes de fatigue et réveille votre visage."
+      ],
+      "source": {
+        "questionId": 21889,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/836b1db25acdb9f90460e416aeb5b7fbd9907d696d32d64c1e6242b049e1a215.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "LE SAVIEZ-VOUS ?\nLes Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">LE SAVIEZ-VOUS&nbsp;?</p>\n  <p style=\"text-align: justify;\">Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre&nbsp;! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on apprend sur ce grand magasin ?",
+      "options": {
+        "A": "Beaucoup de personnes le visitent.",
+        "B": "Il vend des articles bon marché.",
+        "C": "Il y a un célèbre musée à l’intérieur.",
+        "D": "On y donne des cours de cuisine."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte indique que les Galeries Lafayette sont le \"lieu le plus visité à Paris après le Musée du Louvre\". Cette information porte directement sur sa fréquentation.",
+      "justificationQuotes": [
+        "Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre !"
+      ],
+      "source": {
+        "questionId": 21890,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8229ee67081e3af5270fc1f03b96a512cb5302a243e74536646d4b586f67d0e6.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "À Perpignan, le vélo est bien pratique. La « Maison de la bicyclette » encourage ce type de transport. Elle a ouvert un atelier où les personnes parlent de vélos et peuvent les réparer gratuitement, il y a aujourd’hui 800 personnes dans l’association.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">À Perpignan, le vélo est bien pratique. La «&nbsp;Maison de la bicyclette&nbsp;» encourage ce type de transport. Elle a ouvert un atelier où les personnes parlent de vélos et peuvent les réparer gratuitement, il y a aujourd’hui 800 personnes dans l’association.</p>",
+      "images": [],
+      "question": "Pourquoi est-ce que les gens vont à la « maison de la bicyclette » ?",
+      "options": {
+        "A": "Pour échanger des conseils sur le vélo.",
+        "B": "Pour échanger des promenades à vélo.",
+        "C": "Pour s’entrainer aux courses de vélo.",
+        "D": "Pour trouver des vélos bon marché."
+      },
+      "correct": "A",
+      "explanation": "Explication : L'association \"La maison de la bicyclette\" propose un \"atelier où les personnes peuvent... réparer\" leurs vélos. Un atelier de réparation est un lieu d'échange de conseils et d'entraide pratique.",
+      "justificationQuotes": [
+        "Elle a ouvert un atelier où les personnes parlent de vélos et peuvent les réparer gratuitement, il y a aujourd’hui 800 personnes dans l’association."
+      ],
+      "source": {
+        "questionId": 21891,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/66fae5fa40e2e244ebbcb8f3b01008f873e3c216a8fc8068f1e7632d744f7bf4.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Finir les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour le week-end. Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Finir les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour le week-end. Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif&nbsp;: sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.</p>",
+      "images": [],
+      "question": "Que propose cette agence ?",
+      "options": {
+        "A": "D’apprendre à s’orienter dans la ville.",
+        "B": "De se former au métier de guide.",
+        "C": "De visiter des expositions photo.",
+        "D": "De voir Lyon d’une façon différente."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Le texte décrit l'offre de l'agence de la manière suivante : Objectif principal : \"découvrir la ville autrement \". Moyens/méthode : Un stage qui combine deux activités sur une journée : \" travailler la photographie \" (avec les conseils d'un professionnel). \" découvrir en même temps avec un guide les monuments historiques \" de Lyon. L'idée centrale n'est pas simplement de visiter, ni seulement d'apprendre la photo, mais de fusionner les deux pour avoir une nouvelle expérience de la ville . L'expression clé est \"découvrir la ville autrement\".",
+      "justificationQuotes": [
+        "Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement.",
+        "L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville."
+      ],
+      "source": {
+        "questionId": 21892,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3d4cddc53ee349e4a89cd94de7e20ecf603b029d80fe43500bf1b2a62fc7bfd1.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école. Les deux amis recherchent des solutions pour payer leur voyage. Vous voulez les aider ?\nc&p@4Ltrophy.fr",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école. Les deux amis recherchent des solutions pour payer leur voyage. Vous voulez les aider&nbsp;?</p>\n  <p><span style=\"color:#0ea5e9;text-decoration:underline\">c&amp;p@4Ltrophy.fr</span></p>\n</div>",
+      "images": [],
+      "question": "De quoi Clément et Pierre ont-ils besoin ?",
+      "options": {
+        "A": "D’argent pour la course.",
+        "B": "De livres pour les enfants.",
+        "C": "De produits pour les repas.",
+        "D": "D’une voiture pour le transport."
+      },
+      "correct": "A",
+      "explanation": "Explication : Clément et Pierre \"recherchent des sponsors pour payer leur voyage\" qui est un raid automobile (le 4L Trophy). Ils ont donc besoin de financement, c'est-à-dire d'argent.",
+      "justificationQuotes": [
+        "Les deux amis recherchent des solutions pour payer leur voyage."
+      ],
+      "source": {
+        "questionId": 21893,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b5c420c60918e8fecf2a6738fec70186cfbdb1f2fcfaa1f512a1df7ad9698d89.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "La foire internationale de Nantes va fermer ses portes dimanche. L’occasion de ne rien manquer de ce rendez-vous populaire. La foire, c’est une ambiance à part, où se mélangent trois grands univers : maison, loisirs et gastronomie. Cette année, la foire emmène le visiteur au pays du soleil levant, avec une très belle expo consacrée aux traditions japonaises et aussi de nombreuses animations en lien avec ce pays d’Asie.",
+      "textHtml": "<div style=\"text-align: justify;\">\n  <p><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>a foire internationale de Nantes va fermer ses portes dimanche. L’occasion de ne rien manquer de ce rendez-vous populaire. La foire, c’est une ambiance à part, où se mélangent trois grands univers&nbsp;: maison, loisirs et gastronomie. Cette année, la foire emmène le visiteur au pays du soleil levant, avec une très belle expo consacrée aux traditions japonaises et aussi de nombreuses animations en lien avec ce pays d’Asie.</p>\n</div>",
+      "images": [],
+      "question": "Quelle information ce texte donne-t-il sur la foire de Nantes ?",
+      "options": {
+        "A": "Elle accueille plus de visiteurs cette année.",
+        "B": "Elle met en avant la gastronomie locale.",
+        "C": "Elle propose une découverte du Japon.",
+        "D": "Elle s’est terminée dimanche dernier."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le texte précise que cette année, la foire met à l'honneur le \"Japon, le pays du soleil levant\", avec une mise en avant de ses \"traditions\" et de ses \"liens\" avec la région.",
+      "justificationQuotes": [
+        "Cette année, la foire emmène le visiteur au pays du soleil levant, avec une très belle expo consacrée aux traditions japonaises et aussi de nombreuses animations en lien avec ce pays d’Asie."
+      ],
+      "source": {
+        "questionId": 21894,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4c2ecb281f2aa2913fc2cfba5dda98d94eedb6698003f0fa41c0cd3595e3a60a.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Une page se tourne ou plutôt ne se tournera plus pour les députés. Des tablettes numériques remplacent désormais les épaisses liasses de papier.\nDepuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des amendements systématiquement imprimés. Avec environ 52000 paquets utilisés chaque année, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"font-bold text-left\" style=\"text-align: justify;\">Une page se tourne ou plutôt ne se tournera plus pour les députés. Des tablettes numériques remplacent désormais les épaisses liasses de papier.</p>\n  <p class=\"font-normal text-left\" style=\"text-align: justify;\">Depuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des amendements systématiquement imprimés. Avec environ 52000 paquets utilisés chaque année, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi les députés utilisent-ils des tablettes numériques ?",
+      "options": {
+        "A": "Pour diminuer l’empreinte carbone.",
+        "B": "Pour donner une image moderne de l’Assemblée.",
+        "C": "Pour étudier plus rapidement les amendements.",
+        "D": "Pour faire des économies de papier."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte mentionne que les députés étaient \"scandalisés de la quantité de papier utilisée\" et que l'usage des tablettes a \"énormément diminué\" cette consommation. L'objectif premier est l'économie de papier.",
+      "justificationQuotes": [
+        "Des tablettes numériques remplacent désormais les épaisses liasses de papier.",
+        "Depuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des amendements systématiquement imprimés."
+      ],
+      "source": {
+        "questionId": 21895,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a62d43cef4d0597a22e1ce9b37a6ca864aae4c5ca528f5c0d83af533f68f8098.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Cher client,\nVotre achat en ligne est validé. Vous pourrez aller dans un bureau de poste chercher votre commande dans deux à trois jours. N’oubliez pas votre carte d’identité et votre reçu.\nMerci d’avoir choisi notre site.\nLe service client.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"text-left\">Cher client,</p>\n  <p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Votre achat en ligne est validé. Vous pourrez aller dans un bureau de poste chercher votre commande dans deux à trois jours. N’oubliez pas votre carte d’identité et votre reçu.</p>\n  <p class=\"text-left\">Merci d’avoir choisi notre site.</p>\n  <p class=\"text-left italic\">Le service client.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que ce message annonce ?",
+      "options": {
+        "A": "Un lieu de livraison.",
+        "B": "Un problème de colis.",
+        "C": "Une date d’envoi.",
+        "D": "Une facture à payer."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le message confirme une commande en ligne et indique au client qu'il pourra la \"récupérer dans un bureau de poste\". Il s'agit donc de préciser le point de retrait (lieu de livraison).",
+      "justificationQuotes": [
+        "Vous pourrez aller dans un bureau de poste chercher votre commande dans deux à trois jours."
+      ],
+      "source": {
+        "questionId": 21896,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6762465afbab10972845bb3fd8ea411b67dfcbf186cf67d0944c2cba4b86dfd9.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Dans les quartiers populaires de Kinshasa, il crée des tableaux en relief à partir des déchets trouvés dans la ville.\nCertains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». Ce poste n’est pas officiel, c’est son nom d’artiste. Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\"><span class=\"font-bold\">D</span>ans les quartiers populaires de Kinshasa, il crée des tableaux en relief à partir des déchets trouvés dans la ville.</p>\n  <p style=\"text-align: justify;\">Certains le prennent pour un fou, d’autres pour un génie. Yeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ». Ce poste n’est pas officiel, c’est son nom d’artiste. Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.</p>\n</div>",
+      "images": [],
+      "question": "De quoi est-il question dans cet article ?",
+      "options": {
+        "A": "D’un comédien qui tourne dans les bidonvilles.",
+        "B": "D’un homme qui produit des œuvres originales.",
+        "C": "De la santé d’un membre du gouvernement.",
+        "D": "De mesures écologiques prises par une mairie."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte parle d'Emmanuel Botalatala, décrit comme un \"artiste\" qui crée des \"tableaux\" à partir d' \"objets trouvés dans la ville\" et que certains prennent pour un \"génie\". Il s'agit bien d'un artiste créant des œuvres originales.",
+      "justificationQuotes": [
+        "Dans les quartiers populaires de Kinshasa, il crée des tableaux en relief à partir des déchets trouvés dans la ville.",
+        "Le documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation."
+      ],
+      "source": {
+        "questionId": 21897,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/007b2f8294e4082e40644872915775bc6c9e4582302a2ba7a337818639a75693.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé : désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis. Il faut les protéger des agressions du temps, de la température, des dégradations humaines. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.",
+      "textHtml": "<div class=\"leading-relaxed\" style=\"text-align: justify;\">\n  <p><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>ors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé&nbsp;: désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis. Il faut les protéger des agressions du temps, de la température, des dégradations humaines. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.</p>\n</div>",
+      "images": [],
+      "question": "Qu’explique l’auteur à propos des œuvres d’art urbain ?",
+      "options": {
+        "A": "Des musées sont prêts à les accueillir.",
+        "B": "Le marché voit leur cote grimper.",
+        "C": "Leurs auteurs sont devenus célèbres.",
+        "D": "On veut les préserver durablement."
+      },
+      "correct": "D",
+      "explanation": "Explication : L'auteur explique que pour conserver les œuvres d'art urbain menacées, \"on va jusqu'à découper les murs\" pour les \"vendre aux enchères\" et \"en garder une trace\". L'idée centrale est la volonté de préservation.",
+      "justificationQuotes": [
+        "désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.",
+        "Il faut les protéger des agressions du temps, de la température, des dégradations humaines."
+      ],
+      "source": {
+        "questionId": 21898,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/83b304ec5ea26ac571d02645623b89154d1a7b10cf3813484836e2cb648893e5.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "L’exposition des sculptures de César s’est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">L’exposition des sculptures de César s’est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.</p>",
+      "images": [],
+      "question": "Qu’est-ce qu’on apprend sur cette exposition ?",
+      "options": {
+        "A": "C'est un succès.",
+        "B": "Elle changera de lieu.",
+        "C": "Elle est déjà finie.",
+        "D": "L'entrée est gratuite."
+      },
+      "correct": "C",
+      "explanation": "Explication : La première phrase du texte indique clairement que \"L'exposition... s'est terminée hier\". L'information principale est donc que l'événement est achevé.",
+      "justificationQuotes": [
+        "L’exposition des sculptures de César s’est terminée hier."
+      ],
+      "source": {
+        "questionId": 21899,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/398667dbe05e1c355eda01c42aa7be387f147501d7608cb90490d305dd494d6c.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette. Peu importe qu’elle refroidisse, que ce soit bon ou pas. Sur la toile, la cuisine est devenue, l’univers le plus plébiscité avec le voyage.\nEt même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. « Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.",
+      "textHtml": "<div class=\"space-y-4 text-left\" style=\"text-align: justify;\">\n  <p>À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent leur smartphone pour «&nbsp;poster&nbsp;» immédiatement leur assiette. Peu importe qu’elle refroidisse, que ce soit bon ou pas. Sur la toile, la cuisine est devenue, l’univers le plus plébiscité avec le voyage.</p>\n  <p>Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger. «&nbsp;Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir&nbsp;», disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on dans cet article ?",
+      "options": {
+        "A": "La réputation de restaurants touristiques est menacée par internet.",
+        "B": "La technologie modifie la relation à la gastronomie.",
+        "C": "Les grands chefs livrent leurs secrets sur des sites.",
+        "D": "Les traditions culinaires peuvent se perpétuer grâce au numérique."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte décrit comment les réseaux sociaux et les smartphones ont transformé l'acte de manger : on \"photographie son assiette\" avant de la manger, parfois même si elle refroidit, pour partager l'image en ligne. La technologie change le comportement.",
+      "justificationQuotes": [
+        "À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette.",
+        "Pour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat."
+      ],
+      "source": {
+        "questionId": 21900,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/37a4bf5fd1b2fba52023590f7b619b9f74b5f4f6ebd27385dd025f3196969de7.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "SOCIÉTÉ\nPlus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, aux plus âgés. Tout au long de la semaine, ils passent faire un brin de causette, histoire de tenir compagnie à ces personnes isolées, délaissées par leur famille. Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de la vie sociale ?",
+      "textHtml": "<div>\n  <h1 class=\"font-bold text-left mb-4\">SOCIÉTÉ</h1>\n  <p class=\"text-left\" style=\"text-align: justify;\">Plus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, aux plus âgés. Tout au long de la semaine, ils passent faire un brin de causette, histoire de tenir compagnie à ces personnes isolées, délaissées par leur famille. Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de la vie sociale&nbsp;?</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?",
+      "options": {
+        "A": "Pour créer un lien entre générations.",
+        "B": "Pour compléter leurs études.",
+        "C": "Pour améliorer leurs revenus.",
+        "D": "Parce qu'ils ne veulent plus être seuls."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte évoque des \"jeunes travailleurs\" qui consacrent du temps à des \"personnes âgées\" pour \"faire un brin de causette\" et lutter contre leur isolement. L'objectif est de créer du lien intergénérationnel.",
+      "justificationQuotes": [
+        "Tout au long de la semaine, ils passent faire un brin de causette, histoire de tenir compagnie à ces personnes isolées, délaissées par leur famille.",
+        "Rencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de la vie sociale ?"
+      ],
+      "source": {
+        "questionId": 21901,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/56bb83c32a425ffd1c179fb068988d9b5c7d29bd4f9f8c0e7776df9aeee91bcc.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.\nAinsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\" style=\"text-align: justify;\">\n  <p>En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit&nbsp;: coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.</p>\n  <p>Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Quel est le rôle des participants à cette expérience ?",
+      "options": {
+        "A": "Effectuer un calcul.",
+        "B": "Évoquer un fait divers.",
+        "C": "Fournir un support.",
+        "D": "Sélectionner un souvenir."
+      },
+      "correct": "D",
+      "explanation": "Explication : L'expérience demande aux participants, \"coiffés d'un casque\", de \"se remémorer un souvenir personnel\". Leur rôle initial et fondamental est donc de choisir et de se concentrer sur un souvenir précis.",
+      "justificationQuotes": [
+        "coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes."
+      ],
+      "source": {
+        "questionId": 21902,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f98d602b05994f18ab1fdf3a883dfc4506244ffe45b415c2266d98d73f4678e7.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Hier soir, lors du dernier concert du Festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a enthousiasmé le public lors de la première partie.\nÀ tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\" style=\"text-align: justify;\">\n  <p>Hier soir, lors du dernier concert du Festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a enthousiasmé le public lors de la première partie.</p>\n  <p>À tel point que le groupe prévu ensuite a dû décaler son horaire. En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir.</p>\n</div>",
+      "images": [],
+      "question": "Comment le public a-t-il réagi lors du concert de Mell ?",
+      "options": {
+        "A": "Il a acclamé de toutes ses forces la chanteuse.",
+        "B": "Il a demandé l’annulation du concert.",
+        "C": "Il a invité le groupe suivant à partir.",
+        "D": "Il l’a retenue prisonnière toute la nuit."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le public a \"enthousiasmé\" la chanteuse Mell à tel point qu'il a \"hurlé\" pour \"l'empêcher de quitter la scène\", provoquant un rappel. Cette réaction est une acclamation vigoureuse et positive.",
+      "justificationQuotes": [
+        "Hier soir, lors du dernier concert du Festival de jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a enthousiasmé le public lors de la première partie.",
+        "En effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir."
+      ],
+      "source": {
+        "questionId": 21903,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/65751ffd4e238a59501fdee0f24076070aa8b9c4a4003e00b3dd4b00c9f9a798.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.\n« Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui devrait recevoir 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\" style=\"text-align: justify;\">Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.</p>\n  <p class=\"font-normal mb-4\" style=\"text-align: justify;\">«&nbsp;Il est temps que la planète franchisse une nouvelle étape dans la protection des océans&nbsp;», a déclaré le ministre australien de l’Environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui devrait recevoir 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce d’«&nbsp;historique&nbsp;», mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.</p>\n</div>",
+      "images": [],
+      "question": "Que projette le gouvernement australien ?",
+      "options": {
+        "A": "D’aménager des réserves restreignant la pêche.",
+        "B": "D’encourager une politique mondiale de la pêche.",
+        "C": "D’organiser des contrôles pour surveiller la pêche.",
+        "D": "De créer des taxes sur les produits de la pêche."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le gouvernement australien veut \"fixer des limites strictes à la pêche\" et créer un \"réseau\" de zones protégées pour les océans. Cela correspond à la création de réserves marines où la pêche est limitée ou interdite.",
+      "justificationQuotes": [
+        "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.",
+        "La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui devrait recevoir 79,2 millions d’euros en contrepartie."
+      ],
+      "source": {
+        "questionId": 21904,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/43dbfc604ccacc4a7c3da7866dd1fe66bee067a19b40720b37f3d24b5be7f442.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Comment recruter la bonne personne, baby-sitter ou collaborateur ? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100% que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes. Cependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.",
+      "textHtml": "<div>\n  <p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Comment recruter la bonne personne, baby-sitter ou collaborateur&nbsp;? Si le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100% que la personne choisie soit vraiment la bonne. C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux&nbsp;: grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes. Cependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites. L’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.</p>\n</div>",
+      "images": [],
+      "question": "Que devrait permettre l’intelligence artificielle dans le monde professionnel ?",
+      "options": {
+        "A": "De protéger les droits du personnel.",
+        "B": "De vérifier le profil des postulants.",
+        "C": "D'encourager la création d'emplois.",
+        "D": "D'éviter la discrimination à l'embauche."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte présente une entreprise qui utilise l'intelligence artificielle pour établir une \"analyse complète de la personnalité des candidats\" et \"vérifier\" leurs données. L'objectif est donc d'évaluer et vérifier le profil des candidats.",
+      "justificationQuotes": [
+        "C’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes."
+      ],
+      "source": {
+        "questionId": 21905,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/48f7677de792adfddb847b8a3aded31184e75835c011666c6970e54e4822d5c7.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l'œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel. Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles. Il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali. Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l'œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel. Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles. Il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali. Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.</p>",
+      "images": [],
+      "question": "Sur quoi repose le travail photographique de Malick Sidibé ?",
+      "options": {
+        "A": "Un engagement politique.",
+        "B": "Une contemplation abstraite.",
+        "C": "Une mise en valeur de l’autre.",
+        "D": "Une technique de retouche."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le texte souligne le \"talent\" de Malick Sidibé pour \"révéler le meilleur de chacun, sa singularité\" et décrit sa photographie comme un \"art de l'échange\". Son travail repose sur une relation qui met en valeur son modèle.",
+      "justificationQuotes": [
+        "Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité.",
+        "Malick Sidibé a fait de la photographie un art de l’échange.",
+        "S’il a eu pour règle d’or d’embellir ses modèles."
+      ],
+      "source": {
+        "questionId": 21906,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cdabcb6334a7edba1faedb8cf5477e5eb7c42f9b519257b1ca62d69070b2b107.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment de ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène. Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale. Rendez-vous avec un ami, un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard.\nBienvenue dans un monde sans attente, où tous les vides doivent être comblés.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\">\n  <p>En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment de ses mots. Le monde de la communication par textos, lui, est celui d’une communication homogène. Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale. Rendez-vous avec un ami, un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard.</p>\n  <p>Bienvenue dans un monde sans attente, où tous les vides doivent être comblés.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur la communication numérique ?",
+      "options": {
+        "A": "Elle appauvrit le lexique courant.",
+        "B": "Elle modifie le rapport au temps.",
+        "C": "Elle provoque la fin du courrier postal.",
+        "D": "Elle transforme le geste graphique."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'auteur constate qu'avec la communication numérique (SMS, etc.), on envoie des messages pour annoncer son arrivée \"dès qu'on est arrivé\", comblant ainsi tout \"attente\" ou \"vide\". Cela change notre perception et notre gestion du temps.",
+      "justificationQuotes": [
+        "Avec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale.",
+        "Bienvenue dans un monde sans attente, où tous les vides doivent être comblés."
+      ],
+      "source": {
+        "questionId": 21907,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/42f790481d6ce91e5387363e080722c9248b009c34dc175bc9ce9d0ccb9aeab5.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… ».\nLa journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’elle devenait professeure de mathématiques et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant, faites quelque chose de plus important ! Enseignez ! ». En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance. « Je m’en vais et je pense que vous devriez me rejoindre… ».</p><p style=\"text-align: justify;\">La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’elle devenait professeure de mathématiques et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignants. « Vous avez eu une carrière à succès. Maintenant, faites quelque chose de plus important ! Enseignez ! ». En tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.</p></div>",
+      "images": [],
+      "question": "Quelle est la nouvelle priorité de Kelly H. ?",
+      "options": {
+        "A": "Changer la façon de gérer des équipes.",
+        "B": "Compenser le manque de formateurs.",
+        "C": "Réussir au sein d'une société.",
+        "D": "Transmettre des connaissances."
+      },
+      "correct": "D",
+      "explanation": "Explication : La journaliste Kelly H., après sa carrière, \"devenait professeure de mathématiques\". Le métier de professeur a pour objectif principal la transmission des connaissances.",
+      "justificationQuotes": [
+        "La journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’elle devenait professeure de mathématiques et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignants.",
+        "« Vous avez eu une carrière à succès. Maintenant, faites quelque chose de plus important ! Enseignez ! »"
+      ],
+      "source": {
+        "questionId": 21908,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/58f683a0f5f398c0eabe7946d4900c20441fa538d5390d0298298c7a4d920e69.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille ; il n’a pas été reconnu de son vivant. Voilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins à en croire les livres, les films et les anecdotes dont il est le héros. Un mythe difficile à effacer s’est construit autour du peintre à partir d’une histoire romancée. Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh - échangée essentiellement avec son frère Théo, mais aussi avec Gauguin - donne une impression beaucoup plus nuancée. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille&nbsp;; il n’a pas été reconnu de son vivant. Voilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins à en croire les livres, les films et les anecdotes dont il est le héros. Un mythe difficile à effacer s’est construit autour du peintre à partir d’une histoire romancée. Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh - échangée essentiellement avec son frère Théo, mais aussi avec Gauguin - donne une impression beaucoup plus nuancée. Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public. Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.</p>",
+      "images": [],
+      "question": "Qu’explique ce texte sur Vincent Van Gogh ?",
+      "options": {
+        "A": "Que sa biographie aide à mieux comprendre ses tableaux.",
+        "B": "Que sa correspondance avec ses proches a influencé sa peinture.",
+        "C": "Que ses écrits permettent de mieux cerner qu’il était.",
+        "D": "Que ses textes confortent l’image que l’on avait de lui."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : Le texte établit un contraste très clair : L'image populaire (le mythe) : \"un fou génial et sans le sou\", \"ne s'est pas fait reconnaître de son vivant\". La réalité dévoilée par les écrits : \"Une étude approfondie de l'ensemble de la correspondance de Vincent Van Gogh [...] donne une impression beaucoup plus nuancée .\" Le texte précise ensuite ce que ces écrits révèlent de sa vraie personnalité et de sa situation réelle, contrairement au mythe : \"Van Gogh n'était pas si pauvre \" \"il n'était pas si fou \" \"il a bénéficié d' une certaine notoriété de son vivant\" \"Forte personnalité, dans ses lettres il savait raconter [...] ce qui l'occupait\" L'idée centrale est que la lecture de sa correspondance (ses écrits) permet de corriger l'image mythique et d'accéder à une compréhension plus juste et plus nuancée de qui il était vraiment.",
+      "justificationQuotes": [
+        "Or une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh - échangée essentiellement avec son frère Théo, mais aussi avec Gauguin - donne une impression beaucoup plus nuancée.",
+        "Van Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public.",
+        "Forte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière."
+      ],
+      "source": {
+        "questionId": 21909,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a34c7662a698f39fd2f7bbb260a372c6b72872e74e8c6516f2a7f0f5080a0114.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Les chaînes d'information en continu nous montrent la vie en temps réel, comme si nous y étions. Les informations y sont plus vraies que nature, elles palpitent et nous prennent aux tripes, analyse le journaliste Hubert Huertas. Avec le direct, nous pouvons imaginer qu'il peut toujours se passer quelque chose. C'est plus fort que le différé et plus fort que la fiction : nous sommes dans le concret, en contact avec le monde, et cela devient addictif, ajoute Virginie Spies, spécialiste des médias. À cela s'ajoute une impression d'insécurité. Le direct présente dans ces moments un côté hypnotique et tient le téléspectateur en haleine.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Les chaînes d'information en continu nous montrent la vie en temps réel, comme si nous y étions. Les informations y sont plus vraies que nature, elles palpitent et nous prennent aux tripes, analyse le journaliste Hubert Huertas. Avec le direct, nous pouvons imaginer qu'il peut toujours se passer quelque chose. C'est plus fort que le différé et plus fort que la fiction&nbsp;: nous sommes dans le concret, en contact avec le monde, et cela devient addictif, ajoute Virginie Spies, spécialiste des médias. À cela s'ajoute une impression d'insécurité. Le direct présente dans ces moments un côté hypnotique et tient le téléspectateur en haleine.</p>",
+      "images": [],
+      "question": "Qu’explique cet article à propos des chaînes d’informations en continu ?",
+      "options": {
+        "A": "Elles captivent l’instantanéité.",
+        "B": "Elles exigent un sens du discernement.",
+        "C": "Elles modifient le rapport au temps.",
+        "D": "Elles nourrissent une curiosité naissance."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : Le texte met l'accent à plusieurs reprises sur la notion de direct et de temps réel comme étant la caractéristique principale et l'atout captivant des chaînes d'information en continu. Analysons les indices dans le texte : \"nous montrent la vie en temps réel\" : C'est la définition même de l'instantanéité. \"Avec le direct, nous pouvons imaginer qu’il peut toujours se passer quelque chose\" : Le direct crée une attente et une captivation basée sur l'immédiateté. \"C’est plus fort que le différé\" : L'article établit une opposition directe entre l'information en direct (instantanée) et l'information différée (non instantanée), en faveur du direct. \"cela devient addictif\" et \"tenait le téléspectateur en haleine\" : Ces expressions décrivent le pouvoir de captivation et de fascination qu'exerce cette instantanéité sur le téléspectateur. L'idée centrale est que c'est précisément la nature instantanée (le direct, le temps réel) de l'information qui la rend si captivante, immersive et addictive.",
+      "justificationQuotes": [
+        "Le direct présente dans ces moments un côté hypnotique et tient le téléspectateur en haleine."
+      ],
+      "source": {
+        "questionId": 21910,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9f2aeed9bbee6dd7c33254f20e68a40ccf662d9d1fce06682ac5a7f2bf229781.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports.\nL’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à leur raréfaction, voire à leur disparition.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Quarante terrains de football. C’est la superficie que les forêts perdent chaque minute à travers le monde. La destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports.</p><p style=\"text-align: justify;\">L’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien. L’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales. Le marché illégal du bois a aussi sa part de responsabilité. Il est un facteur déclenchant, et s’alimente des autres activités. Quelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à leur raréfaction, voire à leur disparition.</p></div>",
+      "images": [],
+      "question": "Selon cet article, sur quoi la déforestation a-t-elle un impact ?",
+      "options": {
+        "A": "Sur l’industrie des bois rares.",
+        "B": "Sur la démographie dans ces zones.",
+        "C": "Sur la pollution atmosphérique.",
+        "D": "Sur la progression des cultures tropicales."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : Le texte établit un lien direct et quantifié entre la déforestation et la pollution de l'air. Il déclare explicitement : « La destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports. » Cette phrase indique sans ambiguïté que la déforestation a un impact significatif sur les émissions de gaz (probablement du CO2 et autres gaz à effet de serre) dans l'atmosphère, ce qui est une forme de pollution atmosphérique.",
+      "justificationQuotes": [
+        "La destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports."
+      ],
+      "source": {
+        "questionId": 21911,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/92855e4f6a3fee1de12bf3afbce409655363993f9fced7eb834ceddd209e64ef.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.\nPourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.\nEn période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">\n  <p class=\"mb-2\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">D</span>ans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.</p>\n  <p class=\"mb-2\">Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.</p>\n  <p>En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.</p>\n</div>",
+      "images": [],
+      "question": "Quel est l’intérêt des mentorats décrits ?",
+      "options": {
+        "A": "Créer de nouvelles sources d’emploi.",
+        "B": "Éviter la solitude des personnes âgées.",
+        "C": "Instaurer des rapports de réciprocité.",
+        "D": "Répondre à l’allongement de la durée de vie."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le texte décrit le \"mentorat renversé\" où les jeunes forment les seniors au numérique, et où ces derniers partagent leur expérience. Il s'agit d'un échange de compétences, d'une relation de réciprocité.",
+      "justificationQuotes": [
+        "Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.",
+        "Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre."
+      ],
+      "source": {
+        "questionId": 21912,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d29a5dd72711d551c2f1b063b136f64a77ede172acabe7a31b4ee016565d24c6.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Le désintérêt pour la lecture chez un grand nombre d'enfants peut être expliqué par plusieurs facteurs. Tout d'abord, beaucoup d'enfants abandonnent la lecture lorsqu'ils réalisent que d'autres élèves sont plus avancés qu'eux. De plus, lorsqu'on demande à l'enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt. En général, l'absence de compréhension est associée à un manque de plaisir.\nSelon certains psychologues, les enfants ont du mal à comprendre parce qu'ils ont des lacunes en culture générale. Cependant, la culture générale s'acquiert justement en lisant. Cela crée un cercle vicieux difficile à briser.\nPour sortir de ce cercle vicieux, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d'intérêt. De plus, il est important de proposer des méthodes d'enseignement de la lecture qui encouragent l'interaction entre les élèves et qui renforcent la confiance en soi. Enfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.",
+      "textHtml": "<div class=\"font-bold text-left leading-relaxed space-y-4\" style=\"text-align: justify;\">\n  <p>Le désintérêt pour la lecture chez un grand nombre d'enfants peut être expliqué par plusieurs facteurs. Tout d'abord, beaucoup d'enfants abandonnent la lecture lorsqu'ils réalisent que d'autres élèves sont plus avancés qu'eux. De plus, lorsqu'on demande à l'enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt. En général, l'absence de compréhension est associée à un manque de plaisir.</p>\n  <p>Selon certains psychologues, les enfants ont du mal à comprendre parce qu'ils ont des lacunes en culture générale. Cependant, la culture générale s'acquiert justement en lisant. Cela crée un cercle vicieux difficile à briser.</p>\n  <p>Pour sortir de ce cercle vicieux, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d'intérêt. De plus, il est important de proposer des méthodes d'enseignement de la lecture qui encouragent l'interaction entre les élèves et qui renforcent la confiance en soi. Enfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.</p>\n</div>",
+      "images": [],
+      "question": "Selon ce texte, quelle est l'une des raisons qui découragent les enfants de lire ?",
+      "options": {
+        "A": "La difficulté d'accéder au sens",
+        "B": "La pression exercée par la famille",
+        "C": "Les méthodes d'enseignement",
+        "D": "Les moqueries de leurs camarades"
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte identifie comme facteur de découragement le fait que des enfants \"réalise[nt] que d'autres élèves sont plus avancés\" et que \"l'absence de compréhension\" est un problème. La difficulté principale est donc la compréhension du sens de la lecture.",
+      "justificationQuotes": [
+        "De plus, lorsqu'on demande à l'enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt.",
+        "En général, l'absence de compréhension est associée à un manque de plaisir."
+      ],
+      "source": {
+        "questionId": 21913,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ddddfca61d94aff48a7f88c681b84e3059c1a9a1a78a16ce09448804783dc571.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "De plus en plus des scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, l’ambition est de découvrir les racines de l’intelligence humaine : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.\nPendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\" style=\"text-align: justify;\">\n  <p>De plus en plus des scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles. Au-delà, l’ambition est de découvrir les racines de l’intelligence humaine&nbsp;: pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.</p>\n  <p>Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche&nbsp;: le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur le cerveau humain ?",
+      "options": {
+        "A": "Sa structure est identique chez l’homme et l’animal.",
+        "B": "Sa taille influe sur les compétences cognitives.",
+        "C": "Son développement est ralenti les premiers mois.",
+        "D": "Son fonctionnement est encore mystérieux."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Le texte commence par ces mots : « De plus en plus de scientifiques s'intéressent au fonctionnement du cerveau des tout-petits. » Cette phrase indique d'emblée que c'est un domaine de recherche actif, ce qui sous-entend qu'il reste des choses à découvrir. Ensuite, le texte énonce les objectifs de cette recherche : « comprendre le développement normal du cerveau » « découvrir les racines de l'intelligence humaine » Le fait que les scientifiques aient encore pour \"ambition\" de \"découvrir\" les fondements de l'intelligence humaine montre bien que ce fonctionnement n'est pas encore entièrement compris. De plus, le texte démystifie une ancienne croyance (le lien entre la taille du cerveau et l'intelligence), ce qui renforce l'idée que la compréhension du cerveau évolue et que des mystères persistent.",
+      "justificationQuotes": [
+        "De plus en plus des scientifiques s’intéressent au fonctionnement du cerveau des tout-petits.",
+        "En effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles."
+      ],
+      "source": {
+        "questionId": 21914,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a26bd001cbd977276f78ffd3e410bb84a46e79cfc7bc90ecfa3f8db3b6750d2c.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.</p></div>",
+      "images": [],
+      "question": "Quelle est la position de l’auteur de l’article ?",
+      "options": {
+        "A": "Il conteste la fiabilité des sources d’internet.",
+        "B": "Il critique la surabondance de l'information.",
+        "C": "Il dénonce la médiocrité de la presse écrite.",
+        "D": "II doute de l'intérêt des médias traditionnels."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : L'auteur de l'article pose un constat critique sur la difficulté pour la presse papier (un média traditionnel) de rester pertinente dans l'environnement médiatique actuel. Analysons les points clés du texte : Le constat de base : « Un quotidien papier ne peut pas rivaliser avec la vitesse » des médias numériques (sites, blogs, réseaux sociaux, etc.). La conséquence : Lorsqu'il arrive en kiosque, le journal papier risque d'être perçu comme « le journal de la veille ». Le problème final : Il perd ainsi des lecteurs qui, déjà informés par d'autres sources plus rapides, sont « déçus de n’y trouver que ce qu’ils savent déjà ». L'idée centrale n'est pas d'attaquer la qualité du contenu de la presse écrite, mais de s'interroger sur son utilité et son attrait (son intérêt) immédiat pour le lecteur moderne, étant donné son décalage temporel inévitable. L'auteur doute donc de sa capacité à conserver son rôle face à la concurrence des nouveaux médias.",
+      "justificationQuotes": [
+        "Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal.",
+        "Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà."
+      ],
+      "source": {
+        "questionId": 21915,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/16d3207b400ac0d6c6027db1bf04608ab7aec4758c1464235edc1f9eb5222f5a.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "",
+      "options": {
+        "A": "Être au plus près de l’actualité.",
+        "B": "Présenter des histoires positives.",
+        "C": "Proposer des anecdotes amusantes.",
+        "D": "Recenser des dérives de la société."
+      },
+      "correct": "B",
+      "explanation": "Explication : Les journalistes disent que leurs reportages leur font prendre de \\",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25045,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9a59e62f4ea30416fe1bb19c957bce7f6ca60d756a2e2c6e21c34f302c17b145.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Défenseur et détracteur de l'écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.\nPour Éliane Viennot, il est important de défendre l'écriture inclusive qui, en remaniant l'orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l'emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu'elle ne l'est aujourd'hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l'ordre masculin.",
+      "textHtml": "<div class=\"space-y-6 font-semibold text-left leading-relaxed\" style=\"text-align: justify;\">\n  <p>Défenseur et détracteur de l'écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.</p>\n  <p>Pour Éliane Viennot, il est important de défendre l'écriture inclusive qui, en remaniant l'orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l'emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu'elle ne l'est aujourd'hui&nbsp;: il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l'ordre masculin.</p>\n</div>",
+      "images": [],
+      "question": "Que pense Éliane Viennot de l’écriture inclusive ?",
+      "options": {
+        "A": "Elle favorise l’évolution des mentalités.",
+        "B": "Elle incarne une première historique.",
+        "C": "Elle permet de moderniser le lexique.",
+        "D": "Elle reflète les clivages de la société."
+      },
+      "correct": "A",
+      "explanation": "Explication : Pour Éliane Viennot, l'écriture inclusive \"vise à combattre les stéréotypes\" et \"forge des consciences égalitaristes\". Elle y voit donc un outil pour faire évoluer les mentalités vers plus d'égalité.",
+      "justificationQuotes": [
+        "Pour Éliane Viennot, il est important de défendre l'écriture inclusive qui, en remaniant l'orthographe, vise à combattre les stéréotypes sexistes.",
+        "Selon elle, la langue structure notre représentation du monde.",
+        "Apprendre aux plus jeunes que le masculin l'emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes."
+      ],
+      "source": {
+        "questionId": 21917,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3d115e1bb69867d1c9e25e38dc04d5e2010bfdab9fe9dfc7ab414d66f72422e8.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Ça pourrait être une tragédie, avec les meilleurs ingrédients du\ngenre : rencontres hasardeuses de personnages abîmés par un\nlourd passé, malheurs successifs et révélations inattendues… Sauf\nqu’entre le jeune pompier Roméo et l’infirmière Juliette victime de\nla cruauté de son compagnon, le chemin tracé par Agnès Ledig\ndans son roman Pars avec lui est plein de pudeur, riche de\npersonnages ordinaires, mais surprenants, vrais, mais imprévisibles,\ndans une France provinciale qu’on décrit trop peu. Il y a chez eux\nune envie de dire, d’avouer ce qui fut trop longtemps caché. Ainsi\nl’histoire se fait-elle peu à peu libération et rédemption. Avec un art\ndirect et familier de conteuse, l’auteure offre à ses personnages un\nespoir, un bonheur encore possible.",
+      "textHtml": "<p class=\"text-left leading-relaxed space-y-0\"><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ça pourrait être une tragédie, avec les meilleurs ingrédients du</span></div>\n  \n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">genre : rencontres hasardeuses de personnages abîmés par un</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">lourd passé, malheurs successifs et révélations inattendues… Sauf</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la cruauté de son compagnon, le chemin tracé par Agnès Ledig</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans son roman Pars avec lui est plein de pudeur, riche de</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">personnages ordinaires, mais surprenants, vrais, mais imprévisibles,</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans une France provinciale qu’on décrit trop peu. Il y a chez eux</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">une envie de dire, d’avouer ce qui fut trop longtemps caché. Ainsi</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’histoire se fait-elle peu à peu libération et rédemption. Avec un art</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">direct et familier de conteuse, l’auteure offre à ses personnages un</span></div></span>\n  <span><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">espoir, un bonheur encore possible.</span></div></span></p>",
+      "images": [],
+      "question": "D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?",
+      "options": {
+        "A": "L’alternance entre le comique et le drame.",
+        "B": "L’atmosphère énigmatique et inquiétante.",
+        "C": "La présentation de particularités régionales.",
+        "D": "L’émancipation des héros au cours du récit."
+      },
+      "correct": "D",
+      "explanation": "Explication : La critique mentionne que le roman est \"plein d'espoir\" et suit le \"chemin\" des personnages. Elle évoque une \"libération\" et une \"histoire qui se fait\". L'idée centrale est l'émancipation progressive des personnages.",
+      "justificationQuotes": [
+        "Il y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché.",
+        "Ainsi l’histoire se fait-elle peu à peu libération et rédemption."
+      ],
+      "source": {
+        "questionId": 21918,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/67d48384c08c176195503c8963abb8541d271f9b0d92c19ad404866c18b31ee4.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.\nÀ cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »). Pour chaque perte d’une part de mémoire et de capacité de traitement de l’information liée à la diffusion des technologies numériques, l’homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu’une faculté décuplée d’invention et de création.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\" style=\"text-align: justify;\">\n  <p>La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie. Les notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.</p>\n  <p>À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de facultés («&nbsp;il perd&nbsp;»), mais chaque révolution lui en apporte de nouvelles («&nbsp;il gagne&nbsp;»). Pour chaque perte d’une part de mémoire et de capacité de traitement de l’information liée à la diffusion des technologies numériques, l’homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu’une faculté décuplée d’invention et de création.</p>\n</div>",
+      "images": [],
+      "question": "Sur quoi Michel Serres attire-t-il l’attention ?",
+      "options": {
+        "A": "L'évolution des aptitudes mentales.",
+        "B": "La mondialisation de la recherche scientifique.",
+        "C": "La transformation des savoirs fondamentaux.",
+        "D": "Le maintien du patrimoine culturel."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : Michel Serres décrit un changement profond dans la façon dont l'être humain traite l'information et utilise son intellect à l'ère du numérique. Analysons les points clés du texte : Le cadre historique : Il compare la révolution numérique à l'invention de l'écriture et de l'imprimerie, deux révolutions qui ont transformé les capacités cognitives de l'humanité. Le mécanique \"perte/gain\" : L'idée centrale est que l'homme \"perd\" certaines facultés (ex: une part de mémoire personnelle, certaines capacités de calcul mental) mais en \"gagne\" de nouvelles. La nature des \"gains\" : Les nouvelles facultés gagnées sont des aptitudes mentales et cognitives de haut niveau : une \"faculté décuplée d’invention et de création\" et une nouvelle capacité de \"mise en relation\" des informations et des individus. Le philosophe attire donc l'attention sur la transformation des capacités intellectuelles et mentales (les \"aptitudes mentales\") de l'homme, où d'anciennes compétences cèdent la place à de nouvelles, potentiellement plus puissantes dans le nouveau contexte technologique.",
+      "justificationQuotes": [
+        "À cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »).",
+        "Pour chaque perte d’une part de mémoire et de capacité de traitement de l’information liée à la diffusion des technologies numériques, l’homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu’une faculté décuplée d’invention et de création."
+      ],
+      "source": {
+        "questionId": 21919,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2ce9d9dc14304109965dec9ebeb1e005eff3f62d5d33aa0be12bdfe7e4290761.png"
+      }
+    }
+  ]
+}

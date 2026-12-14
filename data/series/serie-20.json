@@ -1,0 +1,964 @@
+{
+  "id": "serie-20",
+  "number": 20,
+  "title": "Série 20",
+  "sourceSlug": "comprehension-ecrite-test-20",
+  "sourceSeriesId": 651,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:39:10.151Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "La société des transports T2C offre plusieurs moyens de transport publics : trente-quatre stations de tramway, de train et de métro en journée, 23 lignes de bus, dont une de nuit. Plus de renseignements sur notre site www.t2c.fr",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">La société des transports <span class=\"font-bold\">T2C</span> offre plusieurs moyens de transport publics&nbsp;: trente-quatre stations de tramway, de train et de métro en journée, 23 lignes de bus, dont une de nuit. Plus de renseignements sur notre <span class=\"font-bold\">site <span style=\"color:#0ea5e9;text-decoration:underline\">www.t2c.fr</span></span></p>",
+      "images": [],
+      "question": "Quel transport circule après 23h ?",
+      "options": {
+        "A": "Le bus.",
+        "B": "Le métro.",
+        "C": "Le train.",
+        "D": "Le tramway."
+      },
+      "correct": "A",
+      "explanation": "Le texte indique qu’il y a « 23 lignes de bus, dont une de nuit ». Cela montre que le transport qui circule après 23h est le bus.",
+      "justificationQuotes": [
+        "23 lignes de bus, dont une de nuit."
+      ],
+      "source": {
+        "questionId": 21530,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/88cf42c6add8af8ac4deb7b9cea7fc8e2badab29d7d2b26b48203f7029e01701.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Visite du\nMusée des\nBeaux-Arts\nVendredi\nprochain.\nMerci de donner\ndeux tickets de\nmétro à votre\nenfant.\nLe professeur.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-4\">\n  <div class=\"border border-black p-6 flex flex-col justify-between\">\n    <p class=\"mb-6\">Visite du</p>\n    <p class=\"mb-6\">Musée des</p>\n    <p class=\"mb-6\">Beaux-Arts</p>\n    <p class=\"mb-6\">Vendredi</p>\n    <p>prochain.</p>\n  </div>\n  <div class=\"border border-black p-6 flex flex-col justify-between\">\n    <p class=\"mb-6\">Merci de donner</p>\n    <p class=\"mb-6\">deux tickets de</p>\n    <p class=\"mb-6\">métro à votre</p>\n    <p class=\"mb-6\">enfant.</p>\n    <p>Le professeur.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que les parents paient pour cette activité ?",
+      "options": {
+        "A": "L’entrée.",
+        "B": "Le guide.",
+        "C": "Le repas.",
+        "D": "Le transport."
+      },
+      "correct": "D",
+      "explanation": "Le texte demande aux parents de donner « deux tickets de métro » à leur enfant pour la visite. Cela signifie qu’ils paient le transport.",
+      "justificationQuotes": [
+        "Merci de donner deux tickets de métro à votre enfant."
+      ],
+      "source": {
+        "questionId": 21531,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2ba28ad3ff68b5f7202f878c66c2c23eea269069a8383d197aa43f2f2f2c40c0.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "●À louer : logement très lumineux de trois pièces avec une cuisine équipée, parfait pour des parents avec enfants. Situé au deuxième étage d'un bel immeuble avec ascenseur, dans un quartier calme. Proche des commerces. 10 minutes à pied de l'université.",
+      "textHtml": "<div class=\"flex items-start gap-4 text-left\"><span class=\"font-bold\">●</span><p style=\"text-align: justify;\">À louer&nbsp;: logement très lumineux de trois pièces avec une cuisine équipée, parfait pour des parents avec enfants. Situé au deuxième étage d'un bel immeuble avec ascenseur, dans un quartier calme. Proche des commerces. 10 minutes à pied de l'université.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on peut louer?",
+      "options": {
+        "A": "Un appartement familial.",
+        "B": "Un logement étudiant.",
+        "C": "Une chambre en colocation.",
+        "D": "Une maison de campagne."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce un « logement très lumineux de trois pièces » avec cuisine équipée, « parfait pour des parents avec enfants ». Cela correspond à un appartement familial. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "À louer : logement très lumineux de trois pièces avec une cuisine équipée, parfait pour des parents avec enfants."
+      ],
+      "source": {
+        "questionId": 21532,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/74004e0625ef180841923dc39d56c8fb9be0652ab3fa4b3e807b5418400ad50f.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "COLLÈGE S. VEIL - CONCERT CHANT ET MUSIQUE POUR TOUS\nLe 20 mai à 20h00, venez écouter vos enfants et leurs professeurs de musique chanter et jouer de leurs instruments.\nEntrée 8 minimum 6€.\nL'argent des entrées financera une visite de l'opéra pour les classes du collège.\nVENEZ NOMBREUX",
+      "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-bold\">COLLÈGE S. VEIL - CONCERT CHANT ET MUSIQUE POUR TOUS</p>\n  <p>Le 20 mai à 20h00, venez écouter vos enfants et leurs professeurs de musique chanter et jouer de leurs instruments.</p>\n  <p class=\"font-bold\">Entrée 8 minimum 6€.</p>\n  <p>L'argent des entrées financera une visite de l'opéra pour les classes du collège.</p>\n  <p class=\"font-bold\">VENEZ NOMBREUX</p>\n</div>",
+      "images": [],
+      "question": "Qui est invité ?",
+      "options": {
+        "A": "Les artistes.",
+        "B": "Les élèves.",
+        "C": "Les enseignants.",
+        "D": "Les familles."
+      },
+      "correct": "D",
+      "explanation": "L’affiche dit : « venez écouter vos enfants ». Cela montre que l’invitation s’adresse aux parents et proches des élèves, donc aux familles. Les élèves et les professeurs participent au concert, ils ne sont pas les invités principaux.",
+      "justificationQuotes": [
+        "Le 20 mai à 20h00, venez écouter vos enfants et leurs professeurs de musique chanter et jouer de leurs instruments."
+      ],
+      "source": {
+        "questionId": 21533,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/68771fe4ed1acd6ae8247e4d0c9c8f505c224f0f2c47c535c2b7d488f2ae4005.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION << TOUS ENSEMBLE POUR LA PAIX>>.\nRENDEZ-VOUS À 10H, AU PARC DE VINCENNES.\nAMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX !",
+      "textHtml": "<div class=\"text-center font-bold space-y-4\">\n  <p>SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION &lt;&lt; TOUS ENSEMBLE POUR LA PAIX&gt;&gt;.</p>\n  <p>RENDEZ-VOUS À 10H, AU PARC DE VINCENNES.</p>\n  <p>AMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que cette annonce propose?",
+      "options": {
+        "A": "D’aider à organiser une fête.",
+        "B": "De devenir membre d'une association.",
+        "C": "De distribuer des repas gratuits.",
+        "D": "De participer à un événement sportif."
+      },
+      "correct": "D",
+      "explanation": "L’annonce invite à « venir courir 10 km » au parc de Vincennes pour aider une association. Il s’agit donc de participer à un événement sportif.",
+      "justificationQuotes": [
+        "SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION << TOUS ENSEMBLE POUR LA PAIX>>.",
+        "RENDEZ-VOUS À 10H, AU PARC DE VINCENNES."
+      ],
+      "source": {
+        "questionId": 21534,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/31d04ae66abe21c4d9b651841a43843183a1a3133678b2ff14eacebbae84128c.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Éric !\nJ'ai fini les cours et je suis maintenant à Montpellier. Je suis serveuse dans un restaurant depuis une semaine. C'est fatigant, mais j'apprends beaucoup ! Je serai à Paris à la fin des vacances d'été pour te voir avec les copains.\nCamille.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"font-bold italic text-left\">Salut Éric&nbsp;!</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">J'ai fini les cours et je suis maintenant à Montpellier. Je suis serveuse dans un restaurant depuis une semaine. C'est fatigant, mais j'apprends beaucoup&nbsp;! Je serai à Paris à la fin des vacances d'été pour te voir avec les copains.</p>\n  <p class=\"font-bold italic text-left\">Camille.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que Camille explique ?",
+      "options": {
+        "A": "Elle est en voyage à Montpellier.",
+        "B": "Elle rencontre des amis à Paris.",
+        "C": "Elle suit des cours à l’université.",
+        "D": "Elle travaille dans un restaurant."
+      },
+      "correct": "D",
+      "explanation": "Camille dit clairement : « Je suis serveuse dans un restaurant depuis une semaine. » La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Je suis serveuse dans un restaurant depuis une semaine."
+      ],
+      "source": {
+        "questionId": 21535,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a5b347f1ef9e85a986e588daf17a47e87bd375f56c14f573f584b83cb165bac1.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Un cinéma historique en centre-ville, c'est exceptionnel ! La famille propriétaire de ce monument n'a pas changé depuis son ouverture en 1911. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Un cinéma historique en centre-ville, c'est exceptionnel&nbsp;!</span> La famille propriétaire de ce monument n'a pas changé depuis son ouverture en 1911. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on apprend sur ce cinéma?",
+      "options": {
+        "A": "C’est un bâtiment ancien.",
+        "B": "Il se trouve en banlieue.",
+        "C": "On peut y rencontrer des acteurs.",
+        "D": "Ses films sont en noir et blanc."
+      },
+      "correct": "A",
+      "explanation": "Le texte parle d’« un cinéma historique », d’un « monument » ouvert en 1911 : on apprend donc que c’est un bâtiment ancien. Les autres options ne sont pas mentionnées ou contredisent le texte (il est en centre-ville, pas en banlieue).",
+      "justificationQuotes": [
+        "La famille propriétaire de ce monument n'a pas changé depuis son ouverture en 1911."
+      ],
+      "source": {
+        "questionId": 21536,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/eaf170705e5558434d789fba3db42c107251456582848a5e01a42756bb20afa9.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "La France est le pays d'Europe où il y a le plus d'animaux par habitant. Chien, chat, poisson, cheval ou même serpent, les Français adorent s'occuper d'eux, les nourrir, les sortir et vivre à leurs côtés.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>a France est le pays d'Europe où il y a le plus d'animaux par habitant. Chien, chat, poisson, cheval ou même serpent, les Français adorent s'occuper d'eux, les nourrir, les sortir et vivre à leurs côtés.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les Français et les animaux ?",
+      "options": {
+        "A": "Ils aiment en voir dans la nature.",
+        "B": "Ils les regardent à la télévision.",
+        "C": "Ils sont nombreux à en avoir.",
+        "D": "Ils vont les voir dans les zoos."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que la France est le pays d’Europe où il y a le plus d’animaux par habitant et que les Français aiment s’en occuper au quotidien. Cela montre qu’ils sont nombreux à en avoir. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "La France est le pays d'Europe où il y a le plus d'animaux par habitant."
+      ],
+      "source": {
+        "questionId": 21537,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3f37b04446e69c61a8d659a666d77aa2e45e43ff063a89c75ea821027139d49c.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "LE SAVIEZ-VOUS ?\nLes Galeries Lafayette sont aujourd'hui le site le plus visité à Paris après le musée du Louvre ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.",
+      "textHtml": "<div class=\"text-left space-y-2\">\n  <p class=\"font-bold\">LE SAVIEZ-VOUS&nbsp;?</p>\n  <p style=\"text-align: justify;\">Les Galeries Lafayette sont aujourd'hui le site le plus visité à Paris après le musée du Louvre&nbsp;! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on apprend sur ce grand magasin?",
+      "options": {
+        "A": "Beaucoup de personnes le visitent.",
+        "B": "Il vend des articles bon marché.",
+        "C": "Il y a un célèbre musée à l’intérieur.",
+        "D": "On y donne des cours de cuisine."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les Galeries Lafayette sont « le site le plus visité à Paris après le musée du Louvre », donc on apprend que beaucoup de personnes le visitent. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Les Galeries Lafayette sont aujourd'hui le site le plus visité à Paris après le musée du Louvre !"
+      ],
+      "source": {
+        "questionId": 21538,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9d6a24bd6b0c99c7e2f1e7ec92de61cac4b47811c6d874eaeb8b7c94832c6cdc.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Marché facile est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-bold\">Marché facile</span> est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.</p>",
+      "images": [],
+      "question": "A quoi sert cette application?",
+      "options": {
+        "A": "À acheter sur internet.",
+        "B": "À choisir ses produits.",
+        "C": "À noter les magasins.",
+        "D": "À trouver des recettes."
+      },
+      "correct": "B",
+      "explanation": "L’application « Marché facile » conseille les bons fruits et légumes de saison et donne des informations sur d’autres produits. Elle sert donc à aider l’utilisateur à choisir ses produits. La bonne réponse est B.",
+      "justificationQuotes": [
+        "est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés.",
+        "Elle donne aussi des informations sur le fromage, la viande et le poisson."
+      ],
+      "source": {
+        "questionId": 21539,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35d4dbd26315c4f51e1b7f6254328b41a8d45adbab77050ffe556ff85ebf27e0.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Notre association sportive organise un stage « enfants » pendant les vacances de printemps.\nNous cherchons un animateur/une animatrice avec un bon niveau en tennis pour entraîner les enfants.",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p style=\"text-align: justify;\">Notre association sportive organise un stage «&nbsp;enfants&nbsp;» pendant les vacances de printemps.</p>\n  <p style=\"text-align: justify;\">Nous cherchons un animateur/une animatrice avec un bon niveau en tennis pour entraîner les enfants.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "Un travail avec des enfants.",
+        "B": "Une colonie de vacances.",
+        "C": "Une compétition de sport.",
+        "D": "Une formation d’entraîneur."
+      },
+      "correct": "A",
+      "explanation": "L’annonce dit que l’association cherche un animateur/une animatrice pour entraîner des enfants pendant un stage. Elle propose donc un travail avec des enfants. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Nous cherchons un animateur/une animatrice avec un bon niveau en tennis pour entraîner les enfants."
+      ],
+      "source": {
+        "questionId": 21540,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1dde64eccbb4d732fa5b76d09e600450e82e330ce3a6fbc957fab3daa67d2911.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Depuis le début de l’année, l’enseigne Devigne a multiplié les offres promotionnelles. Au rayon frais, toutes ses plus grandes marques Dania, Actoveet ont été bradées. Même tendance pour les boissons, avec des offres du type « trois paquets pour le prix de deux ». Résultat : cette année, 25% des ventes de Devigne se feront grâce à ces soldes. Franck Ribaud, le patron de Devigne, a donc l’intention de prolonger cette stratégie. Mieux vaut, dit-il, diminuer les prix que fermer les usines.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: normal; padding-right: 0.5rem;\">D</span>epuis le début de l’année, l’enseigne Devigne a multiplié les offres promotionnelles. Au rayon frais, toutes ses plus grandes marques Dania, Actoveet ont été bradées. Même tendance pour les boissons, avec des offres du type «&nbsp;trois paquets pour le prix de deux&nbsp;». Résultat&nbsp;: cette année, 25% des ventes de Devigne se feront grâce à ces soldes. Franck Ribaud, le patron de Devigne, a donc l’intention de prolonger cette stratégie. Mieux vaut, dit-il, diminuer les prix que fermer les usines.</p>\n</div>",
+      "images": [],
+      "question": "Quelle stratégie commerciale est utilisée par les magasins ?",
+      "options": {
+        "A": "Baisser certains tarifs.",
+        "B": "Faire plus de publicité.",
+        "C": "Multiplier les produits.",
+        "D": "Ouvrir d’autres magasins."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que l’enseigne a « multiplié les offres promotionnelles », « bradé » des marques et propose des réductions comme « trois paquets pour le prix de deux ». La stratégie commerciale consiste donc à baisser certains prix.",
+      "justificationQuotes": [
+        "Au rayon frais, toutes ses plus grandes marques Dania, Actoveet ont été bradées.",
+        "Mieux vaut, dit-il, diminuer les prix que fermer les usines."
+      ],
+      "source": {
+        "questionId": 21541,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ea3386566d1c744c0d868733cf7d6c6c41199913ba546d35291983bf1061cbe3.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50 %. Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants de 6 à 15 ans.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50 %. Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants de 6 à 15 ans.</p>",
+      "images": [],
+      "question": "Qu’est-ce que cette publicité annonce ?",
+      "options": {
+        "A": "De l’aide pour une association.",
+        "B": "De nouveaux rayons jouets.",
+        "C": "Un concours de jeux vidéo.",
+        "D": "Une remise de 2 euros par article."
+      },
+      "correct": "A",
+      "explanation": "La publicité annonce une promotion dans un magasin et précise que pour chaque achat, 2 euros seront donnés à une association. L’idée correcte est donc l’aide pour une association. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants de 6 à 15 ans."
+      ],
+      "source": {
+        "questionId": 21542,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/da139229c7311ee5833b0a1540b66cd5c24af4b93c650af2a1124f910596974f.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "VOUS VOULEZ FAIRE LE TOUR DE FRANCE EN UN\nAPRÈS-MIDI ?\nVenez au parc FRANCE MINI ! Vous y verrez des bâtiments\nde toute la France, en plus petite. Vous pourrez passer de la\nTour Eiffel au Mont Saint-Michel en quelques minutes.\nEntrée : adulte, 7€\net enfant à partir de 6 ans, 5€",
+      "textHtml": "<div class=\"text-center font-normal\">\n  <p class=\"font-bold mb-4\">VOUS VOULEZ FAIRE LE TOUR DE FRANCE EN UN<br/>APRÈS-MIDI ?</p>\n  <p class=\"mb-3\">Venez au parc <span class=\"font-bold\">FRANCE MINI</span> ! Vous y verrez des bâtiments</p>\n  <p class=\"mb-3\">de toute la France, en plus petite. Vous pourrez passer de la</p>\n  <p class=\"mb-3\">Tour Eiffel au Mont Saint-Michel en quelques minutes.</p>\n  <p class=\"mb-2\">Entrée : adulte, 7€</p>\n  <p>et enfant à partir de 6 ans, 5€</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on peut faire dans ce parc ?",
+      "options": {
+        "A": "Acheter des souvenirs bon marché.",
+        "B": "Découvrir des monuments connus.",
+        "C": "Se promener à vélo en famille.",
+        "D": "Suivre des visites avec un guide."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit qu’au parc « FRANCE MINI », on peut voir « des bâtiments de toute la France » et passer « de la Tour Eiffel au Mont Saint-Michel ». On peut donc y découvrir des monuments connus. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Vous y verrez des bâtiments",
+        "Vous pourrez passer de la Tour Eiffel au Mont Saint-Michel en quelques minutes."
+      ],
+      "source": {
+        "questionId": 21543,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bc44c49c585ac5bf81507c0432a4e99cf714e33c82067608b2e3e5efe2d4bfed.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Trouver le bon diplôme\nLa validation des acquis de l’expérience est un dispositif qui permet d’obtenir un diplôme après trois années d’activité. L’activité exercée doit être en rapport avec le diplôme demandé et le bénévolat dans la vie associative est pris en compte. On peut valider son expérience quel que soit le niveau d’étude et il est possible de bénéficier d’un congé spécial pour présenter son dossier. Malheureusement, l’employeur peut le repousser pour raison de service.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\" style=\"text-align: justify;\">Trouver le bon diplôme</p><p style=\"text-align: justify;\">La validation des acquis de l’expérience est un dispositif qui permet d’obtenir un diplôme après trois années d’activité. L’activité exercée doit être en rapport avec le diplôme demandé et le bénévolat dans la vie associative est pris en compte. On peut valider son expérience quel que soit le niveau d’étude et il est possible de bénéficier d’un congé spécial pour présenter son dossier. Malheureusement, l’employeur peut le repousser pour raison de service.</p></div>",
+      "images": [],
+      "question": "Pour obtenir un diplôme, il faut avoir à son acquis...",
+      "options": {
+        "A": "Trois années d’études rémunérées.",
+        "B": "Une période courte sans emploi.",
+        "C": "Un niveau d’études universitaires minimum.",
+        "D": "Trois ans d’expérience professionnelle."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit clairement que ce dispositif « permet d’obtenir un diplôme après trois années d’activité ». Il s’agit donc de trois ans d’expérience en lien avec le diplôme demandé. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "La validation des acquis de l’expérience est un dispositif qui permet d’obtenir un diplôme après trois années d’activité."
+      ],
+      "source": {
+        "questionId": 21544,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/48c537abf9eb3d201c6ee4db9852a3e2d8b062f78d366a58a8770e7265b4ea2a.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Cette maison a été achetée en 1709 par la famille de Montgrand qui l’a conservée jusqu’en 1801. Jules Cantini, entrepreneur qui a construit de nombreux bâtiments civils et religieux à Marseille, a été le dernier propriétaire. En1916, il a fait don de sa collection et de sa maison à la ville de Marseille afin d’en faire un musée consacré à l’art de son époque, le modernisme. Y sont réunis des tableaux d’artistes adeptes de ce mouvement.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Cette maison a été achetée en 1709 par la famille de&nbsp;<span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Montgrand qui l’a conservée jusqu’en 1801. Jules Cantini,&nbsp;</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">entrepreneur qui a construit de nombreux bâtiments civils&nbsp;</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et religieux à Marseille, a été le dernier propriétaire. &nbsp;</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">En</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">1916, il a fait don de sa collection et de sa maison à la ville de&nbsp;</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Marseille afin d’en faire un musée consacré à l’art de son&nbsp;</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">époque, le modernisme. Y sont réunis des tableaux&nbsp;</span><span style=\"text-align: justify; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’artistes adeptes de ce mouvement.</span></p></div>",
+      "images": [],
+      "question": "Que peut-on voir au musée Cantini de Marseille ?",
+      "options": {
+        "A": "Les objets de la vie quotidienne d’autrefois.",
+        "B": "Les œuvres de peintres du début du 20e siècle.",
+        "C": "Les pièces de mobilier du dernier propriétaire.",
+        "D": "Les plans de plusieurs églises marseillaises."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la maison est devenue « un musée consacré à l’art de son époque, le modernisme » et qu’on y trouve « des tableaux d’artistes adeptes de ce mouvement ». Cela correspond aux œuvres de peintres du début du 20e siècle.",
+      "justificationQuotes": [
+        "Y sont réunis des tableaux d’artistes adeptes de ce mouvement."
+      ],
+      "source": {
+        "questionId": 21545,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a8061ba82f4c5a154017798e5f381ef5b96d124ff069650121d9758de13a2dae.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "La région a décidé de sensibiliser les enfants du territoire au développement durable, grâce au programme Eco-mômes sur l’environnement lancé avec les centres de loisirs. Pendant toute l’année scolaire, les enfants vont participer à des projets créatifs, en réalisant une exposition sur les économies d’eau, en apprenant à cuisiner sans trop jeter... et en faisant une chasse au gaspillage d’eau dans les centres de loisirs ! Le but final est de leur apporter les connaissances et l’autonomie nécessaires à tout éco-citoyen.\nD’après Est Ensemble",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\"><span class=\"font-bold\">L</span>a région a décidé de sensibiliser les enfants du territoire au développement durable, grâce au programme Eco-mômes sur l’environnement lancé avec les centres de loisirs. Pendant toute l’année scolaire, les enfants vont participer à des projets créatifs, en réalisant une exposition sur les économies d’eau, en apprenant à cuisiner sans trop jeter... et en faisant une chasse au gaspillage d’eau dans les centres de loisirs ! Le but final est de leur apporter les connaissances et l’autonomie nécessaires à tout éco-citoyen.</p>\n  <p class=\"text-right font-light italic\">D’après Est Ensemble</p>\n</div>",
+      "images": [],
+      "question": "Que vont faire les enfants qui participent à ce programme ?",
+      "options": {
+        "A": "Apprendre des gestes pour protéger l’environnement.",
+        "B": "Dessiner des affiches contre le gaspillage alimentaire.",
+        "C": "Participer à un concours sur le développement durable.",
+        "D": "Sensibiliser leur entourage aux dangers de la pollution."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les enfants vont participer à des projets sur les économies d’eau, apprendre à cuisiner sans trop jeter et lutter contre le gaspillage d’eau. L’objectif est de leur donner les connaissances nécessaires à un éco-citoyen. Cela correspond à l’option A.",
+      "justificationQuotes": [
+        "Pendant toute l’année scolaire, les enfants vont participer à des projets créatifs, en réalisant une exposition sur les économies d’eau, en apprenant à cuisiner sans trop jeter... et en faisant une chasse au gaspillage d’eau dans les centres de loisirs !",
+        "Le but final est de leur apporter les connaissances et l’autonomie nécessaires à tout éco-citoyen."
+      ],
+      "source": {
+        "questionId": 21546,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/76f0832067f72d224da48653b2b7ab62428a32b6650f430c0fc5de67ebcb56de.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des entretiens individuels sans consulter au préalable le dossier des candidats. Confrontés à une étude de cas, une discussion d’idées ou un questionnaire croisé, ils peuvent se démarquer grâce à leur savoir-être ou à un talent particulier.\nLes entretiens n’ont pas pour enjeu de poste précis, ils visent à constituer une réserve de talents, dans laquelle il sera possible de puiser.\nUn cadre ayant testé ce système voit le recrutement différemment : « On se retrouve en position d’égal à égal ».",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des entretiens individuels sans consulter au préalable le dossier des candidats. Confrontés à une étude de cas, une discussion d’idées ou un questionnaire croisé, ils peuvent se démarquer grâce à leur savoir-être ou à un talent particulier.</p>\n  <p style=\"text-align: justify;\">Les entretiens n’ont pas pour enjeu de poste précis, ils visent à constituer une réserve de talents, dans laquelle il sera possible de puiser.</p>\n  <p style=\"text-align: justify;\">Un cadre ayant testé ce système voit le recrutement différemment&nbsp;: «&nbsp;On se retrouve en position d’égal à égal&nbsp;».</p>\n</div>",
+      "images": [],
+      "question": "Quelle est la méthode de recrutement retenue par le cabinet ?",
+      "options": {
+        "A": "Auditionner plusieurs candidats en même temps.",
+        "B": "Faire mener l’entrevue des candidats par un futur collègue.",
+        "C": "Laisser les candidats s’exprimer sans les interrompre",
+        "D": "Rencontrer les candidats sans rien savoir d’eux"
+      },
+      "correct": "D",
+      "explanation": "Le texte précise que le cabinet organise des entretiens individuels « sans consulter au préalable le dossier des candidats ». Cela correspond à l’idée de rencontrer les candidats sans rien savoir d’eux. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des entretiens individuels sans consulter au préalable le dossier des candidats."
+      ],
+      "source": {
+        "questionId": 21547,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0a53ce213181baaed7f6c2659c5619fac7d3070d4026a688649c6f2d445475e2.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Des études de marché récentes montrent que les frites signent leur grand retour. Leur côté de popularité ne se dément pas, mais elles doivent être préparées dans les règles. De l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps.\nSi la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.",
+      "textHtml": "<div class=\"space-y-4 text-center font-normal\"><p>Des études de marché récentes montrent que les frites signent leur grand retour. Leur côté de popularité ne se dément pas, mais elles doivent être préparées dans les règles. De l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps.</p><p>Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.</p></div>",
+      "images": [],
+      "question": "Que révèle cet article sur les frites ?",
+      "options": {
+        "A": "L’origine historique de la recette.",
+        "B": "Le secret d’une bonne préparation.",
+        "C": "Les adresses où les consommer.",
+        "D": "Les raisons de leur popularité."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique surtout comment réussir les frites : « pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps ». Il ne révèle ni leur origine exacte, ni des adresses, ni une explication détaillée de leur popularité.",
+      "justificationQuotes": [
+        "De l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire puis les frire en deux temps."
+      ],
+      "source": {
+        "questionId": 21548,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cb2e6878b39bae76fa9400e68681a71a671e3fc2987065468e8715c9e0936747.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Les jours rallongent, la température monte, les arbres sont en fleurs, bref... l’été approche, et les grandes vacances aussi.\nMais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de se détendre et ils sont curieux de tout. De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres, nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances rigoureusement sélectionnés. Alors, appelez-nous vite !",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\">Les jours rallongent, la température monte, les arbres sont en fleurs, bref... l’été approche, et les grandes vacances aussi.</p>\n  <p style=\"text-align: justify;\">Mais savez-vous déjà comment vos enfants vont passer ces deux mois&nbsp;? Ils ont un besoin vital de se détendre et ils sont curieux de tout. De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres, nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances rigoureusement sélectionnés. Alors, appelez-nous vite&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu’offrent ces centres de vacances ?",
+      "options": {
+        "A": "Des cours de rattrapage scolaire en sciences.",
+        "B": "Des activités de découverte de la nature.",
+        "C": "Des stages de travail en laboratoire.",
+        "D": "Des séjours alliant détente et découvertes."
+      },
+      "correct": "D",
+      "explanation": "Le texte propose « des ateliers scientifiques passionnants dans des centres de vacances » pour des « vacances intelligentes et sûres », tout en rappelant que les enfants ont besoin de « se détendre ». Cela correspond à des séjours combinant détente et découvertes. Les autres options ajoutent des éléments non mentionnés (rattrapage scolaire, nature, laboratoire).",
+      "justificationQuotes": [
+        "Ils ont un besoin vital de se détendre et ils sont curieux de tout.",
+        "De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres, nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances rigoureusement sélectionnés."
+      ],
+      "source": {
+        "questionId": 21549,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9d83a819ae1be716d28bd0e611ad993f954fa6f3b20f73366820d26762f74b74.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "La ville de Nantes a de quoi séduire grâce à son dynamisme\nculturel. Son renouveau, débuté il y a plus de deux décennies,\nest exceptionnel. Elle a retrouvé le goût du risque, un grain de\nfolie et un peu de naïveté. Nantes, la bourgeoise cité des ducs\nde Bretagne, est une vraie boîte à idées, toujours en quête de\nnouvelles manières de conjuguer le « vivre ensemble ». Pas\nétonnant qu’elle connaisse une des plus fortes croissances\ndes métropoles de France.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>La ville de Nantes a de quoi séduire grâce à son dynamisme</p>\n  <p>culturel. Son renouveau, débuté il y a plus de deux décennies,</p>\n  <p>est exceptionnel. Elle a retrouvé le goût du risque, un grain de</p>\n  <p>folie et un peu de naïveté. Nantes, la bourgeoise cité des ducs</p>\n  <p>de Bretagne, est une vraie boîte à idées, toujours en quête de</p>\n  <p>nouvelles manières de conjuguer le <span class=\"font-bold\">« vivre ensemble »</span>. Pas</p>\n  <p>étonnant qu’elle connaisse une des plus fortes croissances</p>\n  <p>des métropoles de France.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qui attire les gens à Nantes ?",
+      "options": {
+        "A": "Sa position géographique.",
+        "B": "Ses traditions régionales.",
+        "C": "Son ambiance créative.",
+        "D": "Son économie stable."
+      },
+      "correct": "C",
+      "explanation": "Le texte insiste sur le dynamisme culturel de Nantes, son renouveau exceptionnel, son goût du risque, sa folie, sa naïveté et le fait qu’elle soit une « vraie boîte à idées ». Cela correspond à une ambiance créative. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel.",
+        "Nantes, la bourgeoise cité des ducs de Bretagne, est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble »."
+      ],
+      "source": {
+        "questionId": 21550,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/70afaa1ec66f4287dc58bf54d8100a971827c634c7d288b6188a48f1bf8d30e4.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "En quelques années, le camping est devenu le premier mode d’hébergement touristique, devant les hôtels, les résidences et les villages de vacances. “Les familles qui louaient des villas ou partaient à l'hôtel choisissent de plus en plus ce type de séjour en plein air et tout compris“, déclare un expert. Ces nouveaux adeptes du camping, souvent plus fortunés, se tournent vers les tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles qui existaient peu auparavant. Il y a quelques années, certains avaient honte de dire : je suis allé au camping.\nAujourd'hui, ce n’est plus vrai.",
+      "textHtml": "<div class=\"space-y-4 font-semibold text-left\">\n  <p style=\"text-align: justify;\">En quelques années, le camping est devenu le premier mode d’hébergement touristique, devant les hôtels, les résidences et les villages de vacances. “Les familles qui louaient des villas ou partaient à l'hôtel choisissent de plus en plus ce type de séjour en plein air et tout compris“, déclare un expert. Ces nouveaux adeptes du camping, souvent plus fortunés, se tournent vers les tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles qui existaient peu auparavant. Il y a quelques années, certains avaient honte de dire&nbsp;: je suis allé au camping.</p>\n  <p style=\"text-align: justify;\">Aujourd'hui, ce n’est plus vrai.</p>\n</div>",
+      "images": [],
+      "question": "Que constate l’expert à propos du camping ?",
+      "options": {
+        "A": "Le confort a été très nettement amélioré.",
+        "B": "Le mode d’hébergement est écologique.",
+        "C": "Les prestations proposées sont inédites.",
+        "D": "Les prix deviennent de plus en plus attractifs."
+      },
+      "correct": "A",
+      "explanation": "L’expert constate que des vacanciers plus aisés choisissent désormais le camping, notamment dans des tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles. Cela montre une nette amélioration du confort. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Ces nouveaux adeptes du camping, souvent plus fortunés, se tournent vers les tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles qui existaient peu auparavant."
+      ],
+      "source": {
+        "questionId": 21551,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/11bb8bacf48c59e1e526569ba2dc14ad7ee6a66099d05e9e57a727f3a99e6195.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Le « moustique urbain », c’est son nom, qui hivernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement. Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a des moustiques de tailles XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains, il ne nous reste plus qu’à courir acheter du répulsif !",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Le «&nbsp;<span class=\"font-bold\">moustique urbain</span>&nbsp;», c’est son nom, qui hivernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement. Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a des moustiques de tailles XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains, il ne nous reste plus qu’à courir acheter du répulsif&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi les moustiques sont-ils plus gros que d’habitude ?",
+      "options": {
+        "A": "Parce qu’il y a eu des pluies importantes.",
+        "B": "Parce que les femelles ont moins pondu.",
+        "C": "Parce que les larves ont beaucoup mangé.",
+        "D": "Parce qu’ils ont hiberné plus longtemps."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que les larves se nourrissent de matières organiques dans les eaux stagnantes usées. C’est l’option C qui correspond le mieux à l’idée qu’elles ont davantage de nourriture, ce qui explique des moustiques plus gros. Les autres options ne sont pas mentionnées ou contredisent le texte.",
+      "justificationQuotes": [
+        "les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries"
+      ],
+      "source": {
+        "questionId": 21552,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a625991d32d5b9604e58e99440c476d9c1246acbb65a56063cc6d7b28f55e22c.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Le château de la Bussière est une demeure du 17e siècle, située dans le Loiret. Surnommé le « château des Pêcheurs », il possède des collections d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce monument est confronté à un fléau : un champignon ronge des édifices.\nLes propriétaires ont déjà lancé une campagne de restauration mais le champignon s’attaque aussi à d’autres parties du domaine.\nLes maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes. À partir de 15 €, les contributeurs pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Le château de la Bussière est une demeure du 17e siècle, située dans le Loiret. Surnommé le «&nbsp;<span class=\"font-bold\">château des Pêcheurs</span>&nbsp;», il possède des collections d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce monument est confronté à un fléau&nbsp;: un champignon ronge des édifices.</p>\n  <p style=\"text-align: justify;\">Les propriétaires ont déjà lancé une campagne de restauration mais le champignon s’attaque aussi à d’autres parties du domaine.</p>\n  <p style=\"text-align: justify;\">Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes. À partir de <span class=\"font-bold\">15&nbsp;€</span>, les contributeurs pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires.</p>\n</div>",
+      "images": [],
+      "question": "D’après l’article, à quoi les internautes sont-ils encouragés ?",
+      "options": {
+        "A": "À aider à la rénovation en travaillant au château.",
+        "B": "À entrer en contact avec les occupants du château.",
+        "C": "À financer les travaux du château par un don.",
+        "D": "À visiter le château, ses jardins et expositions."
+      },
+      "correct": "C",
+      "explanation": "L’article indique que les propriétaires « sollicitent les internautes » et que, « à partir de 15 € », les contributeurs reçoivent des contreparties. Cela montre qu’ils sont encouragés à faire un don pour financer la restauration du château. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Les propriétaires ont déjà lancé une campagne de restauration mais le champignon s’attaque aussi à d’autres parties du domaine.",
+        "Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes.",
+        "À partir de 15 €, les contributeurs pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires."
+      ],
+      "source": {
+        "questionId": 21553,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/44d357e6ed60b76defb0222c3b6b23530ce98934e77bc9f7ff7fecd522a3b02f.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Naya a rejoint le lycée agricole de Valdoie en janvier. Cette chienne, appartenant au documentaire de l’établissement, est l’un des seuls animaux de compagnie présents en France en milieu scolaire. Si elle est dans les locaux du lycée, ce n’est pas par hasard : l’établissement a décidé de l’associer à part entière à son projet pédagogique. « Elle apporte une présence apaisante et permet aux élèves de tisser un lien, au lieu d’être sur leur téléphone portable, ils dialoguent beaucoup avec elle. » D'autre part, Naya s'est fait des copains pour se promener, pour jouer, pour être câlinée, pour causer... et tous respectent son sommeil. C'est une belle carrière qui se dessine pour Naya, nous en sommes très heureux et nous souhaitons qu'elle apporte beaucoup de satisfaction aux élèves... et à ses maîtres.",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Naya a rejoint le lycée agricole de Valdoie en janvier. Cette chienne, appartenant au documentaire de l’établissement, est l’un des seuls animaux de compagnie présents en France en milieu scolaire. Si elle est dans les locaux du lycée, ce n’est pas par hasard : l’établissement a décidé de l’associer à part entière à son projet pédagogique. « Elle apporte une présence apaisante et permet aux élèves de tisser un lien, au lieu d’être sur leur téléphone portable, ils dialoguent beaucoup avec elle. » D'autre part, Naya s'est fait des copains pour se promener, pour jouer, pour être câlinée, pour causer... et tous respectent son sommeil. C'est une belle carrière qui se dessine pour Naya, nous en sommes très heureux et nous souhaitons qu'elle apporte beaucoup de satisfaction aux élèves... et à ses maîtres.</p>",
+      "images": [],
+      "question": "Quel est l’intérêt de la présence de NAYA ?",
+      "options": {
+        "A": "Aider les élèves en situation de handicap.",
+        "B": "Améliorer les relations au sein du lycée.",
+        "C": "Expérimenter une méthode pédagogique.",
+        "D": "Renforcer la sécurité de l’établissement."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que Naya « apporte une présence apaisante » et qu’elle permet aux élèves de « tisser un lien » et de dialoguer davantage. Cela montre que sa présence sert à améliorer les relations et les échanges au sein du lycée. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "« Elle apporte une présence apaisante et permet aux élèves de tisser un lien, au lieu d’être sur leur téléphone portable, ils dialoguent beaucoup avec elle. »",
+        "D'autre part, Naya s'est fait des copains pour se promener, pour jouer, pour être câlinée, pour causer... et tous respectent son sommeil."
+      ],
+      "source": {
+        "questionId": 21554,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0bbad15f6f916c1c88e38f708449cbd83b88a5deb213da0bb1c427a312d1f26b.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant... et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal. Et il n’y a pas à s’en inquiéter. On peut parfaitement éduquer son enfant sans être d’accord sur tout, à une condition : que les parents s’entendent sur les valeurs fondamentales qu’ils veulent lui donner. Et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.",
+      "textHtml": "<p class=\"text-center leading-relaxed\">Dans les familles, il y a des conflits entre les parents, tout simplement parce que chacun a son style éducatif, ses valeurs, son expérience et sa culture familiale. Chacun a ses idées sur le rôle d’un père, d’une mère, la place d’un enfant... et quand chacun veut les mettre en application, il se heurte à celles de l’autre et ça crée des disputes dans le couple. C’est inévitable, tout à fait normal. Et il n’y a pas à s’en inquiéter. On peut parfaitement éduquer son enfant sans être d’accord sur tout, à une condition&nbsp;: que les parents s’entendent sur les valeurs fondamentales qu’ils veulent lui donner. Et qu’ils respectent les méthodes éducatives de l’autre même s’ils ne les approuvent pas.</p>",
+      "images": [],
+      "question": "Selon l’article, que doivent faire les parents en matière d’éducation ?",
+      "options": {
+        "A": "Dialoguer avec leurs enfants.",
+        "B": "Prendre appui sur leur expérience.",
+        "C": "S’affranchir de leur héritage familial.",
+        "D": "Trouver des valeurs communes."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les parents peuvent ne pas être d’accord sur tout, à condition de « s’entendre sur les valeurs fondamentales qu’ils veulent lui donner ». Cela correspond à l’idée de trouver des valeurs communes. Les autres options ne sont pas affirmées par le texte.",
+      "justificationQuotes": [
+        "On peut parfaitement éduquer son enfant sans être d’accord sur tout, à une condition : que les parents s’entendent sur les valeurs fondamentales qu’ils veulent lui donner."
+      ],
+      "source": {
+        "questionId": 21555,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/67ba67c1930647c3cef1611b888f81f7e9602c8cb70236aa9f627860df6c32d0.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l’écran publicitaire géant installé à la station Bellecour, j’ai été sidéré. Le publicitaire qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, peut être fier de lui. Il se félicite d’ailleurs, sur son site internet, de « susciter encore plus d’émotion ».\nGénérer des sentiments de peur ou de joie, c’est s’assurer que le message publicitaire aura plus d’impact, il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention.",
+      "textHtml": "<p class=\"text-left font-normal mb-2\" style=\"text-align: justify;\">Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler. En découvrant l’écran publicitaire géant installé à la station Bellecour, j’ai été sidéré. Le publicitaire qui a reçu la bénédiction des élus pour installer cet écran géant et près de cent écrans de télévision de 2 m² sur les quais, peut être fier de lui. Il se félicite d’ailleurs, sur son site internet, de « susciter encore plus d’émotion ».</p><p class=\"text-left font-normal\" style=\"text-align: justify;\">Générer des sentiments de peur ou de joie, c’est s’assurer que le message publicitaire aura plus d’impact, il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention.</p>",
+      "images": [],
+      "question": "Quelle est l’attitude de l’auteur vis-à-vis de cette campagne publicitaire ?",
+      "options": {
+        "A": "Il critique son concept.",
+        "B": "Il dénonce son coût élevé.",
+        "C": "Il doute de son efficacité.",
+        "D": "Il prédit son échec."
+      },
+      "correct": "A",
+      "explanation": "L’auteur emploie un ton très négatif : « sidéré », « racoler », « accaparer toujours plus notre attention ». Il critique donc le principe même de cette campagne publicitaire, et non son coût, son efficacité ou son échec futur.",
+      "justificationQuotes": [
+        "Prendre le métro à Lyon est devenu compliqué pour celui qui ne veut pas se faire racoler.",
+        "En découvrant l’écran publicitaire géant installé à la station Bellecour, j’ai été sidéré.",
+        "Générer des sentiments de peur ou de joie, c’est s’assurer que le message publicitaire aura plus d’impact, il pourra alors vendre plus cher aux marques le droit d’accaparer toujours plus notre attention."
+      ],
+      "source": {
+        "questionId": 21556,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c48afbc28c281ff5bf09080fc44d6d4a08f2994850c14e34b7cfdda40e081611.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Supprimer les concours des grandes écoles ? Changer nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.\nPendant longtemps, on a cru que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’ils pouvaient entretenir la reproduction des élites, ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique. De ce constat, certains déduisent qu’il faut introduire des discriminations positives au sein des concours existants. Mais il existe une alternative pour répondre rapidement à cette nécessité de démocratisation : reconnaître d’autres compétences dans les processus de sélection, comme l’esprit d’entraide, de solidarité et de coopération.",
+      "textHtml": "\n  <p class=\"font-bold text-left mb-4\" style=\"text-align: left;\">Supprimer les concours des grandes écoles ? Changer nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.</p>\n  <div class=\"text-left\">\n    <p class=\"mb-2\" style=\"text-align: justify;\">Pendant longtemps, on a cru que les concours étaient d’indépassables garants de l’idéal républicain d’égalité. On a mis beaucoup de temps à se rendre compte qu’ils pouvaient entretenir&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la reproduction des élites, ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">De ce constat, certains déduisent qu’il faut introduire des discriminations positives au sein des concours existants. Mais il existe une alternative pour répondre rapidement à cette nécessité de démocratisation : reconnaître d’autres compétences dans les processus de sélection, comme l’esprit d’entraide, de solidarité et de coopération.</span></p>\n  </div>\n",
+      "images": [],
+      "question": "Qu’apprend-on sur les concours ?",
+      "options": {
+        "A": "Ils perpétuent une forme d'exclusion.",
+        "B": "Le nombre de candidats s'amenuise.",
+        "C": "Leur niveau d'exigence diminue.",
+        "D": "On les réforme régulièrement."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les concours peuvent « entretenir la reproduction des élites » et « écarter insidieusement une partie des jeunes » selon leur origine sociale ou ethnique. Cela correspond à l’idée qu’ils perpétuent une forme d’exclusion.",
+      "justificationQuotes": [
+        "On a mis beaucoup de temps à se rendre compte qu’ils pouvaient entretenir la reproduction des élites, ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique."
+      ],
+      "source": {
+        "questionId": 21557,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d5c82a48fc6019d21ee89f7e0290cd698a3e80e18b0879499dfbd9f019d07ada.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacés. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle.\nCette prévision est préoccupante, car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ».\n« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs.\nD’après lemonde.fr",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacés. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Cette prévision est préoccupante, car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ».</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs.</p>\n  <p class=\"text-right italic\" style=\"text-align: right;\">D’après lemonde.fr</p>\n</div>",
+      "images": [],
+      "question": "D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?",
+      "options": {
+        "A": "Les changements de climat.",
+        "B": "Les méthodes de culture.",
+        "C": "Les oiseaux prédateurs.",
+        "D": "Les politiques publiques."
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte dit : « Si les modes de production alimentaire ne changent pas... », ce qui indique que l’origine du problème est liée aux méthodes de culture / de production alimentaire.",
+      "justificationQuotes": [
+        "« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs."
+      ],
+      "source": {
+        "questionId": 21558,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/122c979c593f3f06d5158ad6c063c3465f669fb9143d307d7ebd0293e044e5a7.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à internet. Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias. En effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle. Il est donc absolument nécessaire de développer des médias relais et d’éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images.\nD’après sciences humaines.com",
+      "textHtml": "<div class=\"text-left\"><p class=\"mb-2\" style=\"text-align: justify;\">À l’ère de l’écran généralisé, les images ont pris une place déterminante dans notre culture visuelle. En quelques années, elles ont connu une double évolution : d’une part, leur multiplication industrielle ; d’autre part, leur cumul et leur circulation planétaire grâce à internet. Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias. En effet, malgré un nombre presque illimité d’informations disponibles, seules quelques-unes nous sont diffusées en boucle. Il est donc absolument nécessaire de développer des médias relais et d’éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images.</p><p class=\"text-right italic\" style=\"text-align: right;\">D’après sciences humaines.com</p></div>",
+      "images": [],
+      "question": "Quel problème évoque le journaliste ?",
+      "options": {
+        "A": "L’information est trop rarement contrôlée à sa source.",
+        "B": "La population est insuffisamment formée aux médias.",
+        "C": "Les fausses nouvelles sont facilement diffusées en ligne.",
+        "D": "Les images influencent en permanence les consommateurs."
+      },
+      "correct": "B",
+      "explanation": "Le texte insiste sur la nécessité d’une « éducation à l’image » et d’une « pédagogie visant à savoir choisir et interpréter les médias et leurs images ». Le problème évoqué est donc le manque de formation du public aux médias. Les autres options ne sont pas directement mentionnées.",
+      "justificationQuotes": [
+        "Cette réalité pose des questions de plus en plus importantes en termes d’éducation à l’image et plus généralement aux médias.",
+        "Il est donc absolument nécessaire de développer des médias relais et d’éclairer le public par une pédagogie visant à savoir choisir et interpréter les médias et leurs images."
+      ],
+      "source": {
+        "questionId": 21559,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bb1bf999122ab14fe3b290d2f6ccb02dc5cf730500b4b56f02a7195318ea82f2.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme d’où leur sentiment de n’avoir rien à perdre.\nL’heure n’est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millénial accepte qu’on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.\nD’après 4sechas.fr",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme d’où leur sentiment de n’avoir rien à perdre.</p>\n  <p style=\"text-align: justify;\">L’heure n’est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millénial accepte qu’on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.</p>\n  <p class=\"text-right font-light italic\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">4sechas.fr</span></p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les Millennials dans le monde du travail ?",
+      "options": {
+        "A": "Ils bouleversent les rapports d’autorité.",
+        "B": "Ils évitent les postes à responsabilité.",
+        "C": "Ils sont moins motivés que leurs aînés.",
+        "D": "Ils tiennent à la stabilité de l’emploi."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les Millennials ne veulent plus d’une relation de subordination classique : ils préfèrent la coopération, l’autonomie, la confiance et remettent en cause la hiérarchie pyramidale. Cela montre qu’ils bouleversent les rapports d’autorité. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "L’heure n’est plus à la relation de subordination, mais à la coopération.",
+        "Un Millénial accepte qu’on lui explique le sens du travail mais pas la manière de le faire.",
+        "Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale."
+      ],
+      "source": {
+        "questionId": 21560,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0b96ef9e305b0151a13eea723280f9dab9dcadb972c0af08c952ae81fb6d0064.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Depuis un an, l’association du théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.\nL’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.",
+      "textHtml": "<div class=\"space-y-3\">\n  <p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"float-left font-normal mr-4 leading-none\">D</span>epuis un an, l’association du théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite. Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.</p>\n  <p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.</p>\n</div>",
+      "images": [],
+      "question": "Quel objectif poursuit cette association avec ce projet ?",
+      "options": {
+        "A": "Encourager le dialogue avec le public.",
+        "B": "Former des acteurs en banlieue.",
+        "C": "Réaliser une œuvre à plusieurs mains.",
+        "D": "Sensibiliser à l’égalité des sexes."
+      },
+      "correct": "A",
+      "explanation": "L’objectif indiqué dans le texte est que « les spectateurs s’approprient la pièce » et que « la parole se libère lors de la rencontre qui suit la représentation ». Cela correspond à l’idée d’encourager le dialogue avec le public. Les autres options ne sont pas l’objectif principal mentionné.",
+      "justificationQuotes": [
+        "L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation.",
+        "Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens."
+      ],
+      "source": {
+        "questionId": 21561,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b5c823af33a7b328962a2f48914e9da5f4bb0e1a3873b65c278d4372fdb0b7e7.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d'anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d'un lieu à l'autre, au gré des impératifs de leur travail, souvent saisonnier, et forment une population hétérogène.\nIls résolvent la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\"><span class=\"font-normal\">Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d'anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d'un lieu à l'autre, au gré des impératifs de leur travail, souvent saisonnier, et forment une population hétérogène.</span></p>\n  <p style=\"text-align: justify;\"><span class=\"font-normal\">Ils résolvent la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.</span></p>\n</div>",
+      "images": [],
+      "question": "Selon le journaliste, quelle est l'origine du néo-nomadisme ?",
+      "options": {
+        "A": "L’attirance pour les espaces naturels.",
+        "B": "L’insécurité des zones urbaines.",
+        "C": "La précarité du monde professionnel.",
+        "D": "Le désir de vivre en communauté."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que ces voyageurs se déplacent « au gré des impératifs de leur travail, souvent saisonnier » et qu’ils vivent ainsi pour résoudre « la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent ». L’origine du néo-nomadisme est donc la précarité professionnelle.",
+      "justificationQuotes": [
+        "Ces nouveaux voyageurs intermittents vont d'un lieu à l'autre, au gré des impératifs de leur travail, souvent saisonnier, et forment une population hétérogène.",
+        "Ils résolvent la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés."
+      ],
+      "source": {
+        "questionId": 21562,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8df32fb9c78d55e1593b811f12bb3529d027dcaef43c163bdf0216bf17ae8bab.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Un nouveau mot se banalise sur les campus américains : « micro-agression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.\nForgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue, qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces micro-agressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Un nouveau mot se banalise sur les campus américains : « micro-agression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.</p>\n  <p style=\"text-align: justify;\">Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue, qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces micro-agressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les micro-agressions ?",
+      "options": {
+        "A": "Ce sont des blessures corporelles superficielles.",
+        "B": "Elles sont commises par des groupes minoritaires.",
+        "C": "Les autorités universitaires s’en préoccupent peu.",
+        "D": "Lutter contre elles peut nuire à certaines libertés."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les universités ont mis en place des mécanismes pour prévenir et dénoncer les micro-agressions, mais que certains craignent qu’un excès de précaution ne « tue le débat d’idées ». Donc lutter contre elles peut nuire à certaines libertés, notamment la liberté d’expression.",
+      "justificationQuotes": [
+        "Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces micro-agressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées."
+      ],
+      "source": {
+        "questionId": 21563,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a1be693270fc6dfe2f3ab2ac18eed4994fb798b8909f62670172a31e9ee8f977.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Que pensent les Français de la mobilité territoriale ?\nSi la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non. Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.\nD’après theconversation.com",
+      "textHtml": "<div class=\"mb-4\"><h2 class=\"font-bold text-left leading-tight mb-3\" style=\"text-align: justify;\"><span class=\"inline-block border-l-8 border-black pl-3\">Que pensent les Français de la mobilité territoriale ?</span></h2><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non. Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.</p><p class=\"text-right italic mt-3\" style=\"text-align: right;\">D’après theconversation.com</p></div>",
+      "images": [],
+      "question": "Quand une mobilité territoriale est-elle subie ?",
+      "options": {
+        "A": "Si c’est une occasion d’élargir son réseau social.",
+        "B": "Si c’est une opportunité de changer de mode de vie.",
+        "C": "Si c’est une possibilité de trouver un emploi.",
+        "D": "Si c’est le fruit d’une décision personnelle."
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21564,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/db337df0c1425c8cfea8b0703dfab511824f0a4bd5788e918e2c85a06932464f.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Il est rare que les journalistes de notre mensuel ou moi-même rentrons de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons. Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Il est rare que les journalistes de notre mensuel ou moi-même rentrons de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air&nbsp;: elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons. Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est «&nbsp;proprement humain&nbsp;». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces «&nbsp;petits riens&nbsp;» avec nos abonnés</p>",
+      "images": [],
+      "question": "Quel est le parti pris de ces journalistes ?",
+      "options": {
+        "A": "Être au plus près de l’actualité.",
+        "B": "Présenter des histoires positives.",
+        "C": "Proposer des anecdotes amusantes.",
+        "D": "Recenser des dérives de la société."
+      },
+      "correct": "B",
+      "explanation": "Le texte insiste sur des « découvertes » qui « annihilent tout défaitisme », « ouvrent de nouveaux horizons » et sur des personnes qui font évoluer le monde à leur échelle. Le parti pris est donc de mettre en avant des récits porteurs d’espoir et positifs. La bonne réponse est B.",
+      "justificationQuotes": [
+        "La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.",
+        "Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde."
+      ],
+      "source": {
+        "questionId": 21565,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3e64d23014fc5f270dbd1931f60d8a2153193a3c7310bfda7a41f1945a4e9280.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Défenseur-e-s et détracteur-e-s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.\nPour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.\nElle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: normal; padding-right: 0.5rem;\">D</span>éfenseur-e-s et détracteur-e-s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.</p>\n  <p class=\"mt-2\" style=\"text-align: justify;\">Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.</p>\n  <p class=\"mt-2\" style=\"text-align: justify;\">Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui&nbsp;: il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.</p>\n</div>",
+      "images": [],
+      "question": "Que pense Eliane Viennot de l’écriture inclusive ?",
+      "options": {
+        "A": "Elle favorise l’évolution des mentalités.",
+        "B": "Elle incarne une première historique.",
+        "C": "Elle permet de moderniser le lexique.",
+        "D": "Elle reflète les clivages de la société."
+      },
+      "correct": "A",
+      "explanation": "Éliane Viennot défend l’écriture inclusive car, selon elle, la langue structure notre vision du monde et peut aider à combattre les stéréotypes sexistes. Donc elle favorise une évolution des mentalités. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes.",
+        "Selon elle, la langue structure notre représentation du monde.",
+        "Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes."
+      ],
+      "source": {
+        "questionId": 21566,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35555cd706d06b17556bf04889b5cbb0315511a6e9e71041ec8fbc28acc7f0e7.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Il est incroyable\nQue la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire, rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de sacrifier à ce rituel qui suppose tout de même une habitude, une habileté, pour ne pas dire une technique, qui ne sont pas données à tous les romanciers. La plupart n’osent pas refuser, en quoi ils ont tort. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, écouter des comédiens lire leur livre. Le principe ? Si l’on est lucide et de bonne foi, on ne se remet pas d’une telle épreuve.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-2\" style=\"text-align: justify;\">Il est incroyable</p><p class=\"font-normal\" style=\"text-align: justify;\">Que la perspective d’avoir à lire son propre livre en public n’ait jamais fait renoncer un écrivain à l’écrire, rien n’est extravagant comme ces émissions littéraires où ils sont régulièrement requis de sacrifier à ce rituel qui suppose tout de même une habitude, une habileté, pour ne pas dire une technique, qui ne sont pas données à tous les romanciers. La plupart n’osent pas refuser, en quoi ils ont tort. Pour les convaincre de renoncer à ce dernier avatar de leur vanité, il suffirait de les emmener, un soir, écouter des comédiens lire leur livre. Le principe ? Si l’on est lucide et de bonne foi, on ne se remet pas d’une telle épreuve.</p></div>",
+      "images": [],
+      "question": "Que pense cet écrivain de la lecture publique d’un roman par son auteur ?",
+      "options": {
+        "A": "Elle demande de posséder des talents d’acteur.",
+        "B": "Elle dessert le travail d’écriture du romancier.",
+        "C": "Elle est particulièrement adaptée au petit écran.",
+        "D": "Elle rend les émissions littéraires prétentieuses."
+      },
+      "correct": "B",
+      "explanation": "L'auteur montre que lire son livre en public nuit à l'œuvre : comparé à un comédien professionnel, l'écrivain fait mal paraître son propre travail, et « on ne se remet pas d'une telle épreuve ».",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21567,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/67c582d70cb777da7ba9d52b95879b26d9679920e384fefdd1de5092bfca88a3.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "De nombreuses destinations prisées des touristes s’inquiètent des foules sans cesse plus denses qui viennent les envahir. Dégradation et usure des sites, exclusion des populations locales : la manne financière apportée par ces hordes de visiteurs ne suffit plus à calmer les mécontents et la sensibilité croissante au gâchis énergétique allonge l’acte d’accusation.\nLe tourisme de masse avait accompagné et symbolisé la démocratisation des loisirs et le rapprochement des peuples. Il se trouve désormais dans une impasse après avoir pris la forme de monstrueuses migrations dont le principe n’est plus de découvrir et de s’ouvrir, mais de se désennuyer.\nLe voyage n’est plus le lent cheminement de ceux qui cherchaient à apprendre, mais l’expression d’une quête de sens désespérée de populations culturellement désorientées.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2 leading-tight\" style=\"text-align: justify;\"><b>D</b>e nombreuses destinations prisées des touristes s’inquiètent des foules sans cesse plus denses qui viennent les envahir. Dégradation et usure des sites, exclusion des populations locales : la manne financière apportée par ces hordes de visiteurs ne suffit plus à calmer les mécontents et la sensibilité croissante au gâchis énergétique allonge l’acte d’accusation.</p>\n  <p class=\"mb-2 leading-tight\" style=\"text-align: justify;\">Le tourisme de masse avait accompagné et symbolisé la démocratisation des loisirs et le rapprochement des peuples. Il se trouve désormais dans une impasse après avoir pris la forme de monstrueuses migrations dont le principe n’est plus de découvrir et de s’ouvrir, mais de se désennuyer.</p>\n  <p class=\"leading-tight\" style=\"text-align: justify;\">Le voyage n’est plus le lent cheminement de ceux qui cherchaient à apprendre, mais l’expression d’une quête de sens désespérée de populations culturellement désorientées.</p>\n</div>",
+      "images": [],
+      "question": "Selon l’article, que recherchent ceux qui font du tourisme ?",
+      "options": {
+        "A": "A diminuer leur emprunte écologique.",
+        "B": "A échapper à la banalité du quotidien.",
+        "C": "A participer à l’essor économique des pays visités.",
+        "D": "A s’enrichir au contact de nouvelles civilisations."
+      },
+      "correct": "B",
+      "explanation": "Le texte affirme que le principe du tourisme de masse n’est plus « de découvrir et de s’ouvrir, mais de se désennuyer ». Cela correspond à l’idée d’échapper à la banalité du quotidien. Les autres options contredisent ou dépassent le texte.",
+      "justificationQuotes": [
+        "Il se trouve désormais dans une impasse après avoir pris la forme de monstrueuses migrations dont le principe n’est plus de découvrir et de s’ouvrir, mais de se désennuyer."
+      ],
+      "source": {
+        "questionId": 21568,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/011884bfcb51c207dd0299a57b749340c4c6a6a9f0dd778d61f37a4cdbf1d03d.png"
+      }
+    }
+  ]
+}

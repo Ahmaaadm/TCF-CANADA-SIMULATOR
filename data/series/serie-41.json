@@ -1,0 +1,936 @@
+{
+  "id": "serie-41",
+  "number": 41,
+  "title": "Série 41",
+  "sourceSlug": "comprehension-ecrite-test-41",
+  "sourceSeriesId": 727,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:41:01.862Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "ATTENTION\nTraversée du parc interdite aux voitures,\naux vélomoteurs et aux bicyclettes.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"font-bold text-left\">ATTENTION</p><p class=\"text-left\">Traversée du parc interdite aux voitures,</p><p class=\"text-left\">aux vélomoteurs et aux bicyclettes.</p></div>",
+      "images": [],
+      "question": "Comment peut-on se promener dans ce parc ?",
+      "options": {
+        "A": "À moto",
+        "B": "À pied",
+        "C": "À vélo",
+        "D": "En taxi"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24496,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7d3ebf6dccbe47e763bcf64b614f60b81eeae5a991c0eb7cabc9d26c784f4b74.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Julien, J’organise une fête pour mes 25 ans samedi à 20 heures chez moi.\nViens avec ta petite amie.\nVincent",
+      "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p>Julien, J’organise une fête pour mes 25 ans samedi à 20 heures chez moi.</p>\n  <p>Viens avec ta petite amie.</p>\n  <p>Vincent</p>\n</div>",
+      "images": [],
+      "question": "Que propose Vincent ?",
+      "options": {
+        "A": "Un déjeuner",
+        "B": "Une promenade",
+        "C": "Une soirée",
+        "D": "Une visite"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit : « J’organise une fête pour mes 25 ans samedi à 20 heures chez moi. » Il s’agit donc d’une soirée. L’option C est la bonne réponse.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24497,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ef5dd8772fb0a4915e1782c8fbd0fdd5571d5e091e22873a9d973df72029085c.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Pour vos fêtes de famille pensez à commander vos gâteaux pour votre repas !\nVous pouvez trouver et compléter le bon de commande en ligne.\nPour toute question, consultez notre site bondesserts.com ou appelez-nous.\nNous vous enverrons un SMS quand votre commande sera prête.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>Pour vos fêtes de famille pensez à commander vos gâteaux pour votre repas&nbsp;!</p><p>Vous pouvez trouver et compléter le bon de commande en ligne.</p><p>Pour toute question, consultez notre site bondesserts.com ou appelez-nous.</p><p>Nous vous enverrons un SMS quand votre commande sera prête.</p></div>",
+      "images": [],
+      "question": "Comment est-ce qu’on peut passer commande ?",
+      "options": {
+        "A": "Au magasin",
+        "B": "Avec un texto",
+        "C": "Par téléphone",
+        "D": "Sur Internet"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24498,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b035e1f13c9bf75ef3f800db4a7f02fd98be919f4f9302d0d488a3f9b5104cd9.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Cher Adrien,\nJe te souhaite une bonne et heureuse année. Moi, c’est décidé, cette année, j’essaye de changer mes habitudes : du sport tous les jours, plus de fruits et légumes, moins de viande. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc je ne dors pas assez et je suis fatiguée le lendemain.\nAmitiés et à bientôt,\nPauline",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p>Cher Adrien,</p>\n  <p>Je te souhaite une bonne et heureuse année. Moi, c’est décidé, cette année, j’essaye de changer mes habitudes : du sport tous les jours, plus de fruits et légumes, moins de viande. Mon problème, c’est le portable. Le soir, je n’arrive pas à l’éteindre donc je ne dors pas assez et je suis fatiguée le lendemain.</p>\n  <p>Amitiés et à bientôt,</p>\n  <p>Pauline</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que Pauline explique à Adrien ?",
+      "options": {
+        "A": "Elle va arrêter la course à pied",
+        "B": "Elle va devenir végétarienne",
+        "C": "Elle va s’occuper de sa santé",
+        "D": "Elle va vivre sans téléphone"
+      },
+      "correct": "C",
+      "explanation": "Pauline veut changer ses habitudes pour améliorer son mode de vie : faire du sport tous les jours, manger plus de fruits et légumes, moins de viande, et mieux dormir. Cela correspond à l’idée de s’occuper de sa santé. Les autres options sont trop extrêmes ou non mentionnées.",
+      "justificationQuotes": [
+        "Moi, c’est décidé, cette année, j’essaye de changer mes habitudes : du sport tous les jours, plus de fruits et légumes, moins de viande."
+      ],
+      "source": {
+        "questionId": 24499,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bcd9fee7f6a67b8171d91eb0b94c8fdd7c23866d21abd6402ac8b5316cb123fe.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Bonjour Monsieur Duhamel,\nJ’ai un rendez-vous chez le docteur demain matin et Madame Belmont est en congés. Vous serez seul au magasin. Les prix sont marqués et tout est rangé. N’oubliez pas : pas de paiement par chèque ou à crédit !\nEn cas de problème, appelez-moi.\nÀ demain après-midi,\nLaetitia Villerette",
+      "textHtml": "<div class=\"space-y-6\">\n  <p>Bonjour Monsieur Duhamel,</p>\n  <p>J’ai un rendez-vous chez le docteur demain matin et Madame Belmont est en congés. Vous serez seul au magasin. Les prix sont marqués et tout est rangé. N’oubliez pas : pas de paiement par chèque ou à crédit !</p>\n  <p>En cas de problème, appelez-moi.</p>\n  <p>À demain après-midi,</p>\n  <p>Laetitia Villerette</p>\n</div>",
+      "images": [],
+      "question": "À qui est-ce Laetitia Villerette écrit ?",
+      "options": {
+        "A": "À un banquier",
+        "B": "À un employé",
+        "C": "À un livreur",
+        "D": "À un médecin"
+      },
+      "correct": "B",
+      "explanation": "Le message donne des consignes pour tenir le magasin en l’absence de l’expéditrice (« Vous serez seul au magasin », « Les prix sont marqués », « pas de paiement par chèque ou à crédit »). Il s’adresse donc à un employé.",
+      "justificationQuotes": [
+        "Vous serez seul au magasin."
+      ],
+      "source": {
+        "questionId": 24500,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8369bccbf3c0039b95774b6bb54373e527b5428c99e1f9ea032d46dbf0a50e2f.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Sophie,\nViens me chercher au stade à 16 h, après\nmon match de foot. J’ai fini mes devoirs,\non peut aller au cinéma.\nMarc",
+      "textHtml": "<div class=\"space-y-8 text-left font-normal\"><p>Sophie,</p><p>Viens me chercher au stade à 16 h, après</p><p>mon match de foot. J’ai fini mes devoirs,</p><p>on peut aller au cinéma.</p><p>Marc</p></div>",
+      "images": [],
+      "question": "Que fait Marc jusqu’à 16 h ?",
+      "options": {
+        "A": "Il achète un livre",
+        "B": "Il apprend ses leçons",
+        "C": "Il fait du sport.",
+        "D": "Il regarde un film"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24501,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8c8817afd54bd14fc1fc352a661a79cce0cf75861c49671d7c3907677168dd40.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Félicitations !\nC’est bientôt votre anniversaire !\nVenez vite retirer votre surprise dans\nnotre boutique.\nÀ très bientôt !\nVotre coiffeur Michel",
+      "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-bold\">Félicitations !</p><p class=\"font-bold\">C’est bientôt votre anniversaire !</p><p>Venez vite retirer votre surprise dans</p><p>notre boutique.</p><p>À très bientôt !</p><p>Votre coiffeur Michel</p></div>",
+      "images": [],
+      "question": "Que fait Michel dans cette carte ?",
+      "options": {
+        "A": "Il donne un conseil",
+        "B": "Il indique une fermeture",
+        "C": "Il invite à un dîner",
+        "D": "Il promet un cadeau"
+      },
+      "correct": "D",
+      "explanation": "Le message dit : « C’est bientôt votre anniversaire ! Venez vite retirer votre surprise dans notre boutique. » Le coiffeur annonce donc une surprise/cadeau à venir. Il ne donne pas un conseil, n’indique pas une fermeture et n’invite pas à un dîner.",
+      "justificationQuotes": [
+        "Venez vite retirer votre surprise dans notre boutique."
+      ],
+      "source": {
+        "questionId": 24502,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/28eb074f43670852a36814c9fae60e601da08dc5f88fba265f822f459dc08445.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame Charnet,\nJe vous prie de bien vouloir vous présenter aux lieu, date et heure indiqués ci-dessous.\nMerci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve.\nLycée Balzac,\n5, boulevard Heurteloup,\n37 000 Tours.\nCertificat de langue française,\nSalle 301,\nlundi 25 mai à 8 h 30.\nDurée 1 h 30.\nMme Soubrov\nRecteur de l’Académie Orléans-Tours.",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p>Madame Charnet,</p>\n  <p>Je vous prie de bien vouloir vous présenter aux lieu, date et heure indiqués ci-dessous.</p>\n  <p>Merci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve.</p>\n  <div class=\"space-y-3\">\n    <p class=\"font-bold\">Lycée Balzac,</p>\n    <p class=\"font-bold\">5, boulevard Heurteloup,</p>\n    <p class=\"font-bold\">37 000 Tours.</p>\n  </div>\n  <div class=\"space-y-3\">\n    <p><span class=\"underline\">Certificat de langue française</span>,</p>\n    <p>Salle 301,</p>\n    <p>lundi 25 mai à 8 h 30.</p>\n    <p>Durée 1 h 30.</p>\n  </div>\n  <div class=\"space-y-3 pt-4\">\n    <p>Mme Soubrov</p>\n    <p>Recteur de l’Académie Orléans-Tours.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Pourquoi madame Charnet est-elle convoquée ?",
+      "options": {
+        "A": "Pour passer un examen",
+        "B": "Pour prendre son diplôme",
+        "C": "Pour surveiller des candidats",
+        "D": "Pour s’inscrire à des cours"
+      },
+      "correct": "A",
+      "explanation": "Le document est une convocation pour le « Certificat de langue française », avec un lieu, une date, une heure et la mention « Durée 1 h 30 » ainsi que « au début de l’épreuve ». Madame Charnet doit donc se rendre sur place pour passer un examen.",
+      "justificationQuotes": [
+        "Merci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve."
+      ],
+      "source": {
+        "questionId": 24503,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c935815268123e3560b19aebdad02b7dfc68d4e46a6615cae410519b8d3661c1.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau message\nDe : René Duroc\nÀ : Louise Armand\nObjet : M. Lambera\nMessage : Salut Louise !\nJ’ai bien reçu ton mot. Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.\nCordialement\nRené Duroc",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Nouveau message</p>\n  <p>De : René Duroc</p>\n  <p>À : Louise Armand</p>\n  <p>Objet : M. Lambera</p>\n  <div class=\"space-y-4\">\n    <p>Message : Salut Louise !</p>\n    <p>J’ai bien reçu ton mot. Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.</p>\n  </div>\n  <div class=\"space-y-4 pt-2\">\n    <p>Cordialement</p>\n    <p>René Duroc</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Pourquoi est-ce que René Duroc écrit à Louise ?",
+      "options": {
+        "A": "Il accepte de l’aider",
+        "B": "Il cherche une information",
+        "C": "Il l’invite à déjeuner",
+        "D": "Il organise un entretien"
+      },
+      "correct": "A",
+      "explanation": "René écrit : « on pourra vérifier ensemble le dossier de M. Lambera », ce qui montre qu’il accepte d’aider Louise. Il ne cherche pas une information, ne l’invite pas à déjeuner, et n’organise pas d’entretien.",
+      "justificationQuotes": [
+        "Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur."
+      ],
+      "source": {
+        "questionId": 24504,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/082972a98edcdc1eb1886213b6311a8161461ef8459eae6ce238a16bb8ecbeb4.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau Message\nÀ : belveau@mail.fr\nMonsieur Belveau,\nVous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain.\nPouvez-vous passer samedi après-midi à mon bureau pour rendre votre clé et signer un document ?\nCordialement,\nMarc Drevet\nAgent Immobilier",
+      "textHtml": "<div class=\"space-y-8 text-left\">\n  <p class=\"font-bold\">Nouveau Message</p>\n  <p>À : belveau@mail.fr</p>\n  <p>Monsieur Belveau,</p>\n  <div class=\"space-y-6\">\n    <p>Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain.</p>\n    <p>Pouvez-vous passer samedi après-midi à mon bureau pour rendre votre clé et signer un document ?</p>\n  </div>\n  <p>Cordialement,</p>\n  <p>Marc Drevet</p>\n  <p>Agent Immobilier</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi Monsieur Belveau reçoit-il ce message ?",
+      "options": {
+        "A": "Il a un nouveau travail",
+        "B": "Il change d’adresse",
+        "C": "Il part en vacances",
+        "D": "Il s’inscrit à l’université"
+      },
+      "correct": "B",
+      "explanation": "Le message dit que Monsieur Belveau quitte l’appartement qu’il loue dans la résidence universitaire samedi prochain. Cela signifie qu’il déménage, donc qu’il change d’adresse.",
+      "justificationQuotes": [
+        "Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain."
+      ],
+      "source": {
+        "questionId": 24505,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c055456f92f7832370e1289e9273ee55f7b985ea8059412f406668ab08e4798b.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ».\nComme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.\nCes derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent.\nDes ateliers conseil étaient animés par des professionnels.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ».</p><p>Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.</p><p>Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent.</p><p>Des ateliers conseil étaient animés par des professionnels.</p></div>",
+      "images": [],
+      "question": "Quel était le but de l’événement « Avenir Jeunesse » ?",
+      "options": {
+        "A": "Accueillir les étudiants étrangers",
+        "B": "Faciliter la recherche d’emploi",
+        "C": "Préparer la rentrée universitaire",
+        "D": "Présenter de nouvelles formations"
+      },
+      "correct": "B",
+      "explanation": "Le texte parle d’un rendez-vous entre entreprises qui recrutent et élèves, où les élèves peuvent se renseigner et déposer leur candidature. L’objectif est donc de faciliter la recherche d’emploi.",
+      "justificationQuotes": [
+        "Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.",
+        "Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent."
+      ],
+      "source": {
+        "questionId": 24506,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6764e7c83f6bc530831132e48a202d6ba696e2082298915758f814d65eeeb835.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "CuisineAZ.com vous propose de gagner\ndes appareils de cuisine qui facilitent la\nvie ! N’hésitez pas, allez sur notre site,\nc’est gratuit !\nBonne chance !",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p><span class=\"font-bold\">CuisineAZ.com</span> vous propose de gagner</p><p>des appareils de cuisine qui facilitent la</p><p>vie ! N’hésitez pas, allez sur notre site,</p><p>c’est gratuit !</p><p>Bonne chance !</p></div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De participer à un jeu",
+        "B": "De préparer un repas",
+        "C": "De recevoir de l’argent",
+        "D": "De remplir un formulaire"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit « vous propose de gagner des appareils de cuisine » et « allez sur notre site, c’est gratuit ! Bonne chance ! », ce qui montre qu’il s’agit d’une invitation à participer à un jeu-concours. La bonne réponse est A.",
+      "justificationQuotes": [
+        "CuisineAZ.com vous propose de gagner des appareils de cuisine qui facilitent la vie !"
+      ],
+      "source": {
+        "questionId": 24507,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d7916008745c1feeefd0ee3b89ba4de0881b008e3256c82f4c5597b538c3da2c.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Attention : la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux.\nLes réservations de livres sont possibles en ligne sur labiblio.fr\nVous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30.\nLes inscriptions ne seront pas possibles.\nLa direction",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p><span class=\"font-bold\">Attention :</span> la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux.</p>\n  <p>Les réservations de livres sont possibles en ligne sur labiblio.fr</p>\n  <p>Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30.</p>\n  <p>Les inscriptions ne seront pas possibles.</p>\n  <p>La direction</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qui est annoncé ?",
+      "options": {
+        "A": "De nouveaux horaires",
+        "B": "De nouveaux tarifs",
+        "C": "Un nouveau site Internet",
+        "D": "Une nouvelle adresse"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24508,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/209e1afe4b5a302a9f8a6c991090fa81d482032e1495bfdc41dd491d8b3df165.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?\nÀ l’oral, tout ne peut pas être dit en même temps, contrairement à ce qui se passe dans la tête, où les pensées viennent simultanément et peuvent s’exclure les unes les autres. À l’oral, il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion, comme l’explique le psychologue Sébastien Dupont.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"text-left font-normal\">Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête&nbsp;?</p><p class=\"text-left font-normal\">À l’oral, tout ne peut pas être dit en même temps, contrairement à ce qui se passe dans la tête, où les pensées viennent simultanément et peuvent s’exclure les unes les autres. À l’oral, il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion, comme l’explique le psychologue Sébastien Dupont.</p></div>",
+      "images": [],
+      "question": "D’après ce psychologue, pourquoi se parle-t-on à voix haute ?",
+      "options": {
+        "A": "Pour clarifier ses idées",
+        "B": "Pour combler la solitude",
+        "C": "Pour exercer la mémoire",
+        "D": "Pour prendre des décisions"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que parler à voix haute permet de « choisir les mots », de « mettre à plat » et « d’organiser notre réflexion ». Cela correspond à l’idée de clarifier ses idées. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "À l’oral, il faut choisir les mots, énoncer les choses dans l’ordre, les mettre à plat pour organiser notre réflexion, comme l’explique le psychologue Sébastien Dupont."
+      ],
+      "source": {
+        "questionId": 24509,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d311d4a2f21899d645ab7ae29ca73281f1dbe639ad60c6578a5700996dea3c9a.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Cédric Klapisch\nvient de réaliser Paris, un film construit sur des\nstéréotypes de la capitale française.\n« Je n’ai pas voulu éviter ces stéréotypes. J’ai tenu à montrer Notre-Dame, la tour Eiffel, la rue de Rivoli. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, je suis dans le stéréotype, mais également dans le réel. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, je ne vais pas tourner le dos uniquement pour être original. »",
+      "textHtml": "<div class=\"space-y-8\">\n  <p class=\"font-bold\">Cédric Klapisch</p>\n  <p class=\"font-bold leading-relaxed\">vient de réaliser <span class=\"italic\">Paris</span>, un film construit sur des<br>stéréotypes de la capitale française.</p>\n  <p class=\"leading-relaxed\">« Je n’ai pas voulu éviter ces stéréotypes. J’ai tenu à montrer Notre-Dame, la tour Eiffel, la rue de Rivoli. Tous ces lieux qui font des cartes postales dès qu’on y installe une caméra. Et je m’amuse avec ça. Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, je suis dans le stéréotype, mais également dans le réel. Si je vais au bord de la mer et que je vois le soleil se coucher sur la ligne d’horizon, je ne vais pas tourner le dos uniquement pour être original. »</p>\n</div>",
+      "images": [],
+      "question": "Quelle idée défend le réalisateur à propos des stéréotypes ?",
+      "options": {
+        "A": "Ils détournent l’attention du spectateur du scénario",
+        "B": "Ils doivent être intégrés au film car ils font partie de la réalité",
+        "C": "Ils permettent de magnifier une histoire ordinaire",
+        "D": "Ils sont nécessaires pour que le spectateur comprenne la scène"
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Cédric Klapisch explique qu’il assume les stéréotypes parce qu’ils sont à la fois des clichés et une part du réel : montrer la tour Eiffel, Notre-Dame ou une boulangère, c’est être « dans le stéréotype, mais également dans le réel ».",
+      "justificationQuotes": [
+        "Quand je filme la tour Eiffel ou un personnage en boulangère, autre cliché s’il en est, je suis dans le stéréotype, mais également dans le réel."
+      ],
+      "source": {
+        "questionId": 24510,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c2cc9becc48036a43f11f9df8b9955ca6c95562a8281da64490f74e799bc9002.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "LE VAL D’OISE C’EST NOUS\nLE MAGAZINE DU CONSEIL GÉNÉRAL\nFORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE\nC’EST QUOI ?\nPour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d’une orientation pertinente. Cela vise autant une approche du métier envisagé qu’une bonne connaissance des filières. Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective.\nIls s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives. Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de rencontres avec des professionnels.",
+      "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-bold\">LE VAL D’OISE C’EST NOUS</p><p class=\"italic\">LE MAGAZINE DU CONSEIL GÉNÉRAL</p><div class=\"space-y-4\"><p class=\"font-bold\">FORUMS DES COLLÉGIENS POUR UNE ORIENTATION RÉUSSIE</p><p class=\"font-bold\">C’EST QUOI ?</p></div><div class=\"space-y-6 font-normal\"><p>Pour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d’une orientation pertinente. Cela vise autant une approche du métier envisagé qu’une bonne connaissance des filières. Chaque année, quatre forums accueillant quelque 8 000 collégiens sont organisés dans cette perspective.</p><p>Ils s’inscrivent dans des dispositifs mis en place ou soutenus par le Conseil Général dans le domaine des actions éducatives. Les élèves préparent ces rendez-vous avec leurs professeurs ou les conseillers d’orientation pour tirer le meilleur profit de rencontres avec des professionnels.</p></div></div>",
+      "images": [],
+      "question": "Que permettent ces forums aux collégiens ?",
+      "options": {
+        "A": "D’avoir rapidement un emploi",
+        "B": "De bien choisir une formation",
+        "C": "De s’entretenir avec des élus",
+        "D": "De s’inscrire dans une école"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que les forums aident les collégiens à avoir « une orientation pertinente » grâce à une bonne connaissance des métiers et des filières. Leur but est donc de permettre aux élèves de bien choisir leur formation.",
+      "justificationQuotes": [
+        "Pour des collégiens se destinant à des filières professionnelles, une information de qualité est gage d’une orientation pertinente."
+      ],
+      "source": {
+        "questionId": 24511,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3006f5eec473860974cafae269c0b227bb05890f83512ffbf469bff4037dfa20.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14.078 salariés, dans onze pays différents et dans plusieurs secteurs d’activité (santé, transports, énergie…), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne les effectifs des entreprises ayant investi dans cette technologie.\nDe plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.\nD’après lefigaro.fr",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"text-left font-normal\">Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14.078 salariés, dans onze pays différents et dans plusieurs secteurs d’activité (santé, transports, énergie…), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne les effectifs des entreprises ayant investi dans cette technologie.</p><p class=\"text-left font-normal\">De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.</p><p class=\"text-right font-normal\">D’après <span class=\"italic\">lefigaro.fr</span></p></div>",
+      "images": [],
+      "question": "Selon cet article, quelle est l’une des possibilités offertes par l’intelligence artificielle ?",
+      "options": {
+        "A": "Baisser les salaires",
+        "B": "Créer des emplois",
+        "C": "Diviser le travail",
+        "D": "Favoriser la recherche"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que l’intelligence artificielle « pourrait augmenter de 10 % [...] les effectifs des entreprises ». Cela signifie qu’elle peut créer des emplois. L’option B est donc la bonne réponse.",
+      "justificationQuotes": [
+        "Pourtant, une étude menée auprès de 14.078 salariés, dans onze pays différents et dans plusieurs secteurs d’activité (santé, transports, énergie…), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne les effectifs des entreprises ayant investi dans cette technologie."
+      ],
+      "source": {
+        "questionId": 24512,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bbf564b0c47930c3806d8f90604a62ad3e0e91f4dfab18afc754f63efc52804a.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Partez à la découverte d’un Paris méconnu, celui des passages secrets, des curiosités historiques, des panoramas étonnants, et même des beautés naturelles en pleine ville.\nRedressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! Vous êtes tous invités ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.\nRendez-vous place de la Bastille à 7 heures 30.",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"text-left font-normal\">Partez à la découverte d’un Paris méconnu, celui des passages secrets, des curiosités historiques, des panoramas étonnants, et même des beautés naturelles en pleine ville.</p><p class=\"text-left font-normal\">Redressez le dos, levez la tête, admirez le ciel, les toits et l’horizon ! Petits et grands, femmes et hommes, sportifs et paresseux, bébés en poussette, handicapés en fauteuil… venez nous rejoindre ! Vous êtes tous invités ce dimanche à une matinée en famille, entre amis, ou même seuls aux côtés d’inconnus qui ne demandent qu’à faire connaissance.</p><p class=\"text-left italic font-normal\">Rendez-vous place de la Bastille à 7 heures 30.</p></div>",
+      "images": [],
+      "question": "Quel événement est annoncé ?",
+      "options": {
+        "A": "Une compétition sportive",
+        "B": "Une visite guidée originale",
+        "C": "Une séance de gymnastique",
+        "D": "Une fête familiale en plein air"
+      },
+      "correct": "B",
+      "explanation": "Le texte invite à « découvrir un Paris méconnu » avec des « passages secrets », « curiosités historiques » et « panoramas étonnants ». Il s’agit donc d’une sortie de découverte, autrement dit d’une visite guidée originale, et non d’une compétition, d’une séance de sport ou d’une fête.",
+      "justificationQuotes": [
+        "Partez à la découverte d’un Paris méconnu, celui des passages secrets, des curiosités historiques, des panoramas étonnants, et même des beautés naturelles en pleine ville."
+      ],
+      "source": {
+        "questionId": 24513,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bb6ccc14377380d0e613f6d510ff102bd8120709d632f93065c88ff67584bb89.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. Les seniors restent mal aimés, victimes de stéréotypes toujours solides : ils sont contre les changements, notamment technologiques, et par conséquent moins productifs. Pour bon nombre d’employeurs, l’âge est avant tout perçu comme un handicap. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">\n  La société vieillit, les employés aussi… mais dans les entreprises, on semble toujours aussi défavorable à cette évolution. Les seniors restent mal aimés, victimes de stéréotypes toujours solides : ils sont contre les changements, notamment technologiques, et par conséquent moins productifs. Pour bon nombre d’employeurs, l’âge est avant tout perçu comme un handicap. La France se place en tête des pays les plus méfiants vis-à-vis de ses travailleurs âgés, selon une étude publiée par une autorité administrative.\n</p>",
+      "images": [],
+      "question": "De quel préjugé sont victimes les seniors dans les entreprises françaises ?",
+      "options": {
+        "A": "Ils auraient du mal à s’adapter",
+        "B": "Ils exigeraient des salaires élevés",
+        "C": "Ils manqueraient de motivation",
+        "D": "Ils se révéleraient trop fragiles"
+      },
+      "correct": "A",
+      "explanation": "Le texte parle des stéréotypes visant les seniors en entreprise, notamment l’idée qu’ils seraient contre les changements, surtout technologiques. Cela correspond à l’idée qu’ils auraient du mal à s’adapter.",
+      "justificationQuotes": [
+        "Les seniors restent mal aimés, victimes de stéréotypes toujours solides : ils sont contre les changements, notamment technologiques, et par conséquent moins productifs."
+      ],
+      "source": {
+        "questionId": 24514,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/49befbdba7bf30c861a2e329c630a73364e18dec214388cc9b2cd28d42510528.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "C’est dans un restaurant singapourien que de la viande artificielle, élaborée en laboratoire par l’entreprise Eat Just, a été servie pour la première fois. Pour Eat Just, cette première « nous rapproche d’un monde où la majorité de la viande que nous mangerons ne nécessitera aucune destruction de forêt, ni aucun déplacement d’habitat d’animal. » La consommation de viande mondiale devrait augmenter sensiblement dans les années à venir et, selon Eat Just, la viande artificielle pourrait répondre à une partie de la demande.\nLe coût très élevé de la production de viande artificielle est cependant vu comme un frein à sa démocratisation.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>C’est dans un restaurant singapourien que de la viande artificielle, élaborée en laboratoire par l’entreprise Eat Just, a été servie pour la première fois. Pour Eat Just, cette première « nous rapproche d’un monde où la majorité de la viande que nous mangerons ne nécessitera aucune destruction de forêt, ni aucun déplacement d’habitat d’animal. » La consommation de viande mondiale devrait augmenter sensiblement dans les années à venir et, selon Eat Just, la viande artificielle pourrait répondre à une partie de la demande.</p><p>Le coût très élevé de la production de viande artificielle est cependant vu comme un frein à sa démocratisation.</p></div>",
+      "images": [],
+      "question": "Quel argument l’entreprise Eat Just met-elle en avant pour promouvoir la viande artificielle ?",
+      "options": {
+        "A": "La création de nouveaux emplois",
+        "B": "La qualité nutritionnelle",
+        "C": "Le prix de fabrication",
+        "D": "Le respect de l’environnement"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que cette viande permettrait d’éviter « aucune destruction de forêt » et « aucun déplacement d’habitat d’animal ». La raison mise en avant par Eat Just est donc environnementale. Les autres options ne sont pas mentionnées comme objectif de création.",
+      "justificationQuotes": [
+        "Pour Eat Just, cette première « nous rapproche d’un monde où la majorité de la viande que nous mangerons ne nécessitera aucune destruction de forêt, ni aucun déplacement d’habitat d’animal. »"
+      ],
+      "source": {
+        "questionId": 24515,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/49b78448bc0dfc16bad2ba1fba07134687fcbcb024328fd5280d55bf7605c3cf.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "C’est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme.\n« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"text-left leading-relaxed\">C’est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme.</p><p class=\"text-left leading-relaxed\">« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.</p></div>",
+      "images": [],
+      "question": "Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?",
+      "options": {
+        "A": "L’adaptation de l’offre culinaire à la mode actuelle",
+        "B": "La baisse de la qualité des établissements",
+        "C": "La disparition graduelle de la cuisine traditionnelle",
+        "D": "L’hostilité des critiques spécialisés locaux"
+      },
+      "correct": "A",
+      "explanation": "Le texte parle de l’essor récent des restaurants végétariens/végétaliens à Lyon et de l’apparition d’alternatives de qualité aux plats carnés. Cela correspond à une adaptation de l’offre culinaire à une nouvelle tendance. Les autres options ne sont pas évoquées ou contredisent le texte.",
+      "justificationQuotes": [
+        "C’est une tendance qui a envahi Lyon ces derniers mois.",
+        "Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux."
+      ],
+      "source": {
+        "questionId": 24516,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e8018a20d94a86310976ea338083291d30a16ab117b844710900a96e1c7abd72.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme – une présence excessive au travail – s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.\nFavorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, un salarié trop présent risque d’être moins efficace, car il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"text-left font-normal leading-relaxed\">Faire des horaires à rallonge, venir travailler même malade... Depuis quelques années, le présentéisme – une présence excessive au travail – s’étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d’heures qu’on y passe.</p><p class=\"text-left font-normal leading-relaxed\">Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l’on croit souvent, un salarié trop présent risque d’être moins efficace, car il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé.</p></div>",
+      "images": [],
+      "question": "Qu’apprend-on sur le présentéisme ?",
+      "options": {
+        "A": "C’est un phénomène mondial",
+        "B": "Il influence la productivité des salariés",
+        "C": "On peut facilement le repérer",
+        "D": "Ses effets sont néfastes pour l’emploi"
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte explique qu’un salarié trop présent « risque d’être moins efficace », de « perdre sa concentration » et d’être « démotivé » : le présentéisme influence donc la productivité des salariés. A est faux (le texte parle d’une idée typiquement française), C est faux (le phénomène est « difficile à repérer »), et D n’est pas dit : le texte évoque un danger pour les salariés et les entreprises, pas pour l’emploi lui-même.",
+      "justificationQuotes": [
+        "Contrairement à ce que l’on croit souvent, un salarié trop présent risque d’être moins efficace, car il s’épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé."
+      ],
+      "source": {
+        "questionId": 24517,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7829792316bbe590b3bc805d2d3b57e42e787aea159404015902834163943ab9.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "En dix ans le nombre de sources lumineuses sur la voie publique – panneaux publicitaires, lampadaires – a progressé en France de 30 %. Première conséquence de cette consommation électrique : 50 % de la population ne peut plus voir les étoiles.\nSeconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"text-left font-normal\">En dix ans le nombre de sources lumineuses sur la voie publique – panneaux publicitaires, lampadaires – a progressé en France de 30 %. Première conséquence de cette consommation électrique : 50 % de la population ne peut plus voir les étoiles.</p><p class=\"text-left font-normal\">Seconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu’à épuisement la nuit sous les lampadaires ou meurent grillés.</p></div>",
+      "images": [],
+      "question": "Que déplore l’auteur du texte ?",
+      "options": {
+        "A": "La multiplication des éclairages publics",
+        "B": "La prolifération des insectes nocturnes",
+        "C": "La suppression des supports publicitaires",
+        "D": "Le montant élevé des frais d’électricité"
+      },
+      "correct": "A",
+      "explanation": "Le texte parle de l’augmentation de 30 % des sources lumineuses sur la voie publique et de ses conséquences. Le sujet correspondant est donc la multiplication des éclairages publics.",
+      "justificationQuotes": [
+        "En dix ans le nombre de sources lumineuses sur la voie publique – panneaux publicitaires, lampadaires – a progressé en France de 30 %."
+      ],
+      "source": {
+        "questionId": 24518,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/209b2214b20e1a42139728eaa6a5c55fc8bf72699c0499a12c189ee80bc9fcc2.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ?\nEn France, l’État a bien décidé la mise en place d’un affichage simple, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d’un produit. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l’industrie agroalimentaire.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">C’est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ?</p><p class=\"font-normal text-left\">En France, l’État a bien décidé la mise en place d’un affichage simple, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d’un produit. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l’industrie agroalimentaire.</p></div>",
+      "images": [],
+      "question": "Qu’apprend-on sur l’affichage du Nutri-Score ?",
+      "options": {
+        "A": "Il est obligatoire sur les produits",
+        "B": "Il facilite la lecture des étiquettes",
+        "C": "II répond à une décision des fabricants",
+        "D": "II transforme l’organisation des rayons"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24519,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5d0f470263a1a437495088450ce2e88a8a31d3c94041ce1be34192339bb0f8c2.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Le son aigu des petites voix résonne au rythme des couverts.\nChaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Le son aigu des petites voix résonne au rythme des couverts.</p>\n  <p>Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.</p>\n</div>",
+      "images": [],
+      "question": "Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?",
+      "options": {
+        "A": "Ils allègent la tâche du personnel de cantine",
+        "B": "Ils attendent le repas avec impatience",
+        "C": "Ils servent d’exemple aux élèves plus âgés",
+        "D": "Ils incitent leur entourage à les imiter"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les enfants deviennent des « ambassadeurs du tri » et que les parents peuvent se faire rappeler à l’ordre à la maison. Cela montre qu’ils incitent leur entourage à adopter la même habitude.",
+      "justificationQuotes": [
+        "Ils deviennent ainsi des ambassadeurs du tri.",
+        "Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison."
+      ],
+      "source": {
+        "questionId": 24520,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2c059025772bb13e60ea3e066c1e268df7568aac2876f3ef1054fb68fdc347a1.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION\nLa consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, n’est plus l’apanage de pionniers engagés. « Nous faisons face à un mouvement de fond, analyse le sociologue Erwan Lecoeur. Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ? « Non, répond cet observateur, la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation.»\nD’après lemonde.fr",
+      "textHtml": "<div class=\"space-y-8\"><h1 class=\"font-bold text-left\">LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION</h1><p class=\"text-left\">La consommation collaborative, basée sur l’échange, le partage, la location plutôt que la possession, n’est plus l’apanage de pionniers engagés. <span class=\"italic\">« Nous faisons face à un mouvement de fond,</span> analyse le sociologue Erwan Lecoeur. <span class=\"italic\">Partager n’est pas nouveau. Mais cet acte, longtemps le fait d’une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. »</span> Faut-il y voir un effet de la crise ? <span class=\"italic\">« Non, répond cet observateur, la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation.»</span></p><p class=\"italic text-left\">D’après lemonde.fr</p></div>",
+      "images": [],
+      "question": "Que constate Erwan Lecoeur sur la consommation collaborative ?",
+      "options": {
+        "A": "Elle concerne une poignée de militants",
+        "B": "Elle consolide le système en place",
+        "C": "Elle répond aux tendances actuelles",
+        "D": "Elle résulte de difficultés économiques"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que la consommation collaborative n’est plus réservée à une minorité et qu’elle « vient juste conforter une nouvelle façon d’appréhender la consommation ». Cela montre qu’elle s’inscrit dans une évolution actuelle des habitudes de consommation. A est faux, B est trop éloigné du texte, et D est explicitement rejeté.",
+      "justificationQuotes": [
+        "la consommation collaborative vient juste conforter une nouvelle façon d’appréhender la consommation."
+      ],
+      "source": {
+        "questionId": 24521,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4be3d83864d8a032e12506f04da83edacf740bd51d888b2c7445f4fd4d957e93.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaire des libraires l’an dernier – au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… –, l’édition a décidé, cette année, d’opter pour la sobriété : 524 nouveaux romans paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.\nOn est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"text-left font-normal leading-relaxed\">Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d’un résultat catastrophique pour le chiffre d’affaire des libraires l’an dernier – au point que l’on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu’est la rentrée littéraire en France… –, l’édition a décidé, cette année, d’opter pour la sobriété : 524 nouveaux romans paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.</p><p class=\"text-left font-normal leading-relaxed\">On <span class=\"font-semibold\">est</span> certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.</p></div>",
+      "images": [],
+      "question": "Quelle est la particularité de la nouvelle rentrée littéraire ?",
+      "options": {
+        "A": "Des libraires menacent de fermer boutique",
+        "B": "La qualité des livres publiés est catastrophique",
+        "C": "Le nombre d’ouvrages à paraître a diminué",
+        "D": "Un éditeur refuse de participer à cette tradition"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que, face à de mauvais résultats économiques, l’édition a choisi la sobriété pour la rentrée littéraire, avec 524 nouveaux romans, soit la rentrée la plus modeste en nombre de titres depuis vingt ans. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "l’édition a décidé, cette année, d’opter pour la sobriété : 524 nouveaux romans paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.",
+        "On est certes encore loin de la diète, et même de la simple frugalité, mais il s’agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans."
+      ],
+      "source": {
+        "questionId": 24522,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f9ba036fce6a5e69196ebe90ad31c05aedee861c2b3f682de4efd26e433da4ec.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Au sein du groupe des 16 – un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves – l’idée d’une journée de grève n’a pas fait l’unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire.\n« On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré. Résultat, une autre forme d’action est à l’étude comme « Les jeudis de l’éducation » : un rendez-vous hebdomadaire qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"text-left font-normal leading-relaxed\">Au sein du groupe des 16 – un rassemblement regroupant syndicats enseignants et représentants de parents d’élèves – l’idée d’une journée de grève n’a pas fait l’unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire.</p><p class=\"text-left font-normal leading-relaxed\">« On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré. Résultat, une autre forme d’action est à l’étude comme « Les jeudis de l’éducation » : un rendez-vous hebdomadaire qui associerait familles et enseignants autour d’une réflexion sur le devenir de l’école.</p></div>",
+      "images": [],
+      "question": "Sur quoi les avis de ces acteurs de l’éducation diffèrent-ils ?",
+      "options": {
+        "A": "La mise en œuvre d’une action collective",
+        "B": "La mission des organisations professionnelles",
+        "C": "Le contenu des revendications présentées",
+        "D": "Les orientations pédagogiques à soutenir"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24523,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f22598d82dfd0664c1bf26fdd209b8bdf3dec6ddd2350ad6fab130f4c9d9ac9d.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs.\nD’après lemonde.fr",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"text-left font-normal\">Plus de 40 % des espèces d’insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ». « Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs.</p><p class=\"text-right font-normal\"><span>D’après </span><span class=\"italic\">lemonde.fr</span></p></div>",
+      "images": [],
+      "question": "D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?",
+      "options": {
+        "A": "Les changements de climat",
+        "B": "Les méthodes de culture",
+        "C": "Les oiseaux prédateurs",
+        "D": "Les politiques publiques"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit : « Si les modes de production alimentaire ne changent pas... ». Cela renvoie aux méthodes de culture. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs."
+      ],
+      "source": {
+        "questionId": 24524,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dcb3cbaa138615e50b7b4423dc22a3e03d021af2b559d2b74ae4abdde7c797c9.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !\nTapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de motifs vert fluorescent auxquels ils sont particulièrement sensibles. « Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s’identifier », présume Jason Crawford, de l’université de Yale.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !</p><p class=\"text-left leading-relaxed\">Tapis dans les fonds océaniques d’Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l’un foncé et l’autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue — la seule à subsister à une telle profondeur — pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de motifs vert fluorescent auxquels ils sont particulièrement sensibles. <span class=\"italic\">« Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s’identifier »,</span> présume Jason Crawford, de l’université de Yale.</p></div>",
+      "images": [],
+      "question": "Quelle hypothèse font les chercheurs sur les requins-houle ?",
+      "options": {
+        "A": "Ils changent d’apparence en cas de danger",
+        "B": "Ils produisent une substance chimique nocive",
+        "C": "Ils se déplacent principalement en groupe",
+        "D": "Ils sont capables de se reconnaître entre eux"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les requins-houle émettent des motifs vert fluorescent et que, comme leur vision est sensible au bleu et au vert, ce phénomène « pourrait aider les individus à s’identifier ». Cela correspond à l’idée qu’ils sont capables de se reconnaître entre eux.",
+      "justificationQuotes": [
+        "« Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s’identifier », présume Jason Crawford, de l’université de Yale."
+      ],
+      "source": {
+        "questionId": 24525,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7f1528aa21b10d9625c0d971106700e6338bcd170b7ca006d2a99360c8bacaaa.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.\nL’heure n’est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers.... Un Millennial accepte qu’on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.\nD’après lesechos.fr",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"text-left font-normal\">Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.</p>\n  <p class=\"text-left font-normal\">L’heure n’est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers.... Un Millennial accepte qu’on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.</p>\n  <p class=\"text-right italic font-normal\">D’après lesechos.fr</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les Millennials dans le monde du travail ?",
+      "options": {
+        "A": "Ils bouleversent les rapports d’autorité",
+        "B": "Ils évitent les postes à responsabilité",
+        "C": "Ils sont moins motivés que leurs aînés",
+        "D": "Ils tiennent à la stabilité de l’emploi"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les Millennials préfèrent la coopération à la subordination, veulent de l’autonomie et remettent en cause la hiérarchie pyramidale. Cela montre qu’ils bouleversent les rapports d’autorité.",
+      "justificationQuotes": [
+        "L’heure n’est plus à la relation de subordination, mais à la coopération."
+      ],
+      "source": {
+        "questionId": 24526,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fa24564693204830e823ec539644e97517c1e9234a43643e7493a14c53b1dabb.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation. Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.\nEn période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"text-left font-normal leading-relaxed\">Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation. Pourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années. Plus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage. Les seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.</p><p class=\"text-left font-normal leading-relaxed\">En période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales. Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.</p></div>",
+      "images": [],
+      "question": "Quel est l’intérêt des mentorats décrits ?",
+      "options": {
+        "A": "Créer de nouvelles sources d’emploi",
+        "B": "Éviter la solitude des personnes âgées",
+        "C": "Instaurer des rapports de réciprocité",
+        "D": "Répondre à l’allongement de la durée de vie"
+      },
+      "correct": "C",
+      "explanation": "Le texte parle du mentorat entre jeunes et seniors, y compris du mentorat renversé, et insiste sur les échanges intergénérationnels où chacun apporte quelque chose à l’autre. Cela correspond à l’idée d’instaurer des rapports de réciprocité.",
+      "justificationQuotes": [
+        "Favoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre."
+      ],
+      "source": {
+        "questionId": 24527,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/14e277c5aa4eaddf678a2112c762a6d6659bf07ef163d1b692d229996ccb7435.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Le linguiste Alain Rey explique le sentiment de honte à l’idée\nde faire une faute par le fait qu’avoir une bonne orthographe\nfait partie des comportements attendus : la mauvaise\northographe est devenue problématique à partir du moment\noù tout le monde est allé à l’école. On peut tolérer une\northographe incertaine dans les lettres privées ou dans les\nSMS, mais une faute dans le milieu professionnel a plus de\nconséquences : on risque de donner une mauvaise image de\nsoi et donc d’être mal jugé.",
+      "textHtml": "<div class=\"space-y-8 text-left font-normal\"><p>Le linguiste Alain Rey explique le sentiment de honte à l’idée</p><p>de faire une faute par le fait qu’avoir une bonne orthographe</p><p>fait partie des comportements attendus : la mauvaise</p><p>orthographe est devenue problématique à partir du moment</p><p>où tout le monde est allé à l’école. On peut tolérer une</p><p>orthographe incertaine dans les lettres privées ou dans les</p><p>SMS, mais une faute dans le milieu professionnel a plus de</p><p>conséquences : on risque de donner une mauvaise image de</p><p>soi et donc d’être mal jugé.</p></div>",
+      "images": [],
+      "question": "Comment Alain Rey explique-t-il l’importance d’avoir une bonne orthographe ?",
+      "options": {
+        "A": "C’est un indice de savoir-vivre",
+        "B": "C’est un marqueur social",
+        "C": "C’est un signe de respect",
+        "D": "C’est une preuve d’éducation"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que la bonne orthographe est un comportement socialement attendu et qu’une faute peut donner une mauvaise image de soi, surtout dans le milieu professionnel. Cela montre que l’orthographe fonctionne comme un marqueur social. Les autres options sont trop éloignées ou trop spécifiques par rapport au texte.",
+      "justificationQuotes": [
+        "On peut tolérer une orthographe incertaine dans les lettres privées ou dans les SMS, mais une faute dans le milieu professionnel a plus de conséquences : on risque de donner une mauvaise image de soi et donc d’être mal jugé."
+      ],
+      "source": {
+        "questionId": 24528,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cd0c83a100af07a5048ce52ccbb5ea25806cd75406a1b23e502131bb00d2e784.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.</p>",
+      "images": [],
+      "question": "Quelle est l’idée principale de cet article ?",
+      "options": {
+        "A": "L’idée de démocratie est aujourd’hui plus controversée qu’avant",
+        "B": "La démocratie est affaiblie par la diversité de ses formes",
+        "C": "La mise en place de la démocratie résulte d’un long processus",
+        "D": "Les fondements théoriques de la démocratie sont utopiques"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit explicitement qu’« il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles », ce qui montre que l’instauration de la démocratie est le résultat d’un long processus. Les autres options ne sont pas affirmées par le texte.",
+      "justificationQuotes": [
+        "Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles."
+      ],
+      "source": {
+        "questionId": 24529,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e0ad1c0a71e86d40934b36b5921b7ffb74a299b502b18d2c76e4ca7c0a5ebc7.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Omniprésent dans notre société, le plastique est de plus en plus pointé du doigt, accusé d’être un danger pour l’environnement mais aussi pour la santé.\nIl existe différentes catégories de plastique, plus ou moins toxiques, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés... Heureusement, on peut savoir laquelle on a entre les mains grâce à un système de marquage présent sur chaque emballage. En effet, en regardant le contenant de plus près, on trouvera un pictogramme indiquant à quelle sorte de plastique on a affaire.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">Omniprésent dans notre société, le plastique est de plus en plus pointé du doigt, accusé d’être un danger pour l’environnement mais aussi pour la santé.</p><p class=\"text-left\">Il existe différentes catégories de plastique, plus ou moins toxiques, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés... Heureusement, on peut savoir laquelle on a entre les mains grâce à un système de marquage présent sur chaque emballage. En effet, en regardant le contenant de plus près, on trouvera un pictogramme indiquant à quelle sorte de plastique on a affaire.</p></div>",
+      "images": [],
+      "question": "Pourquoi est-il intéressant de pouvoir identifier les différents types de plastique ?",
+      "options": {
+        "A": "Pour choisir le contenant adapté au produit",
+        "B": "Pour en évaluer le degré de nocivité",
+        "C": "Pour en repérer les traces dans la nourriture",
+        "D": "Pour faciliter le tri sélectif des déchets"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que les plastiques sont plus ou moins toxiques et qu’un pictogramme permet d’identifier le type de plastique d’un emballage. Il a donc été écrit pour aider à en évaluer la nocivité. Les autres options ne correspondent pas à l’idée principale du passage.",
+      "justificationQuotes": [
+        "Il existe différentes catégories de plastique, plus ou moins toxiques, toutes employées dans l’industrie agroalimentaire : bouteilles d’eau, pots de yaourt, plats préparés..."
+      ],
+      "source": {
+        "questionId": 24530,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/25a68ea51acbf14707ab64114c14bb526dc7fe45bc50546c0d825e61ac5e6c47.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » – nouveau podcast de France Culture – en décortique l’origine et les ramifications. Le présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et son histoire explique beaucoup de notre époque ». En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d’un roman d’espionnage.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » – nouveau podcast de France Culture – en décortique l’origine et les ramifications. Le présentateur, Roman Bornstein, nous explique : <span class=\"italic\">« Nous avons voulu autopsier un délire collectif et montrer qu’il ne s’agissait pas simplement de délires d’adolescents passionnés d’informatique dans une cave. Le complotisme n’est jamais innocent et son histoire explique beaucoup de notre époque ».</span> En s’appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d’un roman d’espionnage.</p>",
+      "images": [],
+      "question": "Quel est le but de cette émission sur les théories du complot ?",
+      "options": {
+        "A": "Elle cherche à les identifier sur Internet",
+        "B": "Elle en explique les origines historiques",
+        "C": "Elle interviewe les personnes qui les propagent",
+        "D": "Elle montre leur importance chez les adolescents"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la saison de « Mécaniques du complotisme » « en décortique l’origine et les ramifications » et que « son histoire explique beaucoup de notre époque ». Cela correspond à l’idée d’expliquer leurs origines historiques. Les autres options ne sont pas indiquées par le texte.",
+      "justificationQuotes": [
+        "Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » – nouveau podcast de France Culture – en décortique l’origine et les ramifications."
+      ],
+      "source": {
+        "questionId": 24531,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/46828975ca74f785df7e803686aa11595940a162fead292ed480ea2e7de70e40.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Les mini-forêts d’Akira Miyawaki.\nSi nous donnions à nos villes un bol d’air frais en y plantant des forêts ? Désireux de redonner vie aux forêts naturelles de son pays, le botaniste japonais Akira Miyawaki a conçu une méthode pour faire pousser une forêt native en un temps record sur des terrains urbanisés ou dégradés par l’homme.\nLes ingrédients de son succès ? La sélection d’un grand nombre d’essences autochtones qui existaient avant l’intervention de l’homme sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold text-left\">Les mini-forêts d’Akira Miyawaki.</p><p class=\"text-left\">Si nous donnions à nos villes un bol d’air frais en y plantant des forêts ? Désireux de redonner vie aux forêts naturelles de son pays, le botaniste japonais Akira Miyawaki a conçu une méthode pour faire pousser une forêt native en un temps record sur des terrains urbanisés ou dégradés par l’homme.</p><p class=\"text-left\">Les ingrédients de son succès ? La sélection d’un grand nombre d’essences autochtones qui existaient avant l’intervention de l’homme sur le site de plantation et la densité de plantation. Les forêts Miyawaki doivent cependant rester fermées au public pour éviter piétinement et tassement des sols. Et elles sont réservées aux espaces éloignés des habitations, les essences locales étant souvent allergisantes.</p></div>",
+      "images": [],
+      "question": "Quel est l’objectif de ce botaniste ?",
+      "options": {
+        "A": "Éradiquer l’ensemble des végétaux allergisants",
+        "B": "Former les autochtones à l’agriculture raisonnée",
+        "C": "Reboiser des parcelles en très peu de temps",
+        "D": "Reverdir les zones urbaines du monde entier"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’Akira Miyawaki a conçu « une méthode pour faire pousser une forêt native en un temps record sur des terrains urbanisés ou dégradés ». Cela correspond à l’idée de reboiser rapidement des parcelles. Les autres options ne sont pas mentionnées ou sont trop générales.",
+      "justificationQuotes": [
+        "Désireux de redonner vie aux forêts naturelles de son pays, le botaniste japonais Akira Miyawaki a conçu une méthode pour faire pousser une forêt native en un temps record sur des terrains urbanisés ou dégradés par l’homme."
+      ],
+      "source": {
+        "questionId": 24532,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/de9c736166201a036c71484f6372572a2360fa76f4d888d53e6bfe551010cfe9.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Depuis toute petite, je me suis habituée à m’identifier à des personnages qui ne me ressemblent pas. Je n’avais pas le choix, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi cette absence qui m’a poussée à écrire plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. Or c’est ce qu’on fait depuis toujours. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer un certain visage comme universel. Il en va de la responsabilité de la littérature de contrecarrer ces imaginaires qui cristallisent les stéréotypes.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-2\"><span class=\"block mb-2\">Depuis toute petite, je me suis habituée à m’identifier à des personnages qui ne me ressemblent pas. Je n’avais pas le choix, c’est ce que proposent encore en grande majorité les livres jeunesse. C’est aussi cette absence qui m’a poussée à écrire plutôt qu’à lire. Et quand on pointe du doigt ces manquements, on est taxé de communautarisme. On nous accuse de refuser de nous identifier à des personnages qui ne nous ressemblent pas. Or c’est ce qu’on fait depuis toujours. La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer un certain visage comme universel. Il en va de la responsabilité de la littérature de contrecarrer ces imaginaires qui cristallisent les stéréotypes.</span></p>",
+      "images": [],
+      "question": "Qu’est-ce que cette autrice souhaite voir émerger dans la littérature ?",
+      "options": {
+        "A": "Des personnages avec des profils diversifiés",
+        "B": "Des thématiques sociales à portée universelle",
+        "C": "Un univers favorisant l’imagination des lecteurs",
+        "D": "Une offre multilingue dans l’édition jeunesse"
+      },
+      "correct": "A",
+      "explanation": "Le texte critique le manque de représentation dans la littérature jeunesse et affirme qu’on y présente « un certain visage comme universel ». Cela renvoie à la nécessité de proposer des personnages plus variés et représentatifs. L’option A est donc la bonne.",
+      "justificationQuotes": [
+        "La littérature jeunesse n’est pas universaliste, elle se contente juste de nous proposer un certain visage comme universel."
+      ],
+      "source": {
+        "questionId": 24533,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/84b4c31300e0010af672844fc552d7fb7a50d3486c687fb911d5b0f53a6a2c0d.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "– Vous avez traduit J.K. Rowling, Ta-Nehisi Coates, William T. Vollmann... Dans quelle mesure, cela influe-t-il sur votre écriture ?\n– On aurait tort de croire que la traduction ne permet pas l’invention.\nLes deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à inventer des stratagèmes pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. La traduction est une lecture poussée à l’extrême et elle influe fatalement sur mon style. Je suis une éponge influencée par ce qu’elle transcrit. En revanche, je ne veux pas écrire et traduire en même temps car je suis trop parasité.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"font-bold text-left\">– Vous avez traduit J.K. Rowling, Ta-Nehisi Coates, William T. Vollmann... Dans quelle mesure, cela influe-t-il sur votre écriture ?</p><div class=\"space-y-3 text-left\"><p>– On aurait tort de croire que la traduction ne permet pas l’invention.</p><p>Les deux ne sont pas du tout antinomiques. Traduire induit un autre genre de contrainte, vous force à chaque phrase à inventer des stratagèmes pour coller à l’esprit de l’auteur, tout en restant compréhensible par le lecteur. La traduction est une lecture poussée à l’extrême et elle influe fatalement sur mon style. Je suis une éponge influencée par ce qu’elle transcrit. En revanche, je ne veux pas écrire et traduire en même temps car je suis trop parasité.</p></div></div>",
+      "images": [],
+      "question": "Qu’explique cet auteur et traducteur au sujet de la traduction ?",
+      "options": {
+        "A": "Elle est dépourvue de liberté de création",
+        "B": "Elle implique de respecter des règles fixes",
+        "C": "Elle nécessite des références culturelles",
+        "D": "Elle se répercute sur ses propres textes"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24534,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/90889e464cdd176ffa32ac85313cca3a2b3d4b45c6d24a70a533100ec7a65a29.png"
+      }
+    }
+  ]
+}

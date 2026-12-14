@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Classes used inside the scraped document HTML, collected by scripts/doc-classes.mjs (predev/prebuild). */
+@source "./doc-classes.generated.txt";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Highlighter marks in the reading document. */
+mark.hl {
+  background: #fde047;
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.doc-highlighting mark.hl {
+  cursor: pointer;
+}
+
+.doc-highlighting {
+  cursor: text;
+}
+
+/* Key passages that justify the answer (shown after answering). */
+mark.quote {
+  background: #dcfce7;
+  color: inherit;
+  box-shadow: inset 0 -2px 0 #15803d;
+  border-radius: 2px;
+}

@@ -1,0 +1,1042 @@
+{
+  "id": "serie-11",
+  "number": 11,
+  "title": "Série 11",
+  "sourceSlug": "comprehension-ecrite-test-11",
+  "sourceSeriesId": 640,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:38:25.458Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "La bibliothèque ferme ses portes à 19 h 00.\nMerci de quitter la salle de lecture avant 18 h 50.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p>La bibliothèque ferme ses portes à 19 h 00.</p><p>Merci de quitter la salle de lecture avant 18 h 50.</p></div>",
+      "images": [
+        "media/serie-11/q1.png"
+      ],
+      "question": "Quelle information est communiquée au public ?",
+      "options": {
+        "A": "Un événement.",
+        "B": "Un horaire.",
+        "C": "Un plan.",
+        "D": "Une adresse."
+      },
+      "correct": "B",
+      "explanation": "Le texte informe le public des heures de fermeture de la bibliothèque et de l’heure limite pour quitter la salle de lecture. Il s’agit donc d’un horaire.",
+      "justificationQuotes": [
+        "La bibliothèque ferme ses portes à 19 h 00.",
+        "Merci de quitter la salle de lecture avant 18 h 50."
+      ],
+      "source": {
+        "questionId": 21101,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e94af3fdafb315f6206f6dbafb339b20bb01ccddcc10676c0ec19a4446f62d62.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "L’association E comme Enfants recherche des étudiants pour garder des enfants, le soir et le week-end.\n01 47 61 19 90 www.e-enfant.com",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">L’association <span class=\"font-semibold italic\">E comme Enfants</span> recherche des étudiants pour garder des enfants, le soir et le week-end.</p><p><span style=\"white-space:nowrap\">01 47 61 19 90</span> <span style=\"color: #0ea5e9; text-decoration: underline;\">www.e-enfant.com</span></p></div>",
+      "images": [
+        "media/serie-11/q2.png"
+      ],
+      "question": "Que propose l’annonce ?",
+      "options": {
+        "A": "Un cours.",
+        "B": "Un spectacle.",
+        "C": "Un travail.",
+        "D": "Une visite."
+      },
+      "correct": "C",
+      "explanation": "L’annonce indique que l’association recherche des étudiants pour garder des enfants le soir et le week-end. Elle propose donc un travail.",
+      "justificationQuotes": [
+        "L’association E comme Enfants recherche des étudiants pour garder des enfants, le soir et le week-end."
+      ],
+      "source": {
+        "questionId": 21102,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f0b9eedbc7a47be8046eb3cad845e21597008cf7d3d70aa285d4fb4e0346fe94.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Je suis bien arrivé chez moi. Je t’appelle demain pour aller voir le film.\nJe t’embrasse, Cyprien.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Je suis bien arrivé chez moi. Je t’appelle demain pour aller voir le film.</p><p>Je t’embrasse, Cyprien.</p></div>",
+      "images": [
+        "media/serie-11/q3.png"
+      ],
+      "question": "Où est Cyprien ?",
+      "options": {
+        "A": "À la gare.",
+        "B": "À la maison.",
+        "C": "Au cinéma.",
+        "D": "Au travail."
+      },
+      "correct": "B",
+      "explanation": "Cyprien écrit : « Je suis bien arrivé chez moi ». Il est donc à la maison. La bonne réponse est B.",
+      "justificationQuotes": [
+        "Je suis bien arrivé chez moi."
+      ],
+      "source": {
+        "questionId": 21103,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f34c364430f63a6255d4dab52c85dedce0c3bcf1c299f6b6b18caa0e704d6d1e.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Tous les étés. Nous allons à la mer avec mon père et ma mère. Ma sœur et moi regardons les gens qui achètent des glaces sur la plage. Nos parents voudraient bien aussi manger des glaces mais ils payent déjà cher pour la location et on ne peut plus dépenser beaucoup.",
+      "textHtml": "<div class=\"space-y-8 font-normal text-left\"><p style=\"text-align: justify;\">Tous les étés. Nous allons à la mer avec mon père et ma mère. Ma sœur et moi regardons les gens qui achètent des glaces sur la plage. Nos parents voudraient bien aussi manger des glaces mais ils payent déjà cher pour la location et on ne peut plus dépenser beaucoup.</p></div>",
+      "images": [
+        "media/serie-11/q4.png"
+      ],
+      "question": "Que savons-nous sur les parents ?",
+      "options": {
+        "A": "Ils achètent souvent des sucreries.",
+        "B": "Ils font attention à l’argent.",
+        "C": "Ils aiment préparer des desserts.",
+        "D": "Ils ont une maison de vacances."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que les parents voudraient manger des glaces, mais qu’ils paient déjà cher la location et ne peuvent plus beaucoup dépenser. Cela montre qu’ils font attention à l’argent. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Nos parents voudraient bien aussi manger des glaces mais ils payent déjà cher pour la location et on ne peut plus dépenser beaucoup."
+      ],
+      "source": {
+        "questionId": 21104,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/af212459e11c1c16efe875b5418305968c217620f96b40cfe7854ee2131ac442.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "VISITE DU CHÂTEAU\nGratuit pour les moins de 12 ans",
+      "textHtml": "<div class=\"text-center\"><p class=\"font-bold mb-8\">VISITE DU CHÂTEAU</p><p class=\"font-light\">Gratuit pour les moins de 12 ans</p></div>",
+      "images": [
+        "media/serie-11/q5.png"
+      ],
+      "question": "Quelle est l’information affichée sur ce panneau ?",
+      "options": {
+        "A": "Une adresse.",
+        "B": "Une date.",
+        "C": "Un horaire.",
+        "D": "Un tarif."
+      },
+      "correct": "D",
+      "explanation": "Le panneau indique « Gratuit pour les moins de 12 ans », ce qui donne une information sur le prix d’entrée. Il s’agit donc d’un tarif.",
+      "justificationQuotes": [
+        "Gratuit pour les moins de 12 ans"
+      ],
+      "source": {
+        "questionId": 21105,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/16690fca6e1a3bc12643abdd229f20df452d2a177c9366c445f8a1e306bccd1e.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Sophie,\nViens me chercher au stade à 16 h, après mon match de foot. J’ai fini mes devoirs, on peut aller au cinéma.\nMarc",
+      "textHtml": "<div class=\"text-left font-semibold italic\">\n  <p class=\"mb-4\">Sophie,</p>\n  <p class=\"mb-4\"><span style=\"font-weight: normal;\">Viens me chercher au stade à&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">16 h, après mon match de f</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">oot. J’ai fini mes devoirs,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">on peut aller au cinéma.</span></span></p>\n  <p class=\"text-right\" style=\"text-align: left;\">Marc</p>\n</div>",
+      "images": [
+        "media/serie-11/q6.png"
+      ],
+      "question": "Que fait Marc jusqu’à 16 h ?",
+      "options": {
+        "A": "Il achète un livre.",
+        "B": "Il apprend ses leçons.",
+        "C": "Il fait du sport.",
+        "D": "Il regarde un film."
+      },
+      "correct": "C",
+      "explanation": "Marc écrit : « Viens me chercher au stade à 16 h, après mon match de foot. » Donc, jusqu’à 16 h, il joue au football, c’est-à-dire qu’il fait du sport. L’option C est correcte.",
+      "justificationQuotes": [
+        "Viens me chercher au stade à 16 h, après mon match de foot."
+      ],
+      "source": {
+        "questionId": 21106,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f46fd546af7cc56d989d8bec9625b9c435c82c8af95d374848723dc0223efdf2.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Félicitations !\nC’est bientôt votre\nanniversaire !\nVenez vite retirer votre surprise dans notre boutique.\nÀ très bientôt.\nVotre coiffeur Michel",
+      "textHtml": "<div class=\"text-center mb-6\">\n  <p class=\"font-bold mb-4\">Félicitations&nbsp;!</p>\n  <p class=\"font-bold mb-4\">C’est bientôt votre</p>\n  <p class=\"font-bold\">anniversaire&nbsp;!</p>\n</div>\n<div class=\"mb-6\">\n  <p class=\"font-light mb-2\">Venez vite retirer votre surprise&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans notre boutique.</span></p>\n  <p class=\"font-light\">À très bientôt.</p>\n</div>\n<p class=\"text-right font-bold\" style=\"text-align: left;\">Votre coiffeur Michel</p>",
+      "images": [
+        "media/serie-11/q7.png"
+      ],
+      "question": "Que fait Michel dans cette carte ?",
+      "options": {
+        "A": "Il donne un conseil.",
+        "B": "Il indique une fermeture.",
+        "C": "Il invite à un dîner.",
+        "D": "Il promet un cadeau."
+      },
+      "correct": "D",
+      "explanation": "Michel écrit : « Venez vite retirer votre surprise dans notre boutique » pour l’anniversaire du client. Il annonce donc qu’il y a une surprise à récupérer, c’est-à-dire un cadeau promis.",
+      "justificationQuotes": [
+        "Venez vite retirer votre surprise dans notre boutique."
+      ],
+      "source": {
+        "questionId": 21107,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b4d993b17191c244814fa5237063063f608c3c581c6299b6d6f9da43949a9e1b.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame Charnet,\nJe vous prie de bien vouloir vous présenter au lieu, date et heure indiqués ci-dessous.\nMerci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve.\nLycée Balzac,\n5, boulevard Heurteloup,\n37 000 Tours.\nCertificat de langue française\nSalle 301.\nLundi 25 mai à 8 h 30.\nDurée 1 h 30.\nMme Soubrov\nRecteur de l’académie Orléans-Tours.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\">Madame Charnet,</p>\n  <p class=\"font-bold mb-4\">Je vous prie de bien vouloir vous présenter au lieu, date et heure indiqués ci-dessous.</p>\n  <p class=\"mb-4\">Merci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve.</p>\n  <p class=\"font-bold mb-4\">Lycée Balzac,<br>5, boulevard Heurteloup,<br>37 000 Tours.</p>\n  <p class=\"underline mb-1\">Certificat de langue française</p>\n  <p class=\"mb-1\">Salle 301.</p>\n  <p class=\"mb-1\">Lundi 25 mai à 8 h 30.</p>\n  <p class=\"mb-4\">Durée 1 h 30.</p>\n  <p class=\"mb-1\">Mme Soubrov</p>\n  <p>Recteur de l’académie Orléans-Tours.</p>\n</div>",
+      "images": [
+        "media/serie-11/q8.png"
+      ],
+      "question": "Pourquoi madame Charnet est-elle convoquée ?",
+      "options": {
+        "A": "Pour passer un examen.",
+        "B": "Pour prendre son diplôme.",
+        "C": "Pour surveiller des candidats.",
+        "D": "Pour s’inscrire à des cours."
+      },
+      "correct": "A",
+      "explanation": "Madame Charnet est convoquée pour le « Certificat de langue française », avec une salle, une date, une heure et la mention « au début de l’épreuve ». Cela montre qu’elle doit passer un examen.",
+      "justificationQuotes": [
+        "Merci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve.",
+        "Certificat de langue française"
+      ],
+      "source": {
+        "questionId": 21108,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f01e4f645acb7696ab7f5bab676422e3cbdc5de228c84ef2d3dc2d4584b431dd.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "De : René Duroc\nÀ : Louise Armand\nObjet : M. Lambera\nMessage :\nSalut Louise !\nJ’ai bien reçu ton mot, pas de problème. On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.\nCordialement,\nRené Duroc.",
+      "textHtml": "<div class=\"space-y-3 text-left\">\n  <div>\n    <p class=\"font-bold italic\">De : René Duroc</p>\n    <p class=\"font-bold italic\">À : Louise Armand</p>\n    <p class=\"font-bold italic\">Objet : M. Lambera</p>\n  </div>\n  <div>\n    <p class=\"font-normal\">Message :</p>\n    <p class=\"font-normal\">Salut <span class=\"font-bold italic\">Louise</span> !</p>\n  </div>\n  <p class=\"font-normal pt-4\">J’ai bien reçu ton mot, pas de problème. On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.</p>\n  <div class=\"pt-4\">\n    <p class=\"font-normal\">Cordialement,</p>\n    <p class=\"font-bold italic\">René Duroc.</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-11/q9.png"
+      ],
+      "question": "Pourquoi est-ce que René Duroc écrit à Louise ?",
+      "options": {
+        "A": "Il accepte de l’aider.",
+        "B": "Il cherche une information.",
+        "C": "Il l’invite à déjeuner.",
+        "D": "Il organise un entretien."
+      },
+      "correct": "A",
+      "explanation": "René répond au message de Louise en disant « pas de problème » et propose de vérifier ensemble le dossier de M. Lambera avant son rendez-vous. Il accepte donc de l’aider.",
+      "justificationQuotes": [
+        "On pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur."
+      ],
+      "source": {
+        "questionId": 21109,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/18eb3c3393d6e3fdd93283badecf54e7849c93c50a71240d44b5b227dbe74ccc.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Monsieur Belveau,\nVous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain.\nPouvez-vous passer samedi après-midi à mon bureau pour rendre votre clé et signer un document ?\nCordialement.\nMars Drevet\nAgent immobilier",
+      "textHtml": "<div class=\"space-y-5 text-left\">\n  <p class=\"font-semibold italic\" style=\"text-align: justify;\">Monsieur Belveau,</p>\n  <p style=\"text-align: justify;\">Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain.</p>\n  <p style=\"text-align: justify;\">Pouvez-vous passer samedi après-midi à mon bureau pour rendre votre clé et signer un document ?</p>\n  <p style=\"text-align: justify;\">Cordialement.</p>\n  <div class=\"pt-8 space-y-4\">\n    <p style=\"text-align: justify;\">Mars Drevet</p>\n    <p class=\"font-semibold italic\" style=\"text-align: justify;\">Agent immobilier</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-11/q10.png"
+      ],
+      "question": "Pourquoi Monsieur Belveau reçoit-il ce message ?",
+      "options": {
+        "A": "Il a un nouveau travail.",
+        "B": "Il change d’adresse.",
+        "C": "Il part en vacances.",
+        "D": "Il s’inscrit à l’université."
+      },
+      "correct": "B",
+      "explanation": "Le message indique que Monsieur Belveau quitte l’appartement qu’il loue dans la résidence universitaire et qu’il doit rendre sa clé. Cela signifie qu’il déménage, donc qu’il change d’adresse.",
+      "justificationQuotes": [
+        "Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain."
+      ],
+      "source": {
+        "questionId": 21110,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8caa9e9bcd9cc904c70aec153c9ff4036d9abb279ca027d0a9c4bd8c6dc16e5f.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Les bons réflexes de sécurité à\nla montagne en hiver :\n> Évitez de\npartir seul.\n> Étudiez votre itinéraire avec l’aide d’un professionnel de la montagne.\n> Consultez\nL’état du manteau neigeux auprès du service des pistes de votre station.\n> Consultez\nla météo.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold italic text-left text-2xl\">Les bons réflexes de sécurité à<br>la montagne en hiver :</p><div class=\"grid grid-cols-2 gap-4\"><div class=\"border-4 border-blue-500 rounded-2xl p-4 flex items-center\"><p class=\"font-bold text-left text-3xl\">&gt; Évitez de<br>partir seul.</p></div><div class=\"border-4 border-blue-500 rounded-2xl p-4\"><p class=\"font-semibold text-left\">&gt; Étudiez votre itinéraire avec l’aide d’un professionnel de la montagne.</p></div><div class=\"border-4 border-blue-500 rounded-2xl p-4\"><p class=\"font-bold text-left mb-2\">&gt; Consultez</p><p class=\"font-semibold text-left\">L’état du manteau neigeux auprès du service des pistes de votre station.</p></div><div class=\"border-4 border-blue-500 rounded-2xl p-4 flex items-center\"><p class=\"font-bold text-left text-3xl\">&gt; Consultez<br>la météo.</p></div></div></div>",
+      "images": [
+        "media/serie-11/q11.png"
+      ],
+      "question": "À quoi sert ce document ?",
+      "options": {
+        "A": "À conseiller le promeneur.",
+        "B": "À décrire les risques d’accident.",
+        "C": "À prévoir le temps qu’il fera.",
+        "D": "À signaler les accès interdits."
+      },
+      "correct": "A",
+      "explanation": "Le document présente des « bons réflexes de sécurité » à la montagne en hiver : ne pas partir seul, étudier l’itinéraire, consulter l’état de la neige et la météo. Il sert donc à donner des conseils au promeneur. Les autres options ne correspondent pas au contenu.",
+      "justificationQuotes": [
+        "Les bons réflexes de sécurité à la montagne en hiver :",
+        "Évitez de partir seul.",
+        "Étudiez votre itinéraire avec l’aide d’un professionnel de la montagne.",
+        "Consultez la météo."
+      ],
+      "source": {
+        "questionId": 21111,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9721a3573f22085f6cacecdb019ea9dae2bc1eb86b27cdf75b4343c96590d825.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\" style=\"text-align: justify;\">La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.</p>",
+      "images": [
+        "media/serie-11/q12.png"
+      ],
+      "question": "Quel était le but de l’événement « Avenir jeunesse » ?",
+      "options": {
+        "A": "Accueillir les étudiants étrangers.",
+        "B": "Faciliter la recherche d’emploi.",
+        "C": "Préparer la rentrée universitaire.",
+        "D": "Présenter de nouvelles formations."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’objectif était de favoriser la rencontre entre les entreprises qui recrutent et les élèves, afin qu’ils se renseignent et déposent leur candidature. Cela correspond à la recherche d’emploi.",
+      "justificationQuotes": [
+        "Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.",
+        "Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent."
+      ],
+      "source": {
+        "questionId": 21112,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/04fcd3be9b5ac8097369a633d9e037772ea17a3fac176b95d131bdfaf0e876b0.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Évènement :\nNotre association organisera LE LUNDI 21 MARS à 20 H 30 au centre culturel des Augustus à Varennes, une conférence publique suivie d’un débat sur la crise financière.\nL’intervenant sera Monsieur Étienne Borel, enfant du pays et professeur à l’université de Paris 5. Il est l’auteur de plusieurs ouvrages sur la finance. L’entrée sera libre et gratuite. Diffusez l’information autour de vous, à vos proches et à vos amis. Venez nombreux.",
+      "textHtml": "<div class=\"font-normal text-left\"><p class=\"font-bold mb-4\">Évènement&nbsp;:</p><p class=\"mb-4\" style=\"text-align: justify;\">Notre association organisera LE LUNDI 21 MARS à 20 H 30 au centre culturel des Augustus à Varennes, une conférence publique suivie d’un débat sur la crise financière.</p><p style=\"text-align: justify;\">L’intervenant sera Monsieur Étienne Borel, enfant du pays et professeur à l’université de Paris 5. Il est l’auteur de plusieurs ouvrages sur la finance. L’entrée sera libre et gratuite. Diffusez l’information autour de vous, à vos proches et à vos amis. Venez nombreux.</p></div>",
+      "images": [
+        "media/serie-11/q13.png"
+      ],
+      "question": "Pourquoi l’association a-t-elle choisi cet intervenant ?",
+      "options": {
+        "A": "C’est un amoureux de la région.",
+        "B": "C’est un écrivain très célèbre.",
+        "C": "C’est un membre de l’association.",
+        "D": "C’est un spécialiste du sujet."
+      },
+      "correct": "D",
+      "explanation": "L’intervenant, Monsieur Étienne Borel, est « professeur » et « auteur de plusieurs ouvrages sur la finance ». Comme la conférence porte sur la crise financière, il a été choisi parce qu’il est spécialiste du sujet.",
+      "justificationQuotes": [
+        "Il est l’auteur de plusieurs ouvrages sur la finance."
+      ],
+      "source": {
+        "questionId": 21113,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/04cdde2799c3eba8f5c424b0e8aaf837eeb36cd19b40ed8f88d76dfbea5b144e.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Lundi prochain, en France, les libraires organisent une soirée du livre de jeunesse. Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 9rem; line-height: 0.82; font-weight: bold; padding-right: 0.5rem;\">L</span>undi prochain, en France, les libraires organisent une soirée du livre de jeunesse. Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.</p></div>",
+      "images": [
+        "media/serie-11/q14.png"
+      ],
+      "question": "Que pourra-t-on faire aux soirées du livre de jeunesse ?",
+      "options": {
+        "A": "Écouter des chansons.",
+        "B": "Gagner des cadeaux.",
+        "C": "Goûter des recettes.",
+        "D": "Jouer dans un film."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit : « Au programme, des activités pour enfants et des dégustations de desserts. » Donc on pourra goûter des préparations/recettes. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Au programme, des activités pour enfants et des dégustations de desserts."
+      ],
+      "source": {
+        "questionId": 21114,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3e09a3750e39c66aaf016d01e6e00869b77ca2c98e2ec36a3a537d63587faf97.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "« Avec un Master Commerce en poche, je ne pensais pas qu’il serait à ce point difficile de trouver mon premier emploi. Et pourtant… quel chemin semé d’embûches ! Tout le monde me disait « Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé ! » Sept mois plus tard toujours rien en vue. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir ? Je le vois ailleurs, je prépare activement mon départ pour l’Angleterre ».\nAmandine n’est pas une exception chez les jeunes. Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">«&nbsp;Avec un Master Commerce en poche, je ne pensais pas qu’il serait à ce point difficile de trouver mon premier emploi. Et pourtant… quel chemin semé d’embûches&nbsp;! Tout le monde me disait «&nbsp;Ne t’inquiète pas, dans deux ou trois mois tu auras trouvé&nbsp;!&nbsp;» Sept mois plus tard toujours rien en vue. À 26 ans, je me retrouve sans emploi, toujours chez mes parents. L’avenir&nbsp;? Je le vois ailleurs, je prépare activement mon départ pour l’Angleterre&nbsp;».</p><p class=\"text-left font-normal italic leading-relaxed\" style=\"text-align: justify;\">Amandine n’est pas une exception chez les jeunes. Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi.</p></div>",
+      "images": [
+        "media/serie-11/q15.png"
+      ],
+      "question": "De quoi est-il question dans cet article ?",
+      "options": {
+        "A": "La difficulté de trouver un stage à l’étranger",
+        "B": "La nécessite de s’exiler pour pouvoir travailler",
+        "C": "Le manque de formation des jeunes diplômés",
+        "D": "Le niveau trop faible des salaires proposés"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique qu’une jeune diplômée ne trouve pas d’emploi en France et prépare son départ pour l’Angleterre. L’idée générale est que beaucoup de jeunes partent à l’étranger pour obtenir un travail. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Les diplômes ne suffisent plus à assurer une situation stable en France et beaucoup de jeunes décident de partir à l’étranger pour obtenir un emploi."
+      ],
+      "source": {
+        "questionId": 21115,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/42741d8b86423f2f17ce2bd7cbe47fc9ba1757ed3ecbbe2cba02e5ae6139361a.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Dans le cadre d’un projet européen, une partie de la route nationale 12, en Bretagne, sera bientôt équipée de 200 boîtiers capables de détecter tout problème de trafic (ralentissement, bouchon, accident ou animal sur la route). Ces boîtiers transmettront rapidement ces informations à une centrale. Celle-ci, à son tour, les enverra vers 300 voitures-tests. Objectif : expérimenter la première route intelligente. Plus sûre grâce à l’information en temps réel des automobilistes.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Dans le cadre d’un projet européen, une partie de la route nationale 12, en Bretagne, sera bientôt équipée de 200 boîtiers capables de détecter tout problème de trafic (ralentissement, bouchon, accident ou animal sur la route). Ces boîtiers transmettront rapidement ces informations à une centrale.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Celle-ci, à son tour, les enverra vers 300 voitures-tests. Objectif : expérimenter la première route intelligente. Plus sûre grâce à l’information en temps réel des automobilistes.</span></p>\n</div>",
+      "images": [
+        "media/serie-11/q16.png"
+      ],
+      "question": "Quelle solution est proposée pour augmenter la sécurité routière ?",
+      "options": {
+        "A": "Accélérer les interventions d’urgence.",
+        "B": "Généraliser la conduite sans chauffeur.",
+        "C": "Repérer les mauvais conducteurs.",
+        "D": "Signaler les difficultés de circulation."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que des boîtiers détecteront les problèmes de trafic (ralentissement, bouchon, accident, animal) et transmettront ces informations en temps réel aux automobilistes pour rendre la route plus sûre. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Dans le cadre d’un projet européen, une partie de la route nationale 12, en Bretagne, sera bientôt équipée de 200 boîtiers capables de détecter tout problème de trafic (ralentissement, bouchon, accident ou animal sur la route).",
+        "Ces boîtiers transmettront rapidement ces informations à une centrale.",
+        "Plus sûre grâce à l’information en temps réel des automobilistes."
+      ],
+      "source": {
+        "questionId": 21116,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f36cb8e31451bc6ee6dbc1cacab47731084e1feaa3612217d7a4b52e87a305e5.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Société recherche un collaborateur/une collaboratrice\ntrilingue français-anglais-espagnol.\nExcellente connaissance des logiciels de bureautique, aisance au téléphone, bonne orthographe, bonne capacité rédactionnelle, notions de comptabilité, sens de l’organisation, goût du travail en équipe sont demandés pour devenir l’assistant/assistante du responsable de notre département comptabilité. Expérience souhaitée.\nEnvoyer lettre + CV à proconseil@leweb.com",
+      "textHtml": "<div class=\"space-y-6\"><div class=\"text-center font-semibold italic\"><p class=\"mb-3\">Société recherche un collaborateur/une collaboratrice</p><p>trilingue français-anglais-espagnol.</p></div><p class=\"font-normal text-left\" style=\"text-align: justify;\">Excellente connaissance des logiciels de bureautique, aisance au téléphone, bonne orthographe, bonne capacité rédactionnelle, notions de comptabilité, sens de l’organisation, goût du travail en équipe sont demandés pour devenir l’assistant/assistante du responsable de notre département comptabilité. Expérience souhaitée.</p><p class=\"text-left font-normal\">Envoyer lettre + CV à <span style=\"color: #0ea5e9; text-decoration: underline;\">proconseil@leweb.com</span></p></div>",
+      "images": [
+        "media/serie-11/q17.png"
+      ],
+      "question": "En quoi consiste l’emploi proposé ?",
+      "options": {
+        "A": "Diriger un service de plusieurs salariés.",
+        "B": "Effectuer des tâches administratives.",
+        "C": "Tester des programmes informatiques.",
+        "D": "Vérifier les finances de l’entreprise."
+      },
+      "correct": "B",
+      "explanation": "L’annonce recherche un(e) assistant(e) du responsable du département comptabilité, avec des compétences en bureautique, téléphone, rédaction et organisation. Cela correspond à des tâches administratives. Les autres options ne sont pas indiquées dans le texte.",
+      "justificationQuotes": [
+        "Excellente connaissance des logiciels de bureautique, aisance au téléphone, bonne orthographe, bonne capacité rédactionnelle, notions de comptabilité, sens de l’organisation, goût du travail en équipe sont demandés pour devenir l’assistant/assistante du responsable de notre département comptabilité."
+      ],
+      "source": {
+        "questionId": 21117,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8781a07075c076d4006e0c5da47a8165fb906444de69d8d2cfdde90927a85b79.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer. Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :\n• vous rencontrez un des conseillers de votre association qui ouvrira un dossier de demande avec vous ;\n• vous remplissez le questionnaire allocation logement sur notre site internet.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer. Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz. Pour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :</p>\n  <ol class=\"list-decimal pl-10 font-semibold italic space-y-2\">\n    <li style=\"text-align: justify;\">vous rencontrez un des conseillers de votre association qui ouvrira un dossier de demande avec vous ;</li>\n    <li style=\"text-align: justify;\">vous remplissez le questionnaire allocation logement sur notre site internet.</li>\n  </ol>\n</div>",
+      "images": [
+        "media/serie-11/q18.png"
+      ],
+      "question": "À qui s’adresse ce message ?",
+      "options": {
+        "A": "Aux familles qui ont des factures élevées",
+        "B": "Aux jeunes qui veulent vivre en colocation",
+        "C": "Aux locataires qui ont de faibles revenus",
+        "D": "Aux personnes qui cherchent un logement"
+      },
+      "correct": "C",
+      "explanation": "Le texte s’adresse aux étudiants qui habitent seuls et aux personnes qui ne gagnent pas beaucoup d’argent pour les aider à payer leur loyer. Cela correspond aux locataires ayant de faibles revenus.",
+      "justificationQuotes": [
+        "Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer.",
+        "Cette aide peut aller jusqu’à 75 % de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz."
+      ],
+      "source": {
+        "questionId": 21118,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f4b0fcb75921b01318e965aba784cd9f8e8fde086b12bbc19d33c2c3434ae555.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Le Diamant d’Espelette\nLe piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et on produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne... Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas se faire voler leurs traditions. Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat. Aujourd’hui, le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « explorer » les saveurs.",
+      "textHtml": "<div class=\"text-center font-semibold italic mb-4\" style=\"text-align: center;\"><u>Le Diamant d’Espelette</u></div><p class=\"text-left mb-3\" style=\"text-align: justify;\">Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et on produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne... Bref, partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or les Basques n’aiment pas se faire voler leurs traditions. Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat. Aujourd’hui, le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « explorer » les saveurs.</p>",
+      "images": [
+        "media/serie-11/q19.png"
+      ],
+      "question": "L’appellation d’origine contrôlée accordée au piment d’Espelette permet aux Basques…",
+      "options": {
+        "A": "De lutter contre les imitations.",
+        "B": "D’en accroître la production.",
+        "C": "De développer sa saveur.",
+        "D": "De le faire davantage connaître."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’AOC, obtenue en juin 2000, « interdisant tout plagiat ». Cela signifie qu’elle permet aux Basques de lutter contre les imitations du piment d’Espelette. La bonne réponse est donc A.",
+      "justificationQuotes": [
+        "Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat."
+      ],
+      "source": {
+        "questionId": 21119,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/db05faefc86a9c421cad2c991eff47a44c057ffb0f92171ab75627b45a63e3fe.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Plus de peur que de mal pour ce petit garçon, près de Lorient, qui, dimanche soir, mangeait une part de fromage. « Papa, le fromage, il est dur !!... » Dimanche, Youenn, 4 ans, mange une portion individuelle de fromage dans la maison familiale. Ses parents, occupés dans la pièce d’à côté, l’entendent tousser. « Comme s’il voulait vomir », raconte Yann, son père. En fait, l’enfant est en train de recracher... un bout de plastique qui aurait pu l’étouffer.",
+      "textHtml": "<div class=\"text-center font-normal leading-relaxed space-y-1\">\n  <p style=\"text-align: justify;\">Plus de peur que de mal&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pour ce petit garçon, près&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de Lorient, qui, dimanche&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">soir, mangeait une part de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fromage.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« Papa, le fromage, il&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">est dur !!... » Dimanche,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Youenn, 4 ans, mange une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">portion individuelle de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fromage dans la maison&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">familiale. Ses parents,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">occupés dans la pièce d’à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">côté, l’entendent tousser.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« Comme s’il voulait&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vomir », raconte Yann,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">son père. En fait, l’enfant&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">est en train de recracher...&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un bout de plastique qui&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">aurait pu l’étouffer.</span></p>\n</div>",
+      "images": [
+        "media/serie-11/q20.png"
+      ],
+      "question": "Qu’est-il arrivé à Youenn ?",
+      "options": {
+        "A": "Il a avalé un mauvais morceau de fromage.",
+        "B": "Il a trouvé quelque chose dans son fromage.",
+        "C": "Il est tombé malade en mangeant du fromage.",
+        "D": "Il s’est fait mal aux dents avec le fromage."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que Youenn a recraché « un bout de plastique » en mangeant son fromage. Il a donc trouvé quelque chose dans son fromage. Les autres options ne correspondent pas précisément au texte.",
+      "justificationQuotes": [
+        "En fait, l’enfant est en train de recracher... un bout de plastique qui aurait pu l’étouffer."
+      ],
+      "source": {
+        "questionId": 21120,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e17059cad495d46b309d809ad74b43dd6793f9821e0a093612158e42b48cb1d0.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ\nCette dénomination date des années 70 : c’est « le retour à la terre ». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-6\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ</p><p class=\"mb-4\" style=\"text-align: justify;\">Cette dénomination date des années 70&nbsp;: c’est «&nbsp;le retour à la terre&nbsp;». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.</p></div>",
+      "images": [
+        "media/serie-11/q21.png"
+      ],
+      "question": "Que veulent les néo-ruraux ?",
+      "options": {
+        "A": "Accéder à la propriété privée",
+        "B": "Avoir un mode de vie économique",
+        "C": "Participer à la vie associative",
+        "D": "Tenter une nouvelle aventure"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit : « Elles veulent avant tout vivre une expérience ». Cela correspond à l’idée de tenter une nouvelle aventure. Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [
+        "Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration."
+      ],
+      "source": {
+        "questionId": 21121,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3c67dd2b528c94a808a47ae018ee8b730ec007f81b95eea07f1e6ddfc7e20757.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Le « moustique urbain », c’est son nom, qui hibernait depuis octobre, s’est réveillé tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement. Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues\ndans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter. Ce qui donne des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains. Il ne nous reste plus qu’à courir acheter du répulsif !",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-8 leading-relaxed\">\n  <div>\n    <p class=\"mb-2\" style=\"text-align: justify;\">Le « moustique urbain », c’est son nom, qui hibernait depuis octobre, s’est réveillé tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qui se sont mises à pondre frénétiquement. Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues</span></p>\n  </div>\n  <div>\n    <p class=\"mb-2\" style=\"text-align: justify;\">dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter. Ce qui donne des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains. Il ne nous reste plus qu’à courir acheter du répulsif !</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-11/q22.png"
+      ],
+      "question": "Pourquoi les moustiques sont-ils plus gros que d’habitude ?",
+      "options": {
+        "A": "Parce qu’il y a eu des pluies importantes.",
+        "B": "Parce que les femelles ont moins pondu.",
+        "C": "Parce que les larves ont beaucoup mangé.",
+        "D": "Parce qu’ils ont hiberné plus longtemps."
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C. Le texte explique que les larves se nourrissent de matières organiques dans les eaux stagnantes usées et que, plus il fait chaud, plus elles en profitent, ce qui donne des moustiques de taille XXL.",
+      "justificationQuotes": [
+        "Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter.",
+        "Ce qui donne des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains."
+      ],
+      "source": {
+        "questionId": 21122,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4a5eaf053cf909babb0b40061e82784aea44ae1c38cf10068cf2740373e0cc3c.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Selon les chercheurs spécialisés en climatologie, d’ici 2100, les températures minimales de la saison des cultures, dans les régions tropicales et subtropicales seront plus élevées que tous les maxima enregistrés jusqu’à présent, ce qui réduira de 20% à 40% les récoltes affectées par la chaleur. Ce constat ne tient même pas compte de la diminution des quantités d’eau qui seront disponibles. Nous devons repenser le système agricole dans son ensemble, pas seulement en recourant à de nouvelles variétés (mieux adaptées à la chaleur et à la sécheresse), mais aussi en ne reconnaissant qu’une grande partie de la population, aujourd’hui employée dans le secteur agricole, devra changer d’activité.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Selon les chercheurs spécialisés en climatologie, d’ici 2100, les températures minimales de la saison des cultures, dans les régions tropicales et subtropicales seront plus élevées que tous les maxima enregistrés jusqu’à présent, ce qui réduira de 20% à 40% les récoltes affectées par la chaleur. Ce constat ne tient même pas compte de la diminution des quantités d’eau qui seront disponibles. Nous devons repenser le système agricole dans son ensemble, pas seulement en recourant à de nouvelles variétés (mieux adaptées à la chaleur et à la sécheresse), mais aussi en ne reconnaissant qu’une grande partie de la population, aujourd’hui employée dans le secteur agricole, devra changer d’activité.</p></div>",
+      "images": [
+        "media/serie-11/q23.png"
+      ],
+      "question": "Que prédisent les spécialistes ?",
+      "options": {
+        "A": "Des facilités d’irrigation.",
+        "B": "Des moissons plus fréquentes.",
+        "C": "Des paysans plus nombreux.",
+        "D": "Des rendements en baisse."
+      },
+      "correct": "D",
+      "explanation": "Le texte annonce que la chaleur réduira les récoltes de 20 % à 40 %, donc les spécialistes prédisent une baisse des rendements agricoles. Les autres options ne correspondent pas au passage.",
+      "justificationQuotes": [
+        "Selon les chercheurs spécialisés en climatologie, d’ici 2100, les températures minimales de la saison des cultures, dans les régions tropicales et subtropicales seront plus élevées que tous les maxima enregistrés jusqu’à présent, ce qui réduira de 20% à 40% les récoltes affectées par la chaleur."
+      ],
+      "source": {
+        "questionId": 21123,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c2c3071d16bbaa147101ceb6708bb00087710c357054a061c9bee7955e4d056e.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la Charte rétablit ce lien et redonne confiance aux donateurs grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label : il faut se soumettre à ses contraintes. Pour redonner confiance, il faut effectuer un travail pédagogique à destination des donateurs et leur donner des informations sur les moyens dont disposent les associations : elles fonctionnent, bien entendu. Avec des bénévoles, mais également avec des salariés et ceux-ci doivent être correctement rémunérés pour fournir un travail de qualité.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Le problème des grandes associations caritatives, c’est qu’elles n’ont pas de relation de proximité avec le public. Le Comité de la Charte rétablit ce lien et redonne confiance aux donateurs grâce à une charte de déontologie et à la nomination d’un censeur auprès de chaque organisation membre. Le système fonctionne comme un label&nbsp;: il faut se soumettre à ses contraintes. Pour redonner confiance, il faut effectuer un travail pédagogique à destination des donateurs et leur donner des informations sur les moyens dont disposent les associations&nbsp;: elles fonctionnent, bien entendu. Avec des bénévoles, mais également avec des salariés et ceux-ci doivent être correctement rémunérés pour fournir un travail de qualité.</p></div>",
+      "images": [
+        "media/serie-11/q24.png"
+      ],
+      "question": "Quel est l’objectif du Comité de la Charte ?",
+      "options": {
+        "A": "Rationaliser la gestion des associations.",
+        "B": "Élargir le recrutement à de nouveaux bénévoles.",
+        "C": "Former les responsables des associations.",
+        "D": "Mieux communiquer sur l’utilisation des fonds."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que le Comité de la Charte « rétablit ce lien et redonne confiance aux donateurs » grâce à une charte et à un travail pédagogique consistant à leur donner des informations sur les moyens dont disposent les associations. L’objectif correspond donc à une meilleure information/communication envers les donateurs sur l’usage des ressources, ce qui correspond le mieux à D.",
+      "justificationQuotes": [
+        "Pour redonner confiance, il faut effectuer un travail pédagogique à destination des donateurs et leur donner des informations sur les moyens dont disposent les associations : elles fonctionnent, bien entendu."
+      ],
+      "source": {
+        "questionId": 21124,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d21ec6fbe02887f8f1a4d5c6280ebb52f6615a8e068516fa1df39f9d495558a4.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Au cœur de l’Histoire\nRevisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant leurs propres témoignages et documents. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est construit en amont grâce à des récits d’internautes sur le site de l’émission. Tous ceux qui le souhaitent peuvent poster sur la Toile vidéos, photos et anecdotes personnelles afin de croiser la petite et la grande Histoire.\nD’après Direct Matin",
+      "textHtml": "<div class=\"mb-6\"><h1 class=\"font-bold italic mb-4 text-left\">Au cœur de l’Histoire</h1><p class=\"text-left mb-4\" style=\"text-align: justify;\">Revisiter l’histoire de France à la lumière de la société contemporaine, c’est le concept du nouveau magazine proposé par la chaîne de télévision France 5. Les citoyens sont invités à interagir avec la présentatrice et ses invités en communiquant leurs propres témoignages et documents. L’émission se décline en deux temps, avec un documentaire suivi d’un débat en public entre témoins anonymes et acteurs de l’Histoire. Ce débat est construit en amont grâce à des récits d’internautes sur le site de l’émission. Tous ceux qui le souhaitent peuvent poster sur la Toile vidéos, photos et anecdotes personnelles afin de croiser la petite et la grande Histoire.</p><p class=\"italic font-light text-left\">D’après Direct Matin</p></div>",
+      "images": [
+        "media/serie-11/q25.png"
+      ],
+      "question": "De quelle façon peut-on contribuer à cette nouvelle émission ?",
+      "options": {
+        "A": "En envoyant des courriels sur la plateforme de l’émission.",
+        "B": "En étant sélectionné pour être convié sur le plateau.",
+        "C": "En joignant le standard de la chaîne pendant le direct.",
+        "D": "En participant à distance au moyen d’une cybercaméra."
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21125,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d2f3d2921265fc366de889554d64d9a5da50bef3093f1c25bbdfcff7f5981545.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Il veut réhabiliter la charcuterie.\nLe métier, bien sûr, mais aussi le produit. « On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic. C’est tout le contraire ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. » Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »",
+      "textHtml": "<div>\n  <p class=\"font-bold mb-4\" style=\"text-align: justify;\">Il veut réhabiliter la charcuterie.</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Le métier, bien sûr, mais aussi le produit. « On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic. C’est tout le contraire ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. » Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »</p>\n</div>",
+      "images": [
+        "media/serie-11/q26.png"
+      ],
+      "question": "Quel message cet homme veut-il transmettre ?",
+      "options": {
+        "A": "L’avenir de son travail est menacé par l’industrie agroalimentaire",
+        "B": "La qualité des produits charcutiers est reconnue par les médecins",
+        "C": "Le passage d’un métier de bouche à un autre se fait facilement",
+        "D": "L’image attachée à sa profession est stéréotypée et peu valorisante"
+      },
+      "correct": "D",
+      "explanation": "L’homme veut « réhabiliter la charcuterie » et critique l’image caricaturale de son métier (« un gros bonhomme avec un tablier taché de sang »). Il affirme au contraire que le travail est moderne, noble et intéressant. Cela correspond à l’idée que l’image de sa profession est stéréotypée et dévalorisante.",
+      "justificationQuotes": [
+        "« On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic.",
+        "C’est tout le contraire !"
+      ],
+      "source": {
+        "questionId": 21126,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8094b1bed89064e8b1de45d41fec67d0daf9bed9ff836d46b72ba6d798402660.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "L’espoir des enfants\nMarguerite Barankitse est un exemple pour toutes les Burundaises. Pour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont d’abord été financées par des organismes allemands. Puis, la renommée mondiale de la fondatrice est devenue le carburant de l’association. Aujourd’hui, elle voyage à travers le monde pour parler de son pays et de ses enfants, dans l’espoir d’obtenir des subventions.\nDésormais, l’aide extérieure soutient la plupart des projets. Elle a ainsi ouvert deux centres pour enfants et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.",
+      "textHtml": "<div class=\"mb-4\"><h1 class=\"font-bold text-left mb-4\" style=\"text-align: justify;\">L’espoir des enfants</h1><p class=\"text-left mb-2\" style=\"text-align: justify;\">Marguerite Barankitse est un exemple pour toutes les Burundaises. Pour sauver les enfants de la guerre, elle se bat chaque jour. Ses actions ont d’abord été financées par des organismes allemands. Puis, la renommée mondiale de la fondatrice est devenue le carburant de l’association. Aujourd’hui, elle voyage à travers le monde pour parler de son pays et de ses enfants, dans l’espoir d’obtenir des subventions.</p><p class=\"text-left\" style=\"text-align: justify;\">Désormais, l’aide extérieure soutient la plupart des projets. Elle a ainsi ouvert deux centres pour enfants et un hôpital. Le travail de cette humanitaire débordante d’énergie a été couronné par de nombreux prix.</p></div>",
+      "images": [
+        "media/serie-11/q27.png"
+      ],
+      "question": "Quel est le but des déplacements à l’étranger de Mme Barankitse ?",
+      "options": {
+        "A": "Obtenir de l’argent pour développer des centres d’accueil.",
+        "B": "Convaincre les entreprises étrangères d’investir au Burundi.",
+        "C": "Soutenir les étudiants burundais expatriés pour leurs études.",
+        "D": "Trouver des bénévoles pour s’occuper des enfants à l’hôpital."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit qu’« elle voyage à travers le monde […] dans l’espoir d’obtenir des subventions ». Son but est donc de trouver de l’argent pour financer ses projets, notamment les centres pour enfants et l’hôpital. La réponse A est la plus juste.",
+      "justificationQuotes": [
+        "Aujourd’hui, elle voyage à travers le monde pour parler de son pays et de ses enfants, dans l’espoir d’obtenir des subventions.",
+        "Elle a ainsi ouvert deux centres pour enfants et un hôpital."
+      ],
+      "source": {
+        "questionId": 21127,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/039a32897f366def1962d93267f68bf04316adc51905d3b066c41c9423845fe5.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "À cause de l’homme, 56 400 espèces marines ont disparu subitement. Rayées d’un trait de plume ! Il s’agit en réalité d’un travail de recensement et de tri accompli par les scientifiques en charge du registre mondial des espèces marines. D’ores et déjà, l’existence de 120 000 espèces a été validée. Mais de très nombreuses autres, prétendues uniques, sont en réalité déjà connues et nommées. Ainsi une modeste éponge s’est-elle vu attribuer 56 identités différentes ! Redondances, confusions dans l’orthographe des noms latins et erreurs diverses sont ainsi à l’origine de la suppression sur la liste de 56 400 espèces.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">À cause de l’homme, 56 400 espèces marines ont disparu subitement. Rayées d’un trait de plume ! Il s’agit en réalité d’un travail de recensement et de tri accompli par les scientifiques en charge du registre mondial des espèces marines. D’ores et déjà, l’existence de 120 000 espèces a été validée. Mais de très nombreuses autres, prétendues uniques, sont en réalité déjà connues et nommées. Ainsi une modeste éponge s’est-elle vu attribuer 56 identités différentes ! Redondances, confusions dans l’orthographe des noms latins et erreurs diverses sont ainsi à l’origine de la suppression sur la liste de 56 400 espèces.</p></div>",
+      "images": [
+        "media/serie-11/q28.png"
+      ],
+      "question": "Qu’est-ce qui est à l’origine de la disparition de certaines espèces marines ?",
+      "options": {
+        "A": "L’harmonisation de leurs appellations.",
+        "B": "La multiplication de leurs prédateurs.",
+        "C": "La transformation de leur écosystème.",
+        "D": "Le prélèvement abusif lié à leur surpêche."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les 56 400 espèces n’ont pas réellement disparu biologiquement : elles ont été supprimées de la liste à cause de redondances, confusions de noms et erreurs d’appellation. Cela correspond à une harmonisation/correction de leurs appellations. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Mais de très nombreuses autres, prétendues uniques, sont en réalité déjà connues et nommées.",
+        "Redondances, confusions dans l’orthographe des noms latins et erreurs diverses sont ainsi à l’origine de la suppression sur la liste de 56 400 espèces."
+      ],
+      "source": {
+        "questionId": 21128,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35a34faa2e19b137c416507be9923dfe03db81af388bc6b13cb7db92704c96cb.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "La retouche de photo a toujours existé, mais cela prenait du temps et la marge de manœuvre était limitée. Aujourd’hui, retoucher, c’est « aussi banal que de manger de la salade », constate la directrice d’un magazine féminin. « On a beau demander les photos avant retouches, trop souvent on n’y a pas accès » regrette-t-elle. Le lecteur aimerait-il qu’on lui mente ? Il s’est habitué en tout cas à ce que certaines stars comme Vanessa Paradis aient 20 ans… depuis vingt ans…",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">La retouche de photo a toujours existé, mais cela prenait du temps et la marge de manœuvre était limitée. Aujourd’hui, retoucher, c’est « aussi banal que de manger de la salade », constate la directrice d’un magazine féminin. « On a beau demander les photos avant retouches, trop souvent on n’y a pas accès » regrette-t-elle. Le lecteur aimerait-il qu’on lui mente ? Il s’est habitué en tout cas à ce que certaines stars comme Vanessa Paradis aient 20 ans… depuis vingt ans…</p>",
+      "images": [
+        "media/serie-11/q29.png"
+      ],
+      "question": "Qu’exprime le journaliste à propos des photos dans la presse féminine ?",
+      "options": {
+        "A": "Il constate la fréquence des modifications apportées aux photos.",
+        "B": "Il espère la disparition des corrections sur les photos.",
+        "C": "Il souligne la place grandissante des photos par rapport au texte.",
+        "D": "Il vante la grande qualité artistique des photos de célébrités."
+      },
+      "correct": "A",
+      "explanation": "Le texte insiste sur le fait qu’aujourd’hui la retouche photo est devenue très courante, presque banale, dans la presse féminine. Cela correspond à l’option A. Les autres choix ne sont pas évoqués dans le texte.",
+      "justificationQuotes": [
+        "Aujourd’hui, retoucher, c’est « aussi banal que de manger de la salade », constate la directrice d’un magazine féminin.",
+        "« On a beau demander les photos avant retouches, trop souvent on n’y a pas accès » regrette-t-elle."
+      ],
+      "source": {
+        "questionId": 21129,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d1ee93a21238dad90394e315076c46b5146ef5959a653b0a5edfc60fc10065c7.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Diversification de l’offre, quête de nouveaux modèles économiques, redéfinition du métier de journaliste (...). L’espace médiatique français s’est profondément reconfiguré (...). À l’image des autres pays européens, la France est désormais marquée par une situation d’hyper-concurrence entre supports et entreprises médiatiques. L’entrée dans cette ère s’est déclinée en trois temps : la multiplication des titres de la presse magazine depuis le milieu des années 1970 a été suivie par la libéralisation du secteur de l’audiovisuel dans les années 1980 puis par l’expansion d’internet et des services de téléphone mobile au milieu des années 1990. La surabondance de l’offre médiatique a intensifié la compétition pour la conquête des publics et des revenus publicitaires.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Diversification de l’offre, quête de nouveaux modèles économiques, redéfinition du métier de journaliste (...). L’espace médiatique français s’est profondément reconfiguré (...). À l’image des autres pays européens, la France est désormais marquée par une situation d’hyper-concurrence entre supports et entreprises médiatiques. L’entrée dans cette ère s’est déclinée en trois temps : la multiplication des titres de la presse magazine depuis le milieu des années 1970 a été suivie par la libéralisation du secteur de l’audiovisuel dans les années 1980 puis par l’expansion d’internet et des services de téléphone mobile au milieu des années 1990. La surabondance de l’offre médiatique a intensifié la compétition pour la conquête des publics et des revenus publicitaires.</p></div>",
+      "images": [
+        "media/serie-11/q30.png"
+      ],
+      "question": "Quel est le thème principal de cet article ?",
+      "options": {
+        "A": "La complémentarité des supports médiatiques.",
+        "B": "La rivalité entre les différents médias.",
+        "C": "La spécificité des médias français.",
+        "D": "Le développement des médias en ligne."
+      },
+      "correct": "B",
+      "explanation": "Le texte insiste sur « l’hyper-concurrence », la « surabondance de l’offre médiatique » et « l’intensification de la compétition » entre supports et entreprises médiatiques. Le thème principal est donc la rivalité entre les différents médias.",
+      "justificationQuotes": [
+        "À l’image des autres pays européens, la France est désormais marquée par une situation d’hyper-concurrence entre supports et entreprises médiatiques.",
+        "La surabondance de l’offre médiatique a intensifié la compétition pour la conquête des publics et des revenus publicitaires."
+      ],
+      "source": {
+        "questionId": 21130,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0a1720aa551d42cfe2f4a7ac48cb8a2bfe2da61e226f324d9706781be3c98d40.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple.\nComme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes, mais des redéploiements avec élargissement des compétences.",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"font-semibold italic text-left leading-relaxed\" style=\"text-align: justify;\">On s’est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service. Mais la liste des professions en voie de disparition ne cesse de s’allonger. Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple.</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-bold\">C</span><span>omme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine. D’ailleurs, toutes les entreprises concernées l’ont bien compris : pas de suppression de postes, mais des redéploiements avec élargissement des compétences.</span></p></div>",
+      "images": [
+        "media/serie-11/q31.png"
+      ],
+      "question": "Quel obstacle rencontre l’automatisation des services ?",
+      "options": {
+        "A": "Les coûts élevés des investissements.",
+        "B": "Les faibles qualifications des employés.",
+        "C": "Les réticences émises par la clientèle.",
+        "D": "Les spécificités de certains métiers."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que la logique d’automatisation « se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine ». L’obstacle est donc la réticence de la clientèle face à la disparition du contact humain.",
+      "justificationQuotes": [
+        "Comme l’analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d’une présence humaine."
+      ],
+      "source": {
+        "questionId": 21131,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a4e7097f75787a648ddbaacbc1953433bdf1f5fae222733c591e6d24e3f7d74e.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. En nombre sans cesse croissant - notamment depuis que les collectivités territoriales (régions, départements...) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication - les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Cette année encore, les adeptes de la culture ne savent plus où donner de la tête et du porte-monnaie. En nombre sans cesse croissant - notamment depuis que les collectivités territoriales (régions, départements...) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication - les festivals de musique foisonnent et les indicateurs sont au beau fixe, avec des rendez-vous emblématiques comme les Francofolies de La Rochelle et les Vieilles Charrues. L’année dernière, ils assuraient avoir battu des records de fréquentation.</p></div>",
+      "images": [
+        "media/serie-11/q32.png"
+      ],
+      "question": "Dans cet article, qu’apprend-on sur les festivals ?",
+      "options": {
+        "A": "D’anciens artistes ont l’occasion de monter sur scène.",
+        "B": "Les financements publics contribuent à leur expansion.",
+        "C": "Les organisateurs s’adaptent aux nouvelles tendances.",
+        "D": "Les tarifs proposés dépendent de la programmation."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que les festivals sont « en nombre sans cesse croissant », notamment depuis que les collectivités territoriales ont compris l’intérêt d’y investir en communication. Cela montre que les financements publics participent à leur développement. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "En nombre sans cesse croissant - notamment depuis que les collectivités territoriales (régions, départements...) ont compris le parti qu’elles pouvaient tirer de leur investissement en matière de communication - les festivals de musique foisonnent"
+      ],
+      "source": {
+        "questionId": 21132,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1b0fd35096bcd4b50d0922f7fcd97041138eeeb624eefb5df01ae79983aab241.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de Serre (GES) évité et des permis d’émission négociables.\nLe crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer », car un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions.",
+      "textHtml": "<div class=\"space-y-3 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Des taxes «&nbsp;vertes&nbsp;» ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de Serre (GES) évité et des permis d’émission négociables.</p><p style=\"text-align: justify;\">Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de «&nbsp;permis à polluer&nbsp;», car un pays riche pourrait «&nbsp;acheter&nbsp;» le droit de polluer à un autre ayant réellement réduit ses émissions.</p></div>",
+      "images": [
+        "media/serie-11/q33.png"
+      ],
+      "question": "Quel est le paradoxe de la taxe carbone ?",
+      "options": {
+        "A": "Elle concerne uniquement les économies fortes.",
+        "B": "Elle freine l’utilisation de ressources renouvelables.",
+        "C": "Elle permet le dépassement des normes édictées.",
+        "D": "Elle ralentit le progrès dans les États émergents."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que grâce aux crédits carbone, un pays qui ne respecte pas son objectif de réduction peut en acheter à un autre. C’est pourquoi ce système est qualifié de « permis à polluer ». Le paradoxe est donc qu’il permet de dépasser les normes fixées tout en restant dans le système prévu.",
+      "justificationQuotes": [
+        "Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif.",
+        "Ce système a été parfois qualifié de « permis à polluer », car un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions."
+      ],
+      "source": {
+        "questionId": 21133,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4a44f900ee60e57300aaa1f26e77dd302fd185743e72a82eb526b9e36ebc57a4.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La démocratie semble, dans son principe, une façon séduisante d’organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l’intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s’enracine au plus profond des « passions du cœur de l’homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd’hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d’une histoire qui dépend avant tout des peuples qui l’écrivent.</p>",
+      "images": [
+        "media/serie-11/q34.png"
+      ],
+      "question": "Quelle est l’idée principale de cet article ?",
+      "options": {
+        "A": "L’idée de démocratie est aujourd’hui plus controversée qu’avant.",
+        "B": "La démocratie est affaiblie par la diversité de ses formes.",
+        "C": "La mise en place de la démocratie résulte d’un long processus.",
+        "D": "Les fondements théoriques de la démocratie sont utopiques."
+      },
+      "correct": "C",
+      "explanation": "Le texte insiste surtout sur le fait que la démocratie s’est construite progressivement : « beaucoup d’approximations et d’échecs » ont été nécessaires avant d’aboutir aux démocraties actuelles. Il souligne aussi sa capacité d’évolution et de transformation. L’option C est donc la meilleure synthèse de l’idée principale.",
+      "justificationQuotes": [
+        "Un tel apprentissage n’a pas été facile : il a fallu beaucoup d’approximations et d’échecs avant de parvenir aux démocraties actuelles."
+      ],
+      "source": {
+        "questionId": 21134,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c4c183d8c80aad5359d13787741694927d367d51183de91dd3a06e7114a035ca.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Le discours écologique actuel est très factuel, « pratico-pratique », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça. Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie. On emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».\nMais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.",
+      "textHtml": "<div class=\"space-y-4 text-left leading-relaxed\"><p style=\"text-align: justify;\">Le discours écologique actuel est très factuel, <span class=\"font-semibold italic\">« pratico-pratique »</span>, comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça. Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie. On emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».</p><p style=\"text-align: justify;\">Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.</p></div>",
+      "images": [
+        "media/serie-11/q35.png"
+      ],
+      "question": "Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?",
+      "options": {
+        "A": "Il apaise les tensions de la société.",
+        "B": "Il insiste sur le point de vue matériel.",
+        "C": "Il propose des programmes utopiques.",
+        "D": "Il traite les problèmes liés aux sols."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que le discours écologique actuel est « très factuel, pratico-pratique » et qu’il parle surtout des aspects « matériels, pratiques, biologiques ». Cela correspond à l’idée qu’il insiste sur le point de vue matériel.",
+      "justificationQuotes": [
+        "Le discours écologique actuel est très factuel, « pratico-pratique »",
+        "On emploie un langage neutre et rassurant, fait d’« environnement » et de « développement durable ».",
+        "Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques."
+      ],
+      "source": {
+        "questionId": 21135,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c8c1416805d17cdef03a72b83e3961d5083ad4739018e81299077560e63a4bdf.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot « ensemble » est une arme souvent victorieuse. Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent. Pour commencer, cherchons à vous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.\nHubert Reeves",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"text-left font-normal\" style=\"text-align: justify;\">Dans l’intérêt de leurs peuples, les gouvernements doivent répondre à la fois à des enjeux de court et de long terme. Cet exercice est si difficile que l’on peut comprendre qu’une certaine cacophonie règne au niveau politique. Pourtant, face aux périls, le mot «&nbsp;ensemble&nbsp;» est une arme souvent victorieuse. Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent. Pour commencer, cherchons à vous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité.</p><p class=\"text-left font-bold italic\">Hubert Reeves</p></div>",
+      "images": [
+        "media/serie-11/q36.png"
+      ],
+      "question": "Quel point de vue défend l’auteur ?",
+      "options": {
+        "A": "L'écologie est avant tout une affaire d'État.",
+        "B": "La concertation est la clé d'une action réussie.",
+        "C": "Les mesures protectionnistes sont dépassées.",
+        "D": "L'influence des lobbies est à prendre en compte."
+      },
+      "correct": "B",
+      "explanation": "L’auteur insiste sur le fait que « ensemble » est une arme efficace et que les stratégies ont plus de chance de réussir si elles « s’harmonisent ». Il défend donc l’idée que la concertation et l’action collective sont essentielles au succès.",
+      "justificationQuotes": [
+        "Pourtant, face aux périls, le mot « ensemble » est une arme souvent victorieuse.",
+        "Les stratégies de développement durable des pays ont ainsi plus de chance de succès si elles s’harmonisent.",
+        "Pour commencer, cherchons à vous rapprocher entre Européens, pour mener de front transition économique et transition environnementale, afin de mettre un bémol au dérèglement climatique et à la perte de biodiversité."
+      ],
+      "source": {
+        "questionId": 21136,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/29ebe15e64adf14ebe59964d9f6cffbbe1217857612da153b591d556b05c3aef.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Depuis plusieurs années, à la fin de l’année scolaire et universitaire,\nau moment où des centaines de millions de jeunes, du collège à\nl’université, passent des examens et doivent faire des choix pour la\npoursuite de leurs études ou pour leur futur métier, des débats agitent\nle secteur de l’orientation qui est en pleine mutation. Il semble y\navoir un paradoxe entre la pratique d’une orientation précoce qui va\nfiger très tôt les destins socio-professionnels de beaucoup de jeunes\net les discours portés par la Commission européenne et relayés\npar les pouvoirs publics, sur la nécessité d’une éducation et d’une\norientation tout au long de la vie.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Depuis plusieurs années, à la fin de l’année scolaire et universitaire,</p>\n  <p style=\"text-align: justify;\">au moment où des centaines de millions de jeunes, du collège à</p>\n  <p style=\"text-align: justify;\">l’université, passent des examens et doivent faire des choix pour la</p>\n  <p style=\"text-align: justify;\">poursuite de leurs études ou pour leur futur métier, des débats agitent</p>\n  <p style=\"text-align: justify;\">le secteur de l’orientation qui est en pleine mutation. Il semble y</p>\n  <p style=\"text-align: justify;\">avoir un paradoxe entre la pratique d’une orientation précoce qui va</p>\n  <p style=\"text-align: justify;\">figer très tôt les destins socio-professionnels de beaucoup de jeunes</p>\n  <p style=\"text-align: justify;\">et les discours portés par la Commission européenne et relayés</p>\n  <p style=\"text-align: justify;\">par les pouvoirs publics, sur la nécessité d’une éducation et d’une</p>\n  <p style=\"text-align: justify;\">orientation tout au long de la vie.</p>\n</div>",
+      "images": [
+        "media/serie-11/q37.png"
+      ],
+      "question": "Que souligne ce texte ?",
+      "options": {
+        "A": "La Commission européenne est en désaccord avec les autorités.",
+        "B": "Le contenu des programmes universitaires est inadapté à la vie active.",
+        "C": "Le discours sur la formation continue s’oppose à la réalité observée.",
+        "D": "L’obtention de diplômes cesse d’assurer l’avenir professionnel des jeunes."
+      },
+      "correct": "C",
+      "explanation": "Le texte met en évidence un « paradoxe » entre une orientation précoce qui fixe très tôt les destins des jeunes et les discours officiels en faveur d’une orientation tout au long de la vie. Cela correspond à l’idée que le discours sur la formation continue s’oppose à la réalité observée.",
+      "justificationQuotes": [
+        "Il semble y avoir un paradoxe entre la pratique d’une orientation précoce qui va figer très tôt les destins socio-professionnels de beaucoup de jeunes et les discours portés par la Commission européenne et relayés par les pouvoirs publics, sur la nécessité d’une éducation et d’une orientation tout au long de la vie."
+      ],
+      "source": {
+        "questionId": 21137,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/772d553c3bcd6831a281dd15c8979e8c7a762422d897fff32ffc5cd7fdd65085.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Le recul est considérable : les accidents de travail ont diminué de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels, du bâtiment et des travaux publics. Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser avec une hausse de 5 % en 2009. Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques à répétition.",
+      "textHtml": "<div class=\"space-y-3 text-left font-normal\"><p style=\"text-align: justify;\">Le recul est considérable : les accidents de travail ont diminué de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels, du bâtiment et des travaux publics. Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser avec une hausse de 5 % en 2009. Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques à répétition.</p></div>",
+      "images": [
+        "media/serie-11/q38.png"
+      ],
+      "question": "Qu’apprend-on sur les accidents du travail ?",
+      "options": {
+        "A": "Ils ont une influence très préoccupante sur l’économie.",
+        "B": "Ils se produisent dans les entreprises industrielles.",
+        "C": "Ils sont remplacés par des pathologies professionnelles.",
+        "D": "Ils sont source de traumatismes musculaires graves."
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21138,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/089d86b8ea6b6740ff6de4a3a8ddf8bccd471ae3fb659c3037ebf3fd7c96142b.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "NOVECENTO D’Alessandro Baricco\nDécouvrez la vie de Lemon Novecento, un pianiste extraordinaire abandonné à sa naissance sur un paquebot qui fait la liaison entre l’Europe et l’Amérique. Il passera son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique, sans trouver le courage de descendre à terre. Porté par l’écriture riche, fluide et musicale du texte de Baricco, le comédien principal nous entraîne avec une étonnante facilité dans un extraordinaire voyage où résonnent les notes de jazz. (...)",
+      "textHtml": "<div class=\"pt-16\">\n  <h1 class=\"font-bold mb-2\" style=\"text-align: justify;\">NOVECENTO&nbsp;<span style=\"font-style: italic; font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">D’Alessandro Baricco</span></h1>\n  <div class=\"space-y-4 font-normal text-left leading-relaxed\">\n    <p style=\"text-align: justify;\">Découvrez la vie de Lemon Novecento, un pianiste extraordinaire abandonné à sa naissance sur un paquebot qui fait la liaison entre l’Europe et l’Amérique. Il passera&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">son existence à jouer pour les voyageurs, se nourrissant de leurs récits et de sa musique, sans trouver le courage de descendre à terre. Porté par l’écriture riche, fluide&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et musicale du texte de Baricco, le comédien principal nous entraîne avec une étonnante facilité dans un extraordinaire voyage où résonnent les notes de jazz. (...)</span></p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-11/q39.png"
+      ],
+      "question": "Quelle est, selon le texte, la qualité principale de ce spectacle ?",
+      "options": {
+        "A": "L’aisance de l’acteur qui tient le rôle principal.",
+        "B": "La finesse de l’humour présente dans la pièce.",
+        "C": "Le mystère qui entoure le personnage.",
+        "D": "Le talent de l’ensemble des musiciens."
+      },
+      "correct": "A",
+      "explanation": "Le texte souligne que « le comédien principal nous entraîne avec une étonnante facilité », ce qui met en avant l’aisance de l’acteur principal. Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [
+        "Porté par l’écriture riche, fluide et musicale du texte de Baricco, le comédien principal nous entraîne avec une étonnante facilité dans un extraordinaire voyage où résonnent les notes de jazz."
+      ],
+      "source": {
+        "questionId": 21139,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6adcf1fc5c225dda206c2f83f64274c1bd8d96327e8a827a20e24eba4efb7a14.png"
+      }
+    }
+  ]
+}

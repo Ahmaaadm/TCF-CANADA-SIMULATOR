@@ -1,0 +1,944 @@
+{
+  "id": "serie-33",
+  "number": 33,
+  "title": "Série 33",
+  "sourceSlug": "comprehension-ecrite-test-33",
+  "sourceSeriesId": 681,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:40:17.441Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "500 euros/mois : location\ndeux pièces, cuisine, vue\nsur mer.",
+      "textHtml": "<p class=\"font-bold italic text-left leading-tight space-y-0\">\n  <span class=\"block mb-6\">500 euros/mois&nbsp;: location</span>\n  <span class=\"block mb-6\">deux pièces, cuisine, vue</span>\n  <span class=\"block\">sur mer.</span>\n</p>",
+      "images": [],
+      "question": "Que présente cette annonce ?",
+      "options": {
+        "A": "Un appartement.",
+        "B": "Un restaurant.",
+        "C": "Un voyage.",
+        "D": "Une voiture."
+      },
+      "correct": "A",
+      "explanation": "L’annonce indique « 500 euros/mois : location, deux pièces, cuisine, vue sur mer », ce qui décrit un logement à louer. Il s’agit donc d’un appartement.",
+      "justificationQuotes": [
+        "500 euros/mois : location deux pièces, cuisine, vue sur mer."
+      ],
+      "source": {
+        "questionId": 22700,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/05645d85c993b2f78d55967400c07cf924c012217b7b6bd5caed2e899f31c0b8.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Marie,\nAppelez l'agence de voyage et prenez\nune place pour le directeur sur le vol\nParis-Marseille de demain, SVP.\nLe n° de l'agence : 01 22 35 53 46\nMerci.\nA. Delmont",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-semibold italic\">Marie,</p>\n  <p>Appelez l'agence de voyage et prenez</p>\n  <p>une place pour le directeur sur le vol</p>\n  <p>Paris-Marseille de demain, SVP.</p>\n  <p>Le n° de l'agence&nbsp;: <span class=\"font-semibold italic\"><span style=\"white-space:nowrap\">01 22 35 53 46</span></span></p>\n  <p>Merci.</p>\n  <p class=\"font-semibold italic\">A. Delmont</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que Marie doit faire ?",
+      "options": {
+        "A": "Acheter un billet d'avion.",
+        "B": "Aller à Marseille.",
+        "C": "Prendre un rendez-vous.",
+        "D": "Téléphoner à un collègue."
+      },
+      "correct": "A",
+      "explanation": "Le message demande à Marie d'appeler l'agence de voyage et de prendre une place pour le directeur sur le vol Paris-Marseille de demain. Cela correspond à acheter/réserver un billet d'avion. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Appelez l'agence de voyage et prenez une place pour le directeur sur le vol Paris-Marseille de demain, SVP."
+      ],
+      "source": {
+        "questionId": 22701,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9133d5c42a0b279c6d7d044f981911be06c2ea7a46145e91f0a6503a9da448f4.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "VENEZ APPRENDRE LE FRANÇAIS À PARIS !\nClaude, votre professeur, vous accueille dans son confortable appartement à Montmartre. Au programme : des leçons de français, de bons repas et des activités pour mieux connaître la culture française.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"text-center font-semibold italic\">VENEZ APPRENDRE LE FRANÇAIS À PARIS !</p><p style=\"text-align: justify;\">Claude, votre professeur, vous accueille dans son confortable appartement à Montmartre. Au programme&nbsp;: des leçons de français, de bons repas et des activités pour mieux connaître la culture française.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette annonce propose ?",
+      "options": {
+        "A": "Un cours de langue.",
+        "B": "Un logement à louer.",
+        "C": "Une sortie au restaurant.",
+        "D": "Une visite touristique."
+      },
+      "correct": "A",
+      "explanation": "L’annonce dit clairement : « Venez apprendre le français à Paris ! » et mentionne « des leçons de français ». Elle propose donc un cours de langue. Les repas et activités sont complémentaires, mais ce n’est pas l’objet principal.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22702,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dca3ddf49c5d70b5a7dd58ad45d292d680f3fe4bcdedaaa4561d436267342617.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous souhaitez améliorer votre niveau\nen langue étrangère ?\nLe Conseil de l'Europe offre à ses salariés des formations dans les langues des pays de l'Union européenne. Inscrivez-vous dès maintenant pour les cours d'italien et d'allemand.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold italic\">Vous souhaitez améliorer votre niveau<br>en langue étrangère ?</p><p style=\"text-align: justify;\">Le Conseil de l'Europe offre à ses salariés des formations dans les langues des pays de l'Union européenne. Inscrivez-vous dès maintenant pour les cours d'italien et d'allemand.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que le Conseil de l'Europe propose à ses employés ?",
+      "options": {
+        "A": "Des cours gratuits.",
+        "B": "Des postes à l’étranger.",
+        "C": "Des stages en Italie.",
+        "D": "Des voyages en Europe."
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22703,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b78ff9cc7a4214988d14ff04e0b7ae3e2c1084636f4a8d5def9a2994e11221e2.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "A bord du Tip Top, le plus grand bateau du bassin d'Arcachon, laissez-vous guider pour 2h30 de promenade au gré des vents et des courants marins.\nDépart de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.\nRenseignez-vous la veille.\nPrix : 25 € par personne, 28 passagers maximum par croisière",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">A bord du Tip Top, le plus grand bateau du bassin d'Arcachon, laissez-vous guider pour <span class=\"font-bold italic\">2h30</span> de promenade au gré des vents et des courants marins.</p><p style=\"text-align: justify;\">Départ de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.</p><p style=\"text-align: justify;\">Renseignez-vous la veille.</p><p style=\"text-align: justify;\">Prix&nbsp;: <span class=\"font-bold\">25&nbsp;€</span> par personne, <span class=\"font-bold\">28</span> passagers maximum par croisière</p></div>",
+      "images": [],
+      "question": "Que propose ce document ?",
+      "options": {
+        "A": "La visite d’un bateau.",
+        "B": "Une promenade en mer.",
+        "C": "Une promenade en ville.",
+        "D": "La visite du port d'Arcachon."
+      },
+      "correct": "B",
+      "explanation": "Le document propose « 2h30 de promenade au gré des vents et des courants marins » à bord d’un bateau. Il s’agit donc d’une promenade en mer, et non d’une visite du bateau, de la ville ou du port.",
+      "justificationQuotes": [
+        "A bord du Tip Top, le plus grand bateau du bassin d'Arcachon, laissez-vous guider pour 2h30 de promenade au gré des vents et des courants marins."
+      ],
+      "source": {
+        "questionId": 22704,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/12bf5917d7442a73858962fd3ee59f9ed3d844e496704ec22e5e5bdff409cc02.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature.",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature.</p>",
+      "images": [],
+      "question": "Qu'apprend-on sur le centre de Branféré ?",
+      "options": {
+        "A": "Il accueille les élèves et leurs parents",
+        "B": "Il est ouvert seulement au printemps",
+        "C": "Il est réservé aux écoles de Bretagne",
+        "D": "Il informe les enfants sur la nature"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que « des classes du primaire y sont invitées » et que « les élèves y apprennent [...] à connaître et respecter la nature ». Donc le centre informe/éduque les enfants sur la nature. Les autres options ajoutent des éléments non mentionnés ou faux.",
+      "justificationQuotes": [
+        "Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature."
+      ],
+      "source": {
+        "questionId": 22705,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/23f33d020392250f5010601792783c5493bd0cf9b25d682ee1c2dba966cf7696.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Cher Monsieur Damier,\nNous avons le plaisir de vous annoncer que vous êtes l'heureux gagnant de notre grand jeu de l'été.\nVous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d'automne ont déjà commencé !\nBien cordialement,\nSolange Lafert (relations clients).",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Cher Monsieur Damier,</p><p style=\"text-align: justify;\">Nous avons le plaisir de vous annoncer que vous êtes l'heureux gagnant de notre grand jeu de l'été.</p><p style=\"text-align: justify;\">Vous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d'automne ont déjà commencé&nbsp;!</p><p>Bien cordialement,</p><p class=\"font-semibold italic\">Solange Lafert (relations clients).</p></div>",
+      "images": [],
+      "question": "Que va recevoir Monsieur Damier ?",
+      "options": {
+        "A": "Un cadeau.",
+        "B": "Une lettre.",
+        "C": "Une publicité.",
+        "D": "Une visite."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce à Monsieur Damier qu’il est « le gagnant » d’un jeu et qu’il peut venir chercher « son prix ». Cela correspond à un cadeau. Les autres options ne répondent pas à ce qu’il va recevoir.",
+      "justificationQuotes": [
+        "Vous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d'automne ont déjà commencé !"
+      ],
+      "source": {
+        "questionId": 22706,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/00614ebacfdf044ce55612fa6cec2597fadd6a4396c8ceffdf5958258ab64de7.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "GRAND JEU JARDIMARCHÉ\nVous pensez avoir le plus beau jardin ? Envoyez une photo à grandjeu@jardimarche.com. Trois gagnants recevront un chèque de 500 euros valable dans tous nos magasins.",
+      "textHtml": "<div style=\"background: radial-gradient(ellipse at 32% 42%, #bfdbfe 0%, #3b82f6 58%, #1d4ed8 100%); border-radius: 50%; padding: 4rem 3.5rem;\"><div class=\"space-y-4\"><p class=\"text-center font-semibold italic\">GRAND JEU JARDIMARCHÉ</p><p style=\"text-align: justify;\">Vous pensez avoir le plus beau jardin&nbsp;? Envoyez une photo à <span class=\"font-semibold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">grandjeu@jardimarche.com</span>.</span> Trois gagnants recevront un chèque de <span class=\"font-semibold italic\">500</span> euros valable dans tous nos magasins.</p></div></div>",
+      "images": [],
+      "question": "Que propose Jardimarché ?",
+      "options": {
+        "A": "D'acheter des plantes à bon prix.",
+        "B": "De faire des courses en ligne.",
+        "C": "De participer à un concours.",
+        "D": "De recevoir des outils gratuits."
+      },
+      "correct": "C",
+      "explanation": "Le texte annonce un « GRAND JEU JARDIMARCHÉ » et demande d’envoyer une photo de son jardin pour tenter de gagner un chèque de 500 euros. Il s’agit donc de participer à un concours.",
+      "justificationQuotes": [
+        "Envoyez une photo à grandjeu@jardimarche.com.",
+        "Trois gagnants recevront un chèque de 500 euros valable dans tous nos magasins."
+      ],
+      "source": {
+        "questionId": 22707,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c3584816ce21dadeec25109730e7d5e6d5e8bd5478ad1438dc4e843596c1ba28.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Bonjour Ahmed,\nCe message pour te rappeler la réunion de lundi. Nous commanderons des paniers repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés ?\nMerci d'avance. À lundi,\nPierre",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold italic\">Bonjour Ahmed,</p><p style=\"text-align: justify;\">Ce message pour te rappeler la réunion de lundi. Nous commanderons des paniers repas pour le midi car la séance peut durer longtemps&nbsp;: les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés&nbsp;?</p><p>Merci d'avance. À lundi,</p><p class=\"font-bold italic\">Pierre</p></div>",
+      "images": [],
+      "question": "Que demande Pierre à Ahmed ?",
+      "options": {
+        "A": "D’apporter le déjeuner",
+        "B": "D’avancer le rendez-vous",
+        "C": "De consulter les documents",
+        "D": "De prévenir les collègues."
+      },
+      "correct": "D",
+      "explanation": "Pierre demande à Ahmed « d’en informer les personnes des services concernés ». Cela correspond à l’option D : prévenir les collègues.",
+      "justificationQuotes": [
+        "Peux-tu en informer les personnes des services concernés ?"
+      ],
+      "source": {
+        "questionId": 22708,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a0ac8646ebd0fa6e91638f3a1b77a024b41482132b610b5e7313776c0f06f349.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "À : slira@perso.fr\nObjet : Formation à l'informatique\nMademoiselle Brun,\nNous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que la présentation de vos diplômes est obligatoire.\nCordialement,\nMuriel Simonet",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p><span class=\"font-semibold italic\">À :</span> <span style=\"color:#0ea5e9;text-decoration:underline\">slira@perso.fr</span></p><p><span class=\"font-semibold italic\">Objet :</span> Formation à l'informatique</p><p class=\"font-semibold italic\">Mademoiselle Brun,</p><p style=\"text-align: justify;\">Nous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que la présentation de vos diplômes est obligatoire.</p><p class=\"font-semibold italic\">Cordialement,</p><p class=\"text-right font-semibold italic\">Muriel Simonet</p></div>",
+      "images": [],
+      "question": "Que doit faire mademoiselle Brun ?",
+      "options": {
+        "A": "Apporter des documents.",
+        "B": "Confirmer son inscription.",
+        "C": "Remplir un formulaire.",
+        "D": "Réserver un ordinateur."
+      },
+      "correct": "A",
+      "explanation": "Le message précise que son dossier est déjà enregistré et rappelle que « la présentation de vos diplômes est obligatoire ». Mademoiselle Brun doit donc apporter des documents, en particulier ses diplômes.",
+      "justificationQuotes": [
+        "Nous vous rappelons que la présentation de vos diplômes est obligatoire."
+      ],
+      "source": {
+        "questionId": 22709,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f368162800ae894d1f729f4ea9d54ffbcde4ace530863bd283206560e9407c12.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Chers collègues,\nLa prochaine session du Concours général des lycées\nva se dérouler du mardi 9 mars au mercredi 31 mars.\nJe souhaiterais que vous me donniez les candidatures\nde vos élèves avant les vacances de Noël.\nJe vous remercie de votre collaboration.\nTrès cordialement,\nLe proviseur",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold italic mb-6\">Chers collègues,</p>\n  <p class=\"mb-4\">La prochaine session du Concours général des lycées</p>\n  <p class=\"mb-4\">va se dérouler du mardi 9 mars au mercredi 31 mars.</p>\n  <p class=\"mb-4\">Je souhaiterais que vous me donniez les candidatures</p>\n  <p class=\"mb-4\">de vos élèves avant les vacances de Noël.</p>\n  <p class=\"mb-4\">Je vous remercie de votre collaboration.</p>\n  <p class=\"mb-4\">Très cordialement,</p>\n  <p class=\"font-bold italic\">Le proviseur</p>\n</div>",
+      "images": [],
+      "question": "À qui s'adresse ce message ?",
+      "options": {
+        "A": "Aux élèves qui souhaitent participer aux épreuves.",
+        "B": "Aux personnels qui organiseront les épreuves.",
+        "C": "Aux professeurs qui feront participer leurs élèves.",
+        "D": "Aux enseignants qui surveilleront les épreuves."
+      },
+      "correct": "C",
+      "explanation": "Le message commence par « Chers collègues » et demande « les candidatures de vos élèves », ce qui montre qu’il s’adresse aux enseignants/professeurs concernés par la participation de leurs élèves. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Je souhaiterais que vous me donniez les candidatures de vos élèves avant les vacances de Noël."
+      ],
+      "source": {
+        "questionId": 22710,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/14dabf18d63888d33724b4b350aef3ea60c6d039316a3c9c0b89e0aa70ff2ac7.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Connaître deux langues présente des avantages !\nLa gymnastique mentale du passage d'une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.",
+      "textHtml": "<div style=\"border: 4px solid #000; background: linear-gradient(to right, #dbeafe, #38bdf8, #1e40af); padding: 2.5rem 3.5rem;\"><div class=\"space-y-8\"><p class=\"text-center font-bold italic\">Connaître deux langues présente des avantages !</p><p style=\"text-align: justify;\">La gymnastique mentale du passage d'une langue à une autre est aussi une gymnastique des émotions et du comportement&nbsp;: quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau&nbsp;: elle aide à lutter contre certaines maladies.</p></div></div>",
+      "images": [],
+      "question": "Selon cet article, qu'apporte la pratique de deux langues ?",
+      "options": {
+        "A": "Elle est bonne pour la santé.",
+        "B": "Elle facilite la socialisation.",
+        "C": "Elle développe la mémoire.",
+        "D": "Elle enrichit la personnalité."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’activité mentale liée au bilinguisme est « bénéfique pour le cerveau » et « aide à lutter contre certaines maladies ». Cela correspond à l’idée qu’elle est bonne pour la santé. Les autres options ne sont pas mentionnées clairement.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22711,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1e543a078f1d95b74e801cb500365a45fa120bb2600ba3fcc99a7d2cb49d92c5.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le faire découvrir aux autres. Mon émission consacrée au jazz et au blues existe depuis sept ans ! C'est avant tout une façon d'amener les gens sur son terrain, sur les choses qu'on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d'en savoir plus. Et voilà, j'ai trouvé la radio comme vecteur et j'aime ça, mais je ne suis qu'un simple musicien-animateur.",
+      "textHtml": "<div class=\"italic font-normal text-left\"><p style=\"text-align: justify;\">Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le faire découvrir aux autres. Mon émission consacrée au jazz et au blues existe depuis sept ans&nbsp;! C'est avant tout une façon d'amener les gens sur son terrain, sur les choses qu'on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d'en savoir plus. Et voilà, j'ai trouvé la radio comme vecteur et j'aime ça, mais je ne suis qu'un simple musicien-animateur.</p></div>",
+      "images": [],
+      "question": "Pour quelle raison cet homme fait-il de la radio ?",
+      "options": {
+        "A": "C'est son mode de communication favori.",
+        "B": "Il a entamé une formation de journaliste.",
+        "C": "il peut partager sa passion avec un public.",
+        "D": "Pour répondre aux attentes de son public."
+      },
+      "correct": "C",
+      "explanation": "L’homme explique qu’il fait de la radio pour faire découvrir aux autres ce qu’il aime, en particulier le jazz et le blues, et leur donner envie d’en savoir plus. Cela correspond à l’idée de partager sa passion avec un public.",
+      "justificationQuotes": [
+        "C'est avant tout une façon d'amener les gens sur son terrain, sur les choses qu'on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d'en savoir plus."
+      ],
+      "source": {
+        "questionId": 22712,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/db40858a46bf86e2941ed4717c16adadb77608aea5ffcfbf744fdbd9dd2192d9.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Bonjour Nathalie,\nJ'ai bien reçu votre message téléphonique. Je pense arriver en avance mardi prochain et pouvoir passer dans votre bureau avant 10 heures, si cela vous convient, pour parler du projet de mission de David.\nSinon, je serai également présente dans vos locaux mercredi. Il est absolument nécessaire que nous nous rencontrions avant la fin de la semaine prochaine car je dois récupérer les copies des évaluations du stage qui a eu lieu le mois dernier.\nCordialement,\nHélène.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Bonjour Nathalie,</p><p style=\"text-align: justify;\">J'ai bien reçu votre message téléphonique. Je pense arriver en avance mardi prochain et pouvoir passer dans votre bureau avant 10 heures, si cela vous convient, pour parler du projet de mission de David.</p><p style=\"text-align: justify;\">Sinon, je serai également présente dans vos locaux mercredi. Il est absolument nécessaire que nous nous rencontrions avant la fin de la semaine prochaine car je dois récupérer les copies des évaluations du stage qui a eu lieu le mois dernier.</p><p>Cordialement,</p><p class=\"font-semibold italic\">Hélène.</p></div>",
+      "images": [],
+      "question": "Pourquoi Hélène écrit-elle à Nathalie ?",
+      "options": {
+        "A": "Pour venir lui déposer des documents.",
+        "B": "Pour lui demander l'envoi de documents.",
+        "C": "Pour lui rendre compte du déroulement d'un stage.",
+        "D": "Pour lui proposer des dates de rencontre."
+      },
+      "correct": "D",
+      "explanation": "Hélène écrit pour organiser une rencontre avec Nathalie : elle propose de passer mardi avant 10 heures ou sinon mercredi, car elles doivent se voir avant la fin de la semaine prochaine. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Je pense arriver en avance mardi prochain et pouvoir passer dans votre bureau avant 10 heures, si cela vous convient, pour parler du projet de mission de David.",
+        "Sinon, je serai également présente dans vos locaux mercredi."
+      ],
+      "source": {
+        "questionId": 22713,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/de812aed5022ede0522e01727988aab93b05826f553f0e6983fd42a132b22f7c.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Madame,\nJe suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. J'aimerais faire un stage dans votre maison d'édition afin de mieux connaître ce domaine professionnel. J'ai déjà plusieurs expériences comme libraire dans mon pays d'origine, la Norvège. Je suis responsable, dynamique et motivé.\nDans l'attente d'une réponse de votre part, veuillez accepter, Madame, l'expression de mes sincères salutations.\nJörg Hans.",
+      "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-semibold italic\">Madame,</p><p style=\"text-align: justify;\">Je suis étudiant en français langue étrangère. Je suis passionné par la lecture et les arts. J'aimerais faire un stage dans votre maison d'édition afin de mieux connaître ce domaine professionnel. J'ai déjà plusieurs expériences comme libraire dans mon pays d'origine, la Norvège. Je suis responsable, dynamique et motivé.</p><p style=\"text-align: justify;\">Dans l'attente d'une réponse de votre part, veuillez accepter, Madame, l'expression de mes sincères salutations.</p><p class=\"font-semibold italic\">Jörg Hans.</p></div>",
+      "images": [],
+      "question": "Que souhaite Jörg ?",
+      "options": {
+        "A": "Obtenir un poste chez un libraire",
+        "B": "Se spécialiser dans l'art et la culture.",
+        "C": "S'inscrire à un cours de langue.",
+        "D": "Travailler dans une maison d'édition."
+      },
+      "correct": "D",
+      "explanation": "Jörg écrit : « J’aimerais faire un stage dans votre maison d’édition ». Il souhaite donc travailler, au moins en stage, dans une maison d’édition. La bonne réponse est D.",
+      "justificationQuotes": [
+        "J'aimerais faire un stage dans votre maison d'édition afin de mieux connaître ce domaine professionnel."
+      ],
+      "source": {
+        "questionId": 22714,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fb758516ad5a8255c12e313a3a3da25a1b0f03d04fc9b4bccba52c07d1100439.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Il y a beaucoup d'avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. La qualité de vie, celle des formations dispensées même si elles sont souvent chères, la situation géographique et l'ouverture internationale du pays... Du côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Il y a beaucoup d'avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci. La qualité de vie, celle des formations dispensées même si elles sont souvent chères, la situation géographique et l'ouverture internationale du pays... Du côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.</p>",
+      "images": [],
+      "question": "Quel avantage présente l'enseignement supérieur dans ce pays ?",
+      "options": {
+        "A": "Le choix des matières est vaste.",
+        "B": "Le nombre d'étudiants est limité.",
+        "C": "Le prix des études est peu élevé.",
+        "D": "L'enseignement est d'un bon niveau."
+      },
+      "correct": "D",
+      "explanation": "Le texte cite parmi les avantages « la qualité des formations dispensées », ce qui correspond à un bon niveau d’enseignement. A est faux car toutes les filières ne sont pas représentées, C est faux car les études sont souvent chères, et B n’est pas mentionné.",
+      "justificationQuotes": [
+        "La qualité de vie, celle des formations dispensées même si elles sont souvent chères, la situation géographique et l'ouverture internationale du pays..."
+      ],
+      "source": {
+        "questionId": 22715,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5d1fb91eca116aeef1f637eee29c48c2fec72fcd943feaa2a2348acdaecf7e14.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, une date précoce qui exaspère les commerçants, obligés de solder les vêtements à peine mis en vente. Malgré cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l'année.",
+      "textHtml": "<div style=\"border: 2px solid #1d4ed8; padding: 2rem;\"><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, une date précoce qui exaspère les commerçants, obligés de solder les vêtements à peine mis en vente. Malgré cette polémique, les commerçants acceptent le jeu car ils comptent sur les soldes qui représentent 10% des ventes textiles de l'année.</p></div>",
+      "images": [],
+      "question": "Cette année, les commerçants sont mécontents car les soldes...",
+      "options": {
+        "A": "ne rapportent pas assez d'argent.",
+        "B": "commencent plus tôt que d'habitude.",
+        "C": "n'attirent pas beaucoup de clients.",
+        "D": "sont organisés uniquement à Paris."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la date des soldes est « précoce » et que cela « exaspère les commerçants ». Ils sont donc mécontents parce que les soldes commencent plus tôt que d’habitude.",
+      "justificationQuotes": [
+        "Les soldes démarrent ce mercredi à Paris et dans la moitié des départements, une date précoce qui exaspère les commerçants, obligés de solder les vêtements à peine mis en vente."
+      ],
+      "source": {
+        "questionId": 22716,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7326d35b4b6b61a67836e6a0e2a95689727cd50ab203eef40a9ca46f62b1e018.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Infirmières, boulangers, chauffeurs de taxi : traditionnellement. Ce sont des métiers de la nuit. Aujourd'hui, compétitivité oblige, d'autres travailleurs se joignent à eux : des hommes d'affaires connectés avec l'Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l'industrie. Or, le travail de nuit a un prix. Bien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques : Temps Présent a suivi quatre salariés de la nuit dont la fatigue accumulée perturbe la santé, l'humeur et la vie privée.\nD'après www.tsr.ch",
+      "textHtml": "<div class=\"text-left leading-relaxed space-y-6\"><p style=\"text-align: justify;\"><span class=\"font-semibold italic\">Infirmières, boulangers, chauffeurs de taxi&nbsp;:</span> traditionnellement. Ce sont des métiers de la nuit. Aujourd'hui, compétitivité oblige, d'autres travailleurs se joignent à eux&nbsp;: des hommes d'affaires connectés avec l'Asie à 2 heures du matin, des caissières dans des commerces ouverts après 20 h, des ouvriers dans l'industrie. Or, le travail de nuit a un prix. Bien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques&nbsp;: Temps Présent a suivi quatre salariés de la nuit dont la fatigue accumulée perturbe la santé, l'humeur et la vie privée.</p><p class=\"text-right font-semibold italic\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">www.tsr.ch</span></p></div>",
+      "images": [],
+      "question": "Quel aspect du travail de nuit le documentaire va-t-il présenter ?",
+      "options": {
+        "A": "Les conséquences du travail de nuit sur la santé.",
+        "B": "Les dangers des professions de nuit en ville.",
+        "C": "Les évolutions des métiers habituels de la nuit.",
+        "D": "Les motivations des salariés pour travailler la nuit."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce que le documentaire suit des salariés de nuit dont « la fatigue accumulée perturbe la santé, l'humeur et la vie privée ». Il va donc présenter les conséquences du travail de nuit, notamment sur la santé. L’option A est la plus fidèle au texte.",
+      "justificationQuotes": [
+        "Temps Présent a suivi quatre salariés de la nuit dont la fatigue accumulée perturbe la santé, l'humeur et la vie privée."
+      ],
+      "source": {
+        "questionId": 22717,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9bf6baa4bf884fe9dc3ca0ef968741f79d519b120625eecf3894e4e45c27a38c.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "De : Camping << Les Barques >>\nA : Madame Baril\nObjet : Réservation\nMadame,\nSuite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.\nMerci de confirmer rapidement votre venue.\nJe vous rappelle que les réservations se font uniquement par Internet.\nCordialement,\nLa direction du camping << Les Barques >>",
+      "textHtml": "<div class=\"space-y-3 text-left\"><p><span class=\"font-bold italic\">De</span>&nbsp;: Camping &lt;&lt; Les Barques &gt;&gt;</p><p><span class=\"font-bold\">A</span>&nbsp;: Madame Baril</p><p><span class=\"font-bold italic\">Objet</span>&nbsp;: Réservation</p><p>Madame,</p><p>Suite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.</p><p>Merci de confirmer rapidement votre venue.</p><p>Je vous rappelle que les réservations se font uniquement par Internet.</p><p>Cordialement,</p><p class=\"font-bold italic\">La direction du camping &lt;&lt; Les Barques &gt;&gt;</p></div>",
+      "images": [],
+      "question": "Que doit faire madame Baril ?",
+      "options": {
+        "A": "Envoyer un courriel.",
+        "B": "Payer sa réservation.",
+        "C": "Refaire une demande.",
+        "D": "Téléphoner à la direction."
+      },
+      "correct": "A",
+      "explanation": "Le message demande à Madame Baril de confirmer rapidement sa venue et précise que les réservations se font uniquement par Internet. Parmi les options, « Envoyer un courriel » est la seule qui correspond à une confirmation/réservation en ligne.",
+      "justificationQuotes": [
+        "Merci de confirmer rapidement votre venue.",
+        "Je vous rappelle que les réservations se font uniquement par Internet."
+      ],
+      "source": {
+        "questionId": 22718,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/261322ede243499a17b34a890037d3d60bb578143e92776616e6293b40d82640.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "MATCH SÈTE - TOURS\nMercredi 12 novembre\n. Achat des billets aux points de vente habituels :\n15 €\n. Réduction pour les étudiants et les détenteurs\nde carte <<Famille nombreuse>>.\n. Vente aux guichets du stade, le soir même : 20 €.",
+      "textHtml": "<div class=\"text-center mb-8\"><p class=\"font-semibold italic\">MATCH SÈTE - TOURS</p></div><div class=\"space-y-6 text-left\"><p>Mercredi 12 novembre</p><div class=\"space-y-4\"><p>. Achat des billets aux points de vente habituels&nbsp;:</p><p class=\"font-semibold italic\">15&nbsp;€</p></div><div class=\"space-y-4\"><p>. Réduction pour les étudiants et les détenteurs</p><p>de carte &lt;&lt;Famille nombreuse&gt;&gt;.</p></div><div class=\"space-y-4\"><p>. Vente aux guichets du stade, le soir même&nbsp;: <span class=\"font-semibold\">20&nbsp;€.</span></p></div></div>",
+      "images": [],
+      "question": "À quelle condition l'acheteur a-t-il un meilleur prix ?",
+      "options": {
+        "A": "En achetant les billets à l'avance.",
+        "B": "En choisissant des places pour quatre matchs",
+        "C": "En prenant des billets pour un groupe",
+        "D": "En présentant une carte de club de sport"
+      },
+      "correct": "A",
+      "explanation": "Le texte indique que les billets coûtent 15 € aux points de vente habituels, contre 20 € aux guichets du stade le soir même. Donc le meilleur prix est obtenu en achetant les billets à l’avance. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        ". Achat des billets aux points de vente habituels : 15 €",
+        ". Vente aux guichets du stade, le soir même : 20 €."
+      ],
+      "source": {
+        "questionId": 22719,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d349b343b1c5436857911fc13583b843c25ab5240acdfe1e54e7e50a2172272c.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Rendez-vous majeur de la scène numérique française, Les Rencontres de la Pyramide vous présentent une création révolutionnaire ! Cette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur : exposition dans notre salle métamorphosée pour l'occasion, lancement d'un jeu multimédia grandeur nature dans la ville, spectacle de cirque 3D, rencontres avec les artistes, ateliers innovants...",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Rendez-vous majeur de la scène numérique française, Les Rencontres de la Pyramide vous présentent une création révolutionnaire&nbsp;! Cette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur&nbsp;: exposition dans notre salle métamorphosée pour l'occasion, lancement d'un jeu multimédia grandeur nature dans la ville, spectacle de cirque 3D, rencontres avec les artistes, ateliers innovants...</p>",
+      "images": [],
+      "question": "Qu'annonce cette publicité ?",
+      "options": {
+        "A": "L'organisation d'un événement culturel.",
+        "B": "L'ouverture d'une salle de cinéma.",
+        "C": "La construction d'un musée futuriste.",
+        "D": "La sortie d'un nouveau jeu vidéo."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce « Les Rencontres de la Pyramide » avec une exposition, un jeu multimédia, un spectacle de cirque 3D, des rencontres avec des artistes et des ateliers. Il s’agit donc de l’organisation d’un événement culturel.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22720,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/867912da80aeeee47abb04c0b75216e74b55f00729f511c74a0c215b72732ce2.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer 700 km de nouvelles pistes cyclables à Paris d'ici 2020, elle n'entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d'alarme, car le projet municipal met en péril la capacité d'intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. Sans nier l'intérêt certain d'une piste cyclable, il estime que restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira à des phénomènes de congestion inquiétants en cas d'urgence.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">La voie est libre pour la maire de Paris, mais pas sans embûches. Décidée à déployer <span class=\"font-bold italic\">700 km</span> de nouvelles pistes cyclables à Paris d'ici <span class=\"font-bold\">2020</span>, elle n'entend pas laisser le préfet de police lui mettre des bâtons dans les roues. Or, le préfet tire la sonnette d'alarme, car le projet municipal met en péril la capacité d'intervention de ses services en cas de crise majeure dans certains secteurs de la capitale. Sans nier l'intérêt certain d'une piste cyclable, il estime que restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira à des phénomènes de congestion inquiétants en cas d'urgence.</p></div>",
+      "images": [],
+      "question": "Que reproche le préfet de police au projet de la maire de Paris ?",
+      "options": {
+        "A": "Il néglige les commerces dans les rues piétonnes",
+        "B": "Il rend difficile l’accès aux secteurs touristiques",
+        "C": "Il répond peu aux besoins en pistes cyclables des habitants",
+        "D": "Il risque d'entraver la circulation des véhicules de secours."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que le préfet estime que la réduction de la circulation automobile à une seule file peut provoquer des congestions inquiétantes en cas d’urgence et mettre en péril la capacité d’intervention de ses services. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Or, le préfet tire la sonnette d'alarme, car le projet municipal met en péril la capacité d'intervention de ses services en cas de crise majeure dans certains secteurs de la capitale."
+      ],
+      "source": {
+        "questionId": 22721,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0183ea19cbc5e4b6095c3d255840ed06f482e739647e97e7b83985c530bb8f47.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "La crèche Tanger a rouvert ses portes\nAprès un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans. Elle a été complètement réaménagée et ses capacités d'accueil augmentées. Elle reçoit à présent 52 enfants. Un passage permet aux <<grands >> d'accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"text-center font-semibold italic\">La crèche Tanger a rouvert ses portes</p><p class=\"text-left\" style=\"text-align: justify;\">Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de <span class=\"font-semibold italic\">3 mois à 3 ans</span>. Elle a été complètement réaménagée et ses capacités d'accueil augmentées. Elle reçoit à présent <span class=\"font-semibold italic\">52 enfants.</span> Un passage permet aux &lt;&lt;grands &gt;&gt; d'accéder directement au jardin dont le revêtement au sol a été changé. Les enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.</p></div>",
+      "images": [],
+      "question": "Pourquoi la crèche était-elle en travaux ?",
+      "options": {
+        "A": "Pour accueillir des enfants plus âgés.",
+        "B": "Pour améliorer la sécurité du bâtiment.",
+        "C": "Pour multiplier les activités artistiques.",
+        "D": "Pour proposer davantage de places."
+      },
+      "correct": "D",
+      "explanation": "Le texte indique que la crèche a été « complètement réaménagée » et que « ses capacités d'accueil [ont été] augmentées ». Cela correspond à l’idée de proposer davantage de places. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Elle a été complètement réaménagée et ses capacités d'accueil augmentées."
+      ],
+      "source": {
+        "questionId": 22722,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/72f4cbeba8a015fd69531a41ef968c60ad7ce81b4e738b086a7d90a674723bb5.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans sa lutte constante contre l'analphabétisme, l'association Au Cœur des Mots innove cette année en mettant sur pied son centre de livres d'occasion à emprunter : La Bouquinerie. Cet espace réunira des livres de seconde main, dons de particuliers ou d'institutions.\nEn plus d'être un loisir merveilleux, la lecture est à la base de tous les apprentissages et il est important de communiquer ce plaisir au plus grand nombre de personnes possible. La Bouquinerie permettra donc de promouvoir la lecture et de la rendre accessible à tous.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Dans sa lutte constante contre l'analphabétisme, l'association Au Cœur des Mots innove cette année en mettant sur pied son centre de livres d'occasion à emprunter&nbsp;: La Bouquinerie. Cet espace réunira des livres de seconde main, dons de particuliers ou d'institutions.</p><p style=\"text-align: justify;\">En plus d'être un loisir merveilleux, la lecture est à la base de tous les apprentissages et il est important de communiquer ce plaisir au plus grand nombre de personnes possible. La Bouquinerie permettra donc de promouvoir la lecture et de la rendre accessible à tous.</p></div>",
+      "images": [],
+      "question": "Quel est le projet de l'association Au Cœur des Mots ?",
+      "options": {
+        "A": "Animer des lectures publiques.",
+        "B": "Faire la promotion d'un club de lecteurs.",
+        "C": "Ouvrir une bibliothèque pour tous.",
+        "D": "Publier une méthode pour apprendre à lire."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que l’association « met sur pied son centre de livres d’occasion à emprunter : La Bouquinerie » afin de promouvoir la lecture et la rendre accessible à tous. Cela correspond à l’idée d’ouvrir une bibliothèque pour tous.",
+      "justificationQuotes": [
+        "La Bouquinerie permettra donc de promouvoir la lecture et de la rendre accessible à tous."
+      ],
+      "source": {
+        "questionId": 22723,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/392d5bdbf611b8dd2652055420b16a26da4931099e87534076c773be400ac3d7.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d'écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué d'histoires d'une trentaine d'expatriés et d'autant de destins et de trajectoires.\nLes auteurs sont allés chercher des personnages tous très différents mais toujours touchants et sincères en racontant leurs parcours : lointains — l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C'est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d'esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicatives.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Sandrine Mercier et Michel Fonovich ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d'écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué d'histoires d'une trentaine d'expatriés et d'autant de destins et de trajectoires.</p>\n  <p style=\"text-align: justify;\">Les auteurs sont allés chercher des personnages tous très différents mais toujours touchants et sincères en racontant leurs parcours : lointains — l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... C'est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d'esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicatives.</p>\n</div>",
+      "images": [],
+      "question": "D'après l'auteur de cet article, quelle est la particularité de cet ouvrage ?",
+      "options": {
+        "A": "L'originalité des pays visités.",
+        "B": "La description des habitudes quotidiennes.",
+        "C": "La diversité des portraits présentés.",
+        "D": "Les qualités littéraires des écrivains."
+      },
+      "correct": "C",
+      "explanation": "La particularité mise en avant est que le livre rassemble « une trentaine d’expatriés » avec « autant de destins et de trajectoires » et des « personnages tous très différents ». Cela correspond à la diversité des portraits présentés.",
+      "justificationQuotes": [
+        "Les auteurs sont allés chercher des personnages tous très différents mais toujours touchants et sincères en racontant leurs parcours : lointains — l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres..."
+      ],
+      "source": {
+        "questionId": 22724,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/af0a20be38ad1f1bf339bfd8d6cd653f77a2c8485cb50f9375f295e86ba9fcf0.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans l'ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages. « En coupant l'herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu'une fois par an, c'est bon pour l'écosystème et ça permet l'intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.\nSeul inconvénient, le résultat est nettement moins esthétique. « Au début, c'était mal compris car les gens pensaient que c'était sale, reconnaît l'élue. Mais aujourd'hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Dans l'ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages. «&nbsp;En coupant l'herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu'une fois par an, c'est bon pour l'écosystème et ça permet l'intégration de nouvelles espèces&nbsp;», explique la conseillère municipale en charge des espaces verts.</p><p style=\"text-align: justify;\">Seul inconvénient, le résultat est nettement moins esthétique. «&nbsp;Au début, c'était mal compris car les gens pensaient que c'était sale, reconnaît l'élue. Mais aujourd'hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers&nbsp;».</p></div>",
+      "images": [],
+      "question": "Pourquoi les gens écrivaient-ils à la conseillère municipale à propos des espaces verts ?",
+      "options": {
+        "A": "Pour demander une diminution des frais.",
+        "B": "Pour dénoncer le manque d'entretien.",
+        "C": "Pour exiger plus de variété de plantes.",
+        "D": "Pour réclamer l'ouverture d'autres parcs."
+      },
+      "correct": "B",
+      "explanation": "Les habitants écrivaient parce qu’au début, les prairies urbaines « étaient mal comprises » et les gens pensaient que « c’était sale », donc qu’il y avait un manque d’entretien. La bonne réponse est B.",
+      "justificationQuotes": [
+        "« Au début, c'était mal compris car les gens pensaient que c'était sale, reconnaît l'élue."
+      ],
+      "source": {
+        "questionId": 22725,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2b8506f1e575ffc853a6590f795244026b2a78021c7334b14dae057433bb877d.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "D'abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l'interprétation savoureuse de la distribution. S'il manque parfois de rythme et s'il a un peu vieilli, ce film n'en demeure pas moins réussi dans sa capacité à savoir capter l'esprit bohème et bon enfant des échanges Erasmus ! Après, ça n'est bien sûr pas le chef-d'œuvre de l'année, mais il est tellement rare aujourd'hui de voir un film français proposer quelque chose d'assez original et drôle sans se départir d'une certaine simplicité et d'une réelle justesse, qu'on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">D'abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l'interprétation savoureuse de la distribution. S'il manque parfois de rythme et s'il a un peu vieilli, ce film n'en demeure pas moins réussi dans sa capacité à savoir capter l'esprit bohème et bon enfant des échanges Erasmus&nbsp;! Après, ça n'est bien sûr pas le chef-d'œuvre de l'année, mais il est tellement rare aujourd'hui de voir un film français proposer quelque chose d'assez original et drôle sans se départir d'une certaine simplicité et d'une réelle justesse, qu'on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.</p>",
+      "images": [],
+      "question": "Quelle critique négative ce spectateur émet-il sur ce film ?",
+      "options": {
+        "A": "La réalisation de l’œuvre manque de maitrise",
+        "B": "Le film tombe dans les stéréotypes du genre",
+        "C": "Le jeu des comédiens lui semble plutôt médiocre",
+        "D": "Le scénario du film est maladroitement construit"
+      },
+      "correct": "B",
+      "explanation": "Le spectateur évoque des « clichés habituels et gentilets », donc il reproche au film de tomber dans les stéréotypes du genre. En revanche, il apprécie la réalisation et « l’interprétation savoureuse » des acteurs, et ne critique pas explicitement le scénario.",
+      "justificationQuotes": [
+        "D'abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l'interprétation savoureuse de la distribution."
+      ],
+      "source": {
+        "questionId": 22726,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b34777f7c42dc9880dce86ff9d042312c079e3d128aedd8c6528e4523d47e6b0.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France.\nIndustrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l'été. Avec un handicap majeur : l'impossibilité d'embaucher en renfort des artisans gantiers supplémentaires, pour la simple raison qu'il n'en existe pas. L'apprentissage de ces métiers s'effectue forcément en interne puisque la dernière école de ganterie a mis la clé sous la porte.",
+      "textHtml": "<div class=\"text-left leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Depuis des siècles, les gestes sont les mêmes. La précision obligatoire. Et le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France.</p><p style=\"text-align: justify;\">Industrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l'été. Avec un handicap majeur&nbsp;: l'impossibilité d'embaucher en renfort des artisans gantiers supplémentaires, pour la simple raison qu'il n'en existe pas. L'apprentissage de ces métiers s'effectue forcément en interne puisque la dernière école de ganterie a mis la clé sous la porte.</p></div>",
+      "images": [],
+      "question": "Quel est le principal problème que rencontre l'industrie du gant ?",
+      "options": {
+        "A": "La réactivité aux changements de la mode.",
+        "B": "Le recrutement de personnels qualifiés.",
+        "C": "Les formations inadaptées aux besoins.",
+        "D": "Les techniques de production dépassées."
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte souligne « l’impossibilité d’embaucher en renfort des artisans gantiers supplémentaires » parce qu’« il n’en existe pas » et que la dernière école de ganterie a fermé. Le principal problème est donc le recrutement de personnels qualifiés.",
+      "justificationQuotes": [
+        "Avec un handicap majeur : l'impossibilité d'embaucher en renfort des artisans gantiers supplémentaires, pour la simple raison qu'il n'en existe pas."
+      ],
+      "source": {
+        "questionId": 22727,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/47778fbbd2f44c003c54b0169d6f0bf4add30aeab52c4a54750f1365dd79fd3b.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Chère Madame,\nJe vous remercie de votre commande mais votre règlement ne couvre pas totalement le montant de votre achat. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd'hui et je vous demande de me faire parvenir un chèque de 20 euros, à réception.\nBien sincèrement.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold italic\">Chère Madame,</p><p style=\"text-align: justify;\">Je vous remercie de votre commande mais votre règlement ne couvre pas totalement le montant de votre achat. Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd'hui et je vous demande de me faire parvenir un chèque de <span class=\"font-bold italic\">20 euros</span>, à réception.</p><p class=\"font-bold italic\">Bien sincèrement.</p></div>",
+      "images": [],
+      "question": "Quel est l'objet de cette lettre ?",
+      "options": {
+        "A": "Demander à une cliente de payer l’intégralité de sa commande.",
+        "B": "Prévenir une cliente que sa commande sera livrée en retard.",
+        "C": "Confirmer à une cliente que sa commande a bien été expédiée.",
+        "D": "Prévenir une cliente qu’elle devra payer 20 euros de frais d’envoi."
+      },
+      "correct": "A",
+      "explanation": "La lettre indique que le règlement ne couvre pas totalement le montant de l’achat et demande à la cliente d’envoyer un chèque de 20 euros à réception. Il s’agit donc de lui demander de payer la totalité de sa commande, et non des frais d’envoi.",
+      "justificationQuotes": [
+        "Je vous remercie de votre commande mais votre règlement ne couvre pas totalement le montant de votre achat.",
+        "Plutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd'hui et je vous demande de me faire parvenir un chèque de 20 euros, à réception."
+      ],
+      "source": {
+        "questionId": 22728,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5bb1491176a76482ad916c19d9b26235f095425e9dfccf2b1b96018f1b06ace7.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "On s'est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service.\nMais la liste des professions en voie de disparition ne cesse de s'allonger.\nCaissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple.\nComme l'analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d'une présence humaine. D'ailleurs, toutes les entreprises concernées l'ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">On s'est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service.</p><p style=\"text-align: justify;\">Mais la liste des professions en voie de disparition ne cesse de s'allonger.</p><p style=\"text-align: justify;\">Caissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines&nbsp;? Pas si simple.</p><p style=\"text-align: justify;\">Comme l'analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d'une présence humaine. D'ailleurs, toutes les entreprises concernées l'ont bien compris&nbsp;: pas de suppression de postes mais des redéploiements avec élargissement des compétences.</p></div>",
+      "images": [],
+      "question": "Quel obstacle rencontre l'automatisation des services ?",
+      "options": {
+        "A": "Les coûts élevés des investissements.",
+        "B": "Les faibles qualifications des employés.",
+        "C": "Les réticences émises par la clientèle.",
+        "D": "Les spécificités de certains métiers."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que la logique de réduction des frais se heurte à celle des consommateurs, qui ont du mal à se passer d’une présence humaine. L’obstacle à l’automatisation est donc la réticence de la clientèle. Réponse C.",
+      "justificationQuotes": [
+        "la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d'une présence humaine."
+      ],
+      "source": {
+        "questionId": 22729,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dfee3998d768e4e8feae315b99d6ac6924770877765e311be4ea3b704c09fa82.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "De : pascale@radioair.fr\nObjet : Remerciements\nChers tous,\nAmis, techniciens, auditeurs, animateurs, président de notre radio,\nvous qui avez toujours été là pour Des Airs, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois sur les ondes à l'occasion de la 200e : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.\nQuel bonheur de vous avoir eus tous autour de moi samedi !\nMerci encore,\nPascale.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p style=\"text-align: justify;\"><span class=\"font-normal\">De :</span> <span class=\"font-bold italic\">pascale@radioair.fr</span></p>\n  <p style=\"text-align: justify;\"><span class=\"font-normal\">Objet :</span> <span class=\"font-bold italic\">Remerciements</span></p>\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Chers tous,</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Amis, techniciens, auditeurs, animateurs, président de notre radio,</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">vous qui avez toujours été là pour Des Airs, je voulais vous dire un très grand merci ! Je le répéterai le 1er juillet pour la dernière fois sur les ondes à l'occasion de la 200e : notre radio a été pour moi un merveilleux espace de liberté ! Laissez-moi remercier encore notre président qui continue à la faire vivre.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Quel bonheur de vous avoir eus tous autour de moi samedi !</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Merci encore,</p>\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Pascale.</p>\n</div>",
+      "images": [],
+      "question": "Qu'ont-ils tous fêté samedi ?",
+      "options": {
+        "A": "L'anniversaire d'une radio.",
+        "B": "La 200e édition d'une émission.",
+        "C": "Le départ d'une animatrice.",
+        "D": "Le travail d'un directeur."
+      },
+      "correct": "C",
+      "explanation": "Voici l'analyse des indices présents dans le message de Marc :\r\n\r\nL'événement mentionné : Marc écrit qu'il s'exprimera « le 1er juillet pour la dernière fois sur les ondes à l’occasion de la 200e ».\r\n\r\nLe timing : Il remercie tout le monde pour le « bonheur de vous avoir eus tous autour de moi samedi ». Samedi correspond donc à la fête célébrant cet événement marquant (la 200e émission).\r\n\r\nLe contexte : Le titre de l'émission est probablement \"Des Airs\", et Marc semble en être l'animateur principal qui s'apprête à partir.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22730,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/57a9db86218e2275d06daf67d5c46866dbb85900fb62a6abadf667c45b9365d0.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Les séances de matinée, au cinéma, me comblaient. Elles me donnaient le courage d'affronter la curiosité des uns et des autres. Elles ne m'éloignaient pas longtemps de mes enfants. Je m'asseyais à ma place, avec de moins en moins de gêne, au fil des mois. Le cinéma, quel dérivatif puissant à l'angoisse ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. J'oubliais mes tourments en partageant ceux d'autrui. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine.\nMariama Bâ, Une si longue lettre",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\">Les séances de matinée, au cinéma, me comblaient. Elles me donnaient le courage d'affronter la curiosité des uns et des autres. Elles ne m'éloignaient pas longtemps de mes enfants. Je m'asseyais à ma place, avec de moins en moins de gêne, au fil des mois. Le cinéma, quel dérivatif puissant à l'angoisse&nbsp;! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. J'oubliais mes tourments en partageant ceux d'autrui. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine.</p><p class=\"text-right font-semibold italic\">Mariama Bâ, Une si longue lettre</p></div>",
+      "images": [],
+      "question": "Que ressent cette personne quand elle va au cinéma ?",
+      "options": {
+        "A": "Elle éprouve un sentiment d'invulnérabilité.",
+        "B": "Elle s'imagine vivre une vie meilleure.",
+        "C": "Elle savoure le bonheur d'avoir une famille.",
+        "D": "Elle s'abstrait un temps de ses soucis."
+      },
+      "correct": "D",
+      "explanation": "La personne dit que le cinéma est un « dérivatif puissant à l’angoisse » et qu’elle « oubliait [ses] tourments ». Cela montre qu’au cinéma, elle s’éloigne momentanément de ses soucis. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "J'oubliais mes tourments en partageant ceux d'autrui."
+      ],
+      "source": {
+        "questionId": 22731,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6ed89e04d750e8507d0ad1a3b822faf05a8556cd29803514439fc148c476d84e.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "La Commission européenne s'était penchée sur la demande d'adhésion à l'Union de l'Islande moins de deux semaines après la requête du pays, preuve qu'il possédait des atouts indéniables. Jusqu'alors, l'Islande avait été peu disposée à entrer dans l'Union. Toutefois, suite à l'effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l'adoption de l'euro un moyen de stabiliser son économie. Pour le président de l'Union, cette volonté d'intégrer l'espace européen renforçait la crédibilité du projet communautaire de l'ancien continent. L'Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">La Commission européenne s'était penchée sur la demande d'adhésion à l'Union de l'Islande moins de deux semaines après la requête du pays, preuve qu'il possédait des atouts indéniables. Jusqu'alors, l'Islande avait été peu disposée à entrer dans l'Union. Toutefois, suite à l'effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l'adoption de l'euro un moyen de stabiliser son économie. Pour le président de l'Union, cette volonté d'intégrer l'espace européen renforçait la crédibilité du projet communautaire de l'ancien continent. L'Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.</p></div>",
+      "images": [],
+      "question": "Selon cet article, pourquoi l'Islande avait-elle souhaité entrer dans l'Union européenne ?",
+      "options": {
+        "A": "Pour bénéficier des aides financières de l’Union",
+        "B": "Pour mieux contrôler ses établissements financiers",
+        "C": "Pour redonner de la valeur à la monnaie nationale",
+        "D": "Pour sortir de la crise que son économie subissait"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que, après l’effondrement des établissements financiers et la chute de la couronne, l’Islande voyait dans l’adhésion à l’Union et l’adoption de l’euro « un moyen de stabiliser son économie ». Cela correspond à l’idée de sortir de la crise économique. Les autres options sont soit trop précises, soit non mentionnées.",
+      "justificationQuotes": [
+        "Toutefois, suite à l'effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l'adoption de l'euro un moyen de stabiliser son économie."
+      ],
+      "source": {
+        "questionId": 22732,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6b49c05745cdb187696c8189d18e650f28ac74b1917b33407dcf7c40d23f5a67.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "La démocratie semble, dans son principe, une façon séduisante d'organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l'intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n'a pas été facile : il a fallu beaucoup d'approximations et d'échecs avant de parvenir aux démocraties actuelles.\nFace aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s'enracine au plus profond des « passions du cœur de l'homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd'hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d'une histoire qui dépend avant tout des peuples qui l'écrivent.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">La démocratie semble, dans son principe, une façon séduisante d'organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l'intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n'a pas été facile : il a fallu beaucoup d'approximations et d'échecs avant de parvenir aux démocraties actuelles.</p><p class=\"text-left font-normal leading-relaxed mt-4\" style=\"text-align: justify;\">Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s'enracine au plus profond des « passions du cœur de l'homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd'hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d'une histoire qui dépend avant tout des peuples qui l'écrivent.</p>",
+      "images": [],
+      "question": "Quelle est l'idée principale de cet article ?",
+      "options": {
+        "A": "L’idée de démocratie est aujourd’hui plus controversée qu’avant.",
+        "B": "La démocratie est affaiblie par la diversité de ses formes.",
+        "C": "La mise en place de la démocratie résulte d’un long processus.",
+        "D": "Les fondements théoriques de la démocratie sont utopiques."
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C. Le texte insiste sur le fait que la démocratie s’est construite progressivement, avec « beaucoup d’approximations et d’échecs », puis qu’elle a su évoluer et se transformer au fil du temps. Les autres options ne correspondent pas à l’idée principale du passage.",
+      "justificationQuotes": [
+        "Un tel apprentissage n'a pas été facile : il a fallu beaucoup d'approximations et d'échecs avant de parvenir aux démocraties actuelles."
+      ],
+      "source": {
+        "questionId": 22733,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a8d2df174ccf198f7f8694dd1671d1aec72d23166efaf6323084b7dc161b0c19.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Il faut se rendre à l'évidence : le << jour >> n'est plus l'unité de temps d'un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les <<news >> des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « <le journal de la veille >» - perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n'y trouver que ce qu'ils savent déjà.",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Il faut se rendre à l'évidence&nbsp;: le <span class=\"font-semibold italic\">&lt;&lt; jour &gt;&gt;</span> n'est plus l'unité de temps d'un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les <span class=\"font-semibold italic\">&lt;&lt;news &gt;&gt;</span> des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme <span class=\"font-semibold italic\">«&nbsp;&lt;le journal de la veille &gt;»</span> - perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n'y trouver que ce qu'ils savent déjà.</p>",
+      "images": [],
+      "question": "Quelle est la position de l'auteur de l'article ?",
+      "options": {
+        "A": "Il conteste la fiabilité des sources d’internet.",
+        "B": "Il critique la surabondance de l'information.",
+        "C": "Il dénonce la médiocrité de la presse écrite.",
+        "D": "II doute de l'intérêt des médias traditionnels."
+      },
+      "correct": "D",
+      "explanation": "L’auteur explique qu’un quotidien papier ne peut plus rivaliser avec la rapidité des médias numériques et qu’il apparaît comme « le journal de la veille ». Il remet donc en question l’intérêt actuel des médias traditionnels. Les autres options ne correspondent pas : il ne parle ni de fiabilité d’internet, ni surtout de surabondance comme critique centrale, ni de médiocrité de la presse écrite.",
+      "justificationQuotes": [
+        "Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « <le journal de la veille >» - perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n'y trouver que ce qu'ils savent déjà."
+      ],
+      "source": {
+        "questionId": 22734,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/14dc9a5f4b1f580d8f9d277bee1c5d3dda61f350755ce624c2c9d3de626c4c0f.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Histoires d'école\nBernard Martin\nLongtemps, l'auteur de ce livre fut un objet de stupeur pour sa famille : incapable d'apprendre l'alphabet, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D'où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d'un. Car ce romancier jubilatoire fut un mauvais élève, terrassé par l'école. Il fut aussi professeur de français, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui ont la science infuse. À tout le monde, donc.",
+      "textHtml": "<div class=\"text-left\"><p class=\"text-center font-semibold italic mb-6\">Histoires d'école</p><p class=\"font-semibold italic mb-6\">Bernard Martin</p><p class=\"leading-relaxed\">Longtemps, l'auteur de ce livre fut un objet de stupeur pour sa famille : incapable d'apprendre l'alphabet, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir. « D'où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d'un. Car ce romancier jubilatoire fut un mauvais élève, terrassé par l'école. Il fut aussi professeur de français, histoire de contredire le destin. Ce récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui ont la science infuse. À tout le monde, donc.</p></div>",
+      "images": [],
+      "question": "Selon l'auteur de cette critique, en quoi ce livre est-il réjouissant ?",
+      "options": {
+        "A": "Il permet d'apprendre à lire et à écrire de façon ludique.",
+        "B": "Il raconte les aventures d'un professeur d'histoire.",
+        "C": "Il ravive l’intérêt des littéraires pour les matières scientifiques.",
+        "D": "Il retrace l'improbable parcours de vie d'un ancien cancre."
+      },
+      "correct": "D",
+      "explanation": "La critique explique que l’auteur du livre était un « mauvais élève », « terrassé par l’école », puis qu’il est devenu professeur de français « histoire de contredire le destin ». Le livre est réjouissant parce qu’il raconte ce parcours surprenant d’un ancien cancre. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Car ce romancier jubilatoire fut un mauvais élève, terrassé par l'école.",
+        "Il fut aussi professeur de français, histoire de contredire le destin."
+      ],
+      "source": {
+        "questionId": 22735,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b6930a6724af13c66deaec75936479863762f0ee1f3532bc066cc21fe3e7b5de.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l'indicible. Le modèle est celle que Kafka rédigea à l'intention de son père et qu'il préféra laisser dans un tiroir tant l'accusation portée était peu amène. Avec L'Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d'autofiction, l'écrivaine se dit fascinée par la réalité, partant à la recherche d'une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d'un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l'indicible. Le modèle est celle que Kafka rédigea à l'intention de son père et qu'il préféra laisser dans un tiroir tant l'accusation portée était peu amène. Avec L'Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d'autofiction, l'écrivaine se dit fascinée par la réalité, partant à la recherche d'une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d'un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.</p>",
+      "images": [],
+      "question": "À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?",
+      "options": {
+        "A": "À s’acquitter d’un engagement moral",
+        "B": "À s’affranchir d’une histoire ancienne",
+        "C": "À se défaire d’un sentiment de culpabilité",
+        "D": "À se justifier d’une action peu glorieuse"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la collection demande aux auteurs de « se libérer d’un vieux tourment ». Pour Annie Ernaux, cela correspond au fait de s’affranchir d’une histoire ancienne liée à la mort de sa sœur cachée par ses parents. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "En demandant à des auteurs de se libérer d'un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié."
+      ],
+      "source": {
+        "questionId": 22736,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8345fe5b3ebfd1eb397f39c6ef451f8699e626fb775031dee90dad00cea3f781.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Qu'est-ce que la « banquise » ? Un amas de glace flottante, un peu comme un glaçon géant. D'ailleurs, ce mot nous fait spontanément penser à un banc de glace. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, l'origine du mot est tout autre.\nEn fait, on devrait plutôt dire « panquise », puisque le mot provient d'une vieille langue scandinave, le norrois, dans laquelle un << pakkis >> est un bloc de glace. Le début du mot appartiendrait à la famille de << paquet >> et le << -is >> final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c'est la proximité du mot français << banc >> qui a prêté à confusion.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\">Qu'est-ce que la <span class=\"font-bold italic\">« banquise »</span> ? Un amas de glace flottante, un peu comme un glaçon géant. D'ailleurs, ce mot nous fait spontanément penser à un banc de glace. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, l'origine du mot est tout autre.</p>\n  <p>En fait, on devrait plutôt dire « panquise », puisque le mot provient d'une vieille langue scandinave, le norrois, dans laquelle un &lt;&lt; pakkis &gt;&gt; est un bloc de glace. Le début du mot appartiendrait à la famille de &lt;&lt; paquet &gt;&gt; et le &lt;&lt; -is &gt;&gt; final signifie <span class=\"font-bold italic\">« glace »</span> dans de nombreuses langues du Nord. Alors bien sûr, c'est la proximité du mot français &lt;&lt; banc &gt;&gt; qui a prêté à confusion.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on dans cet article ?",
+      "options": {
+        "A": "« Banquise » est un bon exemple d'une traduction fidèle.",
+        "B": "Il est facile d'attribuer une étymologie erronée à un mot.",
+        "C": "Il y a des différences subtiles entre les dialectes nordiques.",
+        "D": "Les linguistes déplorent les mutations du lexique scandinave."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que l’on croit spontanément à une fausse origine de « banquise » en l’associant à « banc de glace », alors que son étymologie réelle vient du norrois « pakkis ». On apprend donc qu’il est facile d’attribuer une étymologie erronée à un mot.",
+      "justificationQuotes": [
+        "Alors bien sûr, c'est la proximité du mot français << banc >> qui a prêté à confusion."
+      ],
+      "source": {
+        "questionId": 22737,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dd440d5e67d0f6b4a0de2b4c957e7e82be2e65ed574844affb7647a935680e0a.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Les technologies de l'information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle.\nSi les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d'éducation doivent fournir aux professionnels de l'éducation des environnements d'apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. La technologie est le seul moyen d'élargir au maximum l'accès à la connaissance ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d'un apprentissage actif.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Les technologies de l'information et de la communication <span class=\"font-bold italic\">(TIC)</span> ont révolutionné presque tous les aspects de la vie privée et professionnelle.</p><p style=\"text-align: justify;\">Si les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure. Les systèmes d'éducation doivent fournir aux professionnels de l'éducation des environnements d'apprentissage. Ceux-ci permettront de développer les pédagogies du XXIe siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain. La technologie est le seul moyen d'élargir au maximum l'accès à la connaissance ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d'un apprentissage actif.</p></div>",
+      "images": [],
+      "question": "Selon l'auteur, quel est l'intérêt pour un professeur d'utiliser les TIC ?",
+      "options": {
+        "A": "Disposer de ressources multiples.",
+        "B": "Employer les médias sociaux pour motiver les enfants.",
+        "C": "Pallier les défaillances des méthodes traditionnelles.",
+        "D": "Simplifier l'enseignement."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les TIC permettent de créer des environnements d’apprentissage, de développer de nouvelles pédagogies et d’élargir l’accès à la connaissance. Parmi les choix proposés, A est le plus conforme à cette idée. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "La technologie est le seul moyen d'élargir au maximum l'accès à la connaissance ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d'un apprentissage actif."
+      ],
+      "source": {
+        "questionId": 22738,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6bef7cd0b75feb3fc523bd302cbf3a4c358ad7b9ec9b68f7ef923979b24f0d39.png"
+      }
+    }
+  ]
+}

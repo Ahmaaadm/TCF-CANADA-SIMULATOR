@@ -1,0 +1,1045 @@
+{
+  "id": "serie-04",
+  "number": 4,
+  "title": "Série 4",
+  "sourceSlug": "comprehension-ecrite-test-4",
+  "sourceSeriesId": 633,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:32:38.171Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Maman\nJe fais mes devoirs de mathématiques chez Louise. Je rentre à 21 heures.\nBises et à ce soir.\nPatrick",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-2\">Maman</p>\n  <p class=\"mb-2\">Je fais mes devoirs de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mathématiques chez Louise. Je&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rentre à 21 heures.</span></p>\n  <p class=\"mb-2\">Bises et à ce soir.</p>\n  <p class=\"font-semibold italic\">Patrick</p>\n</div>",
+      "images": [
+        "media/serie-04/q1.png"
+      ],
+      "question": "Qu’est-ce que Patrick fait chez Louise ?",
+      "options": {
+        "A": "Il dort",
+        "B": "Il joue",
+        "C": "Il mange",
+        "D": "Il travaille"
+      },
+      "correct": "D",
+      "explanation": "Patrick écrit : « je fais mes devoirs de mathématiques chez Louise ». Il travaille donc chez Louise. La bonne réponse est D.",
+      "justificationQuotes": [
+        "Je fais mes devoirs de mathématiques chez Louise."
+      ],
+      "source": {
+        "questionId": 20828,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b8c659acfb3e6f42fe772d9269bb110f38cd050a1684997779658266de31fb8b.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "France 5\n-19 h 55 SÉRIE DOCUMENTAIRE\n➔\nBonjour la Bretagne\n-20 h 35 MAGAZINES\n➔\nLa grande librairie\nPrésentation. François Busnel\n-21 h 35 DOCUMENTAIRES\n➔\nArman, portrait d’un peintre et d’un sculpteur\n-23 h 55 SÉRIE DOCUMENTAIRE\n➔\nJ’irai dormir chez vous « Maroc »",
+      "textHtml": "<div class=\"text-center font-semibold mb-4\">France 5</div>\n<div class=\"space-y-3\">\n  <div class=\"flex items-baseline gap-2\">\n    <span>-19 h 55 SÉRIE DOCUMENTAIRE</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>Bonjour la Bretagne</span>\n  </div>\n  <div class=\"flex items-baseline gap-2\">\n    <span>-20 h 35 MAGAZINES</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>La grande librairie</span>\n  </div>\n  <div>Présentation. François Busnel</div>\n  <div class=\"flex items-baseline gap-2\">\n    <span>-21 h 35 DOCUMENTAIRES</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>Arman, portrait d’un peintre et d’un sculpteur</span>\n  </div>\n  <div class=\"flex items-baseline gap-2\">\n    <span>-23 h 55 SÉRIE DOCUMENTAIRE</span>\n    <span class=\"font-semibold\">➔</span>\n    <span>J’irai dormir chez vous « Maroc »</span>\n  </div>\n</div>",
+      "images": [
+        "media/serie-04/q2.png"
+      ],
+      "question": "À quelle heure est-ce qu’on peut voir une émission sur l’art ?",
+      "options": {
+        "A": "À 19 h 55",
+        "B": "À 20 h 55",
+        "C": "À 21 h 35",
+        "D": "À 23 h 55"
+      },
+      "correct": "C",
+      "explanation": "L’émission sur l’art est « Arman, portrait d’un peintre et d’un sculpteur », diffusée à 21 h 35. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "-21 h 35 DOCUMENTAIRES ➔ Arman, portrait d’un peintre et d’un sculpteur"
+      ],
+      "source": {
+        "questionId": 20829,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ae7857403aa3e80de23be1cabfe757e61bd4d9137d080d07b304418221e7dcba.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Je suis arrivée chez moi.\nJe t’appelle demain pour aller voir le film.\nJe t’embrasse\nCyprien",
+      "textHtml": "<div class=\"space-y-10\">\n  <p>Je suis arrivée chez moi.</p>\n  <p>Je t’appelle demain pour aller&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">voir le film.&nbsp;</span></p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Je t’embrasse</span></p>\n  <p class=\"font-bold\">Cyprien</p>\n</div>",
+      "images": [
+        "media/serie-04/q3.png"
+      ],
+      "question": "Où est Cyprien ?",
+      "options": {
+        "A": "À la gare.",
+        "B": "À la maison.",
+        "C": "Au cinéma.",
+        "D": "Au travail."
+      },
+      "correct": "B",
+      "explanation": "Cyprien écrit : « Je suis arrivée chez moi », ce qui signifie qu’il/elle est à la maison. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Je suis arrivée chez moi."
+      ],
+      "source": {
+        "questionId": 20830,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/92010ab7ff0c423818ec89c17ac975124ec3645ef9558c6653d1c9e002906479.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "LA MAIRIE VOUS INFORME\nPendant les travaux, il est interdit de stationner devant l’entrée du supermarché.\nMerci d’utiliser le parking derrière la poste.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold underline mb-4\">LA MAIRIE VOUS INFORME</p><p class=\"font-bold underline mb-4\"><br></p>\n</div>\n<div class=\"text-left\">\n  <p class=\"mb-2\">Pendant les travaux, il est interdit de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">stationner devant l’entrée du&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">supermarché.</span></p>\n  <p class=\"mb-2\">Merci d’utiliser le parking derrière la&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">poste.</span></p>\n</div>",
+      "images": [
+        "media/serie-04/q4.png"
+      ],
+      "question": "Où pouvez-vous laisser votre voiture pendant les travaux ?",
+      "options": {
+        "A": "Devant la mairie",
+        "B": "Près de l’entrée du supermarché",
+        "C": "Derrière le bâtiment de la poste",
+        "D": "En face du parc"
+      },
+      "correct": "C",
+      "explanation": "Le texte interdit de stationner devant l’entrée du supermarché pendant les travaux et demande d’utiliser le parking derrière la poste. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Merci d’utiliser le parking derrière la poste."
+      ],
+      "source": {
+        "questionId": 20831,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/89c5fd81ccf5493749b0b63018a88d4c582f494fec96aff8b86528b05d939d98.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "À bord du Tip Top, le plus grand bateau du bassin d’Arcachon, laissez-vous guider pour 2 h 30 de promenade au gré des vents et des courants marins.\nDépart de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.\nRenseignez-vous la veille. Prix : 25 euros par personne. 28 passagers maximum par croisière.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p>À bord du Tip Top, le plus grand bateau du bassin d’Arcachon, laissez-vous guider pour 2 h 30 de promenade au gré des vents et des courants marins.</p>\n  <p>Départ de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée.</p>\n  <p>Renseignez-vous la veille. Prix : 25 euros par personne. 28 passagers maximum par croisière.</p>\n</div>",
+      "images": [
+        "media/serie-04/q5.png"
+      ],
+      "question": "Que propose ce document ?",
+      "options": {
+        "A": "La visite d’un bateau.",
+        "B": "Une promenade en mer.",
+        "C": "Une promenade en ville.",
+        "D": "La visite du port d'Arcachon."
+      },
+      "correct": "B",
+      "explanation": "Le document propose « 2h30 de promenade au gré des vents et des courants marins » à bord d’un bateau. Il s’agit donc d’une promenade en mer.",
+      "justificationQuotes": [
+        "À bord du Tip Top, le plus grand bateau du bassin d’Arcachon, laissez-vous guider pour 2 h 30 de promenade au gré des vents et des courants marins."
+      ],
+      "source": {
+        "questionId": 20832,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5e28c8870920aa357cb39208f6de90728ef69e43acbe1dea6f8fb8820ed2d042.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\"><b>Le centre de Branféré</b> a ouvert ses&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">portes au printemps dernier dans un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">parc de Bretagne. Des classes du&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">primaire y sont invitées. Les élèves y&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">apprennent, pendant quelques jours, à&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">connaître et respecter la nature.</span></p>\n</div>",
+      "images": [
+        "media/serie-04/q6.png"
+      ],
+      "question": "Qu’apprend-on sur le centre de Branféré ?",
+      "options": {
+        "A": "Il accueille les élèves et leurs parents",
+        "B": "Il est ouvert seulement au printemps",
+        "C": "Il est réservé aux écoles de Bretagne",
+        "D": "Il informe les enfants sur la nature"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que des classes de primaire y sont invitées et que les élèves y apprennent à connaître et respecter la nature pendant quelques jours. Cela correspond à l’idée qu’il informe les enfants sur la nature. Les autres options ajoutent des éléments non mentionnés ou faux.",
+      "justificationQuotes": [
+        "Les élèves y apprennent, pendant quelques jours, à connaître et respecter la nature."
+      ],
+      "source": {
+        "questionId": 20833,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/34829fc7878f603d9a466cede056a215c1347b9a4535dc5cd6e48b9da15a5fd7.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Cher Monsieur Damier,\nNous avons le plaisir de vous annoncer que vous êtes l’heureux gagnant de notre grand jeu de l’été. Vous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d’automne ont déjà commencé !\nBien cordialement",
+      "textHtml": "<p class=\"font-bold italic mb-4\" style=\"text-align: justify;\">Cher Monsieur Damier,</p>\n<p class=\"mb-3\" style=\"text-align: justify;\">Nous avons le plaisir de vous annoncer que&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vous êtes l’heureux gagnant de notre grand jeu&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de l’été. Vous pouvez dès maintenant venir&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chercher votre prix dans votre magasin préféré&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">où nos soldes d’automne ont déjà commencé&nbsp;!</span></p>\n<p class=\"font-bold italic\" style=\"text-align: justify;\">Bien cordialement</p>",
+      "images": [
+        "media/serie-04/q7.png"
+      ],
+      "question": "Que va recevoir monsieur Damier ?",
+      "options": {
+        "A": "Un cadeau",
+        "B": "Une publicité",
+        "C": "Une visite",
+        "D": "Une lettre"
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce à Monsieur Damier qu’il est « l’heureux gagnant » d’un jeu et qu’il peut venir chercher « votre prix ». Il va donc recevoir un cadeau. Les autres options ne répondent pas à la question posée.",
+      "justificationQuotes": [
+        "Nous avons le plaisir de vous annoncer que vous êtes l’heureux gagnant de notre grand jeu de l’été.",
+        "Vous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d’automne ont déjà commencé !"
+      ],
+      "source": {
+        "questionId": 20834,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b42a080c12ae08ca037dfeddf7fab2e454a86052aad04b15181ee501ed376cc3.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "GRAND JEU JARDIMARCHÉ\nVous pensez avoir le plus beau jardin ?\nEnvoyez une photo à grandjeu@jardimarche.com.\nTrois gagnants recevront un chèque de 500 euros valable\ndans tous nos magasins.",
+      "textHtml": "<div class=\"text-center mb-4\"><p class=\"font-bold\">GRAND JEU JARDIMARCHÉ</p></div>\n<div class=\"text-left space-y-4\">\n  <p>Vous pensez avoir le plus beau jardin ?</p>\n  <p>Envoyez une photo à&nbsp;<span class=\"underline text-blue-600\" style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">grandjeu@jardimarche.com</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">.&nbsp;</span></p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Trois gagnants&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">recevront un chèque de 500 euros valable</span></p>\n  <p>dans tous nos magasins.</p>\n</div>",
+      "images": [
+        "media/serie-04/q8.png"
+      ],
+      "question": "Que propose Jardimarché ?",
+      "options": {
+        "A": "D'acheter des plantes à bon prix.",
+        "B": "De faire des courses en ligne.",
+        "C": "De participer à un concours.",
+        "D": "De recevoir des outils gratuits."
+      },
+      "correct": "C",
+      "explanation": "Le texte annonce un « GRAND JEU JARDIMARCHÉ » et demande d’envoyer une photo pour tenter de gagner un chèque. Jardimarché propose donc de participer à un concours.",
+      "justificationQuotes": [
+        "Vous pensez avoir le plus beau jardin ?",
+        "Trois gagnants recevront un chèque de 500 euros valable"
+      ],
+      "source": {
+        "questionId": 20835,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2d140b7e910ce9d7e523afac148e0776534e5fc1fc5afa9b3dc5504cb391bd1c.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Bonjour Ahmed,\nCe message est pour te rappeler la réunion de lundi.\nNous commanderons des paniers-repas pour le midi car la séance peut durer longtemps, les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés ? Merci d’avance.\nÀ lundi.\nPierre",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Bonjour Ahmed,</p>\n  <p style=\"text-align: justify;\">Ce message est pour te rappeler la réunion de lundi.</p>\n  <p style=\"text-align: justify;\">Nous commanderons des paniers-repas pour le midi car la séance peut durer longtemps, les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés ? Merci d’avance.</p>\n  <p style=\"text-align: justify;\">À lundi.</p>\n  <p class=\"font-bold italic\" style=\"text-align: justify;\">Pierre</p>\n</div>",
+      "images": [
+        "media/serie-04/q9.png"
+      ],
+      "question": "Que demande Pierre à Ahmed ?",
+      "options": {
+        "A": "D’apporter le déjeuner",
+        "B": "D’avancer le rendez-vous",
+        "C": "De consulter les documents",
+        "D": "De prévenir les collègues."
+      },
+      "correct": "D",
+      "explanation": "Pierre demande à Ahmed d’informer « les personnes des services concernés ». Cela correspond à l’option D : prévenir les collègues.",
+      "justificationQuotes": [
+        "Peux-tu en informer les personnes des services concernés ?"
+      ],
+      "source": {
+        "questionId": 20836,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/db2b593e67282a220e62fa5e892e1c838681b2de7a232da9ea4d9bfd44eb9fb9.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Chers parents,\nJe profite d’une étape en ville pour vous envoyer un courriel. La randonnée se passe bien, nous marchons beaucoup avec les moniteurs. C’est fatiguant, mais la région est magnifique.\nBisous, à bientôt.\nKarim",
+      "textHtml": "<p class=\"font-semibold italic mb-4\" style=\"text-align: justify;\">Chers parents,</p>\n<p class=\"mb-4\" style=\"text-align: justify;\">Je profite d’une étape en ville pour vous envoyer un courriel. La randonnée se passe bien, nous marchons beaucoup avec les moniteurs. C’est fatiguant, mais la région est magnifique.</p>\n<p class=\"mb-4\" style=\"text-align: justify;\">Bisous, à bientôt.</p>\n<p class=\"font-semibold italic\" style=\"text-align: justify;\">Karim</p>",
+      "images": [
+        "media/serie-04/q10.png"
+      ],
+      "question": "Pourquoi est-ce que Karim écrit à ses parents ?",
+      "options": {
+        "A": "Pour annoncer son retour",
+        "B": "Pour parler de son travail",
+        "C": "Pour prendre des nouvelles",
+        "D": "Pour raconter ses vacances"
+      },
+      "correct": "D",
+      "explanation": "Karim écrit pendant une randonnée pour dire à ses parents que tout se passe bien et décrire ce qu’il fait. Il raconte donc son séjour/vacances, pas son retour, son travail ni pour demander des nouvelles.",
+      "justificationQuotes": [
+        "Je profite d’une étape en ville pour vous envoyer un courriel.",
+        "La randonnée se passe bien, nous marchons beaucoup avec les moniteurs.",
+        "C’est fatiguant, mais la région est magnifique."
+      ],
+      "source": {
+        "questionId": 20837,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1fb04e7222f9004f1e648ec488668a59f26bc788075bcc2f9946d9b9ac497e5a.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?\nVenez rencontrer des chefs d’entreprise et connaître les formations existantes au salon de l’entreprise, du 3 au 9 avril prochain.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold italic mb-4\">Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Venez rencontrer des chefs d’entreprise&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et connaître les formations existantes&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">au salon de l’entreprise, du 3 au 9 avril&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">prochain.</span></p>\n</div>",
+      "images": [
+        "media/serie-04/q11.png"
+      ],
+      "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
+      "options": {
+        "A": "Participer à un stage de plusieurs jours.",
+        "B": "S'informer sur le monde professionnel.",
+        "C": "S'inscrire à un cours réservé aux jeunes.",
+        "D": "Trouver de l'aide pour écrire un CV."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit qu’on peut « rencontrer des chefs d’entreprise » et « connaître les formations existantes » au salon. Cela correspond à l’idée de s’informer sur le monde professionnel. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Venez rencontrer des chefs d’entreprise et connaître les formations existantes au salon de l’entreprise, du 3 au 9 avril prochain."
+      ],
+      "source": {
+        "questionId": 20838,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/580d72eb175c6979ae96d9d0399d6265764f6a6f14634a3c159f0688d1dfaf41.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Un récent sondage a révélé que le tourisme intercontinental des Européens commence à s’essouffler. Désormais, on connaît bien nos voisins, on veut donc voir autre chose. Les touristes n’ont pas l’impression de changer d’air s’ils ne quittent pas l’Union. On assiste à un développement du tourisme de longue distance, par exemple vers l’Afrique du Sud.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Un récent sondage a révélé que le tourisme intercontinental des Européens commence à s’essouffler. Désormais, on connaît bien nos voisins, on veut donc voir autre chose. Les touristes n’ont pas l’impression de changer d’air s’ils ne quittent pas l’Union. On assiste à un développement du tourisme de longue distance, par exemple vers l’Afrique du Sud.</p>\n</div>",
+      "images": [
+        "media/serie-04/q12.png"
+      ],
+      "question": "Selon les dernières études, les Européens…",
+      "options": {
+        "A": "Voyagent plutôt dans l’Union Européenne",
+        "B": "Visitent de préférence leurs pays d’origine",
+        "C": "Découvrent les pays e leurs voisins",
+        "D": "S’aventurent dans les pays lointains"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les Européens « veulent voir autre chose » et qu’« on assiste à un développement du tourisme de longue distance ». Cela correspond à l’idée qu’ils s’aventurent dans des pays lointains.",
+      "justificationQuotes": [
+        "On assiste à un développement du tourisme de longue distance, par exemple vers l’Afrique du Sud."
+      ],
+      "source": {
+        "questionId": 20839,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2ef3756cbb4afd4c3b5f4de2799978f3ff7027049630eb4a277fc27d382c1993.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Ne dites plus dépendance, dites autonomie\nLes mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine, mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.",
+      "textHtml": "<div class=\"text-center mb-3 font-semibold italic\" style=\"text-align: center;\"><u>Ne dites plus dépendance, dites autonomie</u></div>\n<p class=\"text-left\" style=\"text-align: justify;\">Les mots changent, le problème demeure. Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine, mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.</p>",
+      "images": [
+        "media/serie-04/q13.png"
+      ],
+      "question": "Selon ce texte, quelle difficulté rencontrent les personnes âgées ?",
+      "options": {
+        "A": "Elles ont besoin d'accompagnement.",
+        "B": "Elles ont peur de quitter leur logement.",
+        "C": "Elles souffrent de grande solitude",
+        "D": "Elles suivent des traitements couteux"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les dernières années des personnes âgées « nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée ». Cela montre qu’elles ont besoin d’accompagnement. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ce problème est celui d’une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine, mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée."
+      ],
+      "source": {
+        "questionId": 20840,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2922bd328343faf2c4424149dc6033b4842f1311588b0837031b73f9c9e30cb5.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison, avec aussi des taux de réservation dans les résidences de tourisme en hausse de 9 % en Savoie et Haute-Savoie, dans les Alpes.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n’avaient pas choisi la France l’an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison, avec aussi des taux de réservation dans les résidences de tourisme en hausse de 9 % en Savoie et Haute-Savoie, dans les Alpes.</p>\n</div>",
+      "images": [
+        "media/serie-04/q14.png"
+      ],
+      "question": "Où les Français ont-ils préféré passer leurs vacances d’été ?",
+      "options": {
+        "A": "À l’étranger",
+        "B": "Dans les Alpes",
+        "C": "En Europe",
+        "D": "En France"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que « les vacanciers français ont trouvé cet été le bonheur chez eux », ce qui signifie qu’ils ont préféré rester en France. Les côtes ensoleillées sont mentionnées, mais parmi les options, la bonne réponse est « En France ».",
+      "justificationQuotes": [
+        "Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées,"
+      ],
+      "source": {
+        "questionId": 20841,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d975af09c51fb343f1611119654604ad5538f213811dc29a393796f664c8c977.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE\nExiste-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. Plus on est jeune, plus on a d’appétit pour découvrir le monde. L’apprentissage d’une langue, quelle qu’elle soit, est donc plus simple.\nMais il y a également une composante sociale. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.",
+      "textHtml": "<div class=\"text-center font-bold underline mb-4\" style=\"text-align: center;\">COMMENT APPRENDRE UNE LANGUE ÉTRANGÈRE</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Existe-t-il un âge critique au-delà duquel on ne peut plus jamais atteindre le niveau d’un locuteur natif ? Ce sujet fait l’objet de nombreux débats. Plus on est jeune, plus on a d’appétit pour découvrir le monde. L’apprentissage d’une langue, quelle qu’elle soit, est donc plus simple.</p>\n  <p style=\"text-align: justify;\">Mais il y a également une composante sociale. On se comporte avec l’enfant d’une manière bien particulière, que l’on ne peut reproduire avec un adolescent ou un adulte.</p>\n</div>",
+      "images": [
+        "media/serie-04/q15.png"
+      ],
+      "question": "D’après cet extrait, qu’est-ce qui favorise chez les enfants l’apprentissage d’une langue étrangère ?",
+      "options": {
+        "A": "Leur curiosité",
+        "B": "Leur imagination",
+        "C": "Leur mémoire",
+        "D": "Leur obéissance"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que « plus on est jeune, plus on a d’appétit pour découvrir le monde », ce qui renvoie à la curiosité. C’est donc cet élément qui favorise l’apprentissage chez les enfants.",
+      "justificationQuotes": [
+        "Plus on est jeune, plus on a d’appétit pour découvrir le monde."
+      ],
+      "source": {
+        "questionId": 20842,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0090219f59666fa055941005d441ff6691feed49a81e08eb3a1c6413f6ab3735.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : le consommateur échange des bouteilles en plastique vides contre un objet recyclé. Par exemple, avec une bouteille en plastique, il peut commander un stylo, avec 47 bouteilles il peut avoir un t-shirt et pour 65 bouteilles il a la possibilité d’acheter une couverture.",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Une collégienne de 13 ans a remporté un prix grâce à son idée d’entreprise. Soucieuse de l’environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple : le consommateur échange des bouteilles en plastique vides contre un objet recyclé. Par exemple, avec une bouteille en plastique, il peut commander un stylo, avec 47 bouteilles il peut avoir un t-shirt et pour 65 bouteilles il a la possibilité d’acheter une couverture.</p>",
+      "images": [
+        "media/serie-04/q16.png"
+      ],
+      "question": "Que propose la jeune fille pour les bouteilles en plastique vides ?",
+      "options": {
+        "A": "De les produire de façon écologique",
+        "B": "De les revendre à un prix réduit",
+        "C": "De les transformer en vêtement",
+        "D": "De les utiliser comme monnaie"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que « le consommateur échange des bouteilles en plastique vides contre un objet recyclé ». Les bouteilles servent donc de moyen d’échange, comme une monnaie. Les autres options ne correspondent pas exactement au passage.",
+      "justificationQuotes": [
+        "Son concept est simple : le consommateur échange des bouteilles en plastique vides contre un objet recyclé."
+      ],
+      "source": {
+        "questionId": 20843,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4bdcc2493f8912d0f5827cd28a9b5b0bdaba1654bbb28341fa202cd270373196.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Job d’été, la première expérience\nQuand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation.\nMême saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.\nLes jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation.\nPour un employeur, c’est ce qui reste souvent le critère le plus important.",
+      "textHtml": "<div class=\"text-center font-semibold italic mb-3\">Job d’été, la première expérience</div>\n<div class=\"space-y-2 text-left\">\n  <p>Quand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation.</p>\n  <p>Même saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.</p>\n  <p>Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation.</p>\n  <p>Pour un employeur, c’est ce qui reste souvent le critère le plus important.</p>\n</div>",
+      "images": [
+        "media/serie-04/q17.png"
+      ],
+      "question": "Selon l’article, que faut-il faire pour trouver un job d’été ?",
+      "options": {
+        "A": "Exposer l’ensemble de ses qualités professionnelles",
+        "B": "Faire la preuve de son désir de travailler",
+        "C": "Parler avec enthousiasme de ses projets de formation",
+        "D": "Parler des emplois qu’on a déjà occupés"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que l’employeur n’attend pas de compétences professionnelles chez un jeune sans expérience, mais évalue surtout son comportement et sa motivation. Il faut « montrer qu’on a vraiment envie de décrocher un job » et « démontrer sa motivation ». La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Même saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.",
+        "Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation."
+      ],
+      "source": {
+        "questionId": 20844,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/677084ad0e49d28a4cc73632925206a453b9b6f8753a8afeca93c17f75532eef.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "MATCH SÈTE - TOURS\nMercredi 12 novembre\n• Achat des billets aux points de vente habituels : 15 €\n• Réduction pour les étudiants et les détenteurs de\ncarte « Famille nombreuse »\n• Vente aux guichets du stade, le soir même : 20 €",
+      "textHtml": "<div class=\"flex flex-col items-center text-center\">\n  <p class=\"font-bold mb-1\">MATCH SÈTE - TOURS</p>\n  <p class=\"font-bold mb-4\">Mercredi 12 novembre</p>\n</div>\n<ul class=\"list-disc pl-6 flex flex-col gap-4\">\n  <li>Achat des billets aux points de vente habituels : 15 €</li>\n  <li>Réduction pour les étudiants et les détenteurs de<br/>carte « Famille nombreuse »</li>\n  <li>Vente aux guichets du stade, le soir même : 20 €</li>\n</ul>",
+      "images": [
+        "media/serie-04/q18.png"
+      ],
+      "question": "À quelle condition l’acheteur a-t-il un meilleur prix ?",
+      "options": {
+        "A": "En achetant les billets à l'avance.",
+        "B": "En choisissant des places pour quatre matchs",
+        "C": "En prenant des billets pour un groupe",
+        "D": "En présentant une carte de club de sport"
+      },
+      "correct": "A",
+      "explanation": "Le texte indique que les billets coûtent 15 € aux points de vente habituels, contre 20 € aux guichets du stade le soir même. Donc on a un meilleur prix en achetant les billets à l’avance.",
+      "justificationQuotes": [
+        "Achat des billets aux points de vente habituels : 15 €",
+        "Vente aux guichets du stade, le soir même : 20 €"
+      ],
+      "source": {
+        "questionId": 20845,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5448c10c43e2ba7b46425e5e0c91767b68dc5ed8a87a814bc60293ed23e4a431.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE\nDE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est le retour à la terre, alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
+      "textHtml": "<div class=\"font-semibold italic underline mb-4\"><div style=\"text-align: center;\"><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE</span></div><div style=\"text-align: center;\"><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">DE SOCIÉTÉ.</span></div></div>\n<p class=\"mb-2\" style=\"text-align: justify;\">Cette dénomination date des années 70 : c’est le retour à la terre, alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.</p>",
+      "images": [
+        "media/serie-04/q19.png"
+      ],
+      "question": "Que veulent les néo-ruraux ?",
+      "options": {
+        "A": "Accéder à la propriété privée",
+        "B": "Avoir un mode de vie économique",
+        "C": "Participer à la vie associative",
+        "D": "Tenter une nouvelle aventure"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit qu’« elles veulent avant tout vivre une expérience ». Cela correspond à l’idée de « tenter une nouvelle aventure ». Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [
+        "Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration."
+      ],
+      "source": {
+        "questionId": 20846,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/32ff3707a5221effd53116ce0b5465dce1cc9c417383fd9345299a50ae348523.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Elle a 27 ans et a trouvé sa vocation : restauratrice de meubles. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : « La dotation va me permettre d’ouvrir mon atelier. J’ai déjà trouvé le lieu, dans un village entre Narbonne et Carcassonne.» Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, obtenu dans son auvergne natale. Nos vœux de réussite !",
+      "textHtml": "<div class=\"leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Elle a 27 ans et a trouvé sa vocation : restauratrice de meubles. Stéphanie reçoit, à ce titre, le prix du jeune artisan d’art : «&nbsp;La dotation va me permettre d’ouvrir mon atelier. J’ai déjà trouvé le lieu, dans un village entre Narbonne et Carcassonne.» Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout, au fil de sa formation, dont un BTS en alternance, obtenu dans son auvergne natale. Nos vœux de réussite !</p>\n</div>",
+      "images": [
+        "media/serie-04/q20.png"
+      ],
+      "question": "Quel projet cette personne veut-elle réaliser ?",
+      "options": {
+        "A": "Démarrer une activité professionnelle",
+        "B": "Présenter son travail à un concours",
+        "C": "S’associer à un groupement d’artisans",
+        "D": "Suivre une formation complémentaire"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « La dotation va me permettre d’ouvrir mon atelier ». Son projet est donc de lancer son activité professionnelle comme restauratrice de meubles. La bonne réponse est A.",
+      "justificationQuotes": [
+        "La dotation va me permettre d’ouvrir mon atelier."
+      ],
+      "source": {
+        "questionId": 20847,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c6ec8689f9c6c34b90852f25200728d633adad2222b567ed7c145b357ba369dd.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Le rire pour soulager les enfants à l’hôpital\nLes « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour que le petit malade puisse oublier un peu ses souffrances et retrouver le sourire, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, comme de vrais médecins. On les appelle les « docteurs rêves ». C’est en artistes professionnels spécialement formés qu’ils interviennent dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale.\nLes enfants s’échappent un instant, grâce à eux, du monde hospitalier.",
+      "textHtml": "<div class=\"text-center font-semibold italic underline mb-3\" style=\"text-align: center;\">Le rire pour soulager les enfants à l’hôpital</div>\n<p class=\"mb-2\" style=\"text-align: justify;\">Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour que le petit malade puisse oublier un peu ses souffrances et retrouver le sourire, de gentils « docteurs » viennent à sa rencontre. Ils visitent les jeunes enfants, vêtus d’une blouse blanche, stéthoscope autour du cou, comme de vrais médecins. On les appelle les « docteurs rêves ». C’est en artistes professionnels spécialement formés qu’ils interviennent dans les hôpitaux pédiatriques tout en travaillant en synergie avec l’équipe médicale.</p>\n<p style=\"text-align: justify;\">Les enfants s’échappent un instant, grâce à eux, du monde hospitalier.</p>",
+      "images": [
+        "media/serie-04/q21.png"
+      ],
+      "question": "Quelle est la fonction des « docteurs rêves » ?",
+      "options": {
+        "A": "Mettre en place une lettre thérapie",
+        "B": "Remplacer les anciens médecins",
+        "C": "Faire rêver les petits patients",
+        "D": "Guérir les enfants par le rêve"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que les « docteurs rêves » sont des artistes formés qui apportent joie, mieux-être et permettent aux enfants hospitalisés d’oublier un peu leurs souffrances et de s’échapper un instant du monde hospitalier. Ils ne remplacent pas les médecins et ne guérissent pas par le rêve. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés.",
+        "Pour que le petit malade puisse oublier un peu ses souffrances et retrouver le sourire, de gentils « docteurs » viennent à sa rencontre.",
+        "Les enfants s’échappent un instant, grâce à eux, du monde hospitalier."
+      ],
+      "source": {
+        "questionId": 20848,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9b68735a59cbc3cef3c04dc6a5fbbbc2e351bc2728c58d31ec6e48e118663399.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Avant de pouvoir entrer, il faut jurer par écrit que l’on s’engage à participer à la lutte contre le réchauffement de la planète.\nBar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise les mouvements des pieds des danseurs pour fournir une partie de l’électricité. L’objectif affiché est de sensibiliser les jeunes au développement durable. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Avant de pouvoir entrer, il faut jurer par écrit que l’on s’engage à participer à la lutte contre le réchauffement de la planète.</p>\n  <p style=\"text-align: justify;\">Bar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro. En outre, un système d’énergie recyclable utilise les mouvements des pieds des danseurs pour fournir une partie de l’électricité. L’objectif affiché est de sensibiliser les jeunes au développement durable. Une bonne idée marketing qui devrait inspirer d’autres initiatives du même type…</p>\n</div>",
+      "images": [
+        "media/serie-04/q22.png"
+      ],
+      "question": "Quelle est l’originalité de la discothèque dont il est question ?",
+      "options": {
+        "A": "Elle s’adresse exclusivement à une clientèle soucieuse des questions d’environnement.",
+        "B": "Elle travaille à la réduction des accidents de la route due à l’alcool.",
+        "C": "Le coût du billet d’entrée varie en fonction de l’énergie produite par les danseurs",
+        "D": "Les jeunes doivent consommer sur place les produits du commerce équitable."
+      },
+      "correct": "A",
+      "explanation": "Le texte présente cette boîte de nuit comme « la première boîte de nuit écologique » : boissons biologiques, entrée gratuite pour ceux qui viennent en transport écologique, production partielle d’électricité par les danseurs, sensibilisation au développement durable. Parmi les propositions, A est la seule qui correspond le mieux à cette originalité générale. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Avant de pouvoir entrer, il faut jurer par écrit que l’on s’engage à participer à la lutte contre le réchauffement de la planète.",
+        "Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients qui peuvent prouver qu’ils sont venus à pied, à vélo, en bus ou en métro."
+      ],
+      "source": {
+        "questionId": 20849,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b836101abab89979ad667b6445004b11788688617af216e152f6c8df38dea5b8.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "La ville chinoise de Chongqing vient d’inaugurer des voies réservées aux « accros » du portable sur les trottoirs. Les piétons sont en effet nombreux à ne prêter aucune attention à leur entourage, au risque de provoquer des accidents. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter. L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien et à faire attention aux autres.",
+      "textHtml": "<p style=\"text-align: justify;\">La ville chinoise de Chongqing vient d’inaugurer des voies réservées aux «&nbsp;accros&nbsp;» du portable sur les trottoirs. Les piétons sont en effet nombreux à ne prêter aucune attention à leur entourage, au risque de provoquer des accidents. Un parcours délimité par des lignes blanches peintes au sol invite ceux qui ne quittent pas des yeux leur écran à les emprunter. L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien et à faire attention aux autres.</p>",
+      "images": [
+        "media/serie-04/q23.png"
+      ],
+      "question": "Quel est l’objectif de cette initiative concernant les portables ?",
+      "options": {
+        "A": "Faciliter leur utilisation dans l’ensemble de la commune",
+        "B": "Faire prendre conscience des excès lies à leur usage",
+        "C": "Instaurer de nouvelles règles de priorité de circulation",
+        "D": "Multiplier les espaces publicitaires le long des avenues"
+      },
+      "correct": "B",
+      "explanation": "Le texte précise que l’idée « n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien ». L’objectif est donc de faire prendre conscience des excès liés à leur usage.",
+      "justificationQuotes": [
+        "L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur donne dans son quotidien et à faire attention aux autres."
+      ],
+      "source": {
+        "questionId": 20850,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e09c6a53547dbd95bd6f5d1786a640e1c91b8daa12b1230404c8a7a70678e68a.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique. « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans » a déclaré le ministre australien de l’environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce « historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique. « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans » a déclaré le ministre australien de l’environnement. La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie. La fondation australienne pour la protection de l’environnement a qualifié cette annonce « historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.</p>\n</div>",
+      "images": [
+        "media/serie-04/q24.png"
+      ],
+      "question": "Que projette le gouvernement australien ?",
+      "options": {
+        "A": "D’aménager des réserves restreignant la pêche",
+        "B": "D’encourager une politique mondiale de la pêche",
+        "C": "D’organiser des contrôles pour surveiller la pêche",
+        "D": "De créer des taxes sur les produits de la pêche"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’Australie va « fixer des limites strictes à la pêche » et créer « un réseau de parcs naturels » pour protéger la vie aquatique. Cela correspond à l’idée d’aménager des réserves qui restreignent la pêche.",
+      "justificationQuotes": [
+        "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.",
+        "La création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui recevra 79,2 millions d’euros en contrepartie."
+      ],
+      "source": {
+        "questionId": 20851,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d531ef51e468e6930e27026ea89ffcda0b52329d692d274acc77abe74c914ea6.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « Code » ; le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel.\nLe chantier est immense car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « Code » ; le but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera par la suite un handicap professionnel.</p>\n  <p style=\"text-align: justify;\">Le chantier est immense car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.</p>\n</div>",
+      "images": [
+        "media/serie-04/q25.png"
+      ],
+      "question": "Qu’apprend-on au sujet de l’enseignement du code à l’école ?",
+      "options": {
+        "A": "Les enfants ont des difficultés de concentration dans ce domaine",
+        "B": "Les équipements informatiques des écoles sont devenus obsolètes",
+        "C": "Les établissements doivent se doter d’une connexion illimitée",
+        "D": "Les professeurs avec les compétences nécessaires sont rares"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique qu’il faut introduire cette nouvelle matière « sans compter sur suffisamment de professeurs formés pour cela ». Cela signifie que les professeurs ayant les compétences nécessaires sont rares. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Le chantier est immense car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela.",
+        "En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques."
+      ],
+      "source": {
+        "questionId": 20852,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d6926acfcc0647e5b45b7f8d3fe38bf1fe6460b9b92ce8376314cb8dcb233c6c.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Futur manager, soyez gentil !\nDepuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.\nL’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « social business » ou de « développement durable ». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold italic mb-2\" style=\"text-align: justify;\">Futur manager, soyez gentil !</p>\n</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.</p>\n  <p style=\"text-align: justify;\">L’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « social business » ou de « développement durable ». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.</p>\n</div>",
+      "images": [
+        "media/serie-04/q26.png"
+      ],
+      "question": "D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?",
+      "options": {
+        "A": "Créer des partenariats avec le milieu associatif.",
+        "B": "Former des jeunes défavorisés au management",
+        "C": "Intégrer des valeurs sociales et environnementales",
+        "D": "Préparer des techniciens aux dangers de la finance"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que les grandes écoles mettent désormais l’accent sur « l’éthique », le « social business » et le « développement durable ». Cela correspond à l’intégration de valeurs sociales et environnementales. Les autres options sont trop spécifiques ou ne correspondent pas au passage.",
+      "justificationQuotes": [
+        "L’éthique est maintenant à la mode dans toutes les grandes écoles de management.",
+        "Il n’y est question que de « social business » ou de « développement durable »."
+      ],
+      "source": {
+        "questionId": 20853,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e7d761341c7a26352ee059b6b7d3af7842c8315c7f566270ea44fb35233410c.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "D’abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus !! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">D’abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution. S’il manque parfois de rythme et s’il a un peu vieilli, ce film n’en demeure pas moins réussi dans sa capacité à savoir capter l’esprit bohème et bon enfant des échanges Erasmus !! Après, ça n’est bien sûr pas le chef-d’œuvre de l’année, mais il est tellement rare aujourd’hui de voir un film français proposer quelque chose d’assez original et drôle sans se départir d’une certaine simplicité et d’une réelle justesse qu’on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.</p>\n</div>",
+      "images": [
+        "media/serie-04/q27.png"
+      ],
+      "question": "Quelle critique négative ce spectateur émet-il sur ce film ?",
+      "options": {
+        "A": "La réalisation de l’œuvre manque de maitrise",
+        "B": "Le film tombe dans les stéréotypes du genre",
+        "C": "Le jeu des comédiens lui semble plutôt médiocre",
+        "D": "Le scénario du film est maladroitement construit"
+      },
+      "correct": "B",
+      "explanation": "Le spectateur évoque au début son scepticisme « face aux clichés habituels et gentilets de ce genre ». C’est donc bien une critique sur les stéréotypes du film. Les autres options sont contredites ou non mentionnées : la réalisation et l’interprétation sont plutôt valorisées, et le scénario n’est pas explicitement critiqué.",
+      "justificationQuotes": [
+        "D’abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentilets de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l’interprétation savoureuse de la distribution."
+      ],
+      "source": {
+        "questionId": 20854,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2a8fecd17ac9e81c4b0be3b9260fd234098f52815ed9c0230c661c2cda1cf205.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières.\nIl faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève.\nÀ l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève.\nLe rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. On lui demande d’être exigeant et juste.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Il faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. On lui demande d’être exigeant et juste.</p>\n</div>",
+      "images": [
+        "media/serie-04/q28.png"
+      ],
+      "question": "Quelle est l’opinion de l’auteur ?",
+      "options": {
+        "A": "L’ambiance de l’école doit être calquée sur le modèle familial",
+        "B": "L’autorité du professeur doit être compensée par sa gentillesse",
+        "C": "L’épanouissement de l’enfant doit primer sur sa réussite",
+        "D": "L’impartialité doit être l’une des qualités principales d’un maitre"
+      },
+      "correct": "D",
+      "explanation": "L’auteur affirme que les règles de l’école sont différentes de celles de la maison et qu’on demande au professeur d’être « exigeant et juste », non sympathique. Cela correspond à l’idée que l’impartialité/justice est une qualité essentielle du maître. Les autres options contredisent le texte.",
+      "justificationQuotes": [
+        "On lui demande d’être exigeant et juste."
+      ],
+      "source": {
+        "questionId": 20855,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/852a1e06bdf5710e20b3dadd77ba0a5ad3bab18b3f6b41a4329c197149f5671f.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "« Pendant des millénaires, les chercheurs du monde entier ont jalousement gardé leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir. »\ndéclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres. Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l’information.\nCependant, vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-2\" style=\"text-align: justify;\">« Pendant des millénaires, les chercheurs du monde entier ont jalousement gardé leurs données. Essentiellement parce qu’ils pensaient que le contrôle de l’information donnait le pouvoir. »</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">déclare le conservateur en paléontologie au musée d’Histoire naturelle de Londres. Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l’information.</p>\n  <p style=\"text-align: justify;\">Cependant, vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.</p>\n</div>",
+      "images": [
+        "media/serie-04/q29.png"
+      ],
+      "question": "Que souhaitent actuellement les chercheurs ?",
+      "options": {
+        "A": "Mettre en commun les données",
+        "B": "Multiplier les colloques internationaux",
+        "C": "Protéger les résultats de leurs études",
+        "D": "Vulgariser l’information scientifique"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que « les mentalités ont changé » et que les chercheurs ont compris « les bénéfices du travail collaboratif et du partage de l’information ». Cela montre qu’ils souhaitent désormais échanger et mettre en commun leurs données. La bonne réponse est donc A.",
+      "justificationQuotes": [
+        "Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l’information.",
+        "Cependant, vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c’est ce que constatent les invités d’une conférence internationale sur la biodiversité qui se tient dans la capitale britannique."
+      ],
+      "source": {
+        "questionId": 20856,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ba2cf4cc595dcfeb64622780a7ce4ea3a3e62750e0db9b11e950160e2dfe042e.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable : non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p class=\"text-left\" style=\"text-align: justify;\">Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable : non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.</p>\n</div>",
+      "images": [
+        "media/serie-04/q30.png"
+      ],
+      "question": "Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?",
+      "options": {
+        "A": "La méfiance des propriétaires",
+        "B": "La rareté des offres de logement.",
+        "C": "L’absence d’engagement de l’État",
+        "D": "Le montant de la caution exigée"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que l’accès au logement est surtout bloqué par la sélection très dure des propriétaires, fondée sur les revenus des garants. La CLE est justement créée pour lever ce frein. L’option A est donc la plus correcte.",
+      "justificationQuotes": [
+        "La barrière est parfois infranchissable : non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants."
+      ],
+      "source": {
+        "questionId": 20857,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7b4f84446bbedeee2088007e92fe5f603eb148768526cd01a3a5321116ca6f27.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "L’opération « Voile à l’école » permet chaque année à des centaines d’enfants d’apprendre à faire du bateau pendant l’école.\nAu départ, la voile fait peur. Pour rassurer les élèves débutants, les leçons sont très progressives.\nLes enseignants reçoivent des cahiers avec des explications et des informations techniques.\nIls peuvent ainsi développer en classe un programme de prévention pour identifier et éviter les dangers.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">L’opération <span class=\"font-bold\">« Voile à l’école »</span> permet chaque année à des centaines d’enfants d’apprendre à faire du bateau pendant l’école.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Au départ, la voile fait peur.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Pour rassurer les élèves débutants, les leçons sont très progressives.</span></p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Les enseignants reçoivent des cahiers avec des explications et des informations techniques.</p>\n  <p style=\"text-align: justify;\">Ils peuvent ainsi développer en classe un programme de prévention pour identifier et éviter les dangers.</p>\n</div>",
+      "images": [
+        "media/serie-04/q31.png"
+      ],
+      "question": "Quel est le but de l’opération « Voile à l’école » ?",
+      "options": {
+        "A": "Expérimenter une nouvelle technologie par le sport",
+        "B": "Former les maitres à la pratique du sport sur l’eau",
+        "C": "Permettre aux jeunes de découvrir un sport difficile",
+        "D": "Réduire les risques en éducation physique et sportive"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que l’opération « Voile à l’école » permet à des centaines d’enfants d’apprendre à faire du bateau pendant l’école. L’objectif principal est donc de faire découvrir et pratiquer ce sport aux jeunes. Les autres options sont soit trop spécifiques, soit secondaires par rapport au but général.",
+      "justificationQuotes": [
+        "L’opération « Voile à l’école » permet chaque année à des centaines d’enfants d’apprendre à faire du bateau pendant l’école.",
+        "Au départ, la voile fait peur."
+      ],
+      "source": {
+        "questionId": 20858,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a08bda06aa3f899206a1e6143e8e0ac4245c96aaec8fa6e7a50d150049eceef1.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu « Butch » très tôt, et pas seulement parce que dans la cour de récréation il était le portrait craché du caporal du même nom, l’un des héros de la célèbre bande dessinée « Les Tuniques Bleues »...\nC’est aussi grâce au dessin que « le petit Christian » se protégeait. « Je me coupais du monde, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de devenir un souffre-douleur. Le dessin m’a donné une stature au sein de la classe et m’a aidé à survivre... »\nDoué, il puise dans ses lectures d’enfant de quoi développer ce don : « J’étais tellement emballé par les BD que je lisais que j’essayais de perpétuer le plaisir en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke ».",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Christian Hacker, dessinateur né en 1967 à Strasbourg, est devenu «&nbsp;Butch&nbsp;» très tôt, et pas seulement parce que dans la cour de récréation il était le portrait craché du caporal du même nom, l’un des héros de la célèbre bande dessinée «&nbsp;Les Tuniques Bleues&nbsp;»...</p>\n<p class=\"text-left mb-2\" style=\"text-align: justify;\">C’est aussi grâce au dessin que «&nbsp;le petit Christian&nbsp;» se protégeait. «&nbsp;Je me coupais du monde, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de devenir un souffre-douleur. Le dessin m’a donné une stature au sein de la classe et m’a aidé à survivre...&nbsp;»</p>\n<p class=\"text-left\" style=\"text-align: justify;\">Doué, il puise dans ses lectures d’enfant de quoi développer ce don : «&nbsp;J’étais tellement emballé par les BD que je lisais que j’essayais de perpétuer le plaisir en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke&nbsp;».</p>",
+      "images": [
+        "media/serie-04/q32.png"
+      ],
+      "question": "Comment s’explique l’engouement de Christian Hincker pour le dessin ?",
+      "options": {
+        "A": "Il dessinait sans relâche",
+        "B": "Il se réfugiait dans le dessin pour échapper à ses camarades",
+        "C": "Il vendait ses dessins pour se faire de l’argent de poche",
+        "D": "Il voulait ressembler à un personnage de bande dessinée"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que le dessin lui permettait de « se protéger », de « se couper du monde » et d’éviter de devenir un « souffre-douleur ». Son engouement s’explique donc par le fait qu’il se réfugiait dans le dessin pour échapper à ses camarades.",
+      "justificationQuotes": [
+        "C’est aussi grâce au dessin que « le petit Christian » se protégeait.",
+        "« Je me coupais du monde, ça m’arrangeait bien, car je fuyais le sport, j’avais la terreur de devenir un souffre-douleur.",
+        "Le dessin m’a donné une stature au sein de la classe et m’a aidé à survivre... »"
+      ],
+      "source": {
+        "questionId": 20859,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8642ff200aa88f7a2ff0ed720628beeda22eeec29b9bd6df60bf63732995f17c.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "C’est un joli coup de peinture... avant fermeture !\nLe vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été investi par des artistes. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes..., tous prêts à accueillir des visiteurs, des curieux.\nL’objectif, non avoué, est de prouver que la culture est à sa place partout.",
+      "textHtml": "<div class=\"text-center font-semibold underline mb-2\" style=\"text-align: center;\">C’est un joli coup de peinture... avant fermeture !</div>\n<p class=\"mb-2\" style=\"text-align: justify;\">Le vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l’arrivée de drôles de troupes. Promis à la destruction et à la rénovation, le bâtiment a été investi par des artistes. L’occasion était belle pour le collectif associatif « Espace provisoire » d’envahir les salles et de leur redonner une seconde vie. Plus de 1000 m² ont été occupés par une soixantaine d’artistes : musiciens, sculpteurs, photographes..., tous prêts à accueillir des visiteurs, des curieux.</p>\n<p style=\"text-align: justify;\">L’objectif, non avoué, est de prouver que la culture est à sa place partout.</p>",
+      "images": [
+        "media/serie-04/q33.png"
+      ],
+      "question": "Que cherche à faire le collectif « Espace provisoire » ?",
+      "options": {
+        "A": "Convertir les lieux en maison de culture",
+        "B": "Diffuser l’art dans des endroits inattendus",
+        "C": "Ouvrir un centre de formation artistique",
+        "D": "Rénover les anciens locaux en les décorant"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que le collectif a investi un ancien hôpital avant sa fermeture pour y faire entrer des artistes, avec l’objectif de montrer que « la culture est à sa place partout ». Cela correspond à l’idée de diffuser l’art dans des lieux inattendus.",
+      "justificationQuotes": [
+        "L’objectif, non avoué, est de prouver que la culture est à sa place partout."
+      ],
+      "source": {
+        "questionId": 20860,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/81e63dcb2ad286fa8f15c6dd318d68c3607984dd3576d96a3a663d8c1ac89a98.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "« Le Fait du Roi »\nC’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison... Rien ne sert de raconter l’intrigue\nde ce roman tant elle est simple et sans surprise.\nL’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.",
+      "textHtml": "<div class=\"text-center mb-3\">\n  <p class=\"font-bold underline\">« Le Fait du Roi »</p>\n</div>\n<div class=\"text-left space-y-2\">\n  <p>C’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison... Rien ne sert de raconter l’intrigue</p>\n  <p>de ce roman tant elle est simple et sans surprise.</p>\n  <p>L’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire. Le héros principal, quant à lui, est dépeint avec une certaine profondeur.</p>\n</div>",
+      "images": [
+        "media/serie-04/q34.png"
+      ],
+      "question": "Sur quel point porte la critique négative faite à ce livre ?",
+      "options": {
+        "A": "La description du personnage",
+        "B": "La longueur du texte",
+        "C": "La qualité de l’écriture",
+        "D": "Le déroulement des évènements"
+      },
+      "correct": "D",
+      "explanation": "La critique négative porte sur l’intrigue : elle est décrite comme « simple et sans surprise ». En revanche, l’écriture est jugée « piquante et agréable » et le personnage principal a « une certaine profondeur ».",
+      "justificationQuotes": [
+        "Rien ne sert de raconter l’intrigue",
+        "de ce roman tant elle est simple et sans surprise."
+      ],
+      "source": {
+        "questionId": 20861,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f5445937729cb4ae7580fde06a8e6a44d946a4ff4a5bb1993c4e115e4dcd743b.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "L’ambition de cet auteur\nChanger l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l’intrigue, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »",
+      "textHtml": "<div class=\"text-center mb-3\">\n  <p class=\"font-bold underline\" style=\"text-align: center;\">L’ambition de cet auteur</p>\n</div>\n<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Changer l’art d’écrire, rien de moins. Mais cela est dit sans emphase, d’un ton dubitatif, fataliste presque : « Changer l’art d’écrire, chaque écrivain le fait à sa façon. Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l’intrigue, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J’ai l’idée qu’il est encore trop tôt pour savoir ce que j’ai apporté ou pas. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n’avez pas le temps d’avoir beaucoup d’idées générales. »</p>\n</div>",
+      "images": [
+        "media/serie-04/q35.png"
+      ],
+      "question": "De quelle manière cet auteur veut-il réaliser son ambition ?",
+      "options": {
+        "A": "En abandonnant les codes traditionnels du roman.",
+        "B": "En cherchant des sources d'inspiration inédites.",
+        "C": "En proposant de nouveaux concepts universels.",
+        "D": "En se jouant des difficultés liées à l'écriture."
+      },
+      "correct": "A",
+      "explanation": "L’auteur dit vouloir « changer l’art d’écrire » de façon « absolue, radicale, en abolissant totalement les histoires, l’intrigue ». Cela correspond à un abandon des codes traditionnels du roman. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l’intrigue, bien qu’il y ait toujours, en fait, des sortes de micro-narrations dans mes livres."
+      ],
+      "source": {
+        "questionId": 20862,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1c7026b866de68f5b3f695312ec6f264f00832b0d42b504385c5817eb9c18172.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.\nAvec L’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celui que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène.</p>\n  <p style=\"text-align: justify;\">Avec L’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.</p>\n</div>",
+      "images": [
+        "media/serie-04/q36.png"
+      ],
+      "question": "À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?",
+      "options": {
+        "A": "À s’acquitter d’un engagement moral",
+        "B": "À s’affranchir d’une histoire ancienne",
+        "C": "À se justifier d’une action peu culpabilité",
+        "D": "À se justifier d’une action peu glorieuse"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la collection demande « à des auteurs de se libérer d’un vieux tourment ». Pour Annie Ernaux, cela correspond à s’affranchir d’une histoire ancienne liée à la mort de sa sœur. Les autres options parlent de justification ou d’engagement moral, ce qui n’est pas indiqué dans le texte.",
+      "justificationQuotes": [
+        "En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié."
+      ],
+      "source": {
+        "questionId": 20863,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c2e96d45b896cbac22f45be3defde28a3cf22d1750826798684d46d3899228d3.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation avant 3 ans, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, au moins pour les enfants des milieux défavorisés et sur certains aspects de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc un rôle préventif. On trouve en effet de nombreux exemples de jeunes enfants dont on a pu détecter certains problèmes psychologiques ou physiologiques grâce à leur entrée à l’école.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Une scolarisation précoce permet une meilleure adaptation à l’univers scolaire et peut donc être le gage d’une réussite scolaire ultérieure. « La scolarisation avant 3 ans, écrit Agnès Florin (professeur de psychologie), trouve des justifications dans les résultats de plusieurs recherches, au moins pour les enfants des milieux défavorisés et sur certains aspects de leur développement cognitif et langagier. Par ailleurs, l’entrée précoce à l’école permet d’éviter l’apparition de troubles ou de perturbations et joue donc un rôle préventif. On trouve en effet de nombreux exemples de jeunes enfants dont on a pu détecter certains problèmes psychologiques ou physiologiques grâce à leur entrée à l’école.</p>\n</div>",
+      "images": [
+        "media/serie-04/q37.png"
+      ],
+      "question": "Selon l’auteur, que permet la scolarité précoce des enfants ?",
+      "options": {
+        "A": "Développer leurs capacités de socialisation",
+        "B": "Diagnostiquer d’éventuels déséquilibres",
+        "C": "Faciliter l’apprentissage d’une seconde langue",
+        "D": "Lutter contre les inégalités sociales"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que l’entrée précoce à l’école « permet d’éviter l’apparition de troubles » et qu’elle aide à « détecter certains problèmes psychologiques ou physiologiques ». Cela correspond à l’idée de diagnostiquer d’éventuels déséquilibres. Les autres options ne sont pas mentionnées explicitement.",
+      "justificationQuotes": [
+        "On trouve en effet de nombreux exemples de jeunes enfants dont on a pu détecter certains problèmes psychologiques ou physiologiques grâce à leur entrée à l’école."
+      ],
+      "source": {
+        "questionId": 20864,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0911d64a15fac63e1d46a6f417f61d1e11e488057e8bb8502fa4b0a482f5ed79.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "PRIX BAS TOUTE L’ANNÉE\nDes voyages aux loisirs en passant par les voitures, plus question de rater la bonne affaire. Voilà pourquoi les fins de série, les promotions, les soldes ne se sont jamais aussi bien portés. On achète surtout des vêtements, jusqu’à 14 articles pour un montant moyen de 186 euros, même si on doit dépenser moins le reste de l’année. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.",
+      "textHtml": "<div class=\"text-center font-bold underline mb-3\">PRIX BAS TOUTE L’ANNÉE</div>\n<p class=\"text-left mb-2\" style=\"text-align: justify;\">Des voyages aux loisirs en passant par les voitures, plus question de rater la bonne affaire. Voilà pourquoi les fins de série, les promotions, les soldes ne se sont jamais aussi bien portés. On achète surtout des vêtements, jusqu’à 14 articles pour un montant moyen de 186 euros, même si on doit dépenser moins le reste de l’année. Le gouvernement l’a bien compris : il vient d’octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.</p>",
+      "images": [
+        "media/serie-04/q38.png"
+      ],
+      "question": "Quel est le thème de cet article ?",
+      "options": {
+        "A": "La baisse des achats en boutique",
+        "B": "Le développement du commerce en ligne",
+        "C": "Les stratégies des consommateurs",
+        "D": "Un nouveau concept de magasin"
+      },
+      "correct": "C",
+      "explanation": "Le texte parle de la recherche des bonnes affaires, des promotions, des soldes et du comportement d’achat des consommateurs. Le thème correspond donc aux stratégies des consommateurs. Les autres options ne sont pas évoquées clairement dans le texte.",
+      "justificationQuotes": [
+        "Plus question de rater la bonne affaire.",
+        "On achète surtout des vêtements, jusqu’à 14 articles pour un montant moyen de 186 euros, même si on doit dépenser moins le reste de l’année."
+      ],
+      "source": {
+        "questionId": 20865,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/08614e31f2c23eadcd9908049b70f0aed3d0d05e769206aa210990c00e6cdd53.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Le trois-mâts d’exploration la Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.\nLe voilier va mettre le cap en septembre prochain sur l’Amérique du sud et ses grands fleuves. Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie. Cette « lettre de mission » de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.",
+      "textHtml": "<div class=\"space-y-3\">\n  <p class=\"font-bold italic underline\">Le trois-mâts d’exploration la Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.</p>\n  <p style=\"text-align: justify;\">Le voilier va mettre le cap en septembre prochain sur l’Amérique du sud et ses grands fleuves. Il se consacrera «&nbsp;aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable&nbsp;», selon la «&nbsp;lettre de mission&nbsp;» adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie. Cette «&nbsp;lettre de mission&nbsp;» de la République assigne à l’équipage un audacieux programme concernant la protection de l’environnement.</p>\n</div>",
+      "images": [
+        "media/serie-04/q39.png"
+      ],
+      "question": "Selon l’article, que va faire l’équipage du voilier La Boudeuse ?",
+      "options": {
+        "A": "Former des scientifiques à la prévention des risques écologiques.",
+        "B": "Innover dans les moyens de lutter contre les pollutions fluviales",
+        "C": "Observer l’écosystème dans une région de grands fleuves",
+        "D": "Représenter le gouvernement français lors d’une rencontre."
+      },
+      "correct": "C",
+      "explanation": "L’article indique que La Boudeuse partira en Amérique du Sud et ses grands fleuves pour se consacrer à des « études scientifiques et humaines » sur la biosphère, le réchauffement climatique et le développement durable. Cela correspond à l’idée d’observer l’écosystème dans une région de grands fleuves.",
+      "justificationQuotes": [
+        "Le voilier va mettre le cap en septembre prochain sur l’Amérique du sud et ses grands fleuves.",
+        "Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée du ministre d’État aux Transports et à l’Écologie."
+      ],
+      "source": {
+        "questionId": 20866,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/eed29676dfb8859f9f6102d8500c136968c365e8b89b5d8a347f19af44996c11.png"
+      }
+    }
+  ]
+}

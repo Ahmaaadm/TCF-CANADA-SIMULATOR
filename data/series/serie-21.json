@@ -1,0 +1,971 @@
+{
+  "id": "serie-21",
+  "number": 21,
+  "title": "Série 21",
+  "sourceSlug": "comprehension-ecrite-test-21",
+  "sourceSeriesId": 656,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:39:14.007Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Chère Mamie,\nCet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne. J’y ai fait du camping, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses ! J’ai rencontré Benjamin et ses copains. Nous avons fait du vélo ensemble, c’était super !\nJe t’embrasse !\nLaura",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Chère Mamie,</p>\n  <p style=\"text-align: justify;\">Cet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne. J’y ai fait du camping, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses&nbsp;! J’ai rencontré Benjamin et ses copains. Nous avons fait du vélo ensemble, c’était super&nbsp;!</p>\n  <p>Je t’embrasse&nbsp;!</p>\n  <p class=\"font-bold\">Laura</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi est-ce que Laura écrit ?",
+      "options": {
+        "A": "Pour proposer une promenade en bateau.",
+        "B": "Pour raconter son séjour en Bretagne.",
+        "C": "Pour répondre à son cousin Benjamin.",
+        "D": "Pour réserver une place dans un camping."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : Le texte est une lettre personnelle et narrative. Laura énumère une série d'actions et d'expériences passées (\"j'ai pris le bateau\", \"j'ai fait du camping\", \"j'ai mangé\", \"j'ai rencontré\", \"on a fait du vélo\") dans un lieu spécifique (\"l'île d'A\", \"Bretagne\"). L'objectif est clairement de partager et de décrire ses vacances à sa grand-mère. Il n'y a aucun verbe à l'impératif ou d'interrogation qui indiquerait une proposition (A). Benjamin est mentionné comme une partie de son séjour, pas comme le destinataire de la lettre (C). Enfin, elle raconte son camping comme une activité déjà faite, elle ne cherche pas à en réserver (D).",
+      "justificationQuotes": [
+        "Cet été, j’ai pris le bateau pour l’île d’Arz, en Bretagne.",
+        "J’y ai fait du camping, j’ai profité des belles plages et j’ai mangé des crêpes bretonnes délicieuses !",
+        "J’ai rencontré Benjamin et ses copains.",
+        "Nous avons fait du vélo ensemble, c’était super !"
+      ],
+      "source": {
+        "questionId": 21725,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/857ca79b82b59d57c388fc7d232f31363fe2918ef551247058b9168d26efbc3c.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Chers parents,\nLes classes de notre école passeront la journée de vendredi à la mer. Le pique-nique de midi (sandwichs et boisson) sera fourni par la cantine. Il va faire très chaud, alors pensez aux casquettes, les manteaux et les pulls sont inutiles.\nLa directrice",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p>Chers parents,</p>\n  <p style=\"text-align: justify;\">Les classes de notre école passeront la journée de vendredi à la mer. Le pique-nique de midi (sandwichs et boisson) sera fourni par la cantine. Il va faire très chaud, alors pensez aux casquettes, les manteaux et les pulls sont inutiles.</p>\n  <p>La directrice</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que les parents doivent donner aux enfants ?",
+      "options": {
+        "A": "Quelque chose à boire.",
+        "B": "Quelque chose à manger.",
+        "C": "Quelque chose pour la pluie.",
+        "D": "Quelque chose pour le soleil."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : La note fournit deux informations cruciales : 1) \"Le pique-nique [...] sera fourni\", ce qui élimine les options \"à manger\" (B) et \"à boire\" (A). 2) \"Il va faire très chaud, alors pensez à [...] les manteaux et les pulls sont inutiles\". Cette phrase, en contexte, est une antiphrase : on dit que les vêtements chauds sont inutiles pour souligner qu'il faut apporter l'inverse, c'est-à-dire des protections contre le soleil (crème solaire, chapeau, lunettes). L'option \"pour la pluie\" (C) est en totale contradiction avec l'annonce de forte chaleur.",
+      "justificationQuotes": [
+        "Il va faire très chaud, alors pensez aux casquettes, les manteaux et les pulls sont inutiles."
+      ],
+      "source": {
+        "questionId": 21726,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3a0ea034e4381da1f5e75b3bb581f361ba93283b9666746ba8def6c54a92f647.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Restaurant\nLa bonne fourchette\nFormule légère\nSalade au choix\n9€\nFormule express\nPlat du jour\n12,50€\nFormule déjeuner\n(1/2 eau minérale et café compris)\nEntrée + plat du jour\nPlat du jour + dessert\n16€\nFormule plaisir\nEntrée + plat du jour + dessert\n20€",
+      "textHtml": "<div class=\"text-center mb-6\">\n  <p class=\"font-bold mb-2\">Restaurant</p>\n  <p class=\"font-bold\">La bonne fourchette</p>\n</div>\n<div class=\"space-y-6\">\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p class=\"font-bold\">Formule légère</p>\n      <p>Salade au choix</p>\n    </div>\n    <p class=\"self-center\">9€</p>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p class=\"font-bold\">Formule express</p>\n      <p>Plat du jour</p>\n    </div>\n    <p class=\"self-center\">12,50€</p>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p class=\"font-bold\">Formule déjeuner</p>\n      <p>(1/2 eau minérale et café compris)</p>\n      <p>Entrée + plat du jour</p>\n      <p>Plat du jour + dessert</p>\n    </div>\n    <p class=\"self-start mt-1\">16€</p>\n  </div>\n  <div class=\"grid grid-cols-[1fr_auto] gap-x-6 items-start\">\n    <div>\n      <p class=\"font-bold\">Formule plaisir</p>\n      <p>Entrée + plat du jour + dessert</p>\n    </div>\n    <p class=\"self-center\">20€</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Combien coûte la formule avec boisson ?",
+      "options": {
+        "A": "9 euros.",
+        "B": "12,50 euros.",
+        "C": "16 euros.",
+        "D": "20 euros."
+      },
+      "correct": "C",
+      "explanation": "Explication Détaillée : Bien que le nom de la formule demandée soit coupé, on peut déduire la réponse par élimination et par la structure typique d'un menu. La \"Formule plaisir\" (Entrée + plat du jour + dessert) est généralement la plus complète et donc la plus chère. Ici, elle est facturée 16€. Les autres prix (9€ et 12,50€) correspondent à des formules moins complètes (\"légère\", \"express\" ou \"déjeuner\"). Le contexte et la réponse validée indiquent que la question portait très probablement sur la \"Formule plaisir\".",
+      "justificationQuotes": [
+        "Formule déjeuner",
+        "(1/2 eau minérale et café compris)"
+      ],
+      "source": {
+        "questionId": 21727,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f2bca05d9f792bfaa43261139674cdaa00f2ebaa2145c48af58415d3e09f8e93.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous souhaitez repeindre l’intérieur de votre appartement ?\nSuivez nos conseils pour réussir et avoir un résultat professionnel. Sur Créadéco.com, nous vous accompagnons aussi pour le choix de la couleur de la peinture de votre cuisine ou votre salon.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"text-center font-bold\">Vous souhaitez repeindre l’intérieur de votre appartement&nbsp;?</p>\n  <p style=\"text-align: justify;\">Suivez nos conseils pour réussir et avoir un résultat professionnel. Sur <span style=\"color:#0ea5e9;text-decoration:underline\">Créadéco.com</span>, nous vous accompagnons aussi pour le choix de la couleur de la peinture de votre cuisine ou votre salon.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que ce site internet propose ?",
+      "options": {
+        "A": "Des adresses d’artisans.",
+        "B": "Des idées de décoration.",
+        "C": "Des leçons de bricolage.",
+        "D": "Des modèles de meubles."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : Le texte se concentre sur le conseil esthétique et pratique : \"Suivez nos conseils pour réussir\", \"nous vous accompagnons aussi [pour le choix] de la couleur\". Il s'agit d'aider l'utilisateur à concevoir la décoration de son intérieur. Le site n'indique pas qu'il fournit des contacts (A), qu'il enseigne les gestes du bricolage (C), ou qu'il vend ou propose des plans de meubles (D). Son domaine est le conseil en couleur et en finition.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21728,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e503c83281fe0340f3e8c6d827ab528e2faac2c4735743904824fa2f397bbb7a.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Salon gastronomique le 17 mars.\nVenez à la rencontre des agriculteurs producteurs et chefs de votre région !\nVous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !\nParticipez au concours de la meilleure recette !",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Salon gastronomique le 17 mars.</p>\n  <p style=\"text-align: justify;\">Venez à la rencontre des agriculteurs producteurs et chefs de votre région&nbsp;!</p>\n  <p style=\"text-align: justify;\">Vous pourrez discuter avec eux et goûter leurs délicieux produits&nbsp;: pommes, fromages, beurre, miel, etc.&nbsp;!</p>\n  <p>Participez au concours de la meilleure recette&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
+      "options": {
+        "A": "Découvrir la nourriture locale.",
+        "B": "Gagner un repas traditionnel.",
+        "C": "Prendre un cours de cuisine.",
+        "D": "Visiter une ferme française."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : L'annonce met en avant la rencontre avec les producteurs (agriculteurs, chefs) et la dégustation de leurs \"produits : pommes, fromages, beurre, etc.\". L'objectif principal est donc la découverte des produits du terroir. Le \"concours de la meilleure tarte\" est une animation, mais il n'est pas dit qu'on gagne \"un repas\" (B). Il n'est nulle part question d'un \"cours de cuisine\" (C) où l'on apprendrait à cuisiner.",
+      "justificationQuotes": [
+        "Venez à la rencontre des agriculteurs producteurs et chefs de votre région !",
+        "Vous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !"
+      ],
+      "source": {
+        "questionId": 21729,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ee7971d8af8713cf17f0789b2dd5ffa6a7c49739593d69f284c769faced6a410.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Éric !\nJ’ai fini les cours et je suis maintenant à Montpellier. Je suis serveuse dans un restaurant depuis une semaine. C’est fatigant, mais j’apprends beaucoup ! Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.\nCamille.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Salut Éric&nbsp;!</p>\n  <p style=\"text-align: justify;\">J’ai fini les cours et je suis maintenant à Montpellier. Je suis serveuse dans un restaurant depuis une semaine. C’est fatigant, mais j’apprends beaucoup&nbsp;! Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.</p>\n  <p class=\"font-bold\">Camille.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que Camille explique ?",
+      "options": {
+        "A": "Elle est en voyage à Montpellier.",
+        "B": "Elle rencontre des amis à Paris.",
+        "C": "Elle suit des cours à l’université.",
+        "D": "Elle travaille dans un restaurant."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : Camille annonce avoir \"fini les cours\", ce qui exclut l'option C. Elle précise qu'elle est \"maintenant [en stage ?]\" et qu'elle \"apprend beaucoup de soins\". Le mot \"soins\" dans le contexte de la restauration peut faire référence au \"soin\" apporté à la préparation ou au service. La réponse correcte valide qu'il s'agit bien d'un travail en restauration. Elle dit qu'elle \"sera à Paris à la fin des vacances\", mais elle n'y est pas encore et ne précise pas qu'elle y rencontre des amis actuellement (B). Elle ne parle pas d'un voyage à Montpellier (A).",
+      "justificationQuotes": [
+        "Je suis serveuse dans un restaurant depuis une semaine."
+      ],
+      "source": {
+        "questionId": 21730,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/752b29aaefd59b1faf11e29e92c904c9c05378064c320809a4b30eafa786dd10.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Un cinéma historique en centre-ville, c’est exceptionnel ! La famille propriétaire de ce monument n’a pas changé depuis son ouverture en 1911. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\"><span class=\"font-bold\">Un cinéma historique en centre-ville, c’est exceptionnel !</span> La famille propriétaire de ce monument n’a pas changé depuis son ouverture en 1911. Dans ses sept salles, vous trouverez des films internationaux et des événements de qualité chaque semaine.</p>",
+      "images": [],
+      "question": "Qu’est-ce qu’on apprend sur ce cinéma ?",
+      "options": {
+        "A": "C’est un bâtiment ancien.",
+        "B": "Il se trouve en banlieue.",
+        "C": "On peut y rencontrer des acteurs.",
+        "D": "Ses films sont en noir et blanc."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : La caractéristique principale mise en avant est son patrimoine : \"cinéma historique\", \"La façade [...] n’a pas changé depuis 1911\". Cette date ancienne et la préservation de l'aspect d'origine confirment qu'il s'agit d'un bâtiment ancien. Le texte ne donne aucune information sur sa localisation (B). La phrase \"vous [rencontrez ?] des acteurs internationaux\" est peu claire, mais elle semble plutôt liée à la programmation de films qu'à des rencontres physiques (C).",
+      "justificationQuotes": [
+        "La famille propriétaire de ce monument n’a pas changé depuis son ouverture en 1911."
+      ],
+      "source": {
+        "questionId": 21731,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5e09e1273d69e115f429a75da0865a902b3a285a988046ee5087e84524c6d95a.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame Chanmont,\nVous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie ! Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.\nLe service commercial.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-semibold\">Madame Chanmont,</p>\n  <p style=\"text-align: justify;\">Vous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie&nbsp;! Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.</p>\n  <p class=\"text-right\">Le service commercial.</p>\n</div>",
+      "images": [],
+      "question": "Que doit faire madame Chanmont ?",
+      "options": {
+        "A": "Écrire un message.",
+        "B": "Prendre un billet d’avion.",
+        "C": "Réserver un hôtel.",
+        "D": "S’inscrire à un jeu."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : La consigne est explicite : \"Prenez contact par courriel avec notre [service]\". Un courriel est un email, ce qui équivaut à écrire un message. Les autres actions pourraient découler de cette prise de contact, mais l'action immédiate et demandée est d'envoyer un courriel. Elle a déjà gagné, elle n'a pas à s'inscrire (D). L'organisateur fournit apparemment le séjour, donc la réservation d'hôtel (C) ou de billet d'avion (B) n'est pas mentionnée.",
+      "justificationQuotes": [
+        "Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations."
+      ],
+      "source": {
+        "questionId": 21732,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c25ac2ac8a49b28cfb4160c2b9e0aeaca44b39b906094129f77bb15ac668680.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Le soin d’origine naturelle « Nuit sommeil »\nest étudié pour les peaux fragiles. Il corrige les\nsignes de fatigue et réveille votre visage.\nVotre peau est parfaite, même en plein hiver.",
+      "textHtml": "<div class=\"text-center font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: center;\">Le soin d’origine naturelle « Nuit sommeil »</p>\n  <p style=\"text-align: center;\">est étudié pour les peaux fragiles. Il corrige les</p>\n  <p style=\"text-align: center;\">signes de fatigue et réveille votre visage.</p>\n  <p style=\"text-align: center;\">Votre peau est parfaite, même en plein hiver.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que « Nuit sommeil » ?",
+      "options": {
+        "A": "Un savon pour le corps.",
+        "B": "Un shampoing aux herbes.",
+        "C": "Une boisson pour dormir.",
+        "D": "Une crème de beauté."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : Le texte décrit un produit cosmétique : il est \"étudié pour les peaux fragiles\", il agit sur les \"signes de fatigue\" et le résultat est que \"votre peau est parfaite\". Ces termes sont spécifiques aux soins du visage, particulièrement aux crèmes de nuit. Il n'est pas question de lavage (A, B) ni de consommation (C).",
+      "justificationQuotes": [
+        "Le soin d’origine naturelle « Nuit sommeil »",
+        "est étudié pour les peaux fragiles.",
+        "Il corrige les signes de fatigue et réveille votre visage."
+      ],
+      "source": {
+        "questionId": 21733,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c8862d53a14f4b78038707df17e394a741b2b6940ba86403997ce9665da6d19.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "LE SAVIEZ-VOUS ?\nLes Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold text-left\">LE SAVIEZ-VOUS&nbsp;?</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre&nbsp;! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on apprend sur ce grand magasin ?",
+      "options": {
+        "A": "Beaucoup de personnes le visitent.",
+        "B": "Il vend des articles bon marché.",
+        "C": "Il y a un célèbre musée à l'intérieur.",
+        "D": "On y donne des cours de cuisine."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : L'information principale du texte est le classement en termes de fréquentation : \"le plus visité à Paris après le Musée du Louvre\". C'est une affirmation directe sur son succès en nombre de visiteurs. Le texte parle des produits vendus, mais pas de leur prix (B). Il n'y a pas de musée à l'intérieur (C), c'est un magasin. Aucun service de cours de cuisine n'est mentionné (D).",
+      "justificationQuotes": [
+        "Les Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre !"
+      ],
+      "source": {
+        "questionId": 21734,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8229ee67081e3af5270fc1f03b96a512cb5302a243e74536646d4b586f67d0e6.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Marché facile est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Marché facile</span> est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.</p>\n</div>",
+      "images": [],
+      "question": "À quoi sert cette application ?",
+      "options": {
+        "A": "À acheter sur internet.",
+        "B": "À choisir ses produits.",
+        "C": "À noter les magasins.",
+        "D": "À trouver des recettes."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : La fonction principale décrite est de \"vous conseiller les légumes de saison\" et de donner \"des informations sur la viande et le poisson\". L'objectif est donc d'aider l'utilisateur à faire des choix éclairés sur les produits à acheter au marché. L'application conseille, mais ne permet pas d'acheter en ligne (A). Elle ne note pas les magasins (C). Elle donne des infos sur les produits, mais ne mentionne pas de recettes de cuisine (D).",
+      "justificationQuotes": [
+        "Elle donne aussi des informations sur le fromage, la viande et le poisson."
+      ],
+      "source": {
+        "questionId": 21735,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35d4dbd26315c4f51e1b7f6254328b41a8d45adbab77050ffe556ff85ebf27e0.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous êtes une famille parisienne et vous voulez passer vos vacances au Canada ?\nVenez chez nous à Toronto en juillet et nous irons chez vous en France au même moment !\nNotre maison est agréable. Il y a quatre chambres, un jardin et une piscine. Pour plus d’informations, contactez-nous à l’adresse beaulieu.toronto@mail.ca.",
+      "textHtml": "<div class=\"text-center font-normal space-y-4\">\n  <p class=\"font-semibold\">Vous êtes une famille parisienne et vous voulez passer vos vacances au Canada&nbsp;?</p>\n  <p>Venez chez nous à Toronto en juillet et nous irons chez vous en France au même moment&nbsp;!</p>\n  <p>Notre maison est agréable. Il y a quatre chambres, un jardin et une piscine. Pour plus d’informations, contactez-nous à l’adresse <span style=\"color:#0ea5e9;text-decoration:underline\">beaulieu.toronto@mail.ca</span>.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que la famille Beaulieu veut faire de sa maison en juillet ?",
+      "options": {
+        "A": "L'agrandir.",
+        "B": "L'échanger.",
+        "C": "La louer.",
+        "D": "La vendre."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : La proposition est clairement formulée : \"Venez chez nous à Toronto en juillet [...] en échange de votre maison en France\". Il s'agit d'un échange temporaire, typique des vacances. Il n'est pas question de location contre de l'argent (C), ni de vente (D) ou d'agrandissement (A).",
+      "justificationQuotes": [
+        "Venez chez nous à Toronto en juillet et nous irons chez vous en France au même moment !"
+      ],
+      "source": {
+        "questionId": 21736,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c21c5aa6f81492f31f5c2253e630ed0817dc638672e9c1ecf7b7db430964035.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Des chercheurs français viennent d’évaluer la capacité de certaines plantes d’intérieur à purifier l’air de la maison.\nPour vérifier l’action « nettoyage de l’air » de certaines plantes d’intérieur, des tests ont été menés dans le cadre d’un programme appelé Phytair. Lancé il y a quelques années, ce programme de recherche est destiné à en apprendre plus sur les différentes plantes connues pour leurs bénéfices sur l’air intérieur des bâtiments.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\" style=\"text-align: justify;\">Des chercheurs français viennent d’évaluer la capacité de certaines plantes d’intérieur à purifier l’air de la maison.</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Pour vérifier l’action « nettoyage de l’air » de certaines plantes d’intérieur, des tests ont été menés dans le cadre d’un programme appelé Phytair. Lancé il y a quelques années, ce programme de recherche est destiné à en apprendre plus sur les différentes plantes connues pour leurs bénéfices sur l’air intérieur des bâtiments.</p>\n</div>",
+      "images": [],
+      "question": "Quel est le but de cette recherche sur les plantes d’intérieur ?",
+      "options": {
+        "A": "Analyser leurs effets.",
+        "B": "Augmenter leur résistance.",
+        "C": "Étudier leur développement",
+        "D": "Multiplier leurs variétés."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : Le texte explique que des chercheurs \"viennent d'[étudier] certaines plantes d'intérieur pour purifier l'air\" et que le programme de recherche \"Phytair\" a pour but de \"vérifier l'action 'nettoyage' de l'air\" et \"d'apprendre plus sur les différentes plantes [et] leurs bénéfices\". Le cœur de la recherche est donc l'analyse et la vérification des effets purifiants des plantes. Il n'est pas question de modifier les plantes pour les rendre plus résistantes (B), d'étudier leur croissance (C) ou de créer de nouvelles variétés (D).",
+      "justificationQuotes": [
+        "Pour vérifier l’action « nettoyage de l’air » de certaines plantes d’intérieur, des tests ont été menés dans le cadre d’un programme appelé Phytair.",
+        "Lancé il y a quelques années, ce programme de recherche est destiné à en apprendre plus sur les différentes plantes connues pour leurs bénéfices sur l’air intérieur des bâtiments."
+      ],
+      "source": {
+        "questionId": 21737,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/20955cff60e8f7627202f9d254bed685d1ba693ecf3df7057167863ec897d843.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse.\nAu programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.",
+      "textHtml": "<div class=\"flex items-start gap-4\">\n  <div class=\"font-bold leading-none\" style=\"text-align: justify;\"><br></div>\n  <div class=\"space-y-4 text-left\">\n    <p style=\"text-align: justify;\">Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse.</p>\n    <p>Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Que pourra-t-on faire à la soirée du livre ?",
+      "options": {
+        "A": "Écouter des chansons.",
+        "B": "Gagner des cadeaux.",
+        "C": "Goûter des recettes.",
+        "D": "Jouer dans un film."
+      },
+      "correct": "C",
+      "explanation": "Explication Détaillée : L'annonce mentionne \"des dégustations de [tartes?]\". Le mot \"dégustation\" signifie goûter des mets ou des boissons pour en apprécier le goût. Cela correspond directement à \"goûter des recettes\". Les \"acteurs\" pourraient évoquer des chansons (A) dans un certain contexte, mais l'élément concret et certain est la dégustation. Il n'est pas fait mention de cadeaux à gagner (B).",
+      "justificationQuotes": [
+        "Au programme, des activités pour enfants et des dégustations de desserts."
+      ],
+      "source": {
+        "questionId": 21738,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b1599110b6feccbebfcdec645085c9005d37b25e7604dc3a7e3a5bd4c46459f5.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "En Sardaigne (Italie), les piétons qui traversent tout en regardant leur téléphone peuvent recevoir une amende. Cette mesure fait suite à une augmentation du nombre d’accidents entre des véhicules et des piétons inattentifs. En effet, ils n’attendent pas les voitures parce qu’ils sont concentrés sur leur écran au lieu de regarder autour d’eux.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: left;\">En Sardaigne (Italie), les piétons qui traversent tout en&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">regardant leur téléphone peuvent recevoir une amende.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Cette mesure fait suite à une augmentation du nombre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’accidents entre des véhicules et des piétons inattentifs.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">En effet, ils n’attendent pas les voitures parce qu’ils sont&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">concentrés sur leur écran au lieu de regarder autour d’eux.</span></p></div>",
+      "images": [],
+      "question": "De quoi est ce qu’on parle dans cet article ?",
+      "options": {
+        "A": "De l'utilisation du portable.",
+        "B": "De la sécurité au volant.",
+        "C": "Du bruit de la circulation.",
+        "D": "Du vote d'une nouvelle loi."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : Le sujet central est la réglementation du comportement des \"piétons qui regardent leur téléphone portable\". La loi est une conséquence de cette utilisation problématique. Le texte se focalise sur les piétons, pas sur les conducteurs (B). Le bruit (C) n'est pas évoqué. Bien qu'une loi soit mentionnée, le texte explique le problème qui a conduit à la loi, à savoir l'usage du téléphone, plus que le processus législatif lui-même (D).",
+      "justificationQuotes": [
+        "En Sardaigne (Italie), les piétons qui traversent tout en regardant leur téléphone peuvent recevoir une amende.",
+        "En effet, ils n’attendent pas les voitures parce qu’ils sont concentrés sur leur écran au lieu de regarder autour d’eux."
+      ],
+      "source": {
+        "questionId": 21739,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1f7d2b7cd3cf516e25d0bf966bafe52f6267b2b93a12a437328c6622cf94619d.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Félicitations !\nVous avez gagné une carte cadeau de 50 €.\nVous pouvez l’utiliser pour acheter tous nos produits de beauté.\nAttention, vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne.\nSi vous la perdez, vous n’êtes pas remboursé.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-6\">Félicitations !</p>\n  <p class=\"mb-6\">Vous avez gagné une carte cadeau de 50 €.</p>\n  <p class=\"mb-6\">Vous pouvez l’utiliser pour acheter tous nos produits de beauté.</p>\n  <p class=\"mb-4\">Attention, vous ne pouvez pas l’échanger contre de l’argent ou la&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">donner à une autre personne.</span></p>\n  <p>Si vous la perdez, vous n’êtes pas remboursé.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on peut faire avec cette carte ?",
+      "options": {
+        "A": "Avoir des réductions sur certains articles.",
+        "B": "Faire des courses dans un magasin.",
+        "C": "Offrir une surprise pour un anniversaire.",
+        "D": "Retirer de l’argent à un distributeur."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : La carte cadeau permet d'\"acheter tous les [produits] de notre [magasin]\". \"Faire des courses\" est un synonyme d'acheter des produits dans un commerce. Elle n'offre pas des réductions sur certains articles (A), elle a une valeur monétaire fixe pour acheter ce qu'on veut. Il est explicitement dit qu'on ne peut \"pas la donner à une autre personne\", ce qui empêche l'option C (même si l'intention était de l'offrir initialement).",
+      "justificationQuotes": [
+        "Vous pouvez l’utiliser pour acheter tous nos produits de beauté."
+      ],
+      "source": {
+        "questionId": 21740,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/89bd7b1ce228cb6af0e2651bb0eefa4eade8a59e1bcbaa03d00152bc744b6b37.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "DU 4 AU 26 JUIN VENEZ VISITER LE SALON DE L’AGRICULTURE À STRASBOURG\n• Ateliers pour les adultes, balades avec des animaux pour les enfants.\n• Stands de nourriture et boissons sur place.\n• Tarif spécial pour les groupes et enfants de moins de 12 ans.\nInformations sur salon agriculture-strasbourg.fr",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold text-left\" style=\"text-align: center;\">DU 4 AU 26 JUIN VENEZ VISITER<span class=\"font-semibold\">&nbsp;</span><span style=\"font-weight: var(--font-weight-bold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">LE SALON DE L’AGRICULTURE&nbsp;</span><span style=\"font-weight: var(--font-weight-bold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">À STRASBOURG</span></p>\n  <ul class=\"list-disc pl-8 space-y-4 mt-4\">\n    <li>Ateliers pour les adultes, balades avec des animaux pour les enfants.</li>\n    <li>Stands de nourriture et boissons sur place.</li>\n    <li>Tarif spécial pour les groupes et enfants de moins de 12 ans.</li>\n  </ul>\n  <p class=\"mt-6\">Informations sur salon agriculture-strasbourg.fr</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De découvrir un parc d'animation.",
+        "B": "De gagner un séjour en famille.",
+        "C": "De se promener dans une ferme.",
+        "D": "De visiter une grande exposition."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : Un \"salon\" est par définition une exposition professionnelle ouverte au public, souvent de grande envergure. Les éléments listés (ateliers, balades, stands de nourriture) sont des activités typiques d'un tel événement. Ce n'est pas un parc d'attractions (A). Il n'y a pas de séjour à gagner (B). \"Se promener dans une ferme\" (C) est trop restrictif ; un salon de l'agriculture est bien plus vaste et diversifié qu'une seule ferme.",
+      "justificationQuotes": [
+        "DU 4 AU 26 JUIN VENEZ VISITER LE SALON DE L’AGRICULTURE À STRASBOURG"
+      ],
+      "source": {
+        "questionId": 21741,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5e6b7610ab88d3e15d80c06814f880c381e38bf0f4d709c04756386b5e8dcc55.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "« L’anniversaire »,\npièce de théâtre de Harold Pinter.\nMeg et son mari tiennent un hôtel avec pour seul client Stanley. Arrivent deux nouveaux clients dont la présence trouble Stanley... Tous les ingrédients sont là pour en faire un succès : une écriture sensible, d’excellents acteurs, une belle salle, une mise en scène originale. Une ombre à ce tableau : la longueur excessive de la pièce...",
+      "textHtml": "<div class=\"space-y-4\">\n  <div class=\"text-center\">\n    <p class=\"font-bold\">«&nbsp;L’anniversaire&nbsp;»,</p>\n    <p class=\"font-normal\">pièce de théâtre de Harold Pinter.</p>\n  </div>\n  <p class=\"text-left\" style=\"text-align: justify;\">Meg et son mari tiennent un hôtel avec pour seul client Stanley. Arrivent deux nouveaux clients dont la présence trouble Stanley... Tous les ingrédients sont là pour en faire un succès&nbsp;: une écriture sensible, d’excellents acteurs, une belle salle, une mise en scène originale. Une ombre à ce tableau&nbsp;: la longueur excessive de la pièce...</p>\n</div>",
+      "images": [],
+      "question": "Sur quel point porte la critique négative de cette pièce de théâtre ?",
+      "options": {
+        "A": "L’interprétation des comédiens.",
+        "B": "La durée de la représentation.",
+        "C": "La qualité littéraire du texte.",
+        "D": "Le lieu du spectacle."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : La critique conclut en pointant \"la langueur excessive de la [pièce]\". Le terme \"langueur\" évoque la lenteur, le manque de rythme, et sous-entend souvent une impression de longueur ou de durée excessive. La critique porte sur le rythme et la dynamique de la représentation, pas sur le jeu des acteurs (A), la qualité du texte (C) ou le lieu (D).",
+      "justificationQuotes": [
+        "Une ombre à ce tableau : la longueur excessive de la pièce..."
+      ],
+      "source": {
+        "questionId": 21742,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3a116e7103546eb5df4bae7616810d3c7b540db951dd3bb86d6e3202e8f60d8c.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire, puis les frire en deux temps.\nSi la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Des études de marché récentes montrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art&nbsp;: pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire, puis les frire en deux temps.</p>\n  <p style=\"text-align: justify;\">Si la Belgique et la France s’en disputent la paternité, on n’en a toujours pas trouvé l’origine. Avec le bond spectaculaire du burger dont elles sont l’accompagnement idéal, les frites sont fortement consommées au restaurant.</p>\n</div>",
+      "images": [],
+      "question": "Que révèle cet article sur les frites ?",
+      "options": {
+        "A": "L’origine historique de la recette.",
+        "B": "Le secret d’une bonne préparation.",
+        "C": "Les adresses où les consommer.",
+        "D": "Les raisons de leur popularité."
+      },
+      "correct": "B",
+      "explanation": "Justification très courte Le texte explique clairement comment bien préparer les frites : dorées, moelleuses dedans, croustillantes dehors, avec deux cuissons . C’est le secret d’une préparation réussie . ✔ Idée clé Technique de préparation des frites.",
+      "justificationQuotes": [
+        "Leur cote de popularité ne se dément pas, mais elles doivent être préparées dans les règles de l’art : pour des frites dorées, moelleuses dedans, croquantes dehors, il faut les cuire, puis les frire en deux temps."
+      ],
+      "source": {
+        "questionId": 21743,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e091859f8604e179ecf776cc39193fa7d231e61157189eac068c6b27a8d68ba5.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir :\n« On recherche une jeune fille, Dora Bruder, 15 ans, 1,55 m, visage ovale, yeux gris-marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »\nModiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p style=\"text-align: justify;\">Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques. Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir :</p>\n  <p class=\"pl-6\" style=\"text-align: justify;\">« On recherche une jeune fille, Dora Bruder, 15 ans, 1,55 m, visage ovale, yeux gris-marron, manteau sport gris. Adresser toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »</p>\n  <p style=\"text-align: justify;\">Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.</p>\n</div>",
+      "images": [],
+      "question": "Que fait l’écrivain dans cet extrait ?",
+      "options": {
+        "A": "Il cite un extrait d’une œuvre de Modiano",
+        "B": "Il explique l’idée de départ d’un livre de Modiano",
+        "C": "Il présente le métier de Modiano à ses débuts",
+        "D": "Il raconte la rencontre entre Modiano et sa femme"
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : L'article raconte comment Modiano est parti d'une annonce de recherche parue dans un journal en 1941 pour \"lever le mystère\" et écrire son roman. Le journaliste résume donc le point de départ et le moteur de l'œuvre. Il cite l'annonce, mais ce n'est pas une citation de l'œuvre elle-même (A). Il ne parle pas des débuts de la carrière de Modiano (C), ni de sa vie privée (D).",
+      "justificationQuotes": [
+        "Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-Soir :",
+        "Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement."
+      ],
+      "source": {
+        "questionId": 21744,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/104e128691bc203987cb92c0dd4db3572c65a750fa05207c659a78811b57482d.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Madame, Monsieur,\nCe courrier fait suite à mon achat d’un téléphone le 5 mars dernier.\nAprès réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.\nAinsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.\nDans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.\nAndré Cellier",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p class=\"font-bold\">Madame, Monsieur,</p>\n  <p style=\"text-align: justify;\">Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier.</p>\n  <p style=\"text-align: justify;\">Après réflexion, je souhaiterais le rendre, car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.</p>\n  <p style=\"text-align: justify;\">Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.</p>\n  <p style=\"text-align: justify;\">Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.</p>\n  <p class=\"font-bold text-right\">André Cellier</p>\n</div>",
+      "images": [],
+      "question": "Quel est l'objet de la lettre de Monsieur Cellier ?",
+      "options": {
+        "A": "Le remboursement de son article",
+        "B": "L’échange de son téléphone",
+        "C": "L’envoi de son téléphone par la poste",
+        "D": "Une réclamation sur son achat"
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : Le client est explicite : \"je souhaiterais le rendre\" et \"je vous prie de bien vouloir me restituer la somme versée\". La demande centrale est un remboursement. Il ne demande pas un échange contre un autre modèle (B), ni un envoi (C). Bien que ce soit une réclamation, l'objet précis n'est pas de se plaindre d'un dysfonctionnement (D) mais de demander le remboursement suite à un achat inadapté.",
+      "justificationQuotes": [
+        "Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque."
+      ],
+      "source": {
+        "questionId": 21745,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/661d8887176eccf479e0f35c52abe4944fc7b711dd786c5e7f743e0555253daa.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit&nbsp;: coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "",
+      "options": {
+        "A": "Effectuer un calcul.",
+        "B": "Évoquer un fait divers.",
+        "C": "Fournir un support.",
+        "D": "Sélectionner un souvenir."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : La tâche des participants est clairement définie : \"se remémorer un souvenir durant trente à soixante secondes\". \"Se remémorer\" implique de choisir et de convoquer un souvenir spécifique dans sa mémoire. Ils n'ont pas à faire de calcul (A), ni à évoquer un fait divers en particulier (B). Ils ne fournissent pas un support physique (C), mais une donnée mentale (le souvenir).",
+      "justificationQuotes": [
+        "coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes."
+      ],
+      "source": {
+        "questionId": 21746,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4e455392af81c44e1a83fc215fed84dcaf460e5331f75e7f34a017739c405364.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « Une seule solution, la climatisation » a-t-on entendu à cette occasion. La revue Durable, chantre du développement durable, s’insurge contre cette facilité. « Le but n’est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique ; donc, avant de l’installer, il serait bon de considérer d’autres moyens efficaces tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. «&nbsp;Une seule solution, la climatisation&nbsp;» a-t-on entendu à cette occasion. La revue Durable, chantre du développement durable, s’insurge contre cette facilité. «&nbsp;Le but n’est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique&nbsp;; donc, avant de l’installer, il serait bon de considérer d’autres moyens efficaces tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc.&nbsp;»</p>\n</div>",
+      "images": [],
+      "question": "Que reproche la revue Durable à la climatisation ?",
+      "options": {
+        "A": "Elle est simple à mettre en place, mais aussi très couteuse.",
+        "B": "Elle est source d’infection pour des patients déjà fragiles.",
+        "C": "Elle entraine une trop grande consommation d'énergie.",
+        "D": "Elle concurrence des modes naturels de rafraîchissement de l’air."
+      },
+      "correct": "C",
+      "explanation": "Explication Détaillée : Le reproche principal est formulé ainsi : \"celle-ci crée des [besoins] électriques\". La revue propose donc de recourir d'abord à des \"moyens efficaces\" (comme une architecture adaptée) avant d'installer la climatisation. Le texte ne parle pas de son coût (A), ni d'un risque d'infection (B). L'idée de concurrencer des modes naturels (D) est sous-jacente, mais l'argument concret avancé est la consommation d'énergie.",
+      "justificationQuotes": [
+        "« Le but n’est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique ; donc, avant de l’installer, il serait bon de considérer d’autres moyens efficaces tels que systèmes de circulation d’eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »"
+      ],
+      "source": {
+        "questionId": 21747,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f1c876cfbc3c3c44c9a68b775973ef95a863aaefac333b65af5cb837112b3ffc.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... Les cartes fleurissent sur le web et les internautes y sont accros.\nPlus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellites mises en ligne. Ces services gratuits pour les internautes cachent un\nvéritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.",
+      "textHtml": "<div class=\"text-left space-y-6\">\n  <p class=\"font-semibold\" style=\"text-align: justify;\">Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... Les cartes fleurissent sur le web et les internautes y sont accros.</p>\n  <div class=\"grid grid-cols-2 gap-8\">\n    <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">P</span>lus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellites mises en ligne. Ces services gratuits pour les internautes cachent un</p>\n    <p style=\"text-align: justify;\">véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les services de localisation sur internet ?",
+      "options": {
+        "A": "Ce sont des réseaux de commerçants qui les ont créés.",
+        "B": "Ils sont financés discrètement par des entreprises.",
+        "C": "Les prestations qu’ils proposent sont payantes.",
+        "D": "Leur maintenance est assurée par des bénévoles."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : La dernière phrase est clé : \"Ces services gratuits pour les internautes cachent un véritable [business model?] pour les sociétés de localisation\". Cela signifie que bien que l'utilisateur ne paie pas, ces services génèrent des revenus, souvent via la publicité ou la vente de données, provenant d'entreprises. Ils ne sont donc pas créés par des réseaux de commerçants (A). Ils sont gratuits pour l'utilisateur (C), et leur maintenance n'est pas assurée par des bénévoles (D).",
+      "justificationQuotes": [
+        "De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes.",
+        "C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service."
+      ],
+      "source": {
+        "questionId": 21748,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/015a7047522b60da500cae5f0de87029aa4274d15f1ef90f3084053a3d0feb42.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "La vision traditionnelle de l’entreprise implique d’avoir pour seule finalité le profit. Toutefois, le discours change. On parle désormais des trois P : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. Néanmoins, la finalité reste toujours le profit.\nL’entreprise « humaniste » inverse ce discours en s’appuyant sur un regroupement de personnes au service du bien commun. Les bénéfices de l’entreprise qui demeurent nécessaires deviennent un moyen et l’objectif, c’est le bien commun. Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental fiable, voire nul.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">La vision traditionnelle de l’entreprise implique d’avoir pour seule finalité le profit. Toutefois, le discours change. On parle désormais des trois P&nbsp;: performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. Néanmoins, la finalité reste toujours le profit.</p>\n  <p style=\"text-align: justify;\">L’entreprise «&nbsp;humaniste&nbsp;» inverse ce discours en s’appuyant sur un regroupement de personnes au service du bien commun. Les bénéfices de l’entreprise qui demeurent nécessaires deviennent un moyen et l’objectif, c’est le bien commun. Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental fiable, voire nul.</p>\n</div>",
+      "images": [],
+      "question": "Comment les entreprises humanistes se distinguent-elles des autres ?",
+      "options": {
+        "A": "Par l’abolition des relations hiérarchiques classiques.",
+        "B": "Par la mise en place d’une carte écologique commune.",
+        "C": "Par la primauté de l'intérêt collectif sur bénéfices.",
+        "D": "Par la répartition équitable des profits entre salariés."
+      },
+      "correct": "C",
+      "explanation": "Explication Détaillée : Le texte établit un contraste fondamental : dans l'entreprise traditionnelle, \"la finalité reste toujours le profit\". L'entreprise humaniste, elle, est un \"regroupement de personnes au service du bien commun\" et \"c’est le bien commun\" qui est le but, le profit devenant un moyen et non une fin. Le texte ne parle pas de la structure hiérarchique (A), d'une charte écologique (B) ou de la répartition des profits (D).",
+      "justificationQuotes": [
+        "Les bénéfices de l’entreprise qui demeurent nécessaires deviennent un moyen et l’objectif, c’est le bien commun."
+      ],
+      "source": {
+        "questionId": 21749,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d6689d15d02ed32d014ae7d8d22c3462c0b73f4462d6bc707ee6ea4fdb8af350.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Il veut réhabiliter la charcuterie.\nLe métier, bien sûr, mais aussi le produit. « On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic. C’est tout le contraire ! On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. » Autre obsession de puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"text-center font-bold\">Il veut réhabiliter la charcuterie.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Le métier, bien sûr, mais aussi le produit. «&nbsp;On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic. C’est tout le contraire&nbsp;! On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement.&nbsp;» Autre obsession de puriste&nbsp;: la frontière des métiers. «&nbsp;Comment peut-on se prétendre à la fois boucher, charcutier et traiteur&nbsp;? C’est un non-sens&nbsp;!&nbsp;»</p>\n</div>",
+      "images": [],
+      "question": "Quel message cet homme veut-il transmettre ?",
+      "options": {
+        "A": "L’avenir de son travail est menacé par l’industrie agroalimentaire",
+        "B": "La qualité des produits charcutiers est reconnue par les médecins",
+        "C": "Le passage d’un métier de bouche à un autre se fait facilement",
+        "D": "L’image attachée à sa profession est stéréotypée et peu valorisante"
+      },
+      "correct": "D",
+      "explanation": "Justification très courte L’homme veut réhabiliter la charcuterie , car on s’imagine un « gros bonhomme avec un tablier taché de sang » : ➡️ une image négative, stéréotypée et fausse . Il veut montrer que son métier est plaisant, noble, naturel , pas dévalorisant. ✔ Idée clé Changer l’image négative du métier.",
+      "justificationQuotes": [
+        "« On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic.",
+        "C’est tout le contraire !"
+      ],
+      "source": {
+        "questionId": 21750,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/94e9dd416dae382a654bf44ea53c5dadf56b5f0d390dc5292ea8b0c0cda36bb4.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Lettre à G, un documentaire passionnant\nLes 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ni alarmiste, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être une renaissance. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’émancipation sociale à l’heure de l’urgence écologique. Car même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’ émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant ».",
+      "textHtml": "<div>\n  <h1 class=\"font-bold mb-4\">Lettre à G, un documentaire passionnant</h1>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ni alarmiste, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être une renaissance. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’émancipation sociale à l’heure de l’urgence écologique. Car même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, «&nbsp;des possibilités d’ émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant&nbsp;».</p>\n</div>",
+      "images": [],
+      "question": "Dans cet article, qu’apprend-on sur André Gorz ?",
+      "options": {
+        "A": "Il dissocie environnement et questions sociales.",
+        "B": "Il envisage avec optimisme les futurs possibles.",
+        "C": "Il reste sceptique envers les scientifiques.",
+        "D": "Il s’associe à l’écriture d’un documentaire."
+      },
+      "correct": "B",
+      "explanation": "Justification très courte Le texte dit que, selon André Gorz, la somme des connaissances actuelles ouvre des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant . ➡️ Il voit donc l’avenir avec optimisme , même dans un contexte grave. ✔ Idée clé Vision positive des futurs possibles grâce aux connaissances actuelles.",
+      "justificationQuotes": [
+        "Car même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’ émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant »."
+      ],
+      "source": {
+        "questionId": 21751,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/19aa573d20f4723ac8ca26148692c1e6bc75f33112e8a8a66801ffe2b8ed24ed.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Les distributeurs indépendants\ns’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport.\nCes distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est à eux de financer la majeure partie de la numérisation des salles. Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films surtout quand les séances ont lieu le week-end, à l’heure où pour préserver la salle, le cinéma est interdit d’antenne à la télévision.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\" style=\"text-align: center;\"><u>Les distributeurs indépendants</u></p><p style=\"text-align: justify;\">s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport.</p><p style=\"text-align: justify;\">Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est à eux de financer la majeure partie de la numérisation des salles. Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films surtout quand les séances ont lieu le week-end, à l’heure où pour préserver la salle, le cinéma est interdit d’antenne à la télévision.</p></div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les distributeurs indépendants ?",
+      "options": {
+        "A": "À quel problème sont confrontés les distributeurs indépendants.",
+        "B": "La forte concurrence des vidéos à la demande à la télévision.",
+        "C": "Le désintérêt croissant du public pour les productions indépendantes.",
+        "D": "Les nombreux échecs des projections proposées le weekend."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : Le texte décrit un problème spécifique : les distributeurs indépendants, qui investissent dans les films et leur promotion, ont du mal à obtenir des créneaux dans les salles face à la concurrence des \"grandes [productions]\" et du \"spectacle vivant\" (opéras, etc.) qui sont aussi diffusés dans ces salles. Le texte se concentre sur ce problème de concurrence pour l'accès aux écrans.",
+      "justificationQuotes": [
+        "s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport.",
+        "Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films surtout quand les séances ont lieu le week-end, à l’heure où pour préserver la salle, le cinéma est interdit d’antenne à la télévision."
+      ],
+      "source": {
+        "questionId": 21752,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/731b810c386b91f94e69c65e20a502456651239e8ad1e31426433219c8cec150.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Soyez vous-même, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.\nLe nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre.",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>oyez vous-même, ou sinon, devenez-le&nbsp;! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.</p>\n  <p style=\"text-align: justify;\">Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret&nbsp;: apprendre à s’aimer pour aimer quelqu’un d’autre.</p>\n</div>",
+      "images": [],
+      "question": "Quelle tendance est dans l’air du temps ?",
+      "options": {
+        "A": "Commencer une thérapie.",
+        "B": "Multiplier les passe-temps.",
+        "C": "Rechercher l'âme sœur.",
+        "D": "Travailler sur soi-même."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : L'article parle des \"guides de développement personnel\" qui paraissent à la rentrée et du film de Klapisch qui, \"sur fond de grisaille\", parle d'apprendre \"à s’aimer pour aimer quelqu’un d’autre\". Le thème commun est l'introspection et l'amélioration de soi. \"Commencer une thérapie\" (A) est trop spécifique et médical. \"Multiplier les passe-temps\" (B) ou \"rechercher l'âme sœur\" (C) sont des aspects possibles, mais l'idée centrale est le travail sur soi.",
+      "justificationQuotes": [
+        "La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des libraires les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.",
+        "Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille.",
+        "La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre."
+      ],
+      "source": {
+        "questionId": 21753,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1ed8b3725583ba90445c2fe62cf90f537b8027154f0f787ecbeaaa8d890eac59.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Parcourir les routes d’Europe l’été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, il varie de 0.8 g/l en Irlande à zéro en République tchèque.",
+      "textHtml": "<div>\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">Parcourir les routes d’Europe l’été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, il varie de 0.8 g/l en Irlande à zéro en République tchèque.</p>\n</div>",
+      "images": [],
+      "question": "Que fait l'auteur de cet article ?",
+      "options": {
+        "A": "Il commente une loi.",
+        "B": "Il donne un conseil.",
+        "C": "Il formule une plainte.",
+        "D": "Il raconte une anecdote."
+      },
+      "correct": "B",
+      "explanation": "Pourquoi ?\r\nLa phrase clé est :\r\n\r\n« Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations. »\r\n\r\nL'auteur s'adresse directement aux touristes pour les informer et les avertir de connaître les règles locales avant de conduire en Europe. C'est un conseil pratique : renseignez-vous sur les limites de vitesse et les taux d'alcoolémie selon les pays.",
+      "justificationQuotes": [
+        "Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations."
+      ],
+      "source": {
+        "questionId": 21754,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/29545d47c45c70e35ab57e8628ece4a58651bad088e359d8e450ecf31c050f3d.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "L’association Bois & Cie est pensée au départ comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets en réutilisant des rebuts de bois. Il y a quelques années, l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires. En effet, Bois & Cie accueille des salariés en contrat d’insertion ; les questions de s’insérer professionnellement et de trouver un toit sont liées. L’association décide alors de faire de la construction d’habitations son cœur d’activité et lance le projet Toits & Cie.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">L’association Bois &amp; Cie est pensée au départ comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets en réutilisant des rebuts de bois. Il y a quelques années, l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires. En effet, Bois &amp; Cie accueille des salariés en contrat d’insertion ; les questions de s’insérer professionnellement et de trouver un toit sont liées. L’association décide alors de faire de la construction d’habitations son cœur d’activité et lance le projet Toits &amp; Cie.</p></div>",
+      "images": [],
+      "question": "Quelle décision cette association a-t-elle prise ?",
+      "options": {
+        "A": "Abandonner le travail du bois.",
+        "B": "Aider les plus démunis à se loger.",
+        "C": "Bâtir des locaux commerciaux.",
+        "D": "Développer l'activité de recyclage."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : L'article décrit l'évolution de l'association : après une décennie à fabriquer des meubles, elle a pris un \"nouveau tournant : créer des habitats démontables pour des publics précaires\". Cette décision stratégique correspond à l'option B. Elle n'a pas abandonné le bois (A), ne construit pas des locaux commerciaux (C) et ne parle pas de recyclage (D).",
+      "justificationQuotes": [
+        "Il y a quelques années, l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires.",
+        "L’association décide alors de faire de la construction d’habitations son cœur d’activité et lance le projet Toits & Cie."
+      ],
+      "source": {
+        "questionId": 21755,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bb172c56ba38995463da4fbc8cbe0a3ecbfc217ebbbb8903205ee7bb44eb0813.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car.\nCes nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier, et forment une population hétérogène.\nIls résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p class=\"mb-4\"><span class=\"font-bold\">L</span>es néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car.</p><p class=\"mb-4\">Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier, et forment une population hétérogène.</p><p class=\"mb-4\">Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.</p></div>",
+      "images": [],
+      "question": "Selon le journaliste, quelle est l'origine du néo-nomadisme ?",
+      "options": {
+        "A": "L'attirance pour les espaces naturels.",
+        "B": "L'insécurité des zones urbaines.",
+        "C": "La précarité du monde professionnel.",
+        "D": "Le désir de vivre en communauté."
+      },
+      "correct": "C",
+      "explanation": "Explication Détaillée : Le texte lie explicitement ce mode de vie à des \"impératifs de leur travail, souvent saisonnier\" et comme une solution pour \"résoudre la difficulté d’accéder à un logement\" dans un contexte de \"travail permanent\" difficile à trouver. La cause principale est donc économique et professionnelle, et non une attirance pour la nature (A), l'insécurité urbaine (B) ou un désir de communauté (D).",
+      "justificationQuotes": [
+        "Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier, et forment une population hétérogène.",
+        "Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés."
+      ],
+      "source": {
+        "questionId": 21756,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8e5eac39800f73d76694066e45ad715ba2fa56dd68f08f2a06ba2c7ccb65f62a.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Dans les écoles, le mode d’évaluation classique est en passe d’être remplacé par une évaluation qui comporte des dizaines d’items, considérés comme « acquis », « pas acquis » ou « en cours d’acquisition » par l’enseignant. Cependant, certains items manquent de précision. Ils pensent qu’il est très difficile d’évaluer des compétences sur le savoir-être et que cela n’a aucun intérêt. En outre, le système demande trois fois plus de temps en correction. D’autres professeurs pensent que certains élèves se sentent plus encouragés et valorisés. Ils progressent, car ils savent après chaque évaluation quelle est la compétence à retravailler, car cela est plus précis qu’une note. La suppression du mode traditionnel d’évaluation suscite des réactions fortes, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span class=\"font-normal\">D</span>ans les écoles, le mode d’évaluation classique est en passe d’être remplacé par une évaluation qui comporte des dizaines d’items, considérés comme « acquis », « pas acquis » ou « en cours d’acquisition » par l’enseignant. Cependant, certains items manquent de précision. Ils pensent qu’il est très difficile d’évaluer des compétences sur le savoir-être et que cela n’a aucun intérêt. En outre, le système demande trois fois plus de temps en correction. D’autres professeurs pensent que certains élèves se sentent plus encouragés et valorisés. Ils progressent, car ils savent après chaque évaluation quelle est la compétence à retravailler, car cela est plus précis qu’une note. La suppression du mode traditionnel d’évaluation suscite des réactions fortes, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants.</p></div>",
+      "images": [],
+      "question": "En quoi ce nouveau système d’évaluation peut-il être déstabilisant ?",
+      "options": {
+        "A": "Il est imposé sans explications aux enseignants.",
+        "B": "Il manque de finesse dans l'analyse des résultats.",
+        "C": "Il propose des questions inadaptées aux enfants.",
+        "D": "Il remet en question des traditions profondément ancrées."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : Le texte explique que ce changement \"provoque des réactions fortes, aussi bien chez les enseignants que les parents\" et que ces réactions \"traduisent à la fois [la difficulté] de comprendre les objectifs de l’école\". Le problème n'est pas tant le système lui-même que le bouleversement qu'il représente par rapport à l'habitude très ancrée de la notation chiffrée. Le texte ne dit pas qu'il est imposé sans explication (A). Le manque de finesse (B) est un avis de certains enseignants, mais pas la cause principale de la déstabilisation.",
+      "justificationQuotes": [
+        "La suppression du mode traditionnel d’évaluation suscite des réactions fortes, aussi bien chez les parents et les enseignants que chez les simples citoyens : réactions qui traduisent à la fois le sentiment de ne plus comprendre les objectifs de l’école, de ne plus maîtriser les attentes de l’institution envers les enfants."
+      ],
+      "source": {
+        "questionId": 21757,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/49b0c122f99342162ccce6a363a105e7c75ea79e538fb81b59ad59ea63afe145.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Un nouveau mot banalise les campus américains : « microagression ».\nQualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression. Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Un nouveau mot banalise les campus américains : « microagression ».</p><p style=\"text-align: justify;\">Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression. Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.</p></div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les microagressions ?",
+      "options": {
+        "A": "Ce sont des blessures corporelles superficielles.",
+        "B": "Elles sont commises par des groupes minoritaires.",
+        "C": "Les autorités universitaires s’en préoccupent peu.",
+        "D": "Lutter contre elles peut nuire à certaines libertés."
+      },
+      "correct": "D",
+      "explanation": "Explication Détaillée : Le texte termine en présentant un débat : si des universités mettent en place des mécanismes contre les microagressions, \"certains redoutent que cela vienne tuer le débat d’idées\". Cela correspond à l'idée que la lutte contre les microagressions pourrait nuire à la liberté d'expression. Les microagressions sont verbales ou comportementales, pas physiques (A). Elles sont commises envers des groupes marginalisés, pas par eux (B). Les autorités universitaires semblent s'en préoccuper (C).",
+      "justificationQuotes": [
+        "Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression.",
+        "Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées."
+      ],
+      "source": {
+        "questionId": 21758,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d7a5fc5c3d89c96b96550557c0825f165d38ae38c9964b59cd0705a160d4d48d.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Le discours écologique actuel est très factuel, « practico-pratique », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça. Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait « d’environnement » et de « développement durable ».\nMais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Le discours écologique actuel est très factuel, « practico-pratique », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir. C’est peut-être l’une des raisons pour lesquelles l’écologie politique ne rallie pas tant que ça. Si on n’est pas sensible à la terre, aux végétaux, on devient un technicien de l’écologie, on emploie un langage neutre et rassurant, fait « d’environnement » et de « développement durable ».</p><p style=\"text-align: justify;\">Mais il faut pouvoir parler de la beauté spécifique de la nature qui nous enchante, qui nous fait vibrer. Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques.</p></div>",
+      "images": [],
+      "question": "Selon l’intervenant, qu’est-ce qui caractérise le discours écologique ?",
+      "options": {
+        "A": "Il apaise les tensions de la société.",
+        "B": "Il insiste sur le point de vue matériel.",
+        "C": "Il propose des programmes utopiques.",
+        "D": "Il traite les problèmes liés aux sols."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : L'intervenant reproche au discours écologique d'être \"très factuel\" et d'utiliser un \"langage neutre et technique\" (\"développement durable\", \"environnement\"). Il regrette l'absence de discours sur la \"beauté\" et le \"mystère\" de la nature, qui sont des dimensions sensibles et émotionnelles. Son critique est que l'écologie est trop matérialiste et technique, pas qu'elle est apaisante (A), utopique (C) ou qu'elle ne traite pas des sols (D).",
+      "justificationQuotes": [
+        "Le discours écologique actuel est très factuel, « practico-pratique », comme si on n’osait pas parler de cette beauté dont nous avons pourtant besoin pour nous épanouir.",
+        "on emploie un langage neutre et rassurant, fait « d’environnement » et de « développement durable ».",
+        "Nous avons besoin de nous nourrir de sa splendeur, de son mystère, et pas seulement de ses aspects matériels, pratiques, biologiques."
+      ],
+      "source": {
+        "questionId": 21759,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e961da9f34a41df80a11cae2465ca62f77c42eaa7a524b50545d3ef7a08f3dd.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons. Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves ; leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est « proprement humain ». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article. La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air&nbsp;: elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons. Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves&nbsp;; leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde. C’est simple, c’est lent, c’est «&nbsp;proprement humain&nbsp;». Il est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces «&nbsp;petits riens&nbsp;» avec nos abonnés&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Quel est le parti pris de ces journalistes ?",
+      "options": {
+        "A": "Être au plus près de l’actualité.",
+        "B": "Présenter des histoires positives.",
+        "C": "Proposer des anecdotes amusantes.",
+        "D": "Recenser les dérives de la société."
+      },
+      "correct": "B",
+      "explanation": "Explication Détaillée : Les journalistes expliquent qu'ils cherchent des reportages qui sont comme des \"grands bols d'air\", qui \"annihilent la fatalité ambiante et ouvrent des [perspectives]\". Ils veulent rencontrer des gens qui \"font évoluer le monde\". Leur démarche est donc délibérément tournée vers des initiatives positives et inspirantes, et non vers l'actualité immédiate (A), les anecdotes (C) ou le recensement des problèmes (D).",
+      "justificationQuotes": [
+        "La plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.",
+        "Nous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves ; leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde."
+      ],
+      "source": {
+        "questionId": 21760,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2121ab42ec88ff0d9adfd38987c81bc17720e0fc40e70831211559658a7d15a3.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Défenseur-e-s et détracteur-e-s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.\nPour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">D</span>éfenseur-e-s et détracteur-e-s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.</p>\n  <p style=\"text-align: justify;\">Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes. Selon elle, la langue structure notre représentation du monde. Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes. Elle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui&nbsp;: il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle. Ceux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.</p>\n</div>",
+      "images": [],
+      "question": "Que pense Éliane Viennot de l’écriture inclusive ?",
+      "options": {
+        "A": "Elle favorise l’évolution des mentalités.",
+        "B": "Elle incarne une première historique.",
+        "C": "Elle permet de moderniser le lexique.",
+        "D": "Elle reflète les clivages de la société."
+      },
+      "correct": "A",
+      "explanation": "Explication Détaillée : Pour Éliane Viennot, cette écriture \"vise à combattre les stéréotypes\" car \"la langue structure notre représentation du monde\". Elle défend donc l'idée que changer la langue peut faire évoluer les mentalités vers plus d'égalité. Elle ne la présente pas comme une première historique (B), ni comme une simple modernisation du lexique (C). Si elle reflète des clivages (D), son argument principal est qu'elle est un outil pour les dépasser.",
+      "justificationQuotes": [
+        "Pour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes.",
+        "Selon elle, la langue structure notre représentation du monde.",
+        "Apprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes."
+      ],
+      "source": {
+        "questionId": 21761,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c6e7acd56504934ad6ae7529bd9bd2457aaba725bc3a0db3466a1d3ce942e543.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Le recul est considérable : les accidents de travail ont diminué de plus de 7 % cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels – bâtiment et travaux publics. Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser, avec une hausse de 5% en 2009. Et les troubles des muscles et des os sont particulièrement concernés : leur fréquence a ainsi augmenté de plus de 7 % en un an. En cause, le stress, mais aussi les activités physiques à répétition.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Le recul est considérable&nbsp;: les accidents de travail ont diminué de plus de 7&nbsp;% cette année. Cette chute est due en partie aux campagnes médicales menées auprès du public. Mais elle révèle aussi une situation économique, avec la baisse d’activité, notamment dans les secteurs industriels – bâtiment et travaux publics. Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser, avec une hausse de 5% en 2009. Et les troubles des muscles et des os sont particulièrement concernés&nbsp;: leur fréquence a ainsi augmenté de plus de 7&nbsp;% en un an. En cause, le stress, mais aussi les activités physiques à répétition.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les accidents du travail ?",
+      "options": {
+        "A": "Ils ont une influence très préoccupante sur l’économie.",
+        "B": "Ils se produisent dans les entreprises industrielles.",
+        "C": "Ils sont remplacés par des pathologies professionnelles.",
+        "D": "Ils sont source de traumatismes musculaires graves."
+      },
+      "correct": "C",
+      "explanation": "Explication Détaillée : Le texte établit une comparaison : \"les accidents sont moins nombreux [...] mais les maladies non professionnelles, elles, ne cessent d'augmenter\". Il montre un déplacement du risque : la baisse des accidents est contrebalancée par la hausse des maladies (troubles musculo-squelettiques, etc.). Les accidents n'ont pas une influence préoccupante sur l'économie (A). Ils ne se produisent pas uniquement dans l'industrie (B). Ils ne sont pas la source des TMS (D), ce sont deux types de risques distincts.",
+      "justificationQuotes": [
+        "Mais si les accidents sont moins nombreux, les maladies professionnelles, elles, ne cessent de progresser, avec une hausse de 5% en 2009."
+      ],
+      "source": {
+        "questionId": 21762,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4cba5f6b8bd3bb1eea06f0cfcee152e23259d6f424e198059e4be2f8a7e82b79.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Peu à peu, les robots entrent dans notre vie de tous les jours, que ce soit sous forme de jouets pour enfants, pour faire le ménage, pour tenir compagnie aux personnes souffrant d’isolement ou pour combattre certaines pathologies. Cette problématique a interpellé des scientifiques qui se sont interrogés sur la perception que nous avions des robots. Peut-on s’y attacher et en faire des compagnons ? Ou les considérons-nous comme de vulgaires objets ? Leur étude, plaçant robots puis humains en difficulté, montre que ces machines ne nous laissent pas insensibles, mais l’émotion semble malgré tout plus intense lorsqu’un humain rencontre un obstacle.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Peu à peu, les robots entrent dans notre vie de tous les jours, que ce soit sous forme de jouets pour enfants, pour faire le ménage, pour tenir compagnie aux personnes souffrant d’isolement ou pour combattre certaines pathologies. Cette problématique a interpellé des scientifiques qui se sont interrogés sur la perception que nous avions des robots. Peut-on s’y attacher et en faire des compagnons&nbsp;? Ou les considérons-nous comme de vulgaires objets&nbsp;? Leur étude, plaçant robots puis humains en difficulté, montre que ces machines ne nous laissent pas insensibles, mais l’émotion semble malgré tout plus intense lorsqu’un humain rencontre un obstacle.</p>\n</div>",
+      "images": [],
+      "question": "Que cherchent à faire ces scientifiques ?",
+      "options": {
+        "A": "À établir un lien entre robotique et individualisme.",
+        "B": "À évaluer l’action des robots dans la lutte contre la solitude.",
+        "C": "À répéter les dérivés issus de la robotique dans le quotidien.",
+        "D": "À vérifier l'empathie ressentie envers les robots."
+      },
+      "correct": "D",
+      "explanation": "Justification très courte Les scientifiques s’interrogent sur la perception que nous avons des robots , notamment : Peut-on s’y attacher ? Peut-on les considérer comme des compagnons ? Restons-nous insensibles ou ressentons-nous une émotion ? L’étude montre que les robots ne nous laissent pas totalement insensibles , donc ils cherchent à mesurer l’empathie envers eux . ✔ Idée clé Étudier l’empathie humaine envers les robots.",
+      "justificationQuotes": [
+        "Cette problématique a interpellé des scientifiques qui se sont interrogés sur la perception que nous avions des robots.",
+        "Peut-on s’y attacher et en faire des compagnons ? Ou les considérons-nous comme de vulgaires objets ?",
+        "Leur étude, plaçant robots puis humains en difficulté, montre que ces machines ne nous laissent pas insensibles, mais l’émotion semble malgré tout plus intense lorsqu’un humain rencontre un obstacle."
+      ],
+      "source": {
+        "questionId": 21763,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f6ad4fba445ca72492c4ecf3ec8a5e62f5eb69957a3f6bca0f28cfa5b3adcedf.png"
+      }
+    }
+  ]
+}

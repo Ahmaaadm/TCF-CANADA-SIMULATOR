@@ -1,0 +1,979 @@
+{
+  "id": "serie-25",
+  "number": 25,
+  "title": "Série 25",
+  "sourceSlug": "comprehension-ecrite-test-25",
+  "sourceSeriesId": 661,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:39:33.914Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Bonjour Madame Grange,\nJe vous confirme notre rendez-vous de demain. Je viendrai vous chercher à l'aéroport. Nous irons ensuite manger au restaurant. Enfin, nous rencontrerons les responsables de l'entreprise à 14h pour signer le contrat.\nÀ demain,\nMadame Dire",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-semibold\">Bonjour Madame Grange,</p>\n  <p style=\"text-align: justify;\">Je vous confirme notre rendez-vous de demain. Je viendrai vous chercher à l'aéroport. Nous irons ensuite manger au restaurant. Enfin, nous rencontrerons les responsables de l'entreprise à 14h pour signer le contrat.</p>\n  <p>À demain,</p>\n  <p><em>Madame Dire</em></p>\n</div>",
+      "images": [],
+      "question": "Pourquoi est-ce que Madame Dire écrit à Madame Grange?",
+      "options": {
+        "A": "Pour lui annoncer un projet.",
+        "B": "Pour lui présenter un nouveau produit.",
+        "C": "Pour organiser leur journée de travail.",
+        "D": "Pour préparer son voyage."
+      },
+      "correct": "C",
+      "explanation": "Madame Dire écrit pour confirmer le rendez-vous et détailler le programme : accueil à l’aéroport, restaurant, puis rencontre à 14h pour signer le contrat. Il s’agit donc d’organiser leur journée de travail.",
+      "justificationQuotes": [
+        "Je vous confirme notre rendez-vous de demain.",
+        "Je viendrai vous chercher à l'aéroport.",
+        "Nous irons ensuite manger au restaurant.",
+        "Enfin, nous rencontrerons les responsables de l'entreprise à 14h pour signer le contrat."
+      ],
+      "source": {
+        "questionId": 21920,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4738a58223794d50b0b5927dc4b70b136223091f7b67004775d369f843f44bfd.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "L'exposition des sculptures de César s'est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d'œuvres de l'artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">L'exposition des sculptures de César s'est terminée hier. Pour la première fois, les visiteurs ont pu voir une centaine d'œuvres de l'artiste, exposées pendant 3 semaines dans un large espace, au dernier étage du Centre Pompidou.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on apprend sur cette exposition?",
+      "options": {
+        "A": "C'est un succès.",
+        "B": "Elle changera de lieu.",
+        "C": "Elle est déjà finie.",
+        "D": "L'entrée est gratuite."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit clairement : « L'exposition des sculptures de César s'est terminée hier. » On apprend donc qu'elle est déjà finie. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "L'exposition des sculptures de César s'est terminée hier."
+      ],
+      "source": {
+        "questionId": 21921,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9e5d89c7ff302d22522f3f591365b575889ba4857121599ef7328e0ad6bb7810.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Production franco-canadienne.\nComédie.\nDurée: 1 h 56 min.\nAnnée de production: 2004. Sortie: mercredi 6 juillet. Public: à partir de 8 ans. Résumé: Que peut-on offrir à un ami qui a tout? Rien ! C'est l'histoire d'une amitié extraordinaire entre deux garçons: l'un, très pauvre, et l'autre, très riche. Une amitié racontée avec tendresse, humour, et un brin de philosophie.",
+      "textHtml": "<div class=\"space-y-2 text-left\">\n  <p class=\"font-bold\">Production franco-canadienne.</p>\n  <p class=\"font-bold\">Comédie.</p>\n  <p>Durée: 1 h 56 min.</p>\n  <p style=\"text-align: justify;\">Année de production: 2004. Sortie: mercredi 6 juillet. Public: à partir de 8 ans. Résumé: Que peut-on offrir à un ami qui a tout? Rien&nbsp;! C'est l'histoire d'une amitié extraordinaire entre deux garçons: l'un, très pauvre, et l'autre, très riche. Une amitié racontée avec tendresse, humour, et un brin de philosophie.</p>\n</div>",
+      "images": [],
+      "question": "Que décrit-on dans ce document?",
+      "options": {
+        "A": "Un concert.",
+        "B": "Une exposition.",
+        "C": "Un film.",
+        "D": "Un livre."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le texte mentionne \"Production franco-canadienne\", \"Comédie\", \"Durée: 1 h 56 min\", \"Année de production: 2004\". Ce sont toutes des caractéristiques typiques d'un film, et non d'un concert, d'une exposition ou d'un livre.",
+      "justificationQuotes": [
+        "Production franco-canadienne.",
+        "Comédie.",
+        "Durée: 1 h 56 min.",
+        "Année de production: 2004. Sortie: mercredi 6 juillet. Public: à partir de 8 ans."
+      ],
+      "source": {
+        "questionId": 21922,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9762b65855d6ef74b912f88a348ebb58ba49710d868edbb091800b9b85d1d961.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "ASSOCIATION\nEn route pour l'école\nPour 92 euros, aidez des enfants à aller à l'école !\nPour beaucoup d'entre eux, le collège est très loin : ils se lèvent très tôt et rentrent tard. Avec une bicyclette, ils pourraient y aller plus facilement.\nFaites un don à notre association pour leur offrir une bicyclette !",
+      "textHtml": "<div class=\"mb-4 flex items-end gap-4\"><h1 class=\"font-bold\">ASSOCIATION</h1><h2 class=\"font-normal italic\">En route pour l'école</h2></div><div class=\"space-y-3 font-normal\"><p>Pour 92 euros, aidez des enfants à aller à l'école&nbsp;!</p><p>Pour beaucoup d'entre eux, le collège est très loin : ils se lèvent très tôt et rentrent tard. Avec une bicyclette, ils pourraient y aller plus facilement.</p><p>Faites un don à notre association pour leur offrir une bicyclette !</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette association voudrait faire ?",
+      "options": {
+        "A": "Aider des familles en difficulté.",
+        "B": "Donner un vélo à des élèves.",
+        "C": "Ouvrir de nouveaux collèges.",
+        "D": "Réparer de vieilles bicyclettes."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'association demande un don de 92 euros pour \"aidez des enfants\" et précise qu'avec une bicyclette, ils pourraient aller au collège plus facilement. L'objectif spécifique est donc de fournir des vélos aux élèves.",
+      "justificationQuotes": [
+        "Avec une bicyclette, ils pourraient y aller plus facilement.",
+        "Faites un don à notre association pour leur offrir une bicyclette !"
+      ],
+      "source": {
+        "questionId": 21923,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9183615faa26b27f2a03fd70ae8ec1f9522b6fb2cf266d5c5de7bb2d268ce505.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Les silences du Général\nDécouvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h. Un documentaire étonnant, suivi de la diffusion du film L'Armée des ombres réalisé par Jean-Pierre Melville.",
+      "textHtml": "<div class=\"space-y-3 text-left\">\n  <p class=\"font-bold\">Les silences du Général</p>\n  <p style=\"text-align: justify;\">Découvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h. Un documentaire étonnant, suivi de la diffusion du film L'Armée des ombres réalisé par Jean-Pierre Melville.</p>\n</div>",
+      "images": [],
+      "question": "Quel média va donner des informations sur le général de Gaulle?",
+      "options": {
+        "A": "L'Internet",
+        "B": "La presse",
+        "C": "La radio",
+        "D": "La télévision"
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte mentionne \"Politike, la chaîne\" et \"vendredi à 20 h\". Une chaîne qui diffuse à une heure précise un vendredi soir correspond à une chaîne de télévision.",
+      "justificationQuotes": [
+        "Découvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h.",
+        "Un documentaire étonnant, suivi de la diffusion du film L'Armée des ombres réalisé par Jean-Pierre Melville."
+      ],
+      "source": {
+        "questionId": 21924,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c8ab7334500a07c6ed4793604105737a985151a32d66fed092ccd9d1340d329.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "LE SAVIEZ-VOUS ?\nLes Galeries Lafayette sont aujourd'hui le site le plus visité à Paris après le musée du Louvre ! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">LE SAVIEZ-VOUS&nbsp;?</p>\n  <p style=\"text-align: justify;\">Les Galeries Lafayette sont aujourd'hui le site le plus visité à Paris après le musée du Louvre&nbsp;! Vous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on apprend sur ce grand magasin ?",
+      "options": {
+        "A": "Beaucoup de personnes le visitent.",
+        "B": "Il vend des articles bon marché.",
+        "C": "Il y a un célèbre musée à l'intérieur.",
+        "D": "On y donne des cours de cuisine."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte indique que les Galeries Lafayette sont \"plus visité à Paris après le musée\". Cela signifie que c'est le lieu le plus visité après le musée, donc beaucoup de personnes le visitent.",
+      "justificationQuotes": [
+        "Les Galeries Lafayette sont aujourd'hui le site le plus visité à Paris après le musée du Louvre !"
+      ],
+      "source": {
+        "questionId": 21925,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9d6a24bd6b0c99c7e2f1e7ec92de61cac4b47811c6d874eaeb8b7c94832c6cdc.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Martine\nJe ne connaissais pas www.lamode.com mais sur un forum, j'ai lu des avis positifs. Alors, je suis allée sur le site et j'ai trouvé une jolie robe pas chère du tout. Je l'ai commandée et je la portais 5 jours après. Je suis ravie !",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-bold\">Martine</p>\n  <p style=\"text-align: justify;\">Je ne connaissais pas <span style=\"color:#0ea5e9;text-decoration:underline\">www.lamode.com</span> mais sur un forum, j'ai lu des avis positifs. Alors, je suis allée sur le site et j'ai trouvé une jolie robe pas chère du tout. Je l'ai commandée et je la portais 5 jours après. Je suis ravie&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu'explique cette personne ?",
+      "options": {
+        "A": "Comment elle a acheté un article en ligne.",
+        "B": "Où elle a cherché un cadeau bon marché.",
+        "C": "Pourquoi elle a eu un chèque de réduction.",
+        "D": "Quand elle a échangé un vêtement soldé."
+      },
+      "correct": "A",
+      "explanation": "Explication : Martine explique qu'elle a découvert un site web ( www.lamo ...), a lu des avis, a trouvé un article (une robe), l'a commandée en ligne et est ravie. Elle décrit donc son processus d'achat en ligne.",
+      "justificationQuotes": [
+        "Alors, je suis allée sur le site et j'ai trouvé une jolie robe pas chère du tout.",
+        "Je l'ai commandée et je la portais 5 jours après."
+      ],
+      "source": {
+        "questionId": 21926,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7325dbad5051a814f1e40fac5c2965bbf96c8485e4ddf775e08f9030d509af43.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Ne dites plus dépendance,\ndites autonomie\nLes mots changent, le problème demeure. Ce problème est celui d'une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold text-2xl mb-4\">Ne dites plus dépendance,<br>dites autonomie</p>\n  <p style=\"text-align: justify;\">Les mots changent, le problème demeure. Ce problème est celui d'une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.</p>\n</div>",
+      "images": [],
+      "question": "Selon ce texte, quelle difficulté rencontrent les personnes âgées ?",
+      "options": {
+        "A": "Elles ont besoin d'accompagnement.",
+        "B": "Elles ont peur de quitter leur logement.",
+        "C": "Elles souffrent de grande solitude",
+        "D": "Elles suivent des traitements couteux"
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte parle du \"problème\" d'une population qui vit plus longtemps mais dont \"les délètes nécessitent très souvent un domicile ou un hébergement retraite médicalisée\". Cela signifie que les personnes âgées ont besoin d'un accompagnement médicalisé ou en structure spécialisée.",
+      "justificationQuotes": [
+        "Ce problème est celui d'une population qui vit de plus en plus longtemps, grâce aux progrès de la médecine mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée."
+      ],
+      "source": {
+        "questionId": 21927,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/be04baa1df003befcae9c8e743141fc32c9f9db622e5576ee94e5cf2ffa2f373.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Chère Mamie,\nCet été, j'ai pris le bateau pour l'île d'Arz, en Bretagne.\nJ'y ai fait du camping, j'ai profité des belles plages et j'ai mangé des crêpes bretonnes délicieuses !\nJ'ai rencontré Benjamin et ses copains. Nous avons fait du vélo ensemble, c'était super ! Je t'embrasse !\nLaura",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Chère Mamie,</p><p style=\"text-align: justify;\">Cet été, j'ai pris le bateau pour l'île d'Arz, en Bretagne.</p><p style=\"text-align: justify;\">J'y ai fait du camping, j'ai profité des belles plages et j'ai mangé des crêpes bretonnes délicieuses !</p><p style=\"text-align: justify;\">J'ai rencontré Benjamin et ses copains. Nous avons fait du vélo ensemble, c'était super ! Je t'embrasse !</p><p style=\"text-align: justify;\">Laura</p></div>",
+      "images": [],
+      "question": "Pourquoi est-ce que Laura écrit ?",
+      "options": {
+        "A": "Pour proposer une promenade en bateau.",
+        "B": "Pour raconter son séjour en Bretagne.",
+        "C": "Pour répondre à son cousin Benjamin.",
+        "D": "Pour réserver une place dans un camping."
+      },
+      "correct": "B",
+      "explanation": "Explication : Laura écrit à sa grand-mère pour lui raconter son été en Bretagne : elle a pris le bateau, fait du camping, mangé des crêpes, rencontré Benjamin et fait du vélo. C'est un récit de son séjour.",
+      "justificationQuotes": [
+        "Cet été, j'ai pris le bateau pour l'île d'Arz, en Bretagne.",
+        "J'y ai fait du camping, j'ai profité des belles plages et j'ai mangé des crêpes bretonnes délicieuses !",
+        "J'ai rencontré Benjamin et ses copains."
+      ],
+      "source": {
+        "questionId": 21928,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/78f3a64486dbf790e927b8cde770448db7dbc021e428f787c21b2a9554a87b66.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "SAMEDI 29 JUIN,\nVENEZ COURIR 10 KM\nPOUR AIDER L'ASSOCIATION * TOUS ENSEMBLE\nPOUR LA PAIX ».\nRENDEZ-VOUS À 10H, AU PARC DE VINCENNES\nAMBIANCE SYMPATHIQUE ET REPAS OFFERT\nPOUR LES SPORTIFS, VENEZ NOMBREUX!",
+      "textHtml": "<div class=\"text-center font-bold space-y-6\">\n  <p>SAMEDI 29 JUIN,</p>\n  <p>VENEZ COURIR 10 KM</p>\n  <p>POUR AIDER L'ASSOCIATION * TOUS ENSEMBLE</p>\n  <p>POUR LA PAIX&nbsp;».</p>\n  <p>RENDEZ-VOUS À 10H, AU PARC DE VINCENNES</p>\n  <p>AMBIANCE SYMPATHIQUE ET REPAS OFFERT</p>\n  <p>POUR LES SPORTIFS, VENEZ NOMBREUX!</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose?",
+      "options": {
+        "A": "D’aider à organiser une fête.",
+        "B": "De devenir membre d'une association.",
+        "C": "De distribuer des repas gratuits.",
+        "D": "De participer à un événement sportif."
+      },
+      "correct": "D",
+      "explanation": "Explication : L'annonce invite à \"courir 10 km\" pour aider une association. Il s'agit donc de participer à une course, un événement sportif.",
+      "justificationQuotes": [
+        "VENEZ COURIR 10 KM",
+        "POUR LES SPORTIFS, VENEZ NOMBREUX!"
+      ],
+      "source": {
+        "questionId": 21929,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/64171db9c312e312a9162dadeccbc0f41bf7709a6cf308cfccc4400a6978adc4.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Dimanche 21 mai,\nVenez faire connaissance avec les\nHABITANTS DU QUARTIER !!\nL'association « Immeubles en fête » vous donne\nrendez-vous vers midi. Apportez un plat et une boisson et partageons-les ensemble !\nAnimation :\nTennis De TABLE à 15 H, Place De La VICTOIRE",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-2\" style=\"text-align: center;\">Dimanche 21 mai,</p>\n  <p class=\"font-bold mb-2\" style=\"text-align: center;\">Venez faire connaissance avec les</p>\n  <p class=\"font-bold mb-4\" style=\"text-align: center;\">HABITANTS DU QUARTIER !!</p>\n\n  <p class=\"mb-2\" style=\"text-align: center;\">L'association « Immeubles en fête » vous donne</p>\n  <p class=\"mb-2\" style=\"text-align: center;\">rendez-vous vers midi. Apportez un plat et une boisson et&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">partageons-les ensemble !</span></p>\n\n  <p class=\"italic font-semibold mb-2\" style=\"text-align: center;\">Animation :</p>\n  <p class=\"italic font-semibold\" style=\"text-align: center;\">Tennis De TABLE à 15 H, Place De La VICTOIRE</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que l'association « Immeubles en fête » propose?",
+      "options": {
+        "A": "De cuisiner tous ensemble.",
+        "B": "De faire un repas entre voisins.",
+        "C": "De s'inscrire à des activités.",
+        "D": "De visiter de nouveaux logements."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'association \"Immeubles en fête\" propose un \"rendez-vous vers midi\" et demande d'\"Apportez un plat\" pour \"partageons-les ensemble\". Il s'agit clairement d'un repas partagé entre voisins.",
+      "justificationQuotes": [
+        "L'association « Immeubles en fête » vous donne rendez-vous vers midi.",
+        "Apportez un plat et une boisson et partageons-les ensemble !"
+      ],
+      "source": {
+        "questionId": 21930,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9a25248003a7b7a396aca7cbdd52bba402ff50cd3099fd03387e1a6e65f04b53.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "FÉLICITATIONS !\nVous avez gagné une carte cadeau de 50 €.\nVous pouvez l'utiliser pour acheter tous nos\nproduits de beauté. Attention, vous ne pouvez\npas l'échanger contre de l'argent ou la donner\nà une autre personne. Si vous la perdez, vous\nn'êtes pas remboursé.",
+      "textHtml": "<div class=\"text-center\">\n  <h1 class=\"font-bold mb-8\" style=\"text-align: center;\">FÉLICITATIONS !</h1>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Vous avez gagné une carte cadeau de 50 €.</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">Vous pouvez l'utiliser pour acheter tous nos</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">produits de beauté. Attention, vous ne pouvez</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">pas l'échanger contre de l'argent ou la donner</p>\n  <p class=\"mb-4\" style=\"text-align: justify;\">à une autre personne. Si vous la perdez, vous</p>\n  <p style=\"text-align: justify;\">n'êtes pas remboursé.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on peut faire avec cette carte ?",
+      "options": {
+        "A": "Avoir des réductions sur certains articles.",
+        "B": "Faire des courses dans un magasin.",
+        "C": "Offrir une surprise pour un anniversaire.",
+        "D": "Retirer de l’argent à un distributeur."
+      },
+      "correct": "B",
+      "explanation": "La carte permet d’acheter des produits de beauté → donc faire des courses dans un magasin . Mot-clé / Idée clé Acheter des produits. Explication simple Le texte ne parle pas de réductions (A), ni d’offrir la carte (C), ni de retirer de l’argent (D). La seule action possible : acheter → donc B .",
+      "justificationQuotes": [
+        "Vous pouvez l'utiliser pour acheter tous nos",
+        "produits de beauté."
+      ],
+      "source": {
+        "questionId": 21931,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e961a83f4e0b364c8bfc732a3f877a4287dcadc24b4125b2763f880c48c4ece1.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Connaître deux langues\nprésente des avantages!\nLa gymnastique mentale du passage d'une langue à une autre est aussi une gymnastique des émotions et du comportement: quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau: elle aide à lutter contre certaines maladies.",
+      "textHtml": "<div class=\"space-y-4\">\n  <h1 class=\"font-bold text-2xl text-left\">Connaître deux langues<br>présente des avantages!</h1>\n  <p class=\"text-left\" style=\"text-align: justify;\">La gymnastique mentale du passage d'une langue à une autre est aussi une gymnastique des émotions et du comportement: quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau: elle aide à lutter contre certaines maladies.</p>\n</div>",
+      "images": [],
+      "question": "Selon cet article, qu'apporte la pratique de deux langues ?",
+      "options": {
+        "A": "Elle est bonne pour la santé.",
+        "B": "Elle facilite la socialisation.",
+        "C": "Elle développe la mémoire.",
+        "D": "Elle enrichit la personnalité."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte mentionne que le bilinguisme est une \"gymnastique mentale\" qui \"aide à lutter contre\" certaines choses (sous-entendu, le déclin cognitif). L'avantage principal évoqué est donc lié à la santé du cerveau.",
+      "justificationQuotes": [
+        "Cette activité mentale est bénéfique pour le cerveau: elle aide à lutter contre certaines maladies."
+      ],
+      "source": {
+        "questionId": 21932,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d227e806993697b5c485fc6bb29b5058cfd6a95e1b279acb782ccd57804dc7d2.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "PENDANT TOUTES LES VACANCES,\nVOTRE PISCINE RESTE OUVERTE.\nRETROUVEZ-VOUS EN FAMILLE À LA PISCINE DE TALENCE. POUR DIX ENTRÉES ACHETÉES, UN BONNET DE BAIN EST OFFERT. PENSEZ À APPORTER VOTRE MAILLOT DE BAIN ET VOTRE SERVIETTE.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold text-2xl text-center mb-4\">PENDANT TOUTES LES VACANCES,<br>VOTRE PISCINE RESTE OUVERTE.</p>\n  <p style=\"text-align: justify;\">RETROUVEZ-VOUS EN FAMILLE À LA PISCINE DE TALENCE. POUR DIX ENTRÉES ACHETÉES, UN BONNET DE BAIN EST OFFERT. PENSEZ À APPORTER VOTRE MAILLOT DE BAIN ET VOTRE SERVIETTE.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qui est annoncé?",
+      "options": {
+        "A": "L'offre spéciale de l'été.",
+        "B": "La date des vacances.",
+        "C": "Le prix de l'entrée.",
+        "D": "Les heures d'ouverture."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce que la piscine reste ouverte pendant toutes les vacances et propose une offre : pour dix entrées achetées, un bonnet de bain est offert. Il s’agit donc d’une offre spéciale, et non des dates, du prix ou des horaires.",
+      "justificationQuotes": [
+        "POUR DIX ENTRÉES ACHETÉES, UN BONNET DE BAIN EST OFFERT."
+      ],
+      "source": {
+        "questionId": 21933,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e09211955393cbe57b88a57bc5128140481c685f0fb64cf8ca45cf1a361a7f50.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "FAITES VOS COURSES SUR MONMAGASIN.COM\nET GAGNEZ DU TEMPS POUR VOS LOISIRS.\nMODE D'EMPLOI :\nConnectez-vous sur\nwww.monmagasin.com\nFaites votre choix parmi les 5 000 références proposées sur le site du magasin.\nRéglez votre commande en ligne et cumulez des points sur tous vos achats.\nCHOISISSEZ VOTRE MODE DE RETRAIT :\n- Livraison à domicile le lendemain (frais de livraison offerts avec la carte fidélité).\n- Retrait en magasin (choisissez votre horaire sur les plannings proposés et récupérez vos courses en toute simplicité).",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold text-left\">FAITES VOS COURSES SUR MONMAGASIN.COM</p>\n  <p class=\"font-bold text-left\">ET GAGNEZ DU TEMPS POUR VOS LOISIRS.</p>\n\n  <div class=\"grid grid-cols-2 gap-6 items-start\">\n    <div class=\"space-y-3 pr-4 border-r-2 border-blue-500\">\n      <p class=\"font-bold\">MODE D'EMPLOI :</p>\n      <div class=\"space-y-1\">\n        <p><span class=\"font-semibold\">Connectez-vous</span> sur</p>\n        <p>www.monmagasin.com</p>\n      </div>\n      <p>Faites votre choix parmi les <span class=\"font-bold\">5 000 références</span> proposées sur le site du magasin.</p>\n      <p>Réglez votre commande <span class=\"font-bold\">en ligne et cumulez des points</span> sur tous vos achats.</p>\n    </div>\n\n    <div class=\"space-y-3 pl-4\">\n      <p class=\"font-bold text-left\">CHOISISSEZ VOTRE MODE DE RETRAIT :</p>\n      <p>- Livraison à domicile le lendemain (frais de livraison offerts avec la carte fidélité).</p>\n      <p>- Retrait en magasin (choisissez votre horaire sur les plannings proposés et récupérez vos courses en toute simplicité).</p>\n    </div>\n  </div>\n</div>",
+      "images": [],
+      "question": "Quel est l'intérêt de ce service ?",
+      "options": {
+        "A": "Avoir des réductions sur certains produits.",
+        "B": "Bénéficier de facilités de paiement.",
+        "C": "Faire ses courses plus rapidement.",
+        "D": "Recevoir sans frais des produits d'essai."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le titre est \"FAITES VOS COURSES SUR MOI ET GAGNEZ DU TEMPS\". L'intérêt principal mis en avant est donc le gain de temps, c'est-à-dire faire ses courses plus rapidement.",
+      "justificationQuotes": [
+        "ET GAGNEZ DU TEMPS POUR VOS LOISIRS."
+      ],
+      "source": {
+        "questionId": 21934,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/adbb2433e9695c7bc5afa96ae603154ea20d6b52c82846fabcc6554d17f6a1d4.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous souhaitez vivre une expérience qui sort de l'ordinaire ? Réservez une nuit dans l'une de nos maisons dans les arbres !\nIntérieur confortable, sensation d'aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !",
+      "textHtml": "<div class=\"text-left leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">Vous souhaitez vivre une expérience qui sort de l'ordinaire ? Réservez une nuit dans l'une de nos maisons dans les arbres !</p>\n  <p style=\"text-align: justify;\">Intérieur confortable, sensation d'aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De dormir au milieu de la nature.",
+        "B": "De faire un parcours dans les arbres.",
+        "C": "De participer à une aventure sportive.",
+        "D": "De passer une nuit sous la tente."
+      },
+      "correct": "A",
+      "explanation": "Explication : L'annonce propose de réserver une \"maison dans la nature\", avec un \"réveil aux bruits de la nature\". Elle promet une \"expérience sort de l'ordinaire\" et un \"séjour inoubliable\" en immersion dans la nature.",
+      "justificationQuotes": [
+        "Réservez une nuit dans l'une de nos maisons dans les arbres !",
+        "Intérieur confortable, sensation d'aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !"
+      ],
+      "source": {
+        "questionId": 21935,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3969a0813dfafb7a1c89186398fd80669712a2c5975874b63331bcd3b499ae5d.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête ?\nÀ l'oral, tout ne peut pas être dit en même temps, contrairement à ce qui se passe dans la tête, où les pensées viennent simultanément et peuvent s'exclure les unes les autres. À l'oral, il faut choisir les mots, énoncer les choses dans l'ordre, les mettre à plat pour organiser notre réflexion, comme l'explique le psychologue Sébastien Dupont.",
+      "textHtml": "<div class=\"space-y-3 text-left font-normal\">\n  <p style=\"text-align: justify;\">Il nous est tous arrivé de parler à voix haute alors que nous sommes seuls. Mais pourquoi nous mettons-nous à nous exprimer ainsi et ne nous contentons-nous pas de penser silencieusement dans notre tête&nbsp;?</p>\n  <p style=\"text-align: justify;\">À l'oral, tout ne peut pas être dit en même temps, contrairement à ce qui se passe dans la tête, où les pensées viennent simultanément et peuvent s'exclure les unes les autres. À l'oral, il faut choisir les mots, énoncer les choses dans l'ordre, les mettre à plat pour organiser notre réflexion, comme l'explique le psychologue Sébastien Dupont.</p>\n</div>",
+      "images": [],
+      "question": "D'après ce psychologue, pourquoi se parle-t-on à voix haute?",
+      "options": {
+        "A": "Pour clarifier ses idées.",
+        "B": "Pour combler la solitude.",
+        "C": "Pour exercer la mémoire.",
+        "D": "Pour prendre des décisions."
+      },
+      "correct": "A",
+      "explanation": "Explication : La citation du psychologue explique que parler à voix haute permet de \"choisir les mots, énoncer les choses\" pour \"organiser notre réflexion\". L'objectif est donc de mettre de l'ordre dans ses idées.",
+      "justificationQuotes": [
+        "À l'oral, il faut choisir les mots, énoncer les choses dans l'ordre, les mettre à plat pour organiser notre réflexion, comme l'explique le psychologue Sébastien Dupont."
+      ],
+      "source": {
+        "questionId": 21936,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6646eba3e0e4c39b10c9dc46a0249c6986225e786b7fa0906d5c8d352d15f04a.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Parcourir les routes d'Europe l'été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n'est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d'alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Parcourir les routes d'Europe l'été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n'est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d'alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.</p>\n</div>",
+      "images": [],
+      "question": "Que fait l'auteur de cet article?",
+      "options": {
+        "A": "Il commente une loi.",
+        "B": "Il donne un conseil.",
+        "C": "Il formule une plainte.",
+        "D": "Il raconte une anecdote."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'auteur parle des différences de règles de circulation (vitesse, taux d'alcoolémie) entre les pays européens. Il commence par \"Ce qu'il faut savoir\", ce qui indique qu'il donne des informations utiles, un conseil pour ceux qui veulent conduire en Europe.",
+      "justificationQuotes": [
+        "Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations."
+      ],
+      "source": {
+        "questionId": 21937,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/89ae7b3f032eb180a8b27494b7c9d1f6646d6b8017de094da486cccc4066dda5.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Que pensent les Français de la mobilité territoriale?\nSi La mobilité n'est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d'être choisie ou non. Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d'épanouissement individuel et professionnel pour certains groupes favorisés, alors qu'elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.",
+      "textHtml": "<div>\n  <h1 class=\"font-bold text-2xl text-left mb-3\">Que pensent les Français de la mobilité territoriale?</h1>\n  <p class=\"text-left\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>i La mobilité n'est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d'être choisie ou non. Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d'épanouissement individuel et professionnel pour certains groupes favorisés, alors qu'elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.</p>\n</div>",
+      "images": [],
+      "question": "Quand une mobilité territoriale est-elle bien vécue?",
+      "options": {
+        "A": "Si c’est une occasion d’élargir son réseau social.",
+        "B": "Si c’est une opportunité de changer de mode de vie.",
+        "C": "Si c’est une possibilité de trouver un emploi.",
+        "D": "Si c’est le fruit d’une décision personnelle."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte dit que la mobilité est bien vécue quand elle est \"choisie\" et \"recherchée\", et mal vécue quand elle est \"subie\". La clé est donc que ce soit une décision personnelle.",
+      "justificationQuotes": [
+        "Si La mobilité n'est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d'être choisie ou non.",
+        "Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d'épanouissement individuel et professionnel pour certains groupes favorisés, alors qu'elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies."
+      ],
+      "source": {
+        "questionId": 21938,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/156d6d67af649319a832371d112a6b9ef2d4635f8fbfabb56d29011f452c1012.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Ralentissement du traitement de l'information, baisse de l'attention et de notre mémorisation à court terme... Avec l'âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d'interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">R</span>alentissement du traitement de l'information, baisse de l'attention et de notre mémorisation à court terme... Avec l'âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d'interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.</p>\n</div>",
+      "images": [],
+      "question": "Quel est l'objectif des conseils donnés dans cet article?",
+      "options": {
+        "A": "Améliorer les capacités physiques",
+        "B": "Découvrir de nouveaux types de sports",
+        "C": "Développer le cercle de ses relations sociales",
+        "D": "Maintenir les performances de la mémoire"
+      },
+      "correct": "D",
+      "explanation": "Explication : L'article parle du \"ralentissement du traitement de l'information et de notre mémorisation\" avec l'âge et conseille une \"pratique sportive\" et de solliciter ses fonctions cognitives pour entretenir sa santé cognitive, notamment la mémoire.",
+      "justificationQuotes": [
+        "Ralentissement du traitement de l'information, baisse de l'attention et de notre mémorisation à court terme...",
+        "Pourtant, notre santé cognitive dépend aussi de notre mode de vie."
+      ],
+      "source": {
+        "questionId": 21939,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8ebcd76edab928f1bdc075afe03d99ae628e44ccfca2fbc1713409479f725de0.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Si des animés japonais étaient diffusés avant Dragon Ball, c'est cette saga qui a popularisé le manga en France. Le personnage principal, Goku, est d'abord un enfant simplet et très joyeux. Avec l'âge et l'expérience, il mûrit et assume les responsabilités liées au développement de ses super pouvoirs. Cette évolution du protagoniste, parallèle à celle de ses lecteurs, leur a permis de s'identifier à lui. Ce procédé narratif, qui consiste à faire grandir le personnage au fil du temps, était sans précédent et surtout en opposition claire avec les comics américains dont les personnages ne vieillissent jamais.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Si des animés japonais étaient diffusés avant Dragon Ball, c'est cette saga qui a popularisé le manga en France. Le personnage principal, Goku, est d'abord un enfant simplet et très joyeux. Avec l'âge et l'expérience, il mûrit et assume les responsabilités liées au développement de ses super pouvoirs. Cette évolution du protagoniste, parallèle à celle de ses lecteurs, leur a permis de s'identifier à lui. Ce procédé narratif, qui consiste à faire grandir le personnage au fil du temps, était sans précédent et surtout en opposition claire avec les comics américains dont les personnages ne vieillissent jamais.</p></div>",
+      "images": [],
+      "question": "D'après cet article, qu'est-ce qui explique le succès de ce manga ?",
+      "options": {
+        "A": "Le dessinateur utilise une technique inédite.",
+        "B": "Le public se reconnaît à travers le héros.",
+        "C": "Le scénario repose sur une intrigue excitante.",
+        "D": "Les adolescents adorent l'univers imaginé."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte indique que \"l'évolution du protagoniste [...] a permis [aux lecteurs] de s'identifier\". La raison du succès évoquée est donc cette identification du public au héros qui grandit et évolue.",
+      "justificationQuotes": [
+        "Cette évolution du protagoniste, parallèle à celle de ses lecteurs, leur a permis de s'identifier à lui."
+      ],
+      "source": {
+        "questionId": 21940,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/220bbfdc489148e66444c24614f392edec0a367ffbf5f83a4c8c5896974f99a0.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l'isolement spatial de longue durée, six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne. Ils en sont ressortis dimanche, épuisés mais heureux de respirer l'air frais et de converser avec d'autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">A</span>vec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l'isolement spatial de longue durée, six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne. Ils en sont ressortis dimanche, épuisés mais heureux de respirer l'air frais et de converser avec d'autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.</p>\n</div>",
+      "images": [],
+      "question": "À quoi ont participé ces six personnes ?",
+      "options": {
+        "A": "À un vol interstellaire vers une planète lointaine.",
+        "B": "À une expérience d’autosuffisance alimentaire.",
+        "C": "À une exploration de cratères de volcans.",
+        "D": "À une simulation de mission spatiale."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte décrit une expérience où six volontaires ont vécu pendant un an dans une base de 90 m2 installée sur un volcan à Hawaii, simulant une base martienne. Ils étaient isolés pour étudier les effets d'un long voyage vers Mars.",
+      "justificationQuotes": [
+        "Pour connaître les effets de l'isolement spatial de longue durée, six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne.",
+        "Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes."
+      ],
+      "source": {
+        "questionId": 21941,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3bdcc77335eecc8ebcbabe92e5ad13c533f21f5859ccc71766ed095b982a25ba.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "L'alliance française de Bordeaux recherche:\nun(e) professeur(e) de français langue étrangère.\nVous assurerez les cours de français pour tous niveaux. Le public se compose d'élèves de tous âges. Les cours ont lieu de 15 h 00 à 21 h 00 (du lundi au jeudi). Matinées et vendredis libres. Possibilités d'heures supplémentaires en cours particuliers.\nRémunération: à débattre, en fonction de l'expérience.\nProfil: titulaire d'un diplôme d'enseignement de français langue étrangère, dynamique et motivé(e). Capacité à travailler en équipe. Une expérience auprès d'enfants serait un plus.",
+      "textHtml": "<div class=\"space-y-3 text-left\">\n  <p>L'alliance française de Bordeaux recherche:</p>\n  <p class=\"font-bold\">un(e) professeur(e) de français langue étrangère.</p>\n  <p style=\"text-align: justify;\">Vous assurerez les cours de français pour tous niveaux. Le public se compose d'élèves de tous âges. Les cours ont lieu de 15 h 00 à 21 h 00 (du lundi au jeudi). Matinées et vendredis libres. Possibilités d'heures supplémentaires en cours particuliers.</p>\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Rémunération:</span> à débattre, en fonction de l'expérience.</p>\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Profil:</span> titulaire d'un diplôme d'enseignement de français langue étrangère, dynamique et motivé(e). Capacité à travailler en équipe. Une expérience auprès d'enfants serait un plus.</p>\n</div>",
+      "images": [],
+      "question": "Quelles sont les conditions d'embauche ?",
+      "options": {
+        "A": "Avoir une expérience dans l'enseignement.",
+        "B": "Être impérativement disponible le matin.",
+        "C": "Être titulaire d'une formation reconnue.",
+        "D": "Pouvoir travailler en totale autonomie."
+      },
+      "correct": "C",
+      "explanation": "Explication : Dans la section \"Profil\", il est demandé d'être \"titulaire d'un diplôme d'enseignement\". C'est la seule condition impérative listée parmi les options. L'expérience avec les enfants est un \"plus\", pas une condition.",
+      "justificationQuotes": [
+        "Profil: titulaire d'un diplôme d'enseignement de français langue étrangère, dynamique et motivé(e)."
+      ],
+      "source": {
+        "questionId": 21942,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/530605e5d24ab8583ccc93adfba2687c38dc6f0ec394b55b40b66130cd907939.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "En France, ce sont majoritairement les enfants des classes sociales favorisées qui accèdent aux études supérieures, quand ceux des classes moyennes et modestes en sont largement écartés, diminuant ainsi leurs chances d'accès aux postes à responsabilités et aux salaires qui en découlent.\nSi l'école ne peut être tenue pour responsable de cette situation, il n'en demeure pas moins qu'elle ne permet pas aux élèves des classes modestes de compenser les faiblesses de l'environnement social et familial dont on connaît l'impact majeur sur la réussite scolaire.\nC'est pourquoi nous devons examiner comment l'école peut être sa propre ressource afin de garantir une démocratisation de la réussite scolaire, aujourd'hui réservée de fait à quelques-uns.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">En France, ce sont majoritairement les enfants des classes sociales favorisées qui accèdent aux études supérieures, quand ceux des classes moyennes et modestes en sont largement écartés, diminuant ainsi leurs chances d'accès aux postes à responsabilités et aux salaires qui en découlent.</p>\n  <p style=\"text-align: justify;\">Si l'école ne peut être tenue pour responsable de cette situation, il n'en demeure pas moins qu'elle ne permet pas aux élèves des classes modestes de compenser les faiblesses de l'environnement social et familial dont on connaît l'impact majeur sur la réussite scolaire.</p>\n  <p style=\"text-align: justify;\">C'est pourquoi nous devons examiner comment l'école peut être sa propre ressource afin de garantir une démocratisation de la réussite scolaire, aujourd'hui réservée de fait à quelques-uns.</p>\n</div>",
+      "images": [],
+      "question": "Selon l'auteur, que devrait faire l'école ?",
+      "options": {
+        "A": "Allouer une bourse aux plus modestes.",
+        "B": "Épauler les familles en difficulté.",
+        "C": "Favoriser l'égalité des chances.",
+        "D": "Garantir une pédagogie différenciée."
+      },
+      "correct": "C",
+      "explanation": "Explication : L'auteur dénonce les inégalités d'accès aux études supérieures selon l'origine sociale et conclut qu'il faut \"examiner comment l'école [...] peut garantir une démocratisation\" de l'éducation. L'objectif est donc de favoriser l'égalité des chances.",
+      "justificationQuotes": [
+        "C'est pourquoi nous devons examiner comment l'école peut être sa propre ressource afin de garantir une démocratisation de la réussite scolaire, aujourd'hui réservée de fait à quelques-uns."
+      ],
+      "source": {
+        "questionId": 21943,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fe1e8bf2f7c07780d93fdcbde65319a2b0d5b94ce96ade3c33f2b3d45ce9223f.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans une société qui ne tolère plus l'attente, est-il possible d'éviter la frustration lorsqu'on patiente à la caisse d'un supermarché ? La question préoccupe les grandes chaînes commerciales. Il existe plusieurs systèmes pour optimiser l'organisation des files d'attente et, pour les départager, il faut faire appel à la stratégie. Si une seule file très longue peut être décourageante, proposer plusieurs files plus courtes présente un autre inconvénient : celui de devoir en choisir une. Or, se trouver en situation de devoir faire un choix peut générer de l'incertitude, du stress et de la colère.",
+      "textHtml": "<div class=\"space-y-6 font-normal text-left\">\n  <p style=\"text-align: justify;\">Dans une société qui ne tolère plus l'attente, est-il possible d'éviter&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la frustration lorsqu'on patiente à la caisse d'un supermarché ? La&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">question préoccupe les grandes chaînes commerciales. Il existe&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">plusieurs systèmes pour optimiser l'organisation des files&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d'attente et, pour les départager, il faut faire appel à la stratégie.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Si une seule file très longue peut être décourageante, proposer&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">plusieurs files plus courtes présente un autre inconvénient : celui&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de devoir en choisir une. Or, se trouver en situation de devoir faire&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un choix peut générer de l'incertitude, du stress et de la colère.</span></p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les files d'attente ?",
+      "options": {
+        "A": "Chaque magasin met en place son propre système.",
+        "B": "Elles diminuent avec l'automatisation des caisses.",
+        "C": "L'optimisation de leur gestion est en cours d'étude.",
+        "D": "Leur multiplication réduit le stress des consommateurs."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le texte dit que la question des files d'attente \"préoccupe les grandes chaînes\" qui \"testent de jeunes systèmes pour optimiser l'organisation\". Cela signifie que des solutions sont à l'étude pour mieux les gérer.",
+      "justificationQuotes": [
+        "La question préoccupe les grandes chaînes commerciales.",
+        "Il existe plusieurs systèmes pour optimiser l'organisation des files d'attente et, pour les départager, il faut faire appel à la stratégie."
+      ],
+      "source": {
+        "questionId": 21944,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1c650121a2d0c4604e92caa59c64a2a6af1e32de82b52b9f72a19e3425b8dc17.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s'arrêter, comme si l'industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d'un large public. Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu'elles trouvent un relais financier pour voir le jour. Et l'industrie cinématographique hésite à investir dans du << neuf >>, alors elle se tourne vers les valeurs sûres des succès passés.",
+      "textHtml": "<div class=\"font-normal text-left\">\n  <p style=\"text-align: justify;\">Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s'arrêter, comme si l'industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d'un large public. Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu'elles trouvent un relais financier pour voir le jour. Et l'industrie cinématographique hésite à investir dans du &lt;&lt; neuf &gt;&gt;, alors elle se tourne vers les valeurs sûres des succès passés.</p>\n</div>",
+      "images": [],
+      "question": "Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?",
+      "options": {
+        "A": "Les producteurs évitent de prendre des risques.",
+        "B": "Les réalisateurs sont à la recherche d'idées neuves.",
+        "C": "Les scénaristes font preuve d'une imagination limitée.",
+        "D": "Les spectateurs privilégient les créations classiques."
+      },
+      "correct": "A",
+      "explanation": "Explication : L'auteur constate que l'industrie cinématographique multiplie les nouvelles versions (remakes, suites) et \"hésite à investir\" dans des \"nouvelles idées\", se tournant \"vers les valeurs sûres\". Les producteurs évitent donc le risque en se basant sur ce qui a déjà marché.",
+      "justificationQuotes": [
+        "Et l'industrie cinématographique hésite à investir dans du << neuf >>, alors elle se tourne vers les valeurs sûres des succès passés."
+      ],
+      "source": {
+        "questionId": 21945,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d37982a1dd829f7d21425c55f1976bc25c4019452e58c39179d8cf09c5212e25.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence rompt avec l'image de cité endormie que donne son labyrinthe de ruelles colorées. L'activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l'énergie créative de sa population cosmopolite.\nEn plus d'un patrimoine important, la ville accueille l'élite de la danse contemporaine, 70 000 étudiants fréquentent les trois universités de la ville et des centaines d'entreprises occupent le pôle d'activité. Ce dynamisme n'a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence rompt avec l'image de cité endormie que donne son labyrinthe de ruelles colorées. L'activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l'énergie créative de sa population cosmopolite.</p>\n  <p style=\"text-align: justify;\">En plus d'un patrimoine important, la ville accueille l'élite de la danse contemporaine, 70 000 étudiants fréquentent les trois universités de la ville et des centaines d'entreprises occupent le pôle d'activité. Ce dynamisme n'a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.</p>\n</div>",
+      "images": [],
+      "question": "Selon ce texte, quelle est la particularité d'Aix-en-Provence?",
+      "options": {
+        "A": "Elle abrite une vie animée.",
+        "B": "Elle perpétue des traditions.",
+        "C": "Elle se préserve du tourisme.",
+        "D": "Elle tente d'imiter sa voisine."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte décrit Aix-en-Provence comme une ville \"prospère\" avec des \"ruelles colorées\", des \"galeristes, aubergistes\", une \"population cosmopolite\", des \"70 000 étudiants\" et des \"centaines d'entreprises\". Il met en avant son dynamisme et son animation.",
+      "justificationQuotes": [
+        "L'activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l'énergie créative de sa population cosmopolite.",
+        "Ce dynamisme n'a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix."
+      ],
+      "source": {
+        "questionId": 21946,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d609fd712c54f6033ae1397c9d747e19142e47f422c12a085309acdfbbe9d403.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "La mairie de Paris appelle les Parisiens à prendre part au budget participatif. 5% du budget de la Ville est ainsi dédié à la réalisation de vœux émanant directement des habitants.\nD'abord, ces derniers font des propositions d'aménagements ou d'événements. Ensuite, les projets sont soumis au vote via Internet. Ceux qui obtiendront le plus de suffrages seront inscrits au budget de la Ville et verront le jour dans les mois suivants.\nL'objectif de cette initiative est d'assurer plus de transparence dans la gestion des finances et de valoriser l'expertise et la créativité des Parisiens concernant leur environnement immédiat.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-3\" style=\"text-align: justify;\"><span class=\"font-bold\">L</span>a mairie de Paris appelle les Parisiens à prendre part au budget participatif. 5% du budget de la Ville est ainsi dédié à la réalisation de vœux émanant directement des habitants.</p>\n  <p class=\"mb-3\" style=\"text-align: justify;\">D'abord, ces derniers font des propositions d'aménagements ou d'événements. Ensuite, les projets sont soumis au vote via Internet. Ceux qui obtiendront le plus de suffrages seront inscrits au budget de la Ville et verront le jour dans les mois suivants.</p>\n  <p style=\"text-align: justify;\">L'objectif de cette initiative est d'assurer plus de transparence dans la gestion des finances et de valoriser l'expertise et la créativité des Parisiens concernant leur environnement immédiat.</p>\n</div>",
+      "images": [],
+      "question": "Grâce à cette initiative, que peuvent faire les Parisiens?",
+      "options": {
+        "A": "Aider à la préservation de leur quartier.",
+        "B": "Choisir des actions pour leur commune.",
+        "C": "Contrôler les dépenses privées des élus.",
+        "D": "Opposer un veto à certaines décisions."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le budget participatif permet aux Parisiens de proposer des projets (vœux) et de voter pour ceux qu'ils préfèrent. Les projets les plus plébiscités sont réalisés. Les citoyens choisissent donc directement des actions pour leur ville.",
+      "justificationQuotes": [
+        "D'abord, ces derniers font des propositions d'aménagements ou d'événements.",
+        "Ensuite, les projets sont soumis au vote via Internet."
+      ],
+      "source": {
+        "questionId": 21947,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1a238b5a789b708b902b401950bff685ba99d52fc104f3f7fc0d879285890d5c.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "L'individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale... Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l'individualisme à ces réactions adolescentes du type «j'ai bien le droit de faire ce que je veux», alors qu'il est tout le contraire. Fruit d'une pensée élaborée depuis la Renaissance, l'individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement.\nD'après scienceshumaines.com",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\">\n  <p style=\"text-align: justify;\">L'individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés&nbsp;: égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale... Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l'individualisme à ces réactions adolescentes du type «j'ai bien le droit de faire ce que je veux», alors qu'il est tout le contraire. Fruit d'une pensée élaborée depuis la Renaissance, l'individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement.</p>\n  <p class=\"text-right font-light italic mt-4\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">scienceshumaines.com</span></p>\n</div>",
+      "images": [],
+      "question": "Qu'explique François de Singly à propos de l'individualisme?",
+      "options": {
+        "A": "Il appartient à une réflexion philosophique.",
+        "B": "Il fait souvent la une des journaux.",
+        "C": "Il résulte des modes de vie contemporains",
+        "D": "Il véhicule des valeurs obsolètes."
+      },
+      "correct": "A",
+      "explanation": "Justification très courte Le texte dit que l’individualisme est une pensée élaborée depuis la Renaissance , donc une idée philosophique et profonde, pas un simple comportement moderne. Mot-clé / Idée clé Projet de société / pensée philosophique. Explication simple François de Singly explique que l’individualisme vient d’une réflexion ancienne , pas des modes actuelles → donc A .",
+      "justificationQuotes": [
+        "Fruit d'une pensée élaborée depuis la Renaissance, l'individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement."
+      ],
+      "source": {
+        "questionId": 21948,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/291f2dafd7448d581b5430b3bfa268f376fc39b32d0e6bb8e781d94d5a827b02.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Selon la conception de Descartes, le corps est perçu comme séparé de l'esprit à éduquer. Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss en 1934. Dans ses travaux, il montre que le corps est le résultat d'une construction sociale, un matériau dans lequel s'impriment les marques d'une culture donnée dans une société donnée. Il n'existerait pas de manière « naturelle » de se développer, de bouger, de se comporter pour le corps humain. La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d'une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Selon la conception de Descartes, le corps est perçu comme séparé de l'esprit à éduquer. Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss en 1934. Dans ses travaux, il montre que le corps est le résultat d'une construction sociale, un matériau dans lequel s'impriment les marques d'une culture donnée dans une société donnée. Il n'existerait pas de manière «&nbsp;naturelle&nbsp;» de se développer, de bouger, de se comporter pour le corps humain. La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d'une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps.</p>\n</div>",
+      "images": [],
+      "question": "Qu'ont montré les travaux de Marcel Mauss sur la façon de se mouvoir ?",
+      "options": {
+        "A": "Elle représenterait l'influence de l'inconscient.",
+        "B": "Elle résulterait de l'observation de normes.",
+        "C": "Elle serait issue du patrimoine génétique.",
+        "D": "Elle résulterait la part de l’acquis dû au groupe."
+      },
+      "correct": "D",
+      "explanation": "Pourquoi ?\r\nLe texte explique que Mauss démontre que le corps est une construction sociale : les façons de bouger (marcher, nager) ne sont pas naturelles ou biologiques, mais apprises au sein d'un groupe social et culturel.\r\nLa clé est cette phrase du texte : « le reflet d'une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps » — c'est donc quelque chose d'acquis collectivement (par le groupe/la société), et non inné.",
+      "justificationQuotes": [
+        "Dans ses travaux, il montre que le corps est le résultat d'une construction sociale, un matériau dans lequel s'impriment les marques d'une culture donnée dans une société donnée.",
+        "La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d'une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps."
+      ],
+      "source": {
+        "questionId": 21949,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c374544ba11f0aa73c9e19e9fa0f426dbe34bf0afcbbebcfa23a32d507ed8775.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Lors des premiers pas de l'art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé : désormais on va jusqu'à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d'art urbain dans l'espace public pose de sérieux défis. Il faut les protéger des agressions du temps, de la température, des dégradations humaines. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">L</span>ors des premiers pas de l'art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère. Les tags étaient destinés à disparaître, mais avec le temps, cela a changé : désormais on va jusqu'à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d'art urbain dans l'espace public pose de sérieux défis. Il faut les protéger des agressions du temps, de la température, des dégradations humaines. On peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.</p>\n</div>",
+      "images": [],
+      "question": "Qu'explique l'auteur à propos des œuvres d'art urbain?",
+      "options": {
+        "A": "Des musées sont prêts à les accueillir.",
+        "B": "Le marché voit leur cote grimper.",
+        "C": "Leurs auteurs sont devenus célèbres.",
+        "D": "On veut les préserver durablement."
+      },
+      "correct": "D",
+      "explanation": "Explication : L'auteur explique que désormais, pour préserver les œuvres d'art urbain menacées, \"on va jusqu'à découper les murs\" pour les mettre aux enchères ou les conserver. L'idée est de les sauvegarder.",
+      "justificationQuotes": [
+        "désormais on va jusqu'à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d'art urbain dans l'espace public pose de sérieux défis.",
+        "Il faut les protéger des agressions du temps, de la température, des dégradations humaines."
+      ],
+      "source": {
+        "questionId": 21950,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c75dfa7a1a5a146db1d43ddc79ca7c94d1f62957bf881831fba3f1b951081ea3.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">S</span>elon plusieurs scientifiques, les nouvelles solutions «&nbsp;écologiques&nbsp;», comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement. Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites «&nbsp;vertes&nbsp;» est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique. Ainsi, une véritable approche écologique devrait obligatoirement comporter une part de sobriété, grâce à laquelle le progrès technique servirait une réduction de la consommation.</p>\n</div>",
+      "images": [],
+      "question": "Que pense l'auteur des nouvelles solutions écologiques?",
+      "options": {
+        "A": "Il déconseille au grand public de les adopter.",
+        "B": "Il estime qu'elles sont insuffisamment promues.",
+        "C": "Il remet en question leurs retombées positives.",
+        "D": "Il révèle qu'elles contribuent au déclin industriel."
+      },
+      "correct": "C",
+      "explanation": "Explication : L'auteur cite des scientifiques pour qui ces technologies \"ne pourront pas préserver l'environnement\" et critiquent leur coût écologique caché (production énergivore). Il remet donc en cause leur bénéfice environnemental net.",
+      "justificationQuotes": [
+        "Selon plusieurs scientifiques, les nouvelles solutions « écologiques », comme la voiture électrique, tendent en fait à accroître l'activité économique et ne pourront pas préserver notre modèle de développement.",
+        "Au-delà du double écueil de la fabrication des voitures électriques qui est énergivore et génère beaucoup de déchets, le problème des technologies dites « vertes » est principalement dû à l'effet rebond, c'est-à-dire l'augmentation de l'activité globale qu'entraîne toute découverte ou amélioration technologique."
+      ],
+      "source": {
+        "questionId": 21951,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8ad2bdadeb251b5645c9962750fd81d8e0a07b5038fccbacf550cb5af83ad3ff.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Un nouveau mot se banalise sur les campus américains : « microagression ».\nQualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d'expression. Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l'excès de précaution ne vienne tuer le débat d'idées.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p>Un nouveau mot se banalise sur les campus américains : « microagression ».</p>\n  <p>Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d'expression. Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l'excès de précaution ne vienne tuer le débat d'idées.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les microagressions?",
+      "options": {
+        "A": "Ce sont des blessures corporelles superficielles.",
+        "B": "Elles sont commises par des groupes minoritaires.",
+        "C": "Les autorités universitaires s’en préoccupent peu.",
+        "D": "Lutter contre elles peut nuire à certaines libertés."
+      },
+      "correct": "D",
+      "explanation": "Explication : La fin du texte mentionne que des universités \"redoutent que l'excès de précaution ne vienne\" limiter certaines libertés (sous-entendu, la liberté d'expression). C'est la problématique soulevée.",
+      "justificationQuotes": [
+        "Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l'excès de précaution ne vienne tuer le débat d'idées."
+      ],
+      "source": {
+        "questionId": 21952,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7504a6a16ff862cf621f397accfefec8af0fc27ee6f7296260243c47164eca56.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Théâtre\nJoël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe ont assisté, entre des travailleurs sociaux et des femmes d'origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu'elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme. Son regard sur la détresse humaine est d'une bienveillance et d'une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social ; il fait simplement appel à notre sensibilité.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-3\" style=\"text-align: center;\"><u>Théâtre</u></p><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres, auxquelles lui-même et son équipe ont assisté, entre des travailleurs sociaux et des femmes d'origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu'elles connaissent dans leurs rapports, soit avec leurs parents, soit avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme. Son regard sur la détresse humaine est d'une bienveillance et d'une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social ; il fait simplement appel à notre sensibilité.</p></div>",
+      "images": [],
+      "question": "Dans quel objectif Joël Pommerat a-t-il créé son spectacle?",
+      "options": {
+        "A": "Aider les femmes à se battre pour améliorer leur situation familiale.",
+        "B": "Amener les spectateurs à s'émouvoir d'un quotidien douloureux.",
+        "C": "Démontrer que la condition de la femme dans les cités est désastreuse.",
+        "D": "Informer des difficultés que peuvent rencontrer les enfants des cités."
+      },
+      "correct": "B",
+      "explanation": "Explication : La critique dit que le spectacle est un \"appel à notre sensibilité\" et qu'il est d'une \"bienveillance et d'une tendresse\" qui touche le public. L'objectif est donc d'émouvoir face à la souffrance et au quotidien difficile des personnages.",
+      "justificationQuotes": [
+        "Son regard sur la détresse humaine est d'une bienveillance et d'une tendresse infinies.",
+        "Il ne nous livre aucun message moral et à peine un message social ; il fait simplement appel à notre sensibilité."
+      ],
+      "source": {
+        "questionId": 21953,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f477c8f7e2361e1afcfca5b93c9243daa8022e43115c448ddf875d30c9b7db5d.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "La question environnementale est au cœur des débats contemporains; elle doit donc, à ce titre, trouver dans l'école un écho à la mesure de son importance. Il faut toutefois adapter la question à l'espace scolaire.\nLa première condition pour un transfert réussi, utile et pédagogique, est d'ordre terminologique: il faudrait reformuler la problématique dans des mots ordinaires. Pourquoi, en effet, ne pas parler directement de l'environnement et du rapport que les hommes entretiennent avec lui, de la variété précieuse des êtres vivants qui le composent, de sa protection en vue de sa conservation ? Nous nous placerions ainsi dans un registre linguistique moins abstrait que celui de la transition écologique par exemple.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">La question environnementale est au cœur des débats contemporains; elle doit donc, à ce titre, trouver dans l'école un écho à la mesure de son importance. Il faut toutefois adapter la question à l'espace scolaire.</p>\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">La première condition pour un transfert réussi, utile et pédagogique, est d'ordre terminologique: il faudrait reformuler la problématique dans des mots ordinaires. Pourquoi, en effet, ne pas parler directement de l'environnement et du rapport que les hommes entretiennent avec lui, de la variété précieuse des êtres vivants qui le composent, de sa protection en vue de sa conservation&nbsp;? Nous nous placerions ainsi dans un registre linguistique moins abstrait que celui de la transition écologique par exemple.</p>\n</div>",
+      "images": [],
+      "question": "D'après l'auteur, que faut-il faire pour sensibiliser les élèves aux questions environnementales?",
+      "options": {
+        "A": "Améliorer la formation des enseignants.",
+        "B": "Instaurer des discussions en classe.",
+        "C": "Programmer des sorties dans la nature.",
+        "D": "Simplifier le vocabulaire employé."
+      },
+      "correct": "D",
+      "explanation": "Explication : L'auteur estime que la première condition pour parler d'environnement à l'école est \"d'ordre terminologique\" : il faut \"retrouver dans des mots ordinaires\" et éviter un \"registre linguistique\" trop technique. Il prône donc la simplification du vocabulaire.",
+      "justificationQuotes": [
+        "La première condition pour un transfert réussi, utile et pédagogique, est d'ordre terminologique: il faudrait reformuler la problématique dans des mots ordinaires.",
+        "Nous nous placerions ainsi dans un registre linguistique moins abstrait que celui de la transition écologique par exemple."
+      ],
+      "source": {
+        "questionId": 21954,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/74f0f95022d02caf9e28bb32e85b9ab57283eb7ec2cd89eb6f26b8ea2646fead.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Les chutes d'attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c'est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale. Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n'est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression.\nRituel de l'été, le petit somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">Les chutes d'attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c'est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale. Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n'est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression.</p>\n  <p class=\"text-left font-normal\" style=\"text-align: justify;\">Rituel de l'été, le petit somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?</p>\n</div>",
+      "images": [],
+      "question": "Que suggère l'auteur au sujet de la sieste?",
+      "options": {
+        "A": "Elle devrait être réservée aux périodes de congés.",
+        "B": "Elle est préconisée par la médecine.",
+        "C": "Elle peine à se répandre en milieu professionnel.",
+        "D": "Elle serait néfaste pour le rendement."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le texte dit que la sieste est \"redoutée\" car elle est perçue comme allant à l'encontre des \"impératifs extérieurs\" (comme la productivité) et qu'elle \"reste inacceptable\" dans ce contexte. Elle a donc du mal à être acceptée au travail.",
+      "justificationQuotes": [
+        "En fait, la sieste n'est pas tant incomprise que redoutée.",
+        "Rituel de l'été, le petit somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-il pas y contribuer ?"
+      ],
+      "source": {
+        "questionId": 21955,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e619a47d3bce7fcef677b23abf4d569e6eaf28a3a2f7df8d31cf886e88ce0f2f.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, reprennent du service, notamment dans les fictions, essais et ouvrages historiques. Après le best-seller de Mona Chollet, «Sorcières, la puissance invaincue des femmes », écoulé à plus de 136000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su s'emparer du filon. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d'abord d'un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d'Albin Michel.\nPendant des années, on a cantonné la sorcellerie au rayon ésotérisme. Mais, depuis quelques mois, on assiste à sa consécration dans la littérature que les éditeurs mettent en avant à la rentrée littéraire.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, reprennent du service, notamment dans les fictions, essais et ouvrages historiques. Après le best-seller de Mona Chollet, «Sorcières, la puissance invaincue des femmes&nbsp;», écoulé à plus de 136000 exemplaires depuis sa sortie, en 2018, les éditeurs ont su s'emparer du filon. Si ce succès est indéniablement lié au féminisme, le déclencheur vient d'abord d'un petit sorcier, Harry Potter. Il a marqué le retour en grâce de la magie, estime Mickael Palvin, directeur marketing d'Albin Michel.</p>\n  <p style=\"text-align: justify;\">Pendant des années, on a cantonné la sorcellerie au rayon ésotérisme. Mais, depuis quelques mois, on assiste à sa consécration dans la littérature que les éditeurs mettent en avant à la rentrée littéraire.</p>\n</div>",
+      "images": [],
+      "question": "Qu'explique ce journaliste sur les sorcières dans la littérature?",
+      "options": {
+        "A": "Elles bénéficient d’un effet de mode.",
+        "B": "Elles inquiètent les jeunes enfants.",
+        "C": "Elles relèvent d’un genre spécifique.",
+        "D": "Elles symbolisent la peur de l’inconnu."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le journaliste constate que les sorcières \"reprennent du service\" dans la littérature, que les éditeurs \"surfent sur le filon\" et que c'est un \"succès indéniablement lié\" à un contexte (féminisme, Harry Potter). Il décrit un phénomène de mode éditoriale.",
+      "justificationQuotes": [
+        "Jadis pourchassées pour hérésie ou cantonnées aux seconds rôles dans les contes de fées, les sorcières, ces figures de pouvoir et de liberté, reprennent du service, notamment dans les fictions, essais et ouvrages historiques.",
+        "Pendant des années, on a cantonné la sorcellerie au rayon ésotérisme.",
+        "Mais, depuis quelques mois, on assiste à sa consécration dans la littérature que les éditeurs mettent en avant à la rentrée littéraire."
+      ],
+      "source": {
+        "questionId": 21956,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7e9c2b1278a598af9367b675c9a04e62cbc145581378553899a0f4ca26a018af.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Quand j'ai ouvert ce blog il y a bientôt trois ans, je lisais partout sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d'informations. Ce point de vue, à mon sens erroné, tend à disparaître. Il disparaît à mesure que se dessine sur Internet la différence entre faits et opinions, entre travail professionnel et amateur, entre capacité à aller chercher l'information et simple possibilité technique de la diffuser. Tout le monde n'est pas devenu journaliste avec Internet, en revanche, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Quand j'ai ouvert ce blog il y a bientôt trois ans, je lisais partout sur Internet que le journalisme professionnel était mort dès lors que chacun pouvait devenir journaliste, au sens de diffuseur d'informations. Ce point de vue, à mon sens erroné, tend à disparaître. Il disparaît à mesure que se dessine sur Internet la différence entre faits et opinions, entre travail professionnel et amateur, entre capacité à aller chercher l'information et simple possibilité technique de la diffuser. Tout le monde n'est pas devenu journaliste avec Internet, en revanche, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique.</p>\n</div>",
+      "images": [],
+      "question": "Quelle est l'opinion de cette personne sur l'évolution du métier de journaliste?",
+      "options": {
+        "A": "La formation du métier de journaliste est devenue tout à fait inutile",
+        "B": "Une frontière est apparue entre les journalistes confirmés et les autres",
+        "C": "L’évolution d’Internet a affaibli le respect porté au statut de journaliste",
+        "D": "Des internautes publiant sur le net se prennent pour des journalistes"
+      },
+      "correct": "B",
+      "explanation": "Explication : L'auteur du blog constate que l'idée que \"chacun pouvait devenir journaliste\" avec Internet \"disparaît\". Aujourd'hui, une \"différence\" se creuse entre le professionnel et l'amateur, notamment sur la capacité à vérifier l'information. Une frontière se rétablit.",
+      "justificationQuotes": [
+        "Il disparaît à mesure que se dessine sur Internet la différence entre faits et opinions, entre travail professionnel et amateur, entre capacité à aller chercher l'information et simple possibilité technique de la diffuser.",
+        "Tout le monde n'est pas devenu journaliste avec Internet, en revanche, nous sommes de plus en plus nombreux à accéder au statut de membres actifs du système médiatique."
+      ],
+      "source": {
+        "questionId": 21957,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/93680728bce8ceafb1014449765122451b217a99308bc874b7df82230a872883.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l'avenir se transformer en calamité : celle du « surtourisme ». Ce phénomène résulte d'une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont inadaptés à une affluence en forte croissance, le Louvre et la tour Eiffel, à Paris, en tête.\n« L'objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d'agence organisant des séjours en France. Mais, en l'absence de tout aménagement et alors que 20% du pays accueillent 80% des touristes, cela pourrait devenir un danger. »",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>e tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l'avenir se transformer en calamité&nbsp;: celle du «&nbsp;surtourisme&nbsp;». Ce phénomène résulte d'une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont inadaptés à une affluence en forte croissance, le Louvre et la tour Eiffel, à Paris, en tête.</p>\n  <p style=\"text-align: justify;\">«&nbsp;L'objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d'agence organisant des séjours en France. Mais, en l'absence de tout aménagement et alors que 20% du pays accueillent 80% des touristes, cela pourrait devenir un danger.&nbsp;»</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on au sujet du « surtourisme » ?",
+      "options": {
+        "A": "Il est à l'origine d'une politique de diminution des flux.",
+        "B": "Il nécessite une réorganisation des lieux les plus visités.",
+        "C": "Il permet de répartir les voyageurs sur tout le territoire.",
+        "D": "Il suscite l’engagement des professionnels du secteur."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte explique que le \"surtourisme\" pose un problème de \"gestion de foules\" et que les sites français sont \"inadaptés à une affluence en forte croissance\". Il cite un directeur qui alerte sur la nécessité d'\"aménagement\" pour éviter le \"danger\". Il faut donc réorganiser l'accueil dans les lieux très fréquentés.",
+      "justificationQuotes": [
+        "Ce phénomène résulte d'une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont inadaptés à une affluence en forte croissance, le Louvre et la tour Eiffel, à Paris, en tête.",
+        "Mais, en l'absence de tout aménagement et alors que 20% du pays accueillent 80% des touristes, cela pourrait devenir un danger."
+      ],
+      "source": {
+        "questionId": 21958,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/32e9e848c358b4a602de5e0dde47d272ec7a55c5f1d64ffd6cef4cf77c671dd8.png"
+      }
+    }
+  ]
+}

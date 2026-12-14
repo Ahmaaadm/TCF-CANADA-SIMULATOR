@@ -1,0 +1,1037 @@
+{
+  "id": "serie-16",
+  "number": 16,
+  "title": "Série 16",
+  "sourceSlug": "comprehension-ecrite-test-16",
+  "sourceSeriesId": 629,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:38:51.031Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Perdu chat gris avec un collier\nJaune\nAppelez Stéphanie.\n06 42 45 24 11\n06 35 13 43 11\n06 35 13 43 11",
+      "textHtml": "<div class=\"flex justify-between items-start\">\n  <div class=\"space-y-6\">\n    <p class=\"font-normal\">Perdu chat gris avec un collier</p>\n    <p class=\"font-normal\">Jaune</p>\n    <p class=\"font-normal\">Appelez Stéphanie.</p>\n  </div>\n  <div class=\"space-y-6 text-right\">\n    <p class=\"font-normal\">06 42 45 24 11</p>\n    <p class=\"font-normal\">06 35 13 43 11</p>\n    <p class=\"font-normal\">06 35 13 43 11</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-16/q1.png"
+      ],
+      "question": "Qu’est-ce que Stéphanie cherche ?",
+      "options": {
+        "A": "Un animal",
+        "B": "Un bijou",
+        "C": "Un sac",
+        "D": "Un téléphone"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit « Perdu chat gris avec un collier jaune. Appelez Stéphanie. » Stéphanie cherche donc un chat, c’est-à-dire un animal.",
+      "justificationQuotes": [
+        "Perdu chat gris avec un collier"
+      ],
+      "source": {
+        "questionId": 20672,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ae84bf9806748981ba6538ca43a6249c207acd3405b1ede57f36422bc44e4c82.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "PIÈCE DE THÉÂTRE\nLe Rhinocéros\n19 H 00, salle des fêtes de Versailles",
+      "textHtml": "<div class=\"flex flex-col items-center text-center\">\n  <p class=\"font-bold underline mb-4\">PIÈCE DE THÉÂTRE</p>\n  <p class=\"font-bold mb-4\">Le Rhinocéros</p>\n  <p>19 H 00, salle des fêtes de Versailles</p>\n</div>",
+      "images": [
+        "media/serie-16/q2.png"
+      ],
+      "question": "Que présente l’affiche ?",
+      "options": {
+        "A": "Un cours",
+        "B": "Une fête",
+        "C": "Un match",
+        "D": "Un spectacle"
+      },
+      "correct": "D",
+      "explanation": "L’affiche annonce une « pièce de théâtre » intitulée « Le Rhinocéros » à 19h00. Il s’agit donc d’un spectacle, et non d’un cours, d’une fête ou d’un match.",
+      "justificationQuotes": [
+        "PIÈCE DE THÉÂTRE"
+      ],
+      "source": {
+        "questionId": 20673,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d16a6670360e84a47c67db80009a1562e3c59143b001ac68fd1ab7bd1a0afb23.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Vie pratique\nConsommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour ! Vous ferez le plein d’énergie !",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Vie pratique</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Consommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour&nbsp;! Vous ferez le plein d’énergie&nbsp;!</p>\n</div>",
+      "images": [
+        "media/serie-16/q3.png"
+      ],
+      "question": "Que permet le conseil de « Vie pratique » ?",
+      "options": {
+        "A": "De faire des économies",
+        "B": "De pratiquer un sport",
+        "C": "De rester en bonne santé",
+        "D": "De trouver des produits bios"
+      },
+      "correct": "C",
+      "explanation": "Le texte conseille une alimentation équilibrée et de boire suffisamment d’eau, puis précise : « Vous ferez le plein d’énergie ! ». Cela renvoie à l’idée de rester en bonne santé. L’option C est donc la bonne réponse.",
+      "justificationQuotes": [
+        "Consommez cinq fruits et légumes par jour, limitez la quantité de viande rouge, de beurre, de sucre et de sel et buvez au moins huit verres d’eau par jour !",
+        "Vous ferez le plein d’énergie !"
+      ],
+      "source": {
+        "questionId": 20674,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/59fbe9efe501d6e0b62bdc55bd47ab72adc22cac75494371ab3d57322ada982a.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Bonjour Jean-Eudes,\nC’est mon anniversaire samedi et j’ai encore beaucoup de choses à faire. Tu pourrais m’aider s’il te plaît ? Il faut décorer la salle du restaurant et je sais que tu as toujours de bonnes idées ! En plus, c’est à cinq minutes de ton appartement.\nMerci d’avance.\nEmma",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-2\">Bonjour Jean-Eudes,</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">C’est mon anniversaire samedi et j’ai&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">encore beaucoup de choses à faire.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Tu pourrais m’aider s’il te plaît ? Il faut&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">décorer la salle du restaurant et je sais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">que tu as toujours de bonnes idées !&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">En plus, c’est à cinq minutes de ton&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">appartement.</span></p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Merci d’avance.</p>\n  <p class=\"font-bold\">Emma</p>\n</div>",
+      "images": [
+        "media/serie-16/q4.png"
+      ],
+      "question": "Qu’est-ce qu’Emma demande à Jean-Eudes ?",
+      "options": {
+        "A": "De choisir une salle pour la fête",
+        "B": "De s’occuper de la décoration",
+        "C": "De trouver un bon restaurant",
+        "D": "D’organiser son anniversaire chez lui"
+      },
+      "correct": "B",
+      "explanation": "Emma demande à Jean-Eudes de l’aider à « décorer la salle du restaurant ». L’option B correspond exactement à cette demande.",
+      "justificationQuotes": [
+        "Il faut décorer la salle du restaurant et je sais que tu as toujours de bonnes idées !"
+      ],
+      "source": {
+        "questionId": 20675,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b31b5189bf014a37d2b725a2a01d38566d6af275cbb610701af2347d3a4c47d3.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "François,\nPouvons-nous nous rencontrer dans ton bureau demain matin ?\nAriane.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p>François,</p>\n  <p>Pouvons-nous&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nous rencontrer&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans ton bureau&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">demain matin ?</span></p>\n  <p>Ariane.</p>\n</div>",
+      "images": [
+        "media/serie-16/q5.png"
+      ],
+      "question": "Pourquoi Ariane écrit-elle ce message ?",
+      "options": {
+        "A": "Elle doit partir une journée",
+        "B": "Elle propose un déjeuner",
+        "C": "Elle souhaite parler à François",
+        "D": "Elle veut visiter une entreprise"
+      },
+      "correct": "C",
+      "explanation": "Ariane demande à rencontrer François dans son bureau le lendemain matin. Elle écrit donc pour lui parler ou le voir. L’option C correspond exactement au message.",
+      "justificationQuotes": [
+        "Pouvons-nous nous rencontrer dans ton bureau demain matin ?"
+      ],
+      "source": {
+        "questionId": 20676,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fd5540f40642b6ccab2be87d0edddb5040ff65bda81028a3fd655b92c5b6a8bd.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "VOUS AVEZ PEUR EN AVION ?\nVous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion !\nL’avion n’est pas un jeu ! Des stages peuvent vous aider à monter dans un avion sans avoir peur ! Pour en savoir plus, contactez Airplus au\n09 48 36 22 11",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-extrabold mb-4\">VOUS AVEZ PEUR EN AVION ?</p>\n</div>\n<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-3\">Vous n’êtes pas le seul ! Les statistiques montrent qu’un quart des passagers sont inquiets quand ils prennent l’avion !</p>\n  <p class=\"mb-3\">L’avion n’est pas un jeu ! Des stages peuvent vous aider à monter dans un avion sans avoir peur ! Pour en savoir plus, contactez Airplus au</p>\n  <p class=\"font-bold\">09 48 36 22 11</p>\n</div>",
+      "images": [
+        "media/serie-16/q6.png"
+      ],
+      "question": "Que propose la société Airplus ?",
+      "options": {
+        "A": "Des avions",
+        "B": "Des jeux",
+        "C": "Des stages",
+        "D": "Des statistiques"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit clairement : « des stages peuvent vous aider à monter dans un avion sans avoir peur » et invite à contacter Airplus pour en savoir plus. Airplus propose donc des stages.",
+      "justificationQuotes": [
+        "Des stages peuvent vous aider à monter dans un avion sans avoir peur !"
+      ],
+      "source": {
+        "questionId": 20677,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d3c0ec979b9d634e80ed4be8403e36d6938c00f891d6a0938db08de88d86095c.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Devenez reporter pour le mensuel de notre ville !\nEnvoyez-nous votre article sur les thèmes suivants :\nvie du quartier, sport, cuisine, poésie... s’il est sélectionné, il sera publié le mois prochain. Contact :\npublications@nanterre.fr",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-3\">Devenez reporter pour le mensuel de notre ville&nbsp;!</p>\n  <p class=\"mb-3\">Envoyez-nous votre article sur les thèmes suivants&nbsp;:</p>\n  <p class=\"mb-3\">vie du quartier, sport, cuisine, poésie... s’il est sélectionné, il sera publié le mois prochain. Contact&nbsp;:</p>\n  <p class=\"mb-1\"><span class=\"underline\">publications@nanterre.fr</span></p>\n</div>",
+      "images": [
+        "media/serie-16/q7.png"
+      ],
+      "question": "Qui a écrit cette proposition ?",
+      "options": {
+        "A": "Un journal",
+        "B": "Un restaurant",
+        "C": "Une association",
+        "D": "Une école"
+      },
+      "correct": "A",
+      "explanation": "La proposition dit : « Devenez reporter pour le mensuel de notre ville ! » et parle de publier un article le mois prochain. Cela correspond clairement à un journal ou mensuel. Les autres options ne sont pas appuyées par le texte.",
+      "justificationQuotes": [
+        "Devenez reporter pour le mensuel de notre ville !",
+        "s’il est sélectionné, il sera publié le mois prochain."
+      ],
+      "source": {
+        "questionId": 20678,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f3390683868d95614bf8ca7e334e58b60b388fa819de3b5bcf7083ce9110cf72.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Monsieur Giannorsi,\nNous vous informons que votre commande est arrivée à La Poste.\nVous pouvez venir la retirer du lundi au vendredi, de 8h à 18h. N'oubliez pas de prendre votre pièce d'identité.\nNous vous remercions pour votre commande chez Culture et Compagnie !",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Monsieur Giannorsi,</p>\n  <p>Nous vous informons que votre commande est arrivée à La Poste.</p>\n  <p>Vous pouvez venir la retirer du lundi au vendredi, de 8h à 18h. N'oubliez pas de prendre votre pièce d'identité.</p>\n  <p>Nous vous remercions pour votre commande chez Culture et Compagnie !</p>\n</div>",
+      "images": [
+        "media/serie-16/q8.png"
+      ],
+      "question": "Qu'est-ce que M. Giannorsi doit faire?",
+      "options": {
+        "A": "Aller chercher un colis.",
+        "B": "Échanger son achat.",
+        "C": "Envoyer une lettre.",
+        "D": "Réserver son article."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que sa commande est arrivée à La Poste et qu’il peut venir la retirer. M. Giannorsi doit donc aller chercher un colis.",
+      "justificationQuotes": [
+        "Nous vous informons que votre commande est arrivée à La Poste.",
+        "Vous pouvez venir la retirer du lundi au vendredi, de 8h à 18h."
+      ],
+      "source": {
+        "questionId": 20679,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a864404217f9b0d4dba0b9327b76f0515557ed2b212a7aa82e64ab9c6740f3e3.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "La France est le pays d’Europe où il y a le plus d’animaux par habitant. Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.",
+      "textHtml": "<div class=\"flex items-start gap-4\">\n  <div class=\"font-bold\" style=\"text-align: justify;\"><br></div>\n  <div class=\"text-left leading-relaxed\">\n    <p style=\"text-align: justify;\"><b>La France</b> est le pays d’Europe où il y a le plus d’animaux par habitant. Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-16/q9.png"
+      ],
+      "question": "Qu’apprend-on sur les Français et les animaux ?",
+      "options": {
+        "A": "Ils aiment en voir dans la nature.",
+        "B": "Ils les regardent à la télévision.",
+        "C": "Ils sont nombreux à en avoir.",
+        "D": "Ils vont les voir dans les zoos."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que la France est le pays d’Europe où il y a le plus d’animaux par habitant et que les Français aiment vivre à leurs côtés. On comprend donc qu’ils sont nombreux à en avoir.",
+      "justificationQuotes": [
+        "La France est le pays d’Europe où il y a le plus d’animaux par habitant.",
+        "Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés."
+      ],
+      "source": {
+        "questionId": 20680,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/501762a9cdaf79f0757b4b4736d0fc62397c8516ed9498543dc1e664dcc6cd89.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur le manque de saveur de ce que je mange ?\nJe me rappelle du bon goût des pêches et des abricots ! Je comprends mieux la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur le manque de saveur de ce que je mange ?</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Je me rappelle du bon goût des pêches et des abricots ! Je comprends mieux la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent, c’est fou ! J’ai apprécié d’avoir le point de vue des différentes personnes concernées : agriculteurs, consommateurs, enseignants, cuisiniers.</p>\n</div>",
+      "images": [
+        "media/serie-16/q10.png"
+      ],
+      "question": "Quel est le thème du documentaire ?",
+      "options": {
+        "A": "L’alimentation",
+        "B": "L’éducation",
+        "C": "La cuisine",
+        "D": "Le commerce"
+      },
+      "correct": "A",
+      "explanation": "Le texte parle du « manque de saveur de ce que je mange », du goût des fruits, des agriculteurs, des consommateurs et des cuisiniers. Le thème général du documentaire est donc l’alimentation.",
+      "justificationQuotes": [
+        "Que puis-je dire de ce documentaire, moi qui pleure depuis tant d’années sur le manque de saveur de ce que je mange ?",
+        "Je comprends mieux la majorité des agriculteurs : ils ne mangeraient pas ce qu’ils vendent, c’est fou !"
+      ],
+      "source": {
+        "questionId": 20681,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/451fb51017c9a73ddb79b6eefb3319731e04401382dbbfed736f827f65db90fd.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Pierre\nCe soir, je rentre tard.\nPeux-tu acheter du pain et du fromage pour le dîner ?\nAnne",
+      "textHtml": "<div class=\"font-semibold italic\">\n  <p class=\"mb-2\">Pierre</p>\n  <p class=\"mb-2\">Ce soir, je rentre tard.</p>\n  <p class=\"mb-2\">Peux-tu acheter du pain&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et du fromage pour le&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dîner&nbsp;?</span></p>\n  <p>Anne</p>\n</div>",
+      "images": [
+        "media/serie-16/q11.png"
+      ],
+      "question": "Que doit faire Pierre ?",
+      "options": {
+        "A": "Aller chercher Anne",
+        "B": "Faire des courses",
+        "C": "Préparer le repas",
+        "D": "Se coucher tôt"
+      },
+      "correct": "B",
+      "explanation": "Anne demande à Pierre d’acheter du pain et du fromage pour le dîner. Il doit donc faire des courses.",
+      "justificationQuotes": [
+        "Peux-tu acheter du pain et du fromage pour le dîner ?"
+      ],
+      "source": {
+        "questionId": 20682,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7e914655f089b903ab85c90a78cb8b050efbb665d611d940365831bf49c3df88.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « avenir jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.",
+      "textHtml": "<div class=\"leading-relaxed\" style=\"text-align: justify;\"><p>La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous «&nbsp;avenir jeunesse&nbsp;». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.</p></div>",
+      "images": [
+        "media/serie-16/q12.png"
+      ],
+      "question": "Quel était le but de l’événement « Avenir jeunesse » ?",
+      "options": {
+        "A": "Accueillir les étudiants étrangers.",
+        "B": "Faciliter la recherche d’emploi.",
+        "C": "Préparer la rentrée universitaire.",
+        "D": "Présenter de nouvelles formations."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’objectif était de favoriser la rencontre entre les entreprises qui recrutent et les élèves, avec possibilité de se renseigner et de déposer des candidatures. Cela correspond à faciliter la recherche d’emploi.",
+      "justificationQuotes": [
+        "Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves.",
+        "Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent."
+      ],
+      "source": {
+        "questionId": 20683,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d0caa6400178831c91e8623df5c1335001678e50fd054357a32eaae5be836b5f.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Nous vivons dans une grande maison à 15 minutes du centre de Marseille.\nNos enfants ont quitté la maison et nous souhaitons louer une chambre à un(e) étudiant(e) pour 150 dollars par mois. Si vous êtes intéressé(e), écrivez-nous à « alouer@maintnet.com ».",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p>Nous vivons dans une grande maison à 15 minutes du centre de Marseille.</p>\n  <p>Nos enfants ont quitté la maison et nous souhaitons louer une chambre à un(e) étudiant(e) pour 150 dollars par mois. Si vous êtes intéressé(e), écrivez-nous à « <span class=\"underline\">alouer@maintnet.com</span> ».</p>\n</div>",
+      "images": [
+        "media/serie-16/q13.png"
+      ],
+      "question": "Qu’est-ce qui est proposé dans cette annonce ?",
+      "options": {
+        "A": "Un échange de maison",
+        "B": "Un studio en centre-ville.",
+        "C": "Une chambre chez l’habitant",
+        "D": "Une colocation entre étudiants."
+      },
+      "correct": "C",
+      "explanation": "L’annonce propose de louer « une chambre à un(e) étudiant(e) » dans leur maison. Il s’agit donc d’une chambre chez l’habitant, et non d’un studio, d’un échange de maison ou d’une colocation entre étudiants.",
+      "justificationQuotes": [
+        "Nos enfants ont quitté la maison et nous souhaitons louer une chambre à un(e) étudiant(e) pour 150 dollars par mois."
+      ],
+      "source": {
+        "questionId": 20684,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7900caed18e693ccdb30d26cc02d560e2824bd27215adc9f228ddc771c726a59.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Madame,\nNous vous informons que vous pouvez consulter, sur notre site internet, votre facture de téléphone du mois de juin. Son montant est de 25 dollars. Nous vous remercions de votre confiance.\n----\nLe responsable commercial de Télécom bleu.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-2\">Madame,</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Nous vous informons que vous pouvez consulter, sur notre site internet, votre facture de téléphone du mois de juin. Son montant est de 25 dollars. Nous vous remercions de votre confiance.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">----</p>\n  <p><i>Le responsable commercial de Télécom bleu.</i></p>\n</div>",
+      "images": [
+        "media/serie-16/q14.png"
+      ],
+      "question": "Que peut faire la personne qui reçoit cette lettre ?",
+      "options": {
+        "A": "Changer d’abonnement",
+        "B": "Choisir un appareil",
+        "C": "Payer une commande",
+        "D": "Vérifier sa consommation"
+      },
+      "correct": "D",
+      "explanation": "La lettre informe la destinataire qu’elle peut consulter sa facture de téléphone du mois de juin sur le site internet. Consulter sa facture permet de vérifier sa consommation. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Nous vous informons que vous pouvez consulter, sur notre site internet, votre facture de téléphone du mois de juin."
+      ],
+      "source": {
+        "questionId": 20685,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4ab3bcb2a0e4e1c018db176d12be513b20b04b69f582cfd3ac6b48beda9b4bc7.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "INFORMATION VOYAGEURS\nLes bus de la ligne N°25 ne circulent pas cette semaine à cause de réparations sur les routes.\nLes métros et tramways fonctionnent normalement. Pour plus d’informations, présentez-vous aux guichets.\nMerci pour votre compréhension.\nLes transports du Nord",
+      "textHtml": "<div class=\"text-left\">\n  <div class=\"font-bold mb-3\">INFORMATION VOYAGEURS</div>\n  <p class=\"mb-3\">Les bus de la ligne N°25 ne circulent pas cette semaine à cause de réparations sur les routes.</p>\n  <p class=\"mb-3\">Les métros et tramways fonctionnent normalement. Pour plus d’informations, présentez-vous aux guichets.</p>\n  <p class=\"mb-6\">Merci pour votre compréhension.</p>\n  <div class=\"text-right font-light\">Les transports du Nord</div>\n</div>",
+      "images": [
+        "media/serie-16/q15.png"
+      ],
+      "question": "Qu’est-ce qui est annoncé ?",
+      "options": {
+        "A": "Des pannes d’autobus",
+        "B": "Des travaux sur la ligne",
+        "C": "Un accident de circulation",
+        "D": "Une grève des transports"
+      },
+      "correct": "B",
+      "explanation": "Le texte annonce que les bus de la ligne 25 ne circulent pas cette semaine à cause de réparations sur les routes. Il s’agit donc de travaux sur la ligne, et non d’une panne, d’un accident ou d’une grève.",
+      "justificationQuotes": [
+        "Les bus de la ligne N°25 ne circulent pas cette semaine à cause de réparations sur les routes."
+      ],
+      "source": {
+        "questionId": 20686,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a879b1c5f622a7d9feb5e485e088ab9ff8899b749d9b29fad0fe9f069936ceda.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Venez découvrir la beauté du Haut-Rhin grâce à Marie-Dominique qui vous reçoit dans sa chaleureuse famille pour une ou deux nuits à petits prix. Elle vous fait goûter les spécialités de cette région, par exemple les fromages ou les charcuteries faites maison.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Venez découvrir la beauté du Haut-Rhin&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">grâce à Marie-Dominique qui vous reçoit&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans sa chaleureuse famille pour une ou deux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nuits à petits prix. Elle vous fait goûter les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">spécialités de cette région, par exemple les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fromages ou les charcuteries faites maison.</span></p>\n</div>",
+      "images": [
+        "media/serie-16/q16.png"
+      ],
+      "question": "De quoi le texte fait-il la publicité ?",
+      "options": {
+        "A": "D’un lieu d’accueil",
+        "B": "D’un monument historique",
+        "C": "D’une épicerie familiale",
+        "D": "D’un restaurant traditionnel"
+      },
+      "correct": "A",
+      "explanation": "Le texte propose de venir passer une ou deux nuits chez Marie-Dominique, dans sa famille, à petits prix. Il s’agit donc de la publicité pour un lieu d’hébergement et d’accueil, pas pour un monument, une épicerie ou un restaurant.",
+      "justificationQuotes": [
+        "Venez découvrir la beauté du Haut-Rhin grâce à Marie-Dominique qui vous reçoit dans sa chaleureuse famille pour une ou deux nuits à petits prix."
+      ],
+      "source": {
+        "questionId": 20687,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cb70d364f1979804e55bbf9d5b56f2e0142d9ee7f46c3ff51c9af45aff719124.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans. Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veulent l’épanouissement global de leurs enfants. Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans. Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veulent l’épanouissement global de leurs enfants. Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif. C’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.</p>",
+      "images": [
+        "media/serie-16/q17.png"
+      ],
+      "question": "Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?",
+      "options": {
+        "A": "La pression de la société",
+        "B": "La réputation des clubs",
+        "C": "Les bienfaits pour la santé",
+        "D": "Les envies des adolescents"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que « les parents se font une obligation sociale » d’inscrire leurs enfants à ces activités pour montrer qu’ils sont de « bons parents ». Cela correspond à une pression sociale, donc la bonne réponse est A.",
+      "justificationQuotes": [
+        "Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veulent l’épanouissement global de leurs enfants."
+      ],
+      "source": {
+        "questionId": 20688,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8f77e6050cd11aad508775b2ca3581395a46abf24f6efafe57c76c82c6e0d6f9.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Parcourir un roman n’est pas qu’une distraction. Votre cerveau a besoin de stimulation pour garder ses pleines capacités. Certaines études montrent d’ailleurs que cela diminue le risque de déclenchement de la maladie d’Alzheimer.\nCe passe-temps offre aussi un remède au stress, car lire vous éloigne de vos soucis et vous détend. C’est d’ailleurs souvent un agréable prélude au sommeil. Évidemment, lire accroît aussi votre vocabulaire, votre orthographe et votre culture générale : des atouts qui font la différence dans votre vie professionnelle. Cela permet aussi de renforcer vos capacités d’analyse, de mémorisation et de concentration tout comme votre capacité à reconnaître les émotions des autres.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Parcourir un roman n’est pas qu’une distraction. Votre cerveau a besoin de stimulation pour garder ses pleines capacités. Certaines études montrent d’ailleurs que cela diminue le risque de déclenchement de la maladie d’Alzheimer.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Ce passe-temps offre aussi un remède au stress, car lire vous éloigne de vos soucis et vous détend. C’est d’ailleurs souvent un agréable prélude au sommeil. Évidemment, lire accroît aussi votre vocabulaire, votre orthographe et votre culture générale : des atouts qui font la différence dans votre vie professionnelle. Cela permet aussi de renforcer vos capacités d’analyse, de mémorisation et de concentration tout comme votre capacité à reconnaître les émotions des autres.</p>\n</div>",
+      "images": [
+        "media/serie-16/q18.png"
+      ],
+      "question": "Que démontre l’auteur de cet article à propos de la lecture ?",
+      "options": {
+        "A": "C’est une activité qui enrichit l’imagination",
+        "B": "Elle permet d’améliorer ses performances",
+        "C": "Il est difficile de s’y livrer si on est angoissé",
+        "D": "Sa pratique exige des connaissances variées"
+      },
+      "correct": "B",
+      "explanation": "Le texte montre que la lecture apporte de nombreux bénéfices : moins de stress, meilleur sommeil, enrichissement du vocabulaire, de l’orthographe, de la culture générale et renforcement des capacités d’analyse, de mémorisation et de concentration. Cela correspond à l’idée d’améliorer ses performances. Les autres options ne sont pas affirmées dans le texte.",
+      "justificationQuotes": [
+        "Votre cerveau a besoin de stimulation pour garder ses pleines capacités.",
+        "Évidemment, lire accroît aussi votre vocabulaire, votre orthographe et votre culture générale : des atouts qui font la différence dans votre vie professionnelle.",
+        "Cela permet aussi de renforcer vos capacités d’analyse, de mémorisation et de concentration tout comme votre capacité à reconnaître les émotions des autres."
+      ],
+      "source": {
+        "questionId": 20689,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a3701ad331a71a432236b135f1a57b5703904a5fdb879655a07a72728ccabf59.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.\nÀ travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus — « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.\nParfois un peu maladroite, cette comédie se moque des bobos parisiens en mal de verdure.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus — « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Parfois un peu maladroite, cette comédie se moque des bobos parisiens en mal de verdure.</p>\n</div>",
+      "images": [
+        "media/serie-16/q19.png"
+      ],
+      "question": "Quelle est l’opinion du journaliste sur le film « Normandie nue » ?",
+      "options": {
+        "A": "Il est facile de s’identifier aux personnages.",
+        "B": "Les lieux de tournage sont authentiques.",
+        "C": "On y dresse un portrait juste de la société.",
+        "D": "Son humour fait passer un message sérieux."
+      },
+      "correct": "D",
+      "explanation": "Le journaliste souligne que le film est « résolument léger, tout en ayant du fond » et qu’il aborde « la crise des éleveurs avec beaucoup d’humanité » à travers une histoire cocasse. Cela correspond à l’idée que l’humour sert à faire passer un message sérieux.",
+      "justificationQuotes": [
+        "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.",
+        "À travers une histoire qui sert de fil conducteur cocasse et insolite — celle d’un artiste américain qui veut photographier des paysans dévêtus — « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète."
+      ],
+      "source": {
+        "questionId": 20690,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/05884a08ed14a79b51f1d08b26fd1588d89b2561d201f6dd5c6ae40f28ff5c48.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Parents mode d’emploi\nSérie télévisée – du lundi au vendredi à 20h40\nNous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents ! Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, mais comme tous les parents, ils font de grosses erreurs… Ce qui nous amuse et nous fait rire, pour notre plus grand plaisir !",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-2\">Parents mode d’emploi</p>\n  <p class=\"font-semibold italic mb-4\">Série télévisée – du lundi au vendredi à 20h40</p>\n</div>\n<div class=\"text-left space-y-2\">\n  <p style=\"text-align: justify;\">Nous découvrons le quotidien de Gaby et Isa, les personnages&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">principaux, quadragénaires d’aujourd’hui, qui cherchent un mode&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’emploi pour être de bons parents ! Ils essaient de contrôler la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">situation et seraient même prêts à nous donner des conseils, mais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">comme tous les parents, ils font de grosses erreurs… Ce qui nous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">amuse et nous fait rire, pour notre plus grand plaisir !</span></p>\n</div>",
+      "images": [
+        "media/serie-16/q20.png"
+      ],
+      "question": "Quel est l’objectif de cette série télévisée ?",
+      "options": {
+        "A": "Informer sur de nouvelles méthodes éducatives.",
+        "B": "Montrer la vie de tous les jours d’un jeune couple.",
+        "C": "Présenter les relations familiales avec humour.",
+        "D": "Proposer des solutions à des situations de crise."
+      },
+      "correct": "C",
+      "explanation": "Le texte insiste sur le quotidien de deux parents, leurs erreurs et le fait que « ce qui nous amuse et nous fait rire ». L’objectif est donc de présenter la vie familiale de façon humoristique. La réponse C est la plus juste.",
+      "justificationQuotes": [
+        "Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents !",
+        "Ce qui nous amuse et nous fait rire, pour notre plus grand plaisir !"
+      ],
+      "source": {
+        "questionId": 20691,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bbb29f28bc7200a54f0775b5120f2e43964b59bfec95da7aa9d61e834f381c8b.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Envie de faire le clown ?\nPendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins : hippocampes, phoques, manchots, poissons-clowns...",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold mb-3\">Envie de faire le clown ?</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Pendant les vacances de Pâques,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’équipe d’animateurs du centre de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">loisirs dessinera chaque jour sur les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">joues des enfants des animaux marins :&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">hippocampes, phoques, manchots,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">poissons-clowns...</span></p>\n</div>",
+      "images": [
+        "media/serie-16/q21.png"
+      ],
+      "question": "Quelle activité proposera-t-on aux enfants pendant les vacances de Pâques ?",
+      "options": {
+        "A": "Un spectacle de cirque",
+        "B": "Une activité de maquillage",
+        "C": "Une rencontre avec un clown",
+        "D": "Une sortie au Zoo"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que les animateurs « dessiner[a]nt chaque jour sur les joues des enfants des animaux marins ». Il s’agit donc d’une activité de maquillage.",
+      "justificationQuotes": [
+        "Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins : hippocampes, phoques, manchots, poissons-clowns..."
+      ],
+      "source": {
+        "questionId": 20692,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0c570ebdad495b8ae895574d04a67283076e3c28dc6e4ffa46e6a71ccced5e4d.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Outre-Manche, une jeune députée a attiré l’attention des médias et des photographes en proposant un décret qui imposerait la mention « retouchée numériquement » sur toutes les photos corrigées. Le parti libéral démocratique a d’ailleurs approuvé cette proposition. « Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Outre-Manche, une jeune députée a attiré l’attention des médias et des photographes en proposant un décret qui imposerait la mention « retouchée numériquement » sur toutes les photos corrigées. Le parti libéral démocratique a d’ailleurs approuvé cette proposition. « Je ne veux pas interdire aux publicitaires de recourir à des mannequins plus beaux que la femme de tous les jours, mais il y a une différence entre choisir la beauté et retoucher cette beauté pour atteindre des proportions impossibles en ce qui concerne, par exemple, la taille des jambes », s’insurge la députée.</p>",
+      "images": [
+        "media/serie-16/q22.png"
+      ],
+      "question": "Que propose cette députée à propos des publicités mettant en scène des femmes ?",
+      "options": {
+        "A": "D'interdire les photos portant atteinte à leur dignité.",
+        "B": "De diversifier le type de femmes prises pour modèles.",
+        "C": "De mentionner les références précises des produits.",
+        "D": "De signaler sur les photos les modifications effectuées."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit qu’elle propose d’imposer la mention « retouchée numériquement » sur toutes les photos corrigées. Cela correspond à l’idée de signaler sur les photos les modifications effectuées.",
+      "justificationQuotes": [
+        "Outre-Manche, une jeune députée a attiré l’attention des médias et des photographes en proposant un décret qui imposerait la mention « retouchée numériquement » sur toutes les photos corrigées."
+      ],
+      "source": {
+        "questionId": 20693,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1a3ff11f1f10a864d124142aaa0bd7f435809b803b910c749b1fd278347da05a.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "En quelques années, le camping est devenu le premier mode d’hébergement touristique, devant les hôtels, les résidences et les villages de vacances.\n« Les familles qui louaient des villas ou partaient à l’hôtel choisissent de plus en plus ce type de séjour en plein air et tout compris », déclare un expert. Ces nouveaux adeptes du camping, souvent plus fortunés, se tournent vers les tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles qui existaient peu auparavant. Il y a quelques années, certains avaient honte de dire : je suis allé au camping. Aujourd’hui, ce n’est plus vrai.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p>En quelques années, le camping est devenu le premier mode d’hébergement touristique, devant les hôtels, les résidences et les villages de vacances.</p>\n  <p>« Les familles qui louaient des villas ou partaient à l’hôtel choisissent de plus en plus ce type de séjour en plein air et tout compris », déclare un expert. Ces nouveaux adeptes du camping, souvent plus fortunés, se tournent vers les tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles qui existaient peu auparavant. Il y a quelques années, certains avaient honte de dire : je suis allé au camping. Aujourd’hui, ce n’est plus vrai.</p>\n</div>",
+      "images": [
+        "media/serie-16/q23.png"
+      ],
+      "question": "Que constate l’expert à propos du camping ?",
+      "options": {
+        "A": "Le confort a été très nettement amélioré",
+        "B": "Le mode d’hébergement est écologique",
+        "C": "Les prestations proposées sont inédites",
+        "D": "Les prix deviennent de plus en plus attractifs"
+      },
+      "correct": "A",
+      "explanation": "L’expert constate que de nouvelles familles, souvent plus fortunées, choisissent désormais le camping, notamment avec des hébergements plus confortables (tentes meublées, chalets, mobil-homes 3 à 5 étoiles). Cela montre une nette amélioration du confort. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Ces nouveaux adeptes du camping, souvent plus fortunés, se tournent vers les tentes meublées, chalets et mobil-homes classés 3 à 5 étoiles qui existaient peu auparavant."
+      ],
+      "source": {
+        "questionId": 20694,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/519186d436d33aa3fd94580f9148979cd07c218f5ac3b91e794d6517a3dfa743.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Certaines grandes surfaces ont désigné un coach antigaspillage au sein du personnel, ont cassé les prix des produits à date de péremption proche, ont réduit le nombre d’articles en rayon et ont proposé les fruits et légumes en vrac.\nCes mesures ont permis de réduire les pertes alimentaires de 22 pour cent en trois mois !\nLes solutions pour lutter contre le gaspillage en grande distribution existent donc bel et bien. Des initiatives similaires, dont les résultats devraient paraître prochainement, sont en cours dans d’autres secteurs (industries agroalimentaires, producteurs, etc.).\nD’après Alternatives économiques",
+      "textHtml": "<div class=\"space-y-3\">\n  <p class=\"text-left\">Certaines grandes surfaces ont désigné un coach antigaspillage au sein du personnel, ont cassé les prix des produits à date de péremption proche, ont réduit le nombre d’articles en rayon et ont proposé les fruits et légumes en vrac.</p>\n  <p class=\"text-left\">Ces mesures ont permis de réduire les pertes alimentaires de 22 pour cent en trois mois&nbsp;!</p>\n  <p class=\"text-left\">Les solutions pour lutter contre le gaspillage en grande distribution existent donc bel et bien. Des initiatives similaires, dont les résultats devraient paraître prochainement, sont en cours dans d’autres secteurs (industries agroalimentaires, producteurs, etc.).</p>\n  <p class=\"text-right font-light\">D’après Alternatives économiques</p>\n</div>",
+      "images": [
+        "media/serie-16/q24.png"
+      ],
+      "question": "Selon cet article, quel type d’action faudrait-il poursuivre ?",
+      "options": {
+        "A": "De nouvelles pratiques de vente",
+        "B": "Des comportements d’achat différents",
+        "C": "Des habitudes alimentaires saines",
+        "D": "Des modes de recyclage innovants"
+      },
+      "correct": "A",
+      "explanation": "Le texte présente des mesures mises en place par les grandes surfaces : baisse des prix, réduction des articles en rayon, vente en vrac, coach antigaspillage. Ce sont donc de nouvelles pratiques de vente qu’il faudrait poursuivre.",
+      "justificationQuotes": [
+        "Certaines grandes surfaces ont désigné un coach antigaspillage au sein du personnel, ont cassé les prix des produits à date de péremption proche, ont réduit le nombre d’articles en rayon et ont proposé les fruits et légumes en vrac.",
+        "Les solutions pour lutter contre le gaspillage en grande distribution existent donc bel et bien."
+      ],
+      "source": {
+        "questionId": 20695,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f35214d0b43da828f6b6c9a61074cf58cb1b036e6fd9b17a35e352bc3e667ae2.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Mario LENO\nAvenue d’Italie\n764986 Paris\nSociété immobilière\n30 boulevard Raspail\n756000 PARIS\nParis, le 26 janvier\nJe vous écris pour vous faire part des nuisances sonores provoquées par les locataires du 7° étage.\nIls écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. Je leur ai demandé plusieurs fois de baisser le son et de faire attention à l’heure, mais ils ne m’ont pas écouté.\nJe vous demande de bien vouloir agir afin qu’ils changent de comportement au plus vite.\nCordialement,\nMario Leno",
+      "textHtml": "<div class=\"flex justify-between\">\n  <div>\n    <p class=\"mb-1\">Mario LENO</p>\n    <p class=\"mb-1\">Avenue d’Italie</p>\n    <p>764986 Paris</p>\n  </div>\n  <div class=\"text-right\">\n    <p class=\"mb-1\">Société immobilière</p>\n    <p class=\"mb-1\">30 boulevard Raspail</p>\n    <p class=\"mb-2\">756000 PARIS</p>\n    <p>Paris, le 26 janvier</p>\n  </div>\n</div>\n\n<p class=\"mt-4 mb-2\">Je vous écris pour vous faire part des nuisances sonores provoquées par les locataires du 7° étage.</p>\n<p class=\"mb-2\">Ils écoutent de la musique jusque tard dans la nuit à un volume qui ne me permet pas de dormir dans de bonnes conditions. Je leur ai demandé plusieurs fois de baisser le son et de faire attention à l’heure, mais ils ne m’ont pas écouté.</p>\n<p class=\"mb-4\">Je vous demande de bien vouloir agir afin qu’ils changent de comportement au plus vite.</p>\n\n<p class=\"mb-6\">Cordialement,</p>\n\n<div class=\"flex justify-end\">\n  <p>Mario Leno</p>\n</div>",
+      "images": [
+        "media/serie-16/q25.png"
+      ],
+      "question": "Quel est l’objet de ce courriel ?",
+      "options": {
+        "A": "C’est un dépôt de plainte destiné aux services de police",
+        "B": "C’est une lettre de menace destinée à des voisins bruyants",
+        "C": "C’est une mise en demeure destinée à un propriétaire",
+        "D": "C’est une réclamation destinée au gérant d’un immeuble"
+      },
+      "correct": "D",
+      "explanation": "Le texte est adressé à une « Société immobilière » pour signaler des nuisances sonores causées par des locataires et demander une intervention. Il s’agit donc d’une réclamation adressée au gérant ou gestionnaire de l’immeuble.",
+      "justificationQuotes": [
+        "Je vous écris pour vous faire part des nuisances sonores provoquées par les locataires du 7° étage.",
+        "Je vous demande de bien vouloir agir afin qu’ils changent de comportement au plus vite."
+      ],
+      "source": {
+        "questionId": 20696,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ecfb7b9fd3c922d1d6aaa18bdadd6578906186f367b816e975900aadfba90ae9.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Futur manager, soyez gentil !\nDepuis les scandales des traders, les grandes écoles ont été mises au banc des accusés : ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.\nL’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de « social business » ou de « développement durable ». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.",
+      "textHtml": "<div class=\"text-left\">\n  <h2 class=\"font-bold mb-2\">Futur manager, soyez gentil&nbsp;!</h2>\n  <hr class=\"border-t border-gray-900 mb-2\">\n  <p class=\"mb-2 leading-relaxed\" style=\"text-align: justify;\">Depuis les scandales des traders, les grandes écoles ont été mises au banc des accusés&nbsp;: ce qu’elles transmettaient se limitait à du savoir technique, directement exploitable par les entreprises. Myopie sociale et absence d’esprit critique menaçaient les futurs managers du monde économique.</p>\n  <p class=\"mb-2 leading-relaxed\" style=\"text-align: justify;\">L’éthique est maintenant à la mode dans toutes les grandes écoles de management. Il n’y est question que de «&nbsp;social business&nbsp;» ou de «&nbsp;développement durable&nbsp;». À côté des activités associatives traditionnelles, les actions humanitaires ont fleuri et de plus en plus d’étudiants s’y investissent chaque année. Désormais, un étudiant doit avoir fait du soutien scolaire en banlieue ou monté du microcrédit en Afrique.</p>\n</div>",
+      "images": [
+        "media/serie-16/q26.png"
+      ],
+      "question": "D’après ce texte, quelle est la nouvelle orientation des grandes écoles ?",
+      "options": {
+        "A": "Créer des partenariats avec le milieu associatif.",
+        "B": "Former des jeunes défavorisés au management",
+        "C": "Intégrer des valeurs sociales et environnementales",
+        "D": "Préparer des techniciens aux dangers de la finance"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’après des critiques, les grandes écoles mettent désormais l’accent sur l’éthique, le « social business » et le « développement durable ». Cela correspond à l’intégration de valeurs sociales et environnementales.",
+      "justificationQuotes": [
+        "L’éthique est maintenant à la mode dans toutes les grandes écoles de management.",
+        "Il n’y est question que de « social business » ou de « développement durable »."
+      ],
+      "source": {
+        "questionId": 20697,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dc9166470b75c126f915ed4b404f6ae283201194efdae0e19f7cb499a070c61b.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "DIRECTION L’ITALIE POUR DÉCOUVRIR LA BRIGADE DES FROMAGES\nUn département entier de policiers situé à Rome traque les imitations alimentaires et notamment celles du plus célèbre des fromages italiens, le parmesan. Ils ont, en effet, fort à faire avec des meules de parmesan AOP (appellation d’origine protégée) qui peuvent valoir plusieurs milliers d’euros. Le parmesan représente 900 ans de tradition concentrés entre les mains de 350 fabricants dans le nord de la péninsule, un savoir fièrement défendu par cette brigade.\nD’après radio-France.net",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-2\" style=\"text-align: center;\"><u>DIRECTION L’ITALIE POUR DÉCOUVRIR LA BRIGADE DES FROMAGES</u></p>\n  <p class=\"mb-2\">Un département entier de policiers situé à Rome traque les imitations alimentaires et notamment celles du plus célèbre des fromages italiens, le parmesan. Ils ont, en effet, fort à faire avec des meules de parmesan AOP (appellation d’origine protégée) qui peuvent valoir plusieurs milliers d’euros. Le parmesan représente 900 ans de tradition concentrés entre les mains de 350 fabricants dans le nord de la péninsule, un savoir fièrement défendu par cette brigade.</p>\n  <p class=\"text-right font-light\">D’après radio-France.net</p>\n</div>",
+      "images": [
+        "media/serie-16/q27.png"
+      ],
+      "question": "Quel est l’objectif de cette brigade spéciale ?",
+      "options": {
+        "A": "Contrôler la qualité sanitaire des formages",
+        "B": "Empêcher le trafic des formages de contrebande",
+        "C": "Enquêter sur les vols de fromages de luxe",
+        "D": "Protéger les secrets d’élaboration des formages"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 20698,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0518dc1931f0e82e3a5b4cbe19ebde0d1dce20cb0343f9a758b4f2fdc16327f5.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par les bruits artificiels générés depuis la 1re révolution industrielle.\nLa bio-acousticienne Michel André alerte sur cette nuisance invisible qui menace la vie marine : la cacophonie engendrée par les activités humaines. À la différence de la lumière qui ne pénètre qu’à quelques mètres sous l’eau et n’est d’aucune utilité pour transmettre des informations sur de longues distances, le son, lui, se propage à des centaines de kilomètres. Heureusement, le bruit, dès qu’on le coupe, n’a plus aucun effet. Si nous travaillons sur des méthodes pour éliminer ces sons produits par les êtres humains, la nuisance pourrait être diminuée.",
+      "textHtml": "<div class=\"flex gap-6\">\n  <div class=\"flex-1\"><p class=\"mb-2\"><br><div style=\"text-align: justify;\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">La sonorité naturelle qui berce l’océan depuis des millions d’années a presque disparu, éclipsée par les bruits artificiels générés depuis la 1re révolution industrielle.</span></div></p>\n    <p>La bio-acousticienne Michel André alerte sur cette nuisance invisible qui menace la vie marine : la cacophonie engendrée par les activités humaines. À la différence de la lumière qui ne pénètre qu’à quelques mètres sous l’eau et n’est d’aucune utilité pour transmettre des informations sur de longues distances, le son, lui, se propage à des centaines de kilomètres. Heureusement, le bruit, dès qu’on le coupe, n’a plus aucun effet. Si nous travaillons sur des méthodes pour éliminer ces sons produits par les êtres humains, la nuisance pourrait être diminuée.</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-16/q28.png"
+      ],
+      "question": "De quoi est-il question dans cet article ?",
+      "options": {
+        "A": "D’un moyen de communication inédit",
+        "B": "D’un système de guidage par ondes",
+        "C": "D’une innovation technologie",
+        "D": "D’une politique imperceptible"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 20699,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f2d12c4d7820a69e301a396012c5e434bf32c4ddd5e5a5521b94246cad4d3d8d.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient. Comment l’auraient-ils su ? Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies. La nourriture n’était plus que des formes, et des couleurs rouges, blanches, vertes, orange, les yeux avaient faim des sphères et des pyramides, faim de plastiques lisses et de capsules de fer-blanc.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Les gens empilaient les objets dans les chariots de métal, avec frénésie. Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient. Comment l’auraient-ils su ? Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies. La nourriture n’était plus que des formes, et des couleurs rouges, blanches, vertes, orange, les yeux avaient faim des sphères et des pyramides, faim de plastiques lisses et de capsules de fer-blanc.</p>\n</div>",
+      "images": [
+        "media/serie-16/q29.png"
+      ],
+      "question": "Dans cet extrait, qu’apprend-on sur les acheteurs ?",
+      "options": {
+        "A": "Ils donnent l’impression de vénérer les produits.",
+        "B": "Ils ont l’air éblouis par le gigantisme des magasins.",
+        "C": "Ils paraissent manipulés par une force supérieure",
+        "D": "Ils semblent perdus dans le labyrinthe des rayons"
+      },
+      "correct": "C",
+      "explanation": "L’extrait montre que les acheteurs agissent presque malgré eux : « ce n’étaient pas eux qui saisissaient la marchandise », « la marchandise se collait d’elle-même à leurs mains ». Cela donne l’idée qu’ils sont comme manipulés par une force extérieure. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "On aurait dit que les gens ne savaient plus ce qu’ils faisaient.",
+        "Ce n’étaient pas eux qui saisissaient la marchandise.",
+        "C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies."
+      ],
+      "source": {
+        "questionId": 20700,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6d4e0ecee5baf2665eb647341132b66e7c742008da01bceb53e76570a71a6f50.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.\nHistoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.\nDès ses débuts, sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\">Paul Bocuse n’était pas le plus créatif, ni le meilleur technicien de cette génération de chefs d’exception qui a vu éclore des cuisiniers de renommée internationale. Mais il avait une vision, du culot et un véritable talent de meneur.</p>\n  <p class=\"mb-2\">Histoire de donner une stature plus imposante aux cuisiniers, il a lancé la mode de la fameuse veste blanche « grand chef », avec le nom brodé sur la poitrine et le port de la toque démesurée qui évoque la coiffe des pharaons.</p>\n  <p>Dès ses débuts, sa personnalité et son sens de la formule ont fait mouche auprès de la presse, qui a publié de nombreux portraits flatteurs, faisant affluer les clients dans son restaurant.</p>\n</div>",
+      "images": [
+        "media/serie-16/q30.png"
+      ],
+      "question": "D’après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?",
+      "options": {
+        "A": "Sa connaissance des médias",
+        "B": "Ses méthodes ancestrales.",
+        "C": "Ses recettes originales",
+        "D": "Son charisme incroyable"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 20701,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/607c140974fcfc89c0c4fc3c8536e4ed8d4a101dc780fdcc77348d1f762697fa.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.\nCette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"text-left\">Deux petites saisons et puis s’en vont. Sur les plates-formes de streaming par abonnement, les séries ont beau être reines, elles n’en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles.</p>\n  <p class=\"text-left\">Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l’audimat.</p>\n</div>",
+      "images": [
+        "media/serie-16/q31.png"
+      ],
+      "question": "D’après l’article, que privilégient les plates-formes de streaming ?",
+      "options": {
+        "A": "La longévité des programmes.",
+        "B": "La qualité des services offerts.",
+        "C": "Le changement régulier des séries.",
+        "D": "Le contentement de leurs abonnés."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que les plates-formes « accordent plus de vertus à la nouveauté qu’à la longévité ». Elles privilégient donc le renouvellement des séries plutôt que leur durée ou la satisfaction des abonnés.",
+      "justificationQuotes": [
+        "Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu’à la longévité."
+      ],
+      "source": {
+        "questionId": 20702,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/14485037e655a24a2fab960566b8c154b396fc1aae30de00a9d9998995d7e7d8.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Le numérique bouleverse profondément l’enseignement, mais d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non acquérir bêtement des connaissances.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p class=\"text-left\" style=\"text-align: justify;\">Le numérique bouleverse profondément l’enseignement, mais d’après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d’écoles. Excellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle : personne ne sait et, nulle part, il n’existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non acquérir bêtement des connaissances.</p>\n</div>",
+      "images": [
+        "media/serie-16/q32.png"
+      ],
+      "question": "Selon Marcel Gauchet, quel va être le rôle de l’enseignant auprès des élèves ?",
+      "options": {
+        "A": "Développer leur esprit critique",
+        "B": "Encourager les débats entre eux",
+        "C": "Enrichir leur capacité mémorielle",
+        "D": "Evaluer régulièrement leurs acquis"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’enseignant doit expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude. Cela correspond au développement de l’esprit critique des élèves.",
+      "justificationQuotes": [
+        "L’enseignant est alors celui qui va expliquer qu’il existe plusieurs versions d’une même chose et que savoir, c’est se confronter à l’incertitude et non acquérir bêtement des connaissances."
+      ],
+      "source": {
+        "questionId": 20703,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cd64fb5bb44862996cdb44904d43ae7e08467782c630ff46c96b140425ce0af4.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.\nIls résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>es néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d’anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent en se posant en marge de notre paysage contemporain&nbsp;: aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.</p>\n</div>",
+      "images": [
+        "media/serie-16/q33.png"
+      ],
+      "question": "Selon le journaliste, quelle est l’origine du néo-nomadisme ?",
+      "options": {
+        "A": "L’attirance pour les espaces naturels",
+        "B": "L’insécurité des zones urbaines",
+        "C": "La précarité du monde professionnel",
+        "D": "Le désir de vivre en communauté"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que ces personnes se déplacent « au gré des impératifs de leur travail, souvent saisonnier » et qu’elles ont des difficultés à accéder à un logement « lorsque l’on n’a pas de travail permanent ». L’origine du néo-nomadisme est donc liée à la précarité professionnelle.",
+      "justificationQuotes": [
+        "Ces nouveaux voyageurs intermittents vont d’un lieu à l’autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène.",
+        "Ils résolvent la difficulté d’accéder à un logement lorsque l’on n’a pas de travail permanent en se posant en marge de notre paysage contemporain : aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés."
+      ],
+      "source": {
+        "questionId": 20704,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dacb483b43405419c298fd2f48f90f0546a9716ea558c04f8c351fefb16d688f.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Une exposition de l’institut d’Art contemporain de Villeurbanne est consacrée à l’Américain Jimi Durham et à la Brésilienne Maria Telisa. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite. Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit autour d’une mer connue pour être le berceau fertile des civilisations. Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Telisa tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Une exposition de l’institut d’Art contemporain de Villeurbanne est consacrée à l’Américain Jimi Durham et à la Brésilienne Maria Telisa. Depuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite. Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit autour d’une mer connue pour être le berceau fertile des civilisations. Dans un jeu de matières, de couleurs et d’objets, tous tangibles, Durham et Telisa tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.</p>\n</div>",
+      "images": [
+        "media/serie-16/q34.png"
+      ],
+      "question": "Qu’est-ce qui fait la singularité de cette exposition ?",
+      "options": {
+        "A": "La liberté accordée aux visiteurs",
+        "B": "La simplicité des moyens artistiques",
+        "C": "Le classicisme de sa présentation",
+        "D": "Le discours politique des plasticiens"
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que « le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit ». La singularité de l’exposition est donc la liberté accordée aux visiteurs. Les autres options contredisent ou ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Le parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit autour d’une mer connue pour être le berceau fertile des civilisations."
+      ],
+      "source": {
+        "questionId": 20705,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8ae7e59bcc2a1cd391d980aa295e5b99514486d79ba6fb7e385d9b6e927aa1b6.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Que pensent les Français de la mobilité territoriale ?\nSi la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.\nDes mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-2\">Que pensent les Français de la mobilité territoriale ?</p><p class=\"mb-2\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 3.75rem; line-height: 0.72; font-weight: bold; padding-right: 0.5rem;\">S</span>i la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.</p><p style=\"text-align: justify;\">Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.</p></div>",
+      "images": [
+        "media/serie-16/q35.png"
+      ],
+      "question": "Quand une mobilité territoriale est-elle bien vécue ?",
+      "options": {
+        "A": "Si c’est une occasion d’élargir son réseau social.",
+        "B": "Si c’est une opportunité de changer de mode de vie.",
+        "C": "Si c’est une possibilité de trouver un emploi.",
+        "D": "Si c’est le fruit d’une décision personnelle."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que la mobilité peut être perçue différemment selon qu’elle est « choisie ou non » et que les mobilités « voulues et recherchées » peuvent être un facteur d’épanouissement. Donc elle est bien vécue lorsqu’elle résulte d’un choix personnel.",
+      "justificationQuotes": [
+        "Si la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.",
+        "Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies."
+      ],
+      "source": {
+        "questionId": 20706,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4779829f58372bda269ba1720f988d6b6dd86368195be1ccc4baa56a1b65c4d6.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français.\nL’oral a autant d’importance que l’écrit. Il a ses règles propres et ses méthodes d’apprentissage : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée. Bien loin d’être un discriminant social, l’oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu’il s’agisse bien d’une épreuve orale et non d’un écrit transposé à l’oral. Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance venu d’une fée — y compris sociale — qui serait penchée sur le berceau.",
+      "textHtml": "<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Instaurer un grand oral pour réformer le baccalauréat est un nouveau défi à relever pour le système éducatif français.</p>\n  <p style=\"text-align: justify;\">L’oral a autant d’importance que l’écrit. Il a ses règles propres et ses méthodes d’apprentissage : selon moi, une quinzaine d’heures suffit avec douze élèves pour arriver à parler debout devant les autres de façon argumentée. Bien loin d’être un discriminant social, l’oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu’il s’agisse bien d’une épreuve orale et non d’un écrit transposé à l’oral. Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance venu d’une fée — y compris sociale — qui serait penchée sur le berceau.</p>\n</div>",
+      "images": [
+        "media/serie-16/q36.png"
+      ],
+      "question": "Selon l’auteur, quel est l’intérêt d’une épreuve orale au baccalauréat ?",
+      "options": {
+        "A": "Elle favorise l'égalité des chances.",
+        "B": "Elle prépare à la vie professionnelle.",
+        "C": "Elle remplace l'évaluation continue.",
+        "D": "Elle simplifie le travail des enseignants"
+      },
+      "correct": "A",
+      "explanation": "L’auteur affirme que l’oral « peut être une formidable opportunité de réussite pour tous les élèves » et qu’il est « bien loin d’être un discriminant social ». Cela montre qu’il favorise l’égalité des chances.",
+      "justificationQuotes": [
+        "Bien loin d’être un discriminant social, l’oral peut être une formidable opportunité de réussite pour tous les élèves, à condition qu’il s’agisse bien d’une épreuve orale et non d’un écrit transposé à l’oral.",
+        "Contrairement aux idées reçues, je pense que l’oral ne demande quasiment pas de prérequis ni un quelconque talent de naissance venu d’une fée — y compris sociale — qui serait penchée sur le berceau."
+      ],
+      "source": {
+        "questionId": 20707,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/aa628c067b0b5e3efb7d3e3ad2e0a6e14d3a2d04809e4db5377d3a8e8d828f27.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire de France, organismes de recherche, centre hospitalier universitaire...). Ce nouveau modèle remet au centre des préoccupations la question de l’accès à un enseignement supérieur qualifiant pour le plus grand nombre. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous les étudiants et de permettre des innovations majeures.\nAu travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">L’avenir est dans la formation de la jeunesse, dans l’innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l’université de Nantes propose un nouveau modèle universitaire de France, organismes de recherche, centre hospitalier universitaire...). Ce nouveau modèle remet au centre des préoccupations la question de l’accès à un enseignement supérieur qualifiant pour le plus grand nombre. Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous les étudiants et de permettre des innovations majeures.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.</p>\n</div>",
+      "images": [
+        "media/serie-16/q37.png"
+      ],
+      "question": "Quel est l’objectif de cette université ?",
+      "options": {
+        "A": "Attirer davantage d’étudiants brillants",
+        "B": "Être à la pointe de la technologie",
+        "C": "Ouvrir ses cours à un public élargi",
+        "D": "Proposer des disciplines inédites"
+      },
+      "correct": "C",
+      "explanation": "Le texte met « au centre des préoccupations la question de l’accès à un enseignement supérieur qualificatif pour le plus grand nombre » et veut créer les conditions de réussite « pour tous les étudiants ». L’objectif correspond donc à l’idée d’ouvrir l’enseignement à un public plus large.",
+      "justificationQuotes": [
+        "Ce nouveau modèle remet au centre des préoccupations la question de l’accès à un enseignement supérieur qualifiant pour le plus grand nombre.",
+        "Il a l’ambition de créer les conditions de réussite et d’épanouissement pour tous les étudiants et de permettre des innovations majeures."
+      ],
+      "source": {
+        "questionId": 20708,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/457b4aaf22a91bfc9a6f86277e75528a15429b896951ee21e002573c8e91acc8.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Le stress, la fatigue, les troubles du sommeil : voilà ce qui menace notre organisme à la suite d’une exposition excessive à une lumière artificielle. Au contraire, la lumière naturelle influence notre comportement et régit nos processus physiologiques, notre efficacité au quotidien, nos humeurs, jouant donc un rôle fondamental sur notre métabolisme.\nAinsi, par une diminution des effets de fatigue, de stress et par un accroissement de la concentration, nous sommes alors plus réceptifs et attentifs aux différents stimuli que notre organisme pourra plus facilement assimiler. En entreprise, un aménagement adéquat des bureaux, de préférence dans un environnement préservant au maximum la lumière naturelle, est donc un atout pour nos performances journalières.",
+      "textHtml": "<div class=\"space-y-3 text-left\">\n  <p style=\"text-align: justify;\">Le stress, la fatigue, les troubles du sommeil : voilà ce qui menace notre organisme à la suite d’une exposition excessive à une lumière artificielle. Au contraire, la lumière naturelle influence notre comportement et régit nos processus physiologiques, notre efficacité au quotidien, nos humeurs, jouant donc un rôle fondamental sur notre métabolisme.</p>\n  <p style=\"text-align: justify;\">Ainsi, par une diminution des effets de fatigue, de stress et par un accroissement de la concentration, nous sommes alors plus réceptifs et attentifs aux différents stimuli que notre organisme pourra plus facilement assimiler. En entreprise, un aménagement adéquat des bureaux, de préférence dans un environnement préservant au maximum la lumière naturelle, est donc un atout pour nos performances journalières.</p>\n</div>",
+      "images": [
+        "media/serie-16/q38.png"
+      ],
+      "question": "Sur quoi insiste l’auteur de cet article ?",
+      "options": {
+        "A": "L’importance des agencements intérieurs",
+        "B": "L’insuffisance des plages de repos",
+        "C": "Les bienfaits d’un éclairage électrique optimal",
+        "D": "Les effets du surmenage sur la santé"
+      },
+      "correct": "A",
+      "explanation": "L’auteur insiste sur le rôle bénéfique de la lumière naturelle et, en entreprise, sur la nécessité d’un aménagement des bureaux qui la préserve au maximum. Les autres options ne correspondent pas au message principal du texte.",
+      "justificationQuotes": [
+        "En entreprise, un aménagement adéquat des bureaux, de préférence dans un environnement préservant au maximum la lumière naturelle, est donc un atout pour nos performances journalières."
+      ],
+      "source": {
+        "questionId": 20709,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1c35038547a431e870d359a3241e0afb96dcfc33265ddbda5b261330d018b427.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur quelques vers de Paul Éluard, livrant leur vision originale de son univers poétique. S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série En sortant de l’école met en lumière l’œuvre d’un « apparenté surréaliste » au seul – et incontournable – poème « Liberté »... Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Treize jeunes cinéastes, achevant leur formation dans les plus prestigieuses écoles d’animation, ont planché sur quelques vers de Paul Éluard, livrant leur vision originale de son univers poétique. S’inscrivant dans la suite des programmes de courts-métrages dédiés à Prévert et Apollinaire, ce nouveau florilège de la série En sortant de l’école met en lumière l’œuvre d’un « apparenté surréaliste » au seul – et incontournable – poème « Liberté »... Sa délicatesse, en amour comme en fantaisie, s’avère un combustible merveilleux pour de jeunes cinéastes.</p>\n</div>",
+      "images": [
+        "media/serie-16/q39.png"
+      ],
+      "question": "Selon cette critique, quel est l’apport de ce dernier ensemble de courts-métrages ?",
+      "options": {
+        "A": "Il constitue une création artistique novatrice",
+        "B": "Il établit des ponts avec d’autres auteurs",
+        "C": "Il fait connaitre les travaux d’un écrivain",
+        "D": "Il ouvre la voie à de prochaines réalisations"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 20710,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2022efa699bbcdcdb41006e1d2019577a606d14f88af25bdfbf5b72e36ca7560.png"
+      }
+    }
+  ]
+}

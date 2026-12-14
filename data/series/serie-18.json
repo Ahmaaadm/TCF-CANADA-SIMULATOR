@@ -1,0 +1,1051 @@
+{
+  "id": "serie-18",
+  "number": 18,
+  "title": "Série 18",
+  "sourceSlug": "comprehension-ecrite-test-18",
+  "sourceSeriesId": 646,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:38:59.375Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut Justine,\nEst-ce que tu es libre samedi ?\nJ’organise une soirée pour mes 25 ans.\nCe sera chez moi à partir de 20 h. Il y aura de la musique et on pourra danser !\nBastien\nPS : Est-ce que tu pourrais apporter un gâteau ?",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-semibold italic\">Salut Justine,</p><p>Est-ce que tu es libre samedi&nbsp;?</p><p>J’organise une soirée pour mes 25 ans.</p><p>Ce sera chez moi à partir de 20&nbsp;h. Il y aura de la musique et on pourra danser&nbsp;!</p><p>Bastien</p><p>PS&nbsp;: Est-ce que tu pourrais apporter un gâteau&nbsp;?</p></div>",
+      "images": [
+        "media/serie-18/q1.png"
+      ],
+      "question": "Où est invitée Justine ?",
+      "options": {
+        "A": "À un cours de pâtisserie.",
+        "B": "À un déjeuner chez un ami.",
+        "C": "À une fête d’anniversaire.",
+        "D": "À une sortie en discothèque."
+      },
+      "correct": "C",
+      "explanation": "Bastien écrit : « J’organise une soirée pour mes 25 ans » chez lui à 20 h. Justine est donc invitée à une fête d’anniversaire. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "J’organise une soirée pour mes 25 ans."
+      ],
+      "source": {
+        "questionId": 21335,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/eaa1e92a61fbcb359fb78d231c4d638de91c0a32f4932d2ebbbca7a2e976fa00.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Coucou Maman,\nJe suis bien arrivée à Cannes et il fait très chaud ! Heureusement, j’ai pris des vêtements légers. Avec mon ami Tom, nous avons trouvé un hôtel pas cher à côté de la plage. Hier soir, nous sommes allés au théâtre. Aujourd’hui, nous visitons le musée du cinéma.\nBisous,\nClémence.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\">Coucou Maman,</p><p style=\"text-align: justify;\">Je suis bien arrivée à Cannes et il fait très chaud&nbsp;! Heureusement, j’ai pris des vêtements légers. Avec mon ami Tom, nous avons trouvé un hôtel pas cher à côté de la plage. Hier soir, nous sommes allés au théâtre. Aujourd’hui, nous visitons le musée du cinéma.</p><p>Bisous,</p><p class=\"font-bold\">Clémence.</p></div>",
+      "images": [
+        "media/serie-18/q2.png"
+      ],
+      "question": "Pourquoi est-ce que Clémence écrit à sa mère ?",
+      "options": {
+        "A": "Pour lui conseiller un film.",
+        "B": "Pour lui demander des nouvelles.",
+        "C": "Pour lui proposer une sortie.",
+        "D": "Pour lui raconter ses vacances."
+      },
+      "correct": "D",
+      "explanation": "Clémence raconte à sa mère son arrivée à Cannes, l’hôtel, la plage, le théâtre et le musée. Elle lui donne donc des nouvelles de son séjour, c’est-à-dire de ses vacances.",
+      "justificationQuotes": [
+        "Je suis bien arrivée à Cannes et il fait très chaud !",
+        "Avec mon ami Tom, nous avons trouvé un hôtel pas cher à côté de la plage.",
+        "Hier soir, nous sommes allés au théâtre.",
+        "Aujourd’hui, nous visitons le musée du cinéma."
+      ],
+      "source": {
+        "questionId": 21336,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1d800b471bcfde24a894e1aee9b1e44eb2d7669e0475bb23aea61a9bb134ee4d.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Chers élèves,\nAttention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30, M. Rutherford vous attendra dans la même salle.",
+      "textHtml": "<div class=\"font-bold text-left leading-tight\"><p class=\"mb-6\">Chers élèves,</p><p class=\"mb-6\" style=\"text-align: justify;\">Attention&nbsp;! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10&nbsp;h&nbsp;30, mais à 12&nbsp;h&nbsp;30, M. Rutherford vous attendra dans la même salle.</p></div>",
+      "images": [
+        "media/serie-18/q3.png"
+      ],
+      "question": "Qu’est-ce qui est annoncé ?",
+      "options": {
+        "A": "Un changement de lieu.",
+        "B": "Un nouvel horaire.",
+        "C": "Une absence de professeur.",
+        "D": "Une rencontre entre étudiants."
+      },
+      "correct": "B",
+      "explanation": "Le message annonce que les cours d’anglais du mardi et du jeudi ne commenceront plus à 10 h 30 mais à 12 h 30. Il s’agit donc d’un changement d’horaire, pas de salle ni de professeur.",
+      "justificationQuotes": [
+        "Attention ! À partir de la semaine prochaine, les cours d’anglais du mardi et du jeudi avec M. Rutherford ne commenceront plus à 10 h 30, mais à 12 h 30, M. Rutherford vous attendra dans la même salle."
+      ],
+      "source": {
+        "questionId": 21337,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4de4b480064802b396accf59749d3ef50eafe401ba1d74c07c9f868c2d147d90.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Adrien\nUrgent,\nVincent Jade a téléphoné à midi. Rappelez-le aujourd’hui.\nIl part à 20 heures en Inde pour tout l’été.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\">Adrien</p><p>Urgent,</p><p>Vincent Jade a téléphoné à midi. Rappelez-le aujourd’hui.</p><p>Il part à 20 heures en Inde pour tout l’été.</p></div>",
+      "images": [
+        "media/serie-18/q4.png"
+      ],
+      "question": "Quand est-ce qu’Adrien doit rappeler Vincent Jade ?",
+      "options": {
+        "A": "Avant ce soir.",
+        "B": "Cette semaine.",
+        "C": "Dans trois mois.",
+        "D": "Pendant le déjeuner."
+      },
+      "correct": "A",
+      "explanation": "Le message dit : « Rappelez-le aujourd’hui » et précise qu’« il part à 20 heures ». Adrien doit donc le rappeler avant ce soir. L’option A est correcte.",
+      "justificationQuotes": [
+        "Rappelez-le aujourd’hui.",
+        "Il part à 20 heures en Inde pour tout l’été."
+      ],
+      "source": {
+        "questionId": 21338,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/23a8473bd2414c53484ec4cea5a071c76b77b58a0f09837dc79e6c9117c18d63.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Salon gastronomique le 17 mars.\nVenez à la rencontre des agriculteurs, producteurs et chefs de votre région !\nVous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !\nParticipez au concours de la meilleure recette !",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\">Salon gastronomique le 17 mars.</p><p>Venez à la rencontre des agriculteurs, producteurs et chefs de votre région&nbsp;!</p><p>Vous pourrez discuter avec eux et goûter leurs délicieux produits&nbsp;: pommes, fromages, beurre, miel, etc.&nbsp;!</p><p>Participez au concours de la meilleure recette&nbsp;!</p></div>",
+      "images": [
+        "media/serie-18/q5.png"
+      ],
+      "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
+      "options": {
+        "A": "Découvrir la nourriture locale.",
+        "B": "Gagner un repas traditionnel.",
+        "C": "Prendre un cours de cuisine.",
+        "D": "Visiter une ferme française."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce un salon gastronomique où l’on peut rencontrer des agriculteurs, producteurs et chefs, discuter avec eux et goûter leurs produits (pommes, fromages, beurre, miel, etc.). Cela correspond à la découverte de la nourriture locale. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Venez à la rencontre des agriculteurs, producteurs et chefs de votre région !",
+        "Vous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !"
+      ],
+      "source": {
+        "questionId": 21339,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/093aa81a596562a7c53138377461439a2523fd7b95ed7a3d73c7bd696bf268ef.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Éric !\nJ’ai fini les cours et je suis maintenant à Montpellier. Je suis serveuse dans un restaurant depuis une semaine. C’est fatigant, mais j’apprends beaucoup ! Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.\nCamille.",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"font-bold\">Salut Éric !</p><p>J’ai fini les cours et je suis maintenant à Montpellier. Je suis serveuse dans un restaurant depuis une semaine. C’est fatigant, mais j’apprends beaucoup ! Je serai à Paris à la fin des vacances d’été pour te voir avec les copains.</p><p class=\"font-bold\">Camille.</p></div>",
+      "images": [
+        "media/serie-18/q6.png"
+      ],
+      "question": "Qu’est-ce que Camille explique ?",
+      "options": {
+        "A": "Elle est en voyage à Montpellier.",
+        "B": "Elle rencontre des amis à Paris.",
+        "C": "Elle suit des cours à l’université.",
+        "D": "Elle travaille dans un restaurant."
+      },
+      "correct": "D",
+      "explanation": "Camille dit clairement : « Je suis serveuse dans un restaurant depuis une semaine. » La bonne réponse est donc D. Les autres options sont inexactes ou seulement partielles.",
+      "justificationQuotes": [
+        "Je suis serveuse dans un restaurant depuis une semaine."
+      ],
+      "source": {
+        "questionId": 21340,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/99f310b87c8f4dcb84a2f0e35be8bbfa6994da926df256503a84db7fd4e82597.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "JE N’AI PLUS DE VOITURE... J’AI CITIZ.\nDes voitures en libre-service 24 h/ 24, pour 1 heure, 1 jour ou plus.\nUn service accessible à partir de 18 ans.\nEssence et assurance comprises, sans abonnement.\nPermis B obligatoire.",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-8\">JE N’AI PLUS DE VOITURE... J’AI CITIZ.</p>\n  <p class=\"mb-4\">Des voitures en libre-service 24 h/ 24, pour 1 heure, 1 jour ou plus.</p>\n  <p class=\"mb-4\">Un service accessible à partir de 18 ans.</p>\n  <p class=\"mb-4\">Essence et assurance comprises, sans abonnement.</p>\n  <p>Permis B obligatoire.</p>\n</div>",
+      "images": [
+        "media/serie-18/q7.png"
+      ],
+      "question": "Que propose Citiz ?",
+      "options": {
+        "A": "D’apprendre à conduire.",
+        "B": "De réparer des automobiles.",
+        "C": "De voyager plus rapidement.",
+        "D": "D’utiliser des véhicules."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit : « Des voitures en libre-service 24 h/24, pour 1 heure, 1 jour ou plus ». Citiz propose donc d’utiliser des véhicules. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Des voitures en libre-service 24 h/ 24, pour 1 heure, 1 jour ou plus."
+      ],
+      "source": {
+        "questionId": 21341,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fce60e02bcbb6bfe50383e0ac61acdf26e9fbe96d68ba4cb91ebc407063a68c9.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Je ne connaissais pas www.lamode.com, mais sur un forum, j’ai lu des avis positifs. Alors, je suis allé sur le site et j’ai trouvé une jolie robe pas chère du tout. Je l’ai commandée et je la portais 5 jours après. Je suis ravie !",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Je ne connaissais pas <span style=\"color:#0ea5e9;text-decoration:underline\">www.lamode.com</span>, mais sur un forum, j’ai lu des avis positifs. Alors, je suis allé sur le site et j’ai trouvé une jolie robe pas chère du tout. Je l’ai commandée et je la portais 5 jours après. Je suis ravie&nbsp;!</p>",
+      "images": [
+        "media/serie-18/q8.png"
+      ],
+      "question": "Qu’explique cette personne ?",
+      "options": {
+        "A": "Comment elle a acheté un article en ligne.",
+        "B": "Où elle a cherché un cadeau bon marché.",
+        "C": "Pourquoi elle a eu un chèque de réduction.",
+        "D": "Quand elle a échangé un vêtement soldé."
+      },
+      "correct": "A",
+      "explanation": "La personne raconte qu’elle a découvert un site, lu des avis, trouvé une robe pas chère, l’a commandée et reçue 5 jours après. Elle explique donc comment elle a acheté un article en ligne.",
+      "justificationQuotes": [
+        "Alors, je suis allé sur le site et j’ai trouvé une jolie robe pas chère du tout.",
+        "Je l’ai commandée et je la portais 5 jours après."
+      ],
+      "source": {
+        "questionId": 21342,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/82ef5293e6bac23afa71fbc2c67d6178e5506d48f352d051c5bae1160f84ee99.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "De : jean.Roussel@epicesexotiques.com\nA : georges.Rouault@epicesexotiques.com\nGeorges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place ? Appelle-moi si tu as besoin.\nJean",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p><span class=\"font-normal\">De&nbsp;:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">jean.Roussel@epicesexotiques.com</span></p>\n  <p><span class=\"font-normal\">A&nbsp;:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">georges.Rouault@epicesexotiques.com</span></p>\n  <p class=\"pt-2\" style=\"text-align: justify;\">Georges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place&nbsp;? Appelle-moi si tu as besoin.</p>\n  <p class=\"pt-4\">Jean</p>\n</div>",
+      "images": [
+        "media/serie-18/q9.png"
+      ],
+      "question": "Que va faire Jean Roussel ?",
+      "options": {
+        "A": "Continuer ses ventes.",
+        "B": "Déménager à Montélimar.",
+        "C": "Rencontrer des clients.",
+        "D": "Téléphoner à Biotopia."
+      },
+      "correct": "A",
+      "explanation": "Jean écrit qu’il reste à Montélimar une semaine de plus « parce que les ventes sur les marchés sont très bonnes ». Il va donc continuer ses ventes. Les rencontres avec Biotopia sont demandées à Georges, pas à Jean.",
+      "justificationQuotes": [
+        "Georges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes."
+      ],
+      "source": {
+        "questionId": 21343,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4b5ea867400b9323ea08d842cab309a3e45b0051c1707afc798bdbca09321ef8.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Rendez-vous à Londres !\n15 % de réduction sur nos vols\nAir France Paris-Londres en juillet !\nConsultez notre site www.airfrance.fr\n(Offre valable pour un départ de l’aéroport Charles-de-Gaulle)",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">Rendez-vous à Londres&nbsp;!</p>\n  <p class=\"font-semibold mb-2\">15 % de réduction sur nos vols</p>\n  <p class=\"font-semibold mb-6\">Air France Paris-Londres en juillet&nbsp;!</p>\n  <p class=\"mb-4\">Consultez notre site <span class=\"text-blue-400 underline\">www.airfrance.fr</span></p>\n  <p>(Offre valable pour un départ de l’aéroport Charles-de-Gaulle)</p>\n</div>",
+      "images": [
+        "media/serie-18/q10.png"
+      ],
+      "question": "Que propose cette publicité ?",
+      "options": {
+        "A": "Une visite de Londres.",
+        "B": "Un billet d’avion.",
+        "C": "Un séjour à Paris.",
+        "D": "Un voyage en train."
+      },
+      "correct": "B",
+      "explanation": "La publicité annonce « 15 % de réduction sur nos vols Air France Paris-Londres en juillet ». Elle propose donc un vol, c’est-à-dire un billet d’avion. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "15 % de réduction sur nos vols",
+        "Air France Paris-Londres en juillet !"
+      ],
+      "source": {
+        "questionId": 21344,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bd2ca11a9c5e4cc6627b07009a89b2639c7454a96a273b7b14a32e95f41e8ddb.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "NE JETEZ PLUS VOS BOUTEILLES\nEN PLASTIQUE À LA POUBELLE,\nDONNEZ-LES À VOTRE VILLE ET\nELLE VA EN FAIRE DES BICYCLETTES !\nAVEC DIX MILLIONS DE BOUTEILLES,\nON PEUT FAIRE 1 BICYCLETTE !\nRENSEIGNEZ-VOUS SUR LE SITE\nINTERNET DE VOTRE MAIRIE !",
+      "textHtml": "<div class=\"text-center font-normal space-y-4\">\n  <p class=\"font-semibold\">NE JETEZ PLUS VOS BOUTEILLES</p>\n  <p class=\"font-semibold\">EN PLASTIQUE À LA POUBELLE,</p>\n  <p class=\"font-semibold\">DONNEZ-LES À VOTRE VILLE ET</p>\n  <p class=\"font-semibold\">ELLE VA EN FAIRE DES BICYCLETTES !</p>\n  <p class=\"font-semibold mt-4\">AVEC DIX MILLIONS DE BOUTEILLES,</p>\n  <p class=\"font-semibold\">ON PEUT FAIRE 1 BICYCLETTE !</p>\n  <p class=\"font-semibold mt-4\">RENSEIGNEZ-VOUS SUR LE SITE</p>\n  <p class=\"font-semibold\">INTERNET DE VOTRE MAIRIE !</p>\n</div>",
+      "images": [
+        "media/serie-18/q11.png"
+      ],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De changer les poubelles.",
+        "B": "De collecter du plastique.",
+        "C": "De gagner une bicyclette.",
+        "D": "De travailler pour la mairie."
+      },
+      "correct": "B",
+      "explanation": "L’annonce demande de ne plus jeter les bouteilles en plastique à la poubelle et de les donner à la ville pour fabriquer des bicyclettes. Elle propose donc de collecter du plastique.",
+      "justificationQuotes": [
+        "NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE, DONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE DES BICYCLETTES !"
+      ],
+      "source": {
+        "questionId": 21345,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d2f329671d18bc34198c54dd61c09927976894bc8ec0e0d9a6a0f9c8a27fc93a.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Connaître deux langues\nprésente des avantages !\nLa gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.",
+      "textHtml": "<div class=\"mb-4\">\n  <p class=\"font-bold mb-4\">Connaître deux langues<br>présente des avantages&nbsp;!</p>\n  <p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">La gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement&nbsp;: quand on change de langue, on change de culture. Quand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction. Cette activité mentale est bénéfique pour le cerveau&nbsp;: elle aide à lutter contre certaines maladies.</p>\n</div>",
+      "images": [
+        "media/serie-18/q12.png"
+      ],
+      "question": "Selon cet article, qu’apporte la pratique de deux langues ?",
+      "options": {
+        "A": "Elle est bonne pour la santé.",
+        "B": "Elle facilite la socialisation.",
+        "C": "Elle développe la mémoire.",
+        "D": "Elle enrichit la personnalité."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’activité mentale liée au bilinguisme « est bénéfique pour le cerveau » et « aide à lutter contre certaines maladies ». Cela correspond à l’idée qu’elle est bonne pour la santé. Les autres options ne sont pas mentionnées explicitement.",
+      "justificationQuotes": [
+        "Cette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies."
+      ],
+      "source": {
+        "questionId": 21346,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e451bde051950971addd296e5536db6d804f8044c5b4dc1c29625bd6adb566ce.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir le 5 octobre. Or nous sommes le 5 novembre et, malgré mes nombreuses réclamations, je ne l’ai toujours pas reçue. Je vous demande de me rembourser le plus rapidement possible.\nUn geste commercial sous la forme d’un cadeau serait bienvenu. Merci.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Bonjour, j’ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir le 5 octobre. Or nous sommes le 5 novembre et, malgré mes nombreuses réclamations, je ne l’ai toujours pas reçue. Je vous demande de me rembourser le plus rapidement possible.&nbsp;</p><p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Un geste commercial sous la forme d’un cadeau serait bienvenu. Merci.</p>",
+      "images": [
+        "media/serie-18/q13.png"
+      ],
+      "question": "Que veut la cliente ?",
+      "options": {
+        "A": "Annuler son achat.",
+        "B": "Échanger son article.",
+        "C": "Obtenir une réduction.",
+        "D": "Rendre le vêtement."
+      },
+      "correct": "A",
+      "explanation": "La cliente dit qu’elle n’a toujours pas reçu la robe et demande à être remboursée « le plus rapidement possible ». Elle veut donc annuler son achat, et non échanger, obtenir une réduction ou rendre un vêtement qu’elle n’a pas reçu.",
+      "justificationQuotes": [
+        "Je vous demande de me rembourser le plus rapidement possible."
+      ],
+      "source": {
+        "questionId": 21347,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e61c47d65abed058217ddb3b7bd2d080361f733e0514065ca99724ae0737f2ca.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Le Festival Sourd Métrage est accessible à tous : traduction en langue des signes et films sous-titrés.\nCe festival de courts métrages présente des réalisateurs sourds. Tous les regards sont permis : fictions, documentaires, films d'animation... Tous les publics sont accueillis. Pendant trois jours, un espace « rencontre » est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu'entre le regard du jeune sourd derrière la caméra et des professionnels de l'image.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\"><p style=\"text-align: justify;\">Le Festival Sourd Métrage est accessible à tous&nbsp;: traduction en langue des signes et films sous-titrés.</p><p style=\"text-align: justify;\">Ce festival de courts métrages présente des réalisateurs sourds. Tous les regards sont permis&nbsp;: fictions, documentaires, films d'animation... Tous les publics sont accueillis. Pendant trois jours, un espace «&nbsp;rencontre&nbsp;» est créé entre des écoles européennes accueillant de jeunes sourds, entre un public sourd et non-sourd ainsi qu'entre le regard du jeune sourd derrière la caméra et des professionnels de l'image.</p></div>",
+      "images": [
+        "media/serie-18/q14.png"
+      ],
+      "question": "Quelle est la particularité de ce festival de cinéma ?",
+      "options": {
+        "A": "II montre des documentaires sur les conditions de vie des sourds.",
+        "B": "II organise des conférences sur la langue utilisée par les sourds.",
+        "C": "II présente des films réalisés par des personnes sourdes.",
+        "D": "II programme des spectacles destinés à un jeune public sourd."
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C : le texte dit clairement que ce festival « présente des réalisateurs sourds ». Les autres options ajoutent des informations qui ne figurent pas dans le texte.",
+      "justificationQuotes": [
+        "Ce festival de courts métrages présente des réalisateurs sourds."
+      ],
+      "source": {
+        "questionId": 21348,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2f3769dbd2a4deef24a8c9d09a3dc143a25b8da086b269c78c12b711ce689af2.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu des difficultés à les trouver, car il s’agit souvent de groupes privés. Il fallait faire une liste des clubs durables, car beaucoup suivent la mode et ont une durée de vie très courte. Ce n’est pas le cas de Voix au chapitre qui existe depuis 1986 ! Les rencontres fonctionnent suivant une formule simple : autour d’un café, chaque participant donne son avis sur un livre puis tous en discutent.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Delphine Peras a enquêté sur les clubs de lecture pour notre magazine. Elle a eu des difficultés à les trouver, car il s’agit souvent de groupes privés. Il fallait faire une liste des clubs durables, car beaucoup suivent la mode et ont une durée de vie très courte. Ce n’est pas le cas de Voix au chapitre qui existe depuis 1986&nbsp;! Les rencontres fonctionnent suivant une formule simple&nbsp;: autour d’un café, chaque participant donne son avis sur un livre puis tous en discutent.</p>\n</div>",
+      "images": [
+        "media/serie-18/q15.png"
+      ],
+      "question": "Quelle difficulté Delphine Peras a-t-elle rencontrée lors de son enquête ?",
+      "options": {
+        "A": "Les clubs disparaissaient vite après leur création.",
+        "B": "Les groupes concernés étaient trop nombreux.",
+        "C": "Les lecteurs refusaient de parler à des journalistes.",
+        "D": "Les rencontres se faisaient de manière irrégulière."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que Delphine Peras a eu des difficultés car les clubs sont souvent privés, et qu’il fallait aussi repérer les clubs durables puisque beaucoup ont une durée de vie très courte. Parmi les options, A est la seule qui correspond à cette difficulté mentionnée dans le texte.",
+      "justificationQuotes": [
+        "Il fallait faire une liste des clubs durables, car beaucoup suivent la mode et ont une durée de vie très courte."
+      ],
+      "source": {
+        "questionId": 21349,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e53e9a4a6a91e2bd2a5034e23f5ca3ed817c7b87d65d09f5c210f5ba92e10a4a.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Chère Andréa,\nHier, j'ai déjeuné avec des célibataires de mon quartier. C'était à 12h30 au restaurant corse près de l'église. On était 7 : on a bien mangé et bien ri. C'est vraiment une bonne idée pour se faire des amis : tu t'inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier.\nTu devrais essayer, c'est génial.\nLéa",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-semibold italic\">Chère Andréa,</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Hier, j'ai déjeuné avec des célibataires de mon quartier. C'était à 12h30 au restaurant corse près de l'église. On était 7&nbsp;: on a bien mangé et bien ri. C'est vraiment une bonne idée pour se faire des amis&nbsp;: tu t'inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier.</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Tu devrais essayer, c'est génial.</p><p class=\"font-semibold italic pt-6\">Léa</p></div>",
+      "images": [
+        "media/serie-18/q16.png"
+      ],
+      "question": "Qu'est-ce que Léa souhaite faire découvrir à son amie?",
+      "options": {
+        "A": "Un centre de loisirs pour les habitants de son quartier.",
+        "B": "Un restaurant qui sert des spécialités de sa région.",
+        "C": "Un service municipal d’aide sociale aux jeunes célibataires.",
+        "D": "Une manière originale de rencontrer des gens près de chez elle."
+      },
+      "correct": "D",
+      "explanation": "Léa parle d’un site, « MIAMI », qui permet de consulter des rendez-vous dans son quartier pour rencontrer d’autres célibataires et se faire des amis. Elle veut donc faire découvrir à son amie une façon originale de rencontrer des gens près de chez elle.",
+      "justificationQuotes": [
+        "C'est vraiment une bonne idée pour se faire des amis : tu t'inscris sur le site MIAMI et tu consultes les propositions de rendez-vous dans ton quartier.",
+        "Tu devrais essayer, c'est génial."
+      ],
+      "source": {
+        "questionId": 21350,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7c4c2cf3b4e616f36e38aff44a17b13f5d9f0d655687d949bd2c5772c801eed3.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Mal de tête, de ventre ou de dos, allergies... Combien de fois ces petits désagréments du quotidien vous ont-ils conduit à consulter votre médecin ? Un neurochirurgien parisien a imaginé une application capable de fournir un prédiagnostic et de conseiller la personne sur la marche à suivre à partir d’une série de questions. « Bien sûr, il ne s’agit pas de remplacer les médecins généralistes ou les spécialistes, rassure le créateur. L’idée est simplement de faire un tri entre les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes, et les maladies plus graves qui nécessitent une visite médicale. »\nD’après Sciences Humaines.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p class=\"mb-6\" style=\"text-align: justify;\">Mal de tête, de ventre ou de dos, allergies... Combien de fois ces petits désagréments du quotidien vous ont-ils conduit à consulter votre médecin ? Un neurochirurgien parisien a imaginé une application capable de fournir un prédiagnostic et de conseiller la personne sur la marche à suivre à partir d’une série de questions. « Bien sûr, il ne s’agit pas de remplacer les médecins généralistes ou les spécialistes, rassure le créateur. L’idée est simplement de faire un tri entre les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes, et les maladies plus graves qui nécessitent une visite médicale. »</p>\n  <p class=\"text-right font-light italic\" style=\"text-align: justify;\">D’après Sciences Humaines.</p>\n</div>",
+      "images": [
+        "media/serie-18/q17.png"
+      ],
+      "question": "Que permet cette application ?",
+      "options": {
+        "A": "D’acheter des médicaments sans ordonnance.",
+        "B": "D’avoir le choix entre différents spécialistes.",
+        "C": "De prendre rapidement rendez-vous.",
+        "D": "De traiter seul des affectations bénignes."
+      },
+      "correct": "D",
+      "explanation": "L’application fournit un prédiagnostic et aide à distinguer les petits maux du quotidien, pouvant être traités par les personnes elles-mêmes, des maladies plus graves. Cela correspond à l’option D.",
+      "justificationQuotes": [
+        "L’idée est simplement de faire un tri entre les petits maux du quotidien, qui peuvent être traités par les gens eux-mêmes, et les maladies plus graves qui nécessitent une visite médicale."
+      ],
+      "source": {
+        "questionId": 21351,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/efa9acd4aee2315bc583d0726c263eb9528eeef17ff9bc71f28ba722e3fa9376.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Spécial étudiant\nVous avez trouvé un logement (chambre, studio, deux-pièces...) ?\nN’oubliez pas de vous assurer.\nPromotion exceptionnelle, 3 mois d’assurance gratuite si vous vous inscrivez avant le 30 septembre.",
+      "textHtml": "<div class=\"pt-12 pl-10 pr-8\">\n  <p class=\"font-bold mb-12\">Spécial étudiant</p>\n  <div class=\"space-y-5 font-normal text-left\">\n    <p>Vous avez trouvé un logement (chambre, studio, deux-pièces...)&nbsp;?</p>\n    <p>N’oubliez pas de vous assurer.</p>\n    <p><span class=\"font-semibold\">Promotion exceptionnelle,</span> 3 mois d’assurance gratuite si vous vous inscrivez avant le 30 septembre.</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-18/q18.png"
+      ],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "Un abonnement mensuel.",
+        "B": "Un choix d’appartements.",
+        "C": "Une location moins chère.",
+        "D": "Une offre intéressante."
+      },
+      "correct": "D",
+      "explanation": "L’annonce propose une assurance pour un logement avec une « promotion exceptionnelle » : 3 mois d’assurance gratuite avant le 30 septembre. Il s’agit donc d’une offre intéressante, et non d’un abonnement, d’un choix d’appartements ou d’une location moins chère.",
+      "justificationQuotes": [
+        "Promotion exceptionnelle, 3 mois d’assurance gratuite si vous vous inscrivez avant le 30 septembre."
+      ],
+      "source": {
+        "questionId": 21352,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9047fb6651232aae6dbba2f9c2ca60ea795cb8459fd34ba7b905914ce89f2c32.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "La télévision, la vidéo, les ordinateurs ont envahi les foyers. Alors, certains parents craignent le risque d’addiction pour leurs enfants. Quel est le quota d’heures quotidiennes devant les écrans à ne pas dépasser ? Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité.\nSi les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir. Réguler la consommation d’images, c’est le travail des parents qui doivent faire des écrans des objets d’échange familial et non un refuge individuel.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-8 text-left leading-relaxed\" style=\"text-align: justify;\">\n  <p><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>a télévision, la vidéo, les ordinateurs ont envahi les foyers. Alors, certains parents craignent le risque d’addiction pour leurs enfants. Quel est le quota d’heures quotidiennes devant les écrans à ne pas dépasser&nbsp;? Pour les psychologues, le critère à prendre en compte est celui de l’exclusivité.</p>\n  <p>Si les jeux vidéo et internet sont l’unique source de relation et de distraction pour un adolescent, alors il faut s’inquiéter et agir. Réguler la consommation d’images, c’est le travail des parents qui doivent faire des écrans des objets d’échange familial et non un refuge individuel.</p>\n</div>",
+      "images": [
+        "media/serie-18/q19.png"
+      ],
+      "question": "Que devraient faire les parents concernant les jeux vidéo et internet ?",
+      "options": {
+        "A": "Donner à ces activités une fonction éducative.",
+        "B": "Faire de ces loisirs des moments de partage.",
+        "C": "Fixer des plages horaires pour jouer en ligne.",
+        "D": "S’informer auprès des professionnels de santé."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que les parents doivent faire des écrans « des objets d’échange familial et non un refuge individuel ». Cela correspond à l’idée de transformer les jeux vidéo et internet en moments de partage. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Réguler la consommation d’images, c’est le travail des parents qui doivent faire des écrans des objets d’échange familial et non un refuge individuel."
+      ],
+      "source": {
+        "questionId": 21353,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8bb867f8d04eb5be92e7f53921ae1507bf02b4ddf6d750d55112d04901cbc50a.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue, Mais la polémique demeure sur sa nécessité\n« Quand il y aura un but dans un stade, les gens devront attendre », s’inquiète un ancien défenseur de première ligue. Pour lui, « on oublie l’essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts ». Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant. »\nD’après capital.fr",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-3\"><p style=\"text-align: justify;\">La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue, Mais la polémique demeure sur sa nécessité</p><p style=\"text-align: justify;\">«&nbsp;Quand il y aura un but dans un stade, les gens devront attendre&nbsp;», s’inquiète un ancien défenseur de première ligue. Pour lui, «&nbsp;on oublie l’essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts&nbsp;». Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or «&nbsp;actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant.&nbsp;»</p><p class=\"text-right font-light italic mt-4\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">capital.fr</span></p></div>",
+      "images": [
+        "media/serie-18/q20.png"
+      ],
+      "question": "Quelle est la conséquence de l’assistance vidéo pour le football ?",
+      "options": {
+        "A": "Un manque d’intérêt du grand public.",
+        "B": "Un risque de déconcentration des joueurs.",
+        "C": "Une moindre crédibilité des arbitres.",
+        "D": "Une perte de spontanéité des matchs."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique qu’avec l’assistance vidéo, après un but « les gens devront attendre » et qu’« on oublie l’essence même du football, qui est la joie, la folie ». Cela montre une perte de spontanéité dans le déroulement et la célébration des matchs. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "« Quand il y aura un but dans un stade, les gens devront attendre », s’inquiète un ancien défenseur de première ligue.",
+        "Pour lui, « on oublie l’essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts »."
+      ],
+      "source": {
+        "questionId": 21354,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5ff8af88ad1f7765666cb684a6abaa7a2917d729bf64f4c11270d97acd83b7f4.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Ralentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme... Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: normal; padding-right: 0.5rem;\">R</span>alentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme... Avec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, notre santé cognitive dépend aussi de notre mode de vie. Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent. Pour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver des activités, associatives ou sportives, par exemple.</p>\n</div>",
+      "images": [
+        "media/serie-18/q21.png"
+      ],
+      "question": "Quel est l’objectif des conseils donnés dans cet article ?",
+      "options": {
+        "A": "Améliorer les capacités physiques",
+        "B": "Découvrir de nouveaux types de sports",
+        "C": "Développer le cercle de ses relations sociales",
+        "D": "Maintenir les performances de la mémoire"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que, malgré le vieillissement du cerveau, il faut garder une vie active physique, intellectuelle et sociale pour préserver la santé cognitive. L’objectif des conseils est donc de maintenir les capacités mentales, notamment la mémoire. Les autres options ne correspondent qu’à des moyens partiels ou ne sont pas le but principal.",
+      "justificationQuotes": [
+        "Avec l’âge, le vieillissement du cerveau semble inévitable.",
+        "Pourtant, notre santé cognitive dépend aussi de notre mode de vie.",
+        "Il est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent."
+      ],
+      "source": {
+        "questionId": 21355,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ff3e0a548e29fcf854c77e884b84006e3204ef3d2828baa09fafa8119026784f.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Le tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité : celle du « surtourisme ». Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont inadaptés à une affluence en forte croissance, le Louvre et la tour Eiffel, à Paris, en tête.\n« L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, en l’absence de tout aménagement et alors que 20 % du pays accueillent 80 % des touristes, cela pourrait devenir un danger. »",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-3\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: normal; padding-right: 0.5rem;\">L</span>e tourisme en France a longtemps été perçu comme un filon, mais il pourrait à l’avenir se transformer en calamité&nbsp;: celle du «&nbsp;surtourisme&nbsp;». Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont inadaptés à une affluence en forte croissance, le Louvre et la tour Eiffel, à Paris, en tête.</p>\n  <p style=\"text-align: justify;\">«&nbsp;L’objectif de 100 millions de touristes par an pourrait bien être atteint, précise un directeur d’agence organisant des séjours en France. Mais, en l’absence de tout aménagement et alors que 20&nbsp;% du pays accueillent 80&nbsp;% des touristes, cela pourrait devenir un danger.&nbsp;»</p>\n</div>",
+      "images": [
+        "media/serie-18/q22.png"
+      ],
+      "question": "Qu’apprend-on au sujet du « surtourisme » ?",
+      "options": {
+        "A": "Il est à l'origine d'une politique de diminution des flux.",
+        "B": "Il nécessite une réorganisation des lieux les plus visités.",
+        "C": "Il permet de répartir les voyageurs sur tout le territoire.",
+        "D": "Il suscite l’engagement des professionnels du secteur."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que le « surtourisme » vient d’une mauvaise gestion de foules de plus en plus nombreuses et que de nombreux sites sont inadaptés à cette affluence. Cela montre qu’il faut réorganiser ou aménager les lieux les plus visités. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Ce phénomène résulte d’une mauvaise gestion de foules sans cesse plus nombreuses qui pourraient bientôt toucher la France, où nombre de sites mythiques sont inadaptés à une affluence en forte croissance, le Louvre et la tour Eiffel, à Paris, en tête.",
+        "Mais, en l’absence de tout aménagement et alors que 20 % du pays accueillent 80 % des touristes, cela pourrait devenir un danger."
+      ],
+      "source": {
+        "questionId": 21356,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/abdf0f6c229dc5973b5caa50432edcf635595c0bdef1a031b08de44d8cc32607.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Vancouver s’affirme depuis plusieurs années comme un lieu de croisement inédit des humanismes et dispose de nombreuses connexions internationales, entre Shanghai et Tokyo, la Californie et l’Europe. Le colloque « l’avenir du contemporain » fait partie d’une série d’initiatives conduites par le consulat général de France à Vancouver pour renforcer les relations entre la France et l’Ouest canadien dans le domaine des arts. Il s’intéressera notamment aux nouveaux rôles des musées face aux contraintes et aux chances offertes, d’une part, par la mondialisation et d’autre part, par la circulation intensifiée des artistes et des œuvres.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Vancouver s’affirme depuis plusieurs années comme un lieu de croisement inédit des humanismes et dispose de nombreuses connexions internationales, entre Shanghai et Tokyo, la Californie et l’Europe. Le colloque «&nbsp;l’avenir du contemporain&nbsp;» fait partie d’une série d’initiatives conduites par le consulat général de France à Vancouver pour renforcer les relations entre la France et l’Ouest canadien dans le domaine des arts. Il s’intéressera notamment aux nouveaux rôles des musées face aux contraintes et aux chances offertes, d’une part, par la mondialisation et d’autre part, par la circulation intensifiée des artistes et des œuvres.</p></div>",
+      "images": [
+        "media/serie-18/q23.png"
+      ],
+      "question": "Quel atout de Vancouver l’auteur met-il en avant dans cet article ?",
+      "options": {
+        "A": "Elle concentre une intense activité diplomatique.",
+        "B": "C’est un carrefour culturel intercontinental.",
+        "C": "C’est une plaque tournante du marché de l’art.",
+        "D": "Elle héberge de multiples lieux d’exposition."
+      },
+      "correct": "B",
+      "explanation": "Le texte souligne que Vancouver est « un lieu de croisement inédit des humanismes » avec « de nombreuses connexions internationales » entre l’Asie, la Californie et l’Europe. Cela correspond à l’idée d’un carrefour culturel intercontinental. Les autres options ne sont pas mentionnées explicitement.",
+      "justificationQuotes": [
+        "Vancouver s’affirme depuis plusieurs années comme un lieu de croisement inédit des humanismes et dispose de nombreuses connexions internationales, entre Shanghai et Tokyo, la Californie et l’Europe."
+      ],
+      "source": {
+        "questionId": 21357,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/397d8cec1219e93f11c4e54d805ddb646a6bf35daf0a6c3500050d27befa95bb.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\"><span class=\"font-semibold\">O</span>n réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.</p>",
+      "images": [
+        "media/serie-18/q24.png"
+      ],
+      "question": "Quel développement connaît le covoiturage ?",
+      "options": {
+        "A": "Il devient la solution idéale des voyages organisés à la dernière minute.",
+        "B": "Il est accessible à un nombre croissant d’utilisateurs grâce à internet.",
+        "C": "Il occupe une place grandissante dans les petites annonces des journaux.",
+        "D": "Il s’impose comme le moyen de déplacement à la mode chez les jeunes."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que grâce aux « nouveaux moyens de communication » et aux « sites spécialisés », le covoiturage est devenu plus simple, plus efficace et « élargit son public ». Cela correspond à l’idée qu’il est accessible à un nombre croissant d’utilisateurs grâce à internet.",
+      "justificationQuotes": [
+        "Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses.",
+        "L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière."
+      ],
+      "source": {
+        "questionId": 21358,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d3507f440b1923a957c91273b8074b138b8fa6268f73e176a64592097ff06784.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "SEIS sera le premier sismomètre déployé sur un autre sol que celui de la Terre. Sur Mars, cet instrument français va ausculter les séismes qui secouent la planète rouge et récolter des données qui permettront de déterminer si le noyau de la planète est liquide ou solide. Mars a le même âge que la planète Terre, mais il y a 3 ou 4 milliards d’années, toute vie y a cessé et elle est devenue une planète morte. Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, nous ignorons encore ce qui s’est produit à ce moment-là et ce qu’elle recèle dans son sous-sol.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">SEIS sera le premier sismomètre déployé sur un autre sol que celui de la Terre. Sur Mars, cet instrument français va ausculter les séismes qui secouent la planète rouge et récolter des données qui permettront de déterminer si le noyau de la planète est liquide ou solide. Mars a le même âge que la planète Terre, mais il y a 3 ou 4 milliards d’années, toute vie y a cessé et elle est devenue une planète morte. Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, nous ignorons encore ce qui s’est produit à ce moment-là et ce qu’elle recèle dans son sous-sol.</p>",
+      "images": [
+        "media/serie-18/q25.png"
+      ],
+      "question": "Pourquoi SEIS a-t-il été envoyé sur Mars ?",
+      "options": {
+        "A": "Pour comparer son histoire à celle de la Terre.",
+        "B": "Pour évaluer les possibilités d’aller y vivre.",
+        "C": "Pour expliquer son grand nombre de séismes.",
+        "D": "Pour obtenir des données sur sa composition."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que SEIS va « récolter des données » pour déterminer si le noyau de Mars est liquide ou solide et mieux connaître son sous-sol. Cela correspond à l’option D : obtenir des données sur sa composition.",
+      "justificationQuotes": [
+        "Sur Mars, cet instrument français va ausculter les séismes qui secouent la planète rouge et récolter des données qui permettront de déterminer si le noyau de la planète est liquide ou solide.",
+        "Si nous savons déjà de quoi sont constituées son atmosphère et sa surface, nous ignorons encore ce qui s’est produit à ce moment-là et ce qu’elle recèle dans son sous-sol."
+      ],
+      "source": {
+        "questionId": 21359,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3307ed5b4a1ae1db97fba6570fee25e12ff88eb6a587dd4c5e416879f67fdf3f.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "La revue Science et Avenir cite une étude de l’université de Cambridge dans laquelle des chercheurs en psychologie et en éducation rapportaient les attitudes des écoliers à l’égard des mathématiques. Les scientifiques décrivent chez les petits Britanniques un sentiment de dégoût, de frustration ou de peur. Des observations qui reflètent exactement ce qui se passe en France. De nombreux enfants sont confrontés à un véritable blocage en manifestant tous les signes du stress, ce qui entraîne des effets négatifs sur les fonctions cognitives. Selon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien.",
+      "textHtml": "<div class=\"text-left font-normal space-y-3\">\n  <p style=\"text-align: justify;\">La revue Science et Avenir cite une étude de l’université de Cambridge dans laquelle des chercheurs en psychologie et en éducation rapportaient les attitudes des écoliers à l’égard des mathématiques. Les scientifiques décrivent chez les petits Britanniques un sentiment de dégoût, de frustration ou de peur. Des observations qui reflètent exactement ce qui se passe en France. De nombreux enfants sont confrontés à un véritable blocage en manifestant tous les signes du stress, ce qui entraîne des effets négatifs sur les fonctions cognitives. Selon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien.</p>\n</div>",
+      "images": [
+        "media/serie-18/q26.png"
+      ],
+      "question": "Qu’explique ce texte à propos de l’enseignement des mathématiques ?",
+      "options": {
+        "A": "De nouvelles pédagogies semblent nécessaires.",
+        "B": "Il conviendrait d'améliorer les résultats des élèvés.",
+        "C": "L'Europe doit engager une réforme des programmes.",
+        "D": "Un soutien scolaire journalier serait bénéfique."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les mathématiques sont perçues comme trop techniques et déconnectées du quotidien, et qu’il faudrait les enseigner autrement, comme un outil de réflexion ancré dans la vie de tous les jours. Cela implique qu’une nouvelle pédagogie est nécessaire. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Selon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien."
+      ],
+      "source": {
+        "questionId": 21360,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9d72b64a0fff80a433552564d9e8337f97ea3dcc0c173309114106fb3f489105.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique ? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile, car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et même à ces conditions, il resterait encore des obstacles au « tout bio ». Alors, agriculture biologique ou conventionnelle ? Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Pourrait-on nourrir les 9 milliards d’humains que comptera la Terre en 2050 uniquement par l’agriculture biologique&nbsp;? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile, car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et même à ces conditions, il resterait encore des obstacles au «&nbsp;tout bio&nbsp;». Alors, agriculture biologique ou conventionnelle&nbsp;? Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues.</p>",
+      "images": [
+        "media/serie-18/q27.png"
+      ],
+      "question": "Sur quoi insiste l’auteur de ce texte ?",
+      "options": {
+        "A": "Les conséquences d'un régime végétarien.",
+        "B": "Les doutes sur les méthodes de production.",
+        "C": "Les effets de l'usage de produits chimiques.",
+        "D": "Les problèmes causés par la surpopulation."
+      },
+      "correct": "B",
+      "explanation": "L’auteur souligne surtout les « incertitudes scientifiques » et le fait que les prédictions restent « floues » concernant l’agriculture biologique ou conventionnelle. Il insiste donc sur les doutes autour des méthodes de production, et non sur le végétarisme, les produits chimiques seuls ou la surpopulation.",
+      "justificationQuotes": [
+        "Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues."
+      ],
+      "source": {
+        "questionId": 21361,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a6b535e831e3b6cb4831225d9be02fa62a02eda8a568f6a5ab81e9ac88c3e70a.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes. De nombreuses observations similaires prouvent que les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions. Par exemple, elles exploitent notre préférence innée pour le sucre, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Avez-vous déjà observé des familles en train de remplir des sachets de bonbons sur un stand de confiserie ? Un chercheur américain a montré qu’elles en achètent plus quand les bonbons sont de couleurs différentes. De nombreuses observations similaires prouvent que les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions. Par exemple, elles exploitent notre préférence innée pour le sucre, à tous les âges. Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent.</p>",
+      "images": [
+        "media/serie-18/q28.png"
+      ],
+      "question": "Que dénonce l’auteur de cet article ?",
+      "options": {
+        "A": "La manipulation des clients par les industriels.",
+        "B": "L’attitude imprévisible des consommateurs.",
+        "C": "L’uniformisation des saveurs et des goûts",
+        "D": "L’utilisation abusive des produits de synthèse."
+      },
+      "correct": "A",
+      "explanation": "L’auteur critique le fait que les entreprises agroalimentaires connaissent nos comportements et les exploitent (« elles en profitent »), notamment en jouant sur les couleurs et la préférence pour le sucre. Cela dénonce une forme de manipulation des clients par les industriels.",
+      "justificationQuotes": [
+        "De nombreuses observations similaires prouvent que les entreprises agroalimentaires connaissent nos comportements et la manière dont nous prenons certaines de nos décisions.",
+        "Par exemple, elles exploitent notre préférence innée pour le sucre, à tous les âges.",
+        "Elles savent que l’éducation nutritionnelle des enfants et des jeunes est défaillante dans certaines familles et en profitent."
+      ],
+      "source": {
+        "questionId": 21362,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3f219885098482da04127a1a31b31c78ad95ff489d02fe1e6bafdcd3be3cdda2.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "L’association\n« Savoir-faire et expérience »\na huit ans.\nSa philosophie : une personne handicapée n’est pas forcément une personne en fauteuil roulant. Et, de la même manière qu’il y a de nombreuses formes de handicap, il existe une multitude de métiers et de postes qui peuvent leur correspondre.\nC’est pourquoi cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie. C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.",
+      "textHtml": "<div class=\"text-center font-semibold mb-6\">\n  <p>L’association</p>\n  <p>«&nbsp;Savoir-faire et expérience&nbsp;»</p>\n  <p>a huit ans.</p>\n</div>\n<div class=\"text-center font-semibold leading-relaxed mb-6\">\n  <p>Sa philosophie&nbsp;: une personne handicapée n’est pas forcément une personne en fauteuil roulant. Et, de la même manière qu’il y a de nombreuses formes de handicap, il existe une multitude de métiers et de postes qui peuvent leur correspondre.</p>\n</div>\n<div class=\"text-center font-normal leading-relaxed\">\n  <p>C’est pourquoi cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie. C’est dans ce but qu’elle œuvre pour l’ouverture la plus large possible des dispositifs de formation professionnelle aux handicapés. Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap.</p>\n</div>",
+      "images": [
+        "media/serie-18/q29.png"
+      ],
+      "question": "Quelle est la mission de l’association Savoir-faire et expérience ?",
+      "options": {
+        "A": "Faire évoluer les mentalités au sujet du handicap au travail.",
+        "B": "Permettre de modifier la législation sur le handicap au travail.",
+        "C": "Recenser les discriminations dont sont victimes les handicapés.",
+        "D": "Subventionner les entreprises qui recrutent des handicapés."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’association veut « modifier la vision commune du handicap » et « encourager les entreprises à s’engager dans cette voie ». Sa mission est donc de faire évoluer les mentalités sur le handicap dans le monde du travail. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "C’est pourquoi cette association souhaite modifier la vision commune du handicap et encourager les entreprises à s’engager dans cette voie.",
+        "Pour qu’enfin, on regarde le savoir-faire et l’expérience avant le handicap."
+      ],
+      "source": {
+        "questionId": 21363,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/572133d2fc20182e2d7ef2733fc618dbc43c15cba371094f9cc7479761d1bd92.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroits sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques. Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.",
+      "textHtml": "<div class=\"text-left\"><div class=\"flex items-start\"><p class=\"font-bold mr-6 leading-none\" style=\"text-align: justify;\">L<span style=\"font-weight: var(--font-weight-normal); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">es recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroits sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques. Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.</span></p></div></div>",
+      "images": [
+        "media/serie-18/q30.png"
+      ],
+      "question": "Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?",
+      "options": {
+        "A": "Ils finissent par maîtriser l’ensemble des matières.",
+        "B": "Ils font des efforts dans les autres matières étudiées.",
+        "C": "Ils négligent les matières trop faciles pour eux.",
+        "D": "Ils se fixent des objectifs élevés dans ces matières."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les élèves confiants dans une matière choisissent des activités qui représentent un défi et permettent de développer leurs habiletés. Cela correspond à l’idée qu’ils se fixent des objectifs élevés dans ces matières. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés."
+      ],
+      "source": {
+        "questionId": 21364,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d8060d98f7e586afca78d1bb8c7df3843c32fac6f627241e02d434c9b8528c5e.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que, dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités.</p>",
+      "images": [
+        "media/serie-18/q31.png"
+      ],
+      "question": "Que constate l’auteur de l’article ?",
+      "options": {
+        "A": "C’est la photographie qui est la forme d’art la moins valorisée.",
+        "B": "Il y a peu d’événements culturels consacrés à la photographie.",
+        "C": "Les photographies sont commercialisées à bas prix.",
+        "D": "N’importe qui peut s’improviser photographe."
+      },
+      "correct": "A",
+      "explanation": "L’auteur souligne que, contrairement au cinéma ou au théâtre, la photographie donne souvent lieu à des expositions gratuites sans budget ni droits d’auteur pour le photographe. Il constate donc que ce domaine est moins reconnu et moins valorisé que les autres formes artistiques. Les autres options ne sont pas évoquées dans le texte.",
+      "justificationQuotes": [
+        "De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions.",
+        "D’autant plus que, dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe.",
+        "Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités."
+      ],
+      "source": {
+        "questionId": 21365,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/26c13cda09d75313918e79a07128a0f685319f9437009d0b4aad1b397a7c260b.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent.\n« Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement ». Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.",
+      "textHtml": "<div class=\"border-2 border-blue-600 rounded-[28px] px-10 py-8\">\n  <p class=\"text-left font-normal leading-relaxed mb-4\" style=\"text-align: justify;\">Au début de l’adolescence, vers 11-12 ans, les enfants aspirent à l’autonomie. C’est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d’excès se profilent.</p>\n  <p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">« Les parents doivent abandonner leur position de prescription et passer à une position d’accompagnement ». Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique », conseille-t-il.</p>\n</div>",
+      "images": [
+        "media/serie-18/q32.png"
+      ],
+      "question": "Que préconise le médecin aux parents ?",
+      "options": {
+        "A": "De participer à l’exploration du monde numérique.",
+        "B": "De restreindre le temps consacré aux jeux vidéo.",
+        "C": "De sélectionner des contenus adaptés aux enfants.",
+        "D": "De surveiller la navigation des jeunes sur la toile."
+      },
+      "correct": "A",
+      "explanation": "Le médecin recommande aux parents de passer d’une position de prescription à une position d’accompagnement, en explorant avec leur enfant les jeux et sa manière d’utiliser Internet, voire en jouant avec lui. Cela correspond à l’option A.",
+      "justificationQuotes": [
+        "Le docteur Huerre leur recommande donc d’explorer avec leur enfant les jeux qui l’intéressent et la manière qu’il a de circuler sur la toile, afin de faciliter les échanges.",
+        "« Au lieu d’avoir peur des jeux vidéo, demandez-lui de vous les montrer et n’hésitez pas à jouer avec lui."
+      ],
+      "source": {
+        "questionId": 21366,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35cef9a92c82ac794f93a0190411b956cd3d5dd71e24d4e9fb8033d53f7f42b6.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "En France, entre 200,000 et 500,000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel : c’est le mal du siècle et pourtant, il n’est pas encore reconnu.\nLes salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.\nD’après capital.fr",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">En France, entre 200,000 et 500,000 cas de troubles psychiques sont liés au monde du travail. L’apparition de nouvelles méthodes de travail, plus intenses et contraignantes, serait à l’origine de l’augmentation des cas de syndrome d’épuisement professionnel&nbsp;: c’est le mal du siècle et pourtant, il n’est pas encore reconnu.</p><p style=\"text-align: justify;\">Les salariés, prisonniers de l’idéologie ambiante, s’imaginent trop souvent, quand ils craquent, qu’un collègue plus solide qu’eux aurait été capable de résister. Mais cela s’avère faux la plupart du temps. Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique.</p><p class=\"text-right font-light\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">capital.fr</span></p></div>",
+      "images": [
+        "media/serie-18/q33.png"
+      ],
+      "question": "Quel constat est dressé à propos de ce syndrome ?",
+      "options": {
+        "A": "Il inquiète les patrons de sociétés.",
+        "B": "Il touche les employés les plus faibles",
+        "C": "Son existence doit être officialisée",
+        "D": "Son traitement est peu efficace"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que le syndrome d’épuisement professionnel « n’est pas encore reconnu » et qu’« une reconnaissance de la maladie » serait utile. Le constat dressé est donc que son existence devrait être reconnue officiellement. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "c’est le mal du siècle et pourtant, il n’est pas encore reconnu.",
+        "Une reconnaissance de la maladie obligerait les entreprises à réfléchir à leur fonctionnement et représenterait une réelle mesure d’utilité publique."
+      ],
+      "source": {
+        "questionId": 21367,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c5c34ddce97478437c2ee5ed593d95ac5f62eab8e91ca2f470f6d07f10f54048.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Un nouveau mot se banalise sur les campus américains : « microagression ». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression. Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi : des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Un nouveau mot se banalise sur les campus américains&nbsp;: «&nbsp;microagression&nbsp;». Qualifiant les blessures subtiles qui affectent les individus exposés à une forme de dévalorisation par le langage, il alimente le débat sur la liberté d’expression. Forgé dans les années 1970, le terme a été développé à partir de 2007 par Derald Wing Sue qui le définit ainsi&nbsp;: des insultes ou attitudes intentionnelles ou non qui communiquent des messages hostiles ou méprisants envers des personnes sur la seule base de leur appartenance à un groupe marginalisé. Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées.</p>\n</div>",
+      "images": [
+        "media/serie-18/q34.png"
+      ],
+      "question": "Qui apprend sur les microagressions ?",
+      "options": {
+        "A": "Ce sont des blessures corporelles superficielles.",
+        "B": "Elles sont commises par des groupes minoritaires.",
+        "C": "Les autorités universitaires s’en préoccupent peu.",
+        "D": "Lutter contre elles peut nuire à certaines libertés."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que des universités cherchent à prévenir les microagressions, mais que « certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées ». Donc lutter contre elles peut nuire à certaines libertés, notamment la liberté d’expression. Les autres options contredisent le texte.",
+      "justificationQuotes": [
+        "Des universités ont mis en place des mécanismes de prévention et de dénonciation de ces microagressions, mais certains redoutent que l’excès de précaution ne vienne tuer le débat d’idées."
+      ],
+      "source": {
+        "questionId": 21368,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b70f0463b4ec0c650df194c794e575bb0d2e7d69b6888bd2e7471ef30e9b3484.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre. C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques. Malheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu’ils sont réservés à l’élite. Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <p class=\"mb-6\" style=\"text-align: justify;\"><span class=\"font-normal\">J</span>e suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature. Mais si elle n’est pas stimulée, cette force peut s’éteindre. C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques. Malheureusement, elle y a renoncé. Trop souvent, les enseignants ont tendance à penser qu’ils sont réservés à l’élite. Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.</p>\n</div>",
+      "images": [
+        "media/serie-18/q35.png"
+      ],
+      "question": "Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?",
+      "options": {
+        "A": "Aborder des œuvres réputées difficiles avec leurs élèves.",
+        "B": "Encourager leurs élèves à écrire des textes littéraires.",
+        "C": "Inviter régulièrement des écrivains célèbres dans leur classe.",
+        "D": "Monter des pièces de théâtre d’auteurs classiques."
+      },
+      "correct": "A",
+      "explanation": "L’auteure affirme que l’école doit « sensibiliser les élèves aux grands textes classiques » et leur donner accès à la « haute culture », même si ces œuvres sont souvent jugées réservées à une élite. Cela correspond à l’idée d’aborder des œuvres réputées difficiles avec les élèves.",
+      "justificationQuotes": [
+        "C’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques.",
+        "Alors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres."
+      ],
+      "source": {
+        "questionId": 21369,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a6c360d45bd65199928d775e7771c56e8020245f664161c3c5f0cb62bebce376.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste. On y croisera ainsi le visage de son épouse, seul motif autant étudié par le peintre que la montagne Sainte-Victoire. Au fil des versions, Hortense Fiquet devient l’objet d’une recherche plastique, de mise en scène et de géométrisation des formes. Mais Cézanne peut aussi avoir le pinceau cruel. Dès ses débuts, les figures de son père et de sa mère sont tourmentées. Lui-même se représente à 27 ans, patibulaire, et le regard injecté de sang. À la fin de sa vie, Cézanne choisit des anonymes du monde rural. Ses tableaux ne sont alors qu’une autre forme de paysage.</p>",
+      "images": [
+        "media/serie-18/q36.png"
+      ],
+      "question": "Que souligne cette exposition sur Paul Cézanne ?",
+      "options": {
+        "A": "L’influence de ses contemporains",
+        "B": "La singularité de ses portraits",
+        "C": "Son engouement pour la nature",
+        "D": "Son travail post-impressionniste."
+      },
+      "correct": "B",
+      "explanation": "Le texte précise que le Musée d’Orsay montre une partie méconnue de l’œuvre de Cézanne à travers ses visages et portraits : son épouse, ses parents, lui-même et des anonymes ruraux. L’exposition met donc en avant l’originalité et la particularité de ses portraits, pas l’influence de ses contemporains, ni surtout la nature, ni son appartenance post-impressionniste.",
+      "justificationQuotes": [
+        "On connaît Cézanne surtout pour ses paysages, mais le Musée d’Orsay montre, pour la première fois, une partie méconnue de l’œuvre de l’artiste.",
+        "Mais Cézanne peut aussi avoir le pinceau cruel."
+      ],
+      "source": {
+        "questionId": 21370,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8adb248d0e415e81dc47c369264e325f81ad0026b4709389fcff4c04026b9fa9.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\"><span class=\"block\">La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand est l’un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du «&nbsp;roman national&nbsp;» français. Du XIIIe siècle à nos jours, elle a été à l’origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l’issue d’une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes.</span></p>",
+      "images": [
+        "media/serie-18/q37.png"
+      ],
+      "question": "Selon l’article, que fait Dominique Barthélemy ?",
+      "options": {
+        "A": "Il analyse l’établissement d’une dynastie royale.",
+        "B": "Il explique l’origine d’une légende médiévale.",
+        "C": "Il explore la construction identitaire des Français.",
+        "D": "Il renforce le mythe de la bataille de Bouvines."
+      },
+      "correct": "C",
+      "explanation": "L’article dit que Dominique Barthélemy confronte les légendes à la réalité des faits et qu’il « invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes ». Cela correspond à l’exploration de la construction identitaire des Français. A et B sont trop partielles, et D est l’inverse du texte.",
+      "justificationQuotes": [
+        "Ainsi, il nous invite à poursuivre la réflexion sur l’idée que les Français se font d’eux-mêmes."
+      ],
+      "source": {
+        "questionId": 21371,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/91e56f8219afb85020bf6a39eb34f522e36b499579ba2eb68bab3b77a9f68891.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Faire cohabiter vie citadine haletante et déconnexion en pleine nature sur le même emploi du temps : voilà ce que propose la micro-aventure popularisée par l’aventurier britannique Alastair Humphreys, ce terme caractérise une aventure courte et accessible, pour « les gens qui ont des vies normales ». Le concept est simple : plutôt que de tirer un trait sur sa soif de voyage, il est envisageable d’en réduire l’échelle pour bousculer son quotidien. Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville. Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">\n  Faire cohabiter vie citadine haletante et déconnexion en pleine nature sur le même emploi du temps : voilà ce que propose la micro-aventure popularisée par l’aventurier britannique Alastair Humphreys, ce terme caractérise une aventure courte et accessible, pour « les gens qui ont des vies normales ». Le concept est simple : plutôt que de tirer un trait sur sa soif de voyage, il est envisageable d’en réduire l’échelle pour bousculer son quotidien. Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville. Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel.\n</p>",
+      "images": [
+        "media/serie-18/q38.png"
+      ],
+      "question": "Que démontre Alastair Humphreys, avec le concept de micro-aventure ?",
+      "options": {
+        "A": "Il est déconseillé de rester enfermé chez soi.",
+        "B": "Il est inutile de partir loin pour être dépaysé.",
+        "C": "Il faut organiser les voyages avec des proches.",
+        "D": "Il suffit d’apprendre à profiter du quotidien."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que la micro-aventure est une aventure courte, accessible, proche de chez soi, et qu’« il est envisageable d’en réduire l’échelle » sans aller « à l’autre bout du monde ». Cela montre qu’on n’a pas besoin de partir loin pour vivre un dépaysement. L’option B est donc correcte.",
+      "justificationQuotes": [
+        "Le concept est simple : plutôt que de tirer un trait sur sa soif de voyage, il est envisageable d’en réduire l’échelle pour bousculer son quotidien.",
+        "Ouvrir la porte et partir à l’aventure, passer une nuit ou deux dehors, suffirait même si on habite en ville.",
+        "Pour ceux qui persistent à croire que la véritable aventure se trouve à l’autre bout du monde, ce concept représente une douce piqûre de rappel."
+      ],
+      "source": {
+        "questionId": 21372,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7f1fb6d32e98c6fed22fefc804afc53a5f2d7d0a93adcf83db2e04c5debfa620.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Aujourd’hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères - de plus en plus souvent actives - et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et épuisent les enfants. Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Aujourd’hui, de nombreux enfants cumulent les activités en dehors des cours. Selon une étude, l’origine de cette tendance serait liée aux mutations sociales contemporaines. Ainsi, recourir à de telles activités serait un moyen pour les parents de pallier l’absence des mères - de plus en plus souvent actives - et de développer les compétences des enfants pour les armer face à la compétitivité du marché du travail. Cependant, coûteuses en temps et en énergie, ces activités empiètent sur le quotidien de la maison et épuisent les enfants. Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité. Un phénomène qui s’entretient par l’expansion constante de l’offre ainsi que par la surenchère qui s’instaure entre les foyers.</p>",
+      "images": [
+        "media/serie-18/q39.png"
+      ],
+      "question": "Que veulent faire les parents ?",
+      "options": {
+        "A": "Améliorer les résultats scolaires.",
+        "B": "Avoir plus de temps pour eux.",
+        "C": "Resserrer les liens familiaux.",
+        "D": "Se donner bonne conscience."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que ces activités « apparaissent aux parents comme des marqueurs de leur bonne parentalité ». Cela correspond à l’idée de se donner bonne conscience. Les autres options ne sont pas exprimées dans le passage.",
+      "justificationQuotes": [
+        "Elles n’en apparaissent pas moins aux parents comme des marqueurs de leur bonne parentalité."
+      ],
+      "source": {
+        "questionId": 21373,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5e3b01236c8afd41d28f100b251d9d046045e9a9ba934338d611bb64ae45fbb9.png"
+      }
+    }
+  ]
+}

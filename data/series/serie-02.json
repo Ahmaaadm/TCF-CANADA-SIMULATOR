@@ -1,0 +1,1044 @@
+{
+  "id": "serie-02",
+  "number": 2,
+  "title": "Série 2",
+  "sourceSlug": "comprehension-ecrite-test-2",
+  "sourceSeriesId": 631,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:27:18.963Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous voulez découvrir d’autres cultures ?\nVous voulez parler anglais, français, espagnol ?\nLeçons à la maison ou au centre Bernardisilmo.\nInformations au 01 03 02 06 65.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\">Vous voulez découvrir d’autres&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">cultures ?&nbsp;</span></p><p class=\"mb-2\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Vous voulez parler anglais,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">français, espagnol ?</span></p>\n  <p class=\"mb-2\">Leçons à la maison ou au centre&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Bernardisilmo.</span></p>\n  <p>Informations au <span style=\"white-space:nowrap\">01 03 02 06 65</span>.</p>\n</div>",
+      "images": [
+        "media/serie-02/q1.png"
+      ],
+      "question": "Qu’est-ce que propose cette publicité ?",
+      "options": {
+        "A": "Des cours",
+        "B": "Des emplois",
+        "C": "Des livres",
+        "D": "Des voyages"
+      },
+      "correct": "A",
+      "explanation": "La publicité propose des « leçons à la maison ou au centre » pour parler anglais, français ou espagnol. Il s’agit donc de cours.",
+      "justificationQuotes": [
+        "Leçons à la maison ou au centre Bernardisilmo."
+      ],
+      "source": {
+        "questionId": 20750,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c2bbfabe74e0d07fcaae7cb4f1d3025082c4968559afb19eca5b981a8d266cec.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Faites confiance à l’entreprise pour tous vos envois urgents.\nNous prenons vos paquets à domicile ou dans les bureaux de poste et nous les envoyons dans le monde entier.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p class=\"font-normal\" style=\"text-align: justify;\"><b>Faites confiance à l’entreprise&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pour tous vos envois urgents.</span></b></p>\n  <p class=\"font-normal\" style=\"text-align: justify;\">Nous prenons vos paquets à domicile&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ou dans les bureaux de poste et nous&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">les envoyons dans le monde entier.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q2.png"
+      ],
+      "question": "Que propose cette entreprise ?",
+      "options": {
+        "A": "De stocker des marchandises",
+        "B": "De transporter des colis",
+        "C": "De vendre des cartons",
+        "D": "De voyager à l’étranger"
+      },
+      "correct": "B",
+      "explanation": "Le texte parle d’« envois urgents », de « paquets » pris à domicile ou au bureau de poste, puis envoyés « dans le monde entier ». L’entreprise propose donc de transporter des colis.",
+      "justificationQuotes": [
+        "Nous prenons vos paquets à domicile ou dans les bureaux de poste et nous les envoyons dans le monde entier."
+      ],
+      "source": {
+        "questionId": 20751,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b9ee8bdb84d2ef9d7bd396e40bf38d37fc9e68c8efd4744e1151590f3f738db0.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Je suis bien arrivé chez moi. Je t’appelle demain pour aller voir le film.\nJe t’embrasse.\nCristian.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\">Je suis bien arrivé chez moi. Je&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">t’appelle demain pour aller voir&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le film.&nbsp;</span></p><p class=\"mb-2\"><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Je t’embrasse.</span></p>\n  <p class=\"font-bold italic\">Cristian.</p>\n</div>",
+      "images": [
+        "media/serie-02/q3.png"
+      ],
+      "question": "Où est Cristian ?",
+      "options": {
+        "A": "À la gare.",
+        "B": "À la maison.",
+        "C": "Au cinéma.",
+        "D": "Au travail."
+      },
+      "correct": "B",
+      "explanation": "Cristian écrit : « Je suis bien arrivé chez moi ». Cela signifie qu’il est à la maison. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Je suis bien arrivé chez moi."
+      ],
+      "source": {
+        "questionId": 20752,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b1b648d848f95c43663a29d21eb02503987b278fad32c22cc3731f99b71c9bb5.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Pierre, n’oubliez pas notre déjeuner au restaurant.\nJe vous attends devant l’ascenseur.\nAlice.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\">Pierre, n’oubliez pas notre déjeuner au restaurant.&nbsp;</p><p class=\"mb-2\">Je vous attends devant l’ascenseur.</p>\n  <p class=\"font-bold\">Alice.</p>\n</div>",
+      "images": [
+        "media/serie-02/q4.png"
+      ],
+      "question": "Pourquoi est-ce qu’Alice attend Pierre ?",
+      "options": {
+        "A": "Pour des courses",
+        "B": "Pour un repas",
+        "C": "Pour un travail",
+        "D": "Pour une réunion"
+      },
+      "correct": "B",
+      "explanation": "Le message dit : « n’oubliez pas notre déjeuner au restaurant ». Alice attend donc Pierre pour manger ensemble, c’est-à-dire pour un repas.",
+      "justificationQuotes": [
+        "Pierre, n’oubliez pas notre déjeuner au restaurant."
+      ],
+      "source": {
+        "questionId": 20753,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/08f9a72503e97bca50b067b0c8653190c29287041928fcbe8e74557724e6c287.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "François,\nPouvons-nous nous rencontrer\ndans ton bureau demain matin ?\nAriane.",
+      "textHtml": "<p class=\"font-bold italic mb-4\">François,</p>\n<p class=\"mb-4\">Pouvons-nous nous rencontrer</p>\n<p class=\"mb-4\">dans ton bureau demain matin ?</p>\n<p class=\"font-bold italic\">Ariane.</p>",
+      "images": [
+        "media/serie-02/q5.png"
+      ],
+      "question": "Pourquoi Ariane écrit-elle ce message ?",
+      "options": {
+        "A": "Elle doit partir une journée",
+        "B": "Elle propose un déjeuner",
+        "C": "Elle souhaite parler à François",
+        "D": "Elle veut visiter une entreprise"
+      },
+      "correct": "C",
+      "explanation": "Ariane demande à rencontrer François dans son bureau le lendemain matin. Elle écrit donc pour lui parler ou le voir. L’option C correspond exactement au message.",
+      "justificationQuotes": [
+        "Pouvons-nous nous rencontrer",
+        "dans ton bureau demain matin ?"
+      ],
+      "source": {
+        "questionId": 20754,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ee1dc2bc69c16e6f85e20cfd2d13259f5dca7e6026610995bf5bdba162b4e44b.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Le forum de Paris s’adresse aux jeunes de moins de trente ans, avec ou sans diplôme. Des milliers d’offres sont disponibles dans près de 300 métiers. Chaque année, un grand nombre de jeunes signent un contrat de travail lors du salon.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Le forum de Paris s’adresse aux jeunes de&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">moins de trente ans, avec ou sans diplôme.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Des milliers d’offres sont disponibles dans&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">près de 300 métiers. Chaque année, un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">grand nombre de jeunes signent un contrat&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de travail lors du salon.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q6.png"
+      ],
+      "question": "Pourquoi le forum de Paris est-il utile aux jeunes ?",
+      "options": {
+        "A": "Il les renseigne sur des informations",
+        "B": "Il leur permet de trouver un emploi",
+        "C": "Il leur présente des stages en entreprise",
+        "D": "Il leur propose des logements étudiants"
+      },
+      "correct": "B",
+      "explanation": "Le texte indique que « des milliers d’offres sont disponibles » et que « chaque année, un grand nombre de jeunes signent un contrat de travail lors du salon ». Le forum est donc utile parce qu’il leur permet de trouver un emploi.",
+      "justificationQuotes": [
+        "Chaque année, un grand nombre de jeunes signent un contrat de travail lors du salon."
+      ],
+      "source": {
+        "questionId": 20755,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/72ee32ddf19ea3e253997461d2447bd17ee494937992a35f575b9ef7942fea51.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Jardin de la Fontaine\nOuverture-Fermeture\nDu 1er septembre au 31 mars\n7h30-18h30\nDu 1er avril au 30 juin\n7h30-20h30\nDu 1er juillet au 31 août\n7h00-22h30",
+      "textHtml": "<div class=\"text-center\">\n  <p class=\"font-bold mb-2\">Jardin de la Fontaine</p>\n  <p class=\"font-bold mb-4\">Ouverture-Fermeture</p>\n\n  <div class=\"space-y-4\">\n    <div class=\"flex justify-center gap-2\">\n      <span>Du 1er septembre au 31 mars</span>\n      <span>7h30-18h30</span>\n    </div>\n    <div class=\"flex justify-center gap-2\">\n      <span>Du 1er avril au 30 juin</span>\n      <span>7h30-20h30</span>\n    </div>\n    <div class=\"flex justify-center gap-2\">\n      <span>Du 1er juillet au 31 août</span>\n      <span>7h00-22h30</span>\n    </div>\n  </div>\n</div>",
+      "images": [
+        "media/serie-02/q7.png"
+      ],
+      "question": "Quand peut-on se promener dans le parc après 18h30 ?",
+      "options": {
+        "A": "En décembre",
+        "B": "En février",
+        "C": "En mai",
+        "D": "En mars"
+      },
+      "correct": "C",
+      "explanation": "Après 18h30, le parc doit fermer plus tard que 18h30. C’est le cas du 1er avril au 30 juin (20h30), donc en mai. En décembre, février et mars, il ferme à 18h30.",
+      "justificationQuotes": [
+        "Du 1er avril au 30 juin 7h30-20h30"
+      ],
+      "source": {
+        "questionId": 20756,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f851f40076f89acc6a0171b2ac2812db3f804744e4d623b0d7b95b28f3c9c2a4.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "1kg de pommes\nSalade\nMouchoirs en papier",
+      "textHtml": "<div class=\"flex flex-col items-center justify-center text-center font-bold\">\n  <p class=\"mb-6\">1kg de pommes</p>\n  <p class=\"mb-6\">Salade</p>\n  <p>Mouchoirs en papier</p>\n</div>",
+      "images": [
+        "media/serie-02/q8.png"
+      ],
+      "question": "Où trouve-t-on ces produits ?",
+      "options": {
+        "A": "Dans une boucherie",
+        "B": "Dans une boulangerie",
+        "C": "Dans une épicerie",
+        "D": "Dans une poissonnerie"
+      },
+      "correct": "C",
+      "explanation": "Les produits mentionnés — pommes, salade, mouchoirs en papier — se trouvent dans une épicerie. Les autres commerces proposés ne correspondent pas à l’ensemble de ces produits.",
+      "justificationQuotes": [
+        "Mouchoirs en papier"
+      ],
+      "source": {
+        "questionId": 20757,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/52d5a93105a8148ac69bf7a5af6cd04a50a61bd329800089a10d6ea21475d42e.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Bonjour Ahmed,\nCe message est pour te rappeler la réunion de lundi.\nNous commanderons des paniers-repas pour le midi,\ncar la séance peut durer longtemps : les dossiers à\ntraiter sont nombreux. Peux-tu en informer les\npersonnes des services concernés ? Merci d’avance.\nÀ lundi.\nAyoub",
+      "textHtml": "<p class=\"font-semibold italic mb-4\">Bonjour Ahmed,</p>\n<p class=\"mb-4\">Ce message est pour te rappeler la réunion de lundi.</p>\n<p class=\"mb-4\">Nous commanderons des paniers-repas pour le midi,</p>\n<p class=\"mb-4\">car la séance peut durer longtemps : les dossiers à</p>\n<p class=\"mb-4\">traiter sont nombreux. Peux-tu en informer les</p>\n<p class=\"mb-4\">personnes des services concernés ? Merci d’avance.</p>\n<p class=\"mb-6\">À lundi.</p>\n<p class=\"font-semibold italic\">Ayoub</p>",
+      "images": [
+        "media/serie-02/q9.png"
+      ],
+      "question": "Que demande Ayoub à Ahmed ?",
+      "options": {
+        "A": "D’apporter le déjeuner",
+        "B": "D’avancer le rendez-vous",
+        "C": "De consulter les documents",
+        "D": "De prévenir les collègues."
+      },
+      "correct": "D",
+      "explanation": "Ayoub demande à Ahmed « d’en informer les personnes des services concernés », donc de prévenir les collègues concernés par la réunion. La bonne réponse est D.",
+      "justificationQuotes": [
+        "Peux-tu en informer les personnes des services concernés ?"
+      ],
+      "source": {
+        "questionId": 20758,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/58d8778972597d0550bb441bbe69c2990fb754eff0cf9debf9a798fcfc1e9787.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame, Monsieur,\nEn raison de travaux rue Paul Vaillant, l’accès\nà la piscine municipale se fera côté boulevard\nCamélinat, du 15 au 26 mars inclus. Veuillez\nnous excuser pour la gêne occasionnée.\nLe service municipal.",
+      "textHtml": "<div class=\"font-semibold italic mb-4\">Madame, Monsieur,</div>\n<p class=\"mb-2\">En raison de travaux rue Paul Vaillant, l’accès</p>\n<p class=\"mb-2\">à la piscine municipale se fera côté boulevard</p>\n<p class=\"mb-2\">Camélinat, du 15 au 26 mars inclus. Veuillez</p>\n<p class=\"mb-2\">nous excuser pour la gêne occasionnée.</p>\n<div class=\"text-right font-semibold italic mt-6\">Le service municipal.</div>",
+      "images": [
+        "media/serie-02/q10.png"
+      ],
+      "question": "Quelle information est donnée au sujet de la piscine ?",
+      "options": {
+        "A": "Elle sera fermée au mois de mars.",
+        "B": "Il y aura des travaux à l’intérieur.",
+        "C": "L’entrée se fera par une autre porte.",
+        "D": "Le service municipal réparera les lieux."
+      },
+      "correct": "C",
+      "explanation": "Le texte indique qu’en raison de travaux rue Paul Vaillant, l’accès à la piscine municipale se fera du côté du boulevard Camélinat du 15 au 26 mars. Cela signifie que l’entrée se fera par un autre côté/une autre porte. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "En raison de travaux rue Paul Vaillant, l’accès à la piscine municipale se fera côté boulevard Camélinat, du 15 au 26 mars inclus."
+      ],
+      "source": {
+        "questionId": 20759,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9d4d113e31fa049f9b34c5525a6c39189acc0cadf3305f03d6a1aaeefb7c43b3.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Chers amis,\nNous aimerions vous avoir avec nous à notre soirée pour fêter la nouvelle année. Soyez là pour 21 h 00 en tenue décontractée. Nous sommes entre amis.\nCéline et Redah",
+      "textHtml": "<p class=\"font-semibold italic mb-4\">Chers amis,</p>\n<p class=\"mb-4\" style=\"text-align: justify;\">Nous aimerions vous avoir avec nous à notre soirée pour&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">fêter la nouvelle année. Soyez là pour 21 h 00&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">en tenue décontractée. Nous sommes entre amis.</span></p>\n<p class=\"text-right font-semibold italic\" style=\"text-align: left;\">Céline et Redah</p>",
+      "images": [
+        "media/serie-02/q11.png"
+      ],
+      "question": "Pourquoi Céline et Redah invitent-ils des amis ?",
+      "options": {
+        "A": "Pour un anniversaire",
+        "B": "Pour un mariage",
+        "C": "Pour un réveillon",
+        "D": "Pour un spectacle"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit : « Nous aimerions vous avoir à notre soirée pour fêter la nouvelle année. » Il s’agit donc d’une fête du Nouvel An, c’est-à-dire un réveillon. Réponse C.",
+      "justificationQuotes": [
+        "Nous aimerions vous avoir avec nous à notre soirée pour fêter la nouvelle année."
+      ],
+      "source": {
+        "questionId": 20760,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2cbcb1f5e2d119777598b6521af87acdb0afda33895ef85fee4797e552932731.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école. Les deux amis recherchent des solutions pour payer leur voyage.\nVous voulez les aider ?\nclp@4Ltrophy.fr",
+      "textHtml": "<div class=\"space-y-4\">\n  <p style=\"text-align: justify;\">Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc. Ils vont apporter 40 kg de matériel et 10 kg de nourriture à une école. Les deux amis recherchent des solutions pour payer leur voyage.&nbsp;</p><p style=\"text-align: justify;\"><b>Vous voulez les aider ?</b></p>\n  <p class=\"text-left\">clp@4Ltrophy.fr</p>\n</div>",
+      "images": [
+        "media/serie-02/q12.png"
+      ],
+      "question": "De quoi ont besoin Clément et Pierre ?",
+      "options": {
+        "A": "D’argent pour la course",
+        "B": "De livres pour les enfants",
+        "C": "De produits pour les repas",
+        "D": "D’une voiture pour le transport"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que « les deux amis recherchent des solutions pour payer leur voyage ». Ils ont donc besoin d’argent pour financer leur participation. L’option A correspond exactement.",
+      "justificationQuotes": [
+        "Les deux amis recherchent des solutions pour payer leur voyage."
+      ],
+      "source": {
+        "questionId": 20761,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9c514015c0c6042315fa8ac97a74a522be3f21897d569feb02dcee652770053b.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Chers collègues,\nVeuillez rendre au plus tard vendredi midi votre feuille de demande de congés. Nous vous rappelons qu’il est essentiel pour le bon fonctionnement de notre société pendant la période estivale et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et remises le plus tôt possible à votre responsable. Nous vous remercions de votre collaboration et nous vous souhaitons une bonne semaine.\nLa direction des ressources humaines.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-2\">Chers collègues,</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Veuillez rendre au plus tard vendredi midi votre feuille de demande de congés. Nous vous rappelons qu’il est essentiel pour le bon fonctionnement de notre société pendant la période estivale et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et remises le plus tôt possible à votre responsable. Nous vous remercions de votre collaboration et nous vous souhaitons une bonne semaine.</p>\n  <p class=\"font-semibold italic text-right\" style=\"text-align: left;\">La direction des ressources humaines.</p>\n</div>",
+      "images": [
+        "media/serie-02/q13.png"
+      ],
+      "question": "Dans ce message électronique, que demande-t-on aux employés ?",
+      "options": {
+        "A": "De participer à la vie de l’entreprise",
+        "B": "De poser leurs jours de vacances",
+        "C": "De remplir un formulaire en ligne",
+        "D": "De respecter les règles de sécurité"
+      },
+      "correct": "B",
+      "explanation": "Le message demande aux employés de rendre leur « feuille de demande de congés » dûment complétée avant vendredi midi. Cela correspond à la demande de poser leurs jours de vacances. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Veuillez rendre au plus tard vendredi midi votre feuille de demande de congés.",
+        "Nous vous rappelons qu’il est essentiel pour le bon fonctionnement de notre société pendant la période estivale et pour satisfaire toutes vos demandes que ces feuilles soient dûment complétées et remises le plus tôt possible à votre responsable."
+      ],
+      "source": {
+        "questionId": 20762,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f22d1c02c07656f5e9d3ca7202b2e9302ba17bd08a2124c9aed415726e955728.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "« L’internaute.fr » vous informe sur la protection de l’environnement.\nChaque année, c’est environ un million de tonnes de courriers non adressés qui arrivent dans les boites aux lettres des Français. Ces courriers sont des publicités de supermarchés ou des journaux gratuits. Or, il vaudrait mieux limiter la production de papier inutile.\nLa meilleure méthode consiste à poser un autocollant « Stop Pub », disponible gratuitement sur le site du ministère de l’Écologie. Lorsqu’il s’agit de courrier adressé à votre nom, vous pouvez solliciter la liste Robinson pour demander de ne plus recevoir de courrier envoyé par les listes de marketing.",
+      "textHtml": "<div class=\"space-y-3\">\n  <p class=\"font-semibold\" style=\"text-align: justify;\">« L’internaute.fr » vous informe sur la protection de l’environnement.</p>\n  <p style=\"text-align: justify;\">Chaque année, c’est environ un million de tonnes de courriers non adressés qui arrivent dans les boites aux lettres des Français. Ces courriers sont des publicités de supermarchés ou des journaux gratuits. Or, il vaudrait mieux limiter la production de papier inutile.</p>\n  <p style=\"text-align: justify;\">La meilleure méthode consiste à poser un autocollant « Stop Pub », disponible gratuitement sur le site du ministère de l’Écologie. Lorsqu’il s’agit de courrier adressé à votre nom, vous pouvez solliciter la liste Robinson pour demander de ne plus recevoir de courrier envoyé par les listes de marketing.</p>\n</div>",
+      "images": [
+        "media/serie-02/q14.png"
+      ],
+      "question": "Quel est l’objectif de l’article de « L’internaute.fr » ?",
+      "options": {
+        "A": "Alerter les clients sur les fausses publicités des magasins",
+        "B": "Donner des conseils pour arrêter de recevoir des publicités",
+        "C": "Présenter le résumé d’une étude sur les effets de la publicité",
+        "D": "Vendre l’autocollant « Stop Pub » du ministère de l’Écologie"
+      },
+      "correct": "B",
+      "explanation": "L’article informe sur la protection de l’environnement en expliquant comment limiter les courriers publicitaires : utiliser l’autocollant « Stop Pub » et demander la liste Robinson. Son objectif est donc de donner des conseils pour ne plus recevoir de publicités.",
+      "justificationQuotes": [
+        "La meilleure méthode consiste à poser un autocollant « Stop Pub », disponible gratuitement sur le site du ministère de l’Écologie.",
+        "Lorsqu’il s’agit de courrier adressé à votre nom, vous pouvez solliciter la liste Robinson pour demander de ne plus recevoir de courrier envoyé par les listes de marketing."
+      ],
+      "source": {
+        "questionId": 20763,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7c5cc8feb9212607fe509fbfb5b05953cf8d4258f1f91b5facdd7d6c25ef5898.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Des ingénieurs travaillent très sérieusement à la réalisation d’un bus, semblable à un tramway tunnel qui circulera au-dessus des files de voitures pour dégager le trafic dans les zones urbaines. L’engin sera entièrement électrique et pourra transporter 1 200 personnes à une vitesse de 60 km/heure. Pour que les automobilistes « au-dessous » évoluent sans danger, des feux placés dans la partie inférieure du bus signaleront ses changements de direction.",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Des ingénieurs travaillent très sérieusement à la réalisation d’un bus, semblable à un tramway tunnel qui circulera au-dessus des files de voitures pour dégager le trafic dans les zones urbaines. L’engin sera entièrement électrique et pourra transporter 1 200 personnes à une vitesse de 60 km/heure. Pour que les automobilistes « au-dessous » évoluent sans danger, des feux placés dans la partie inférieure du bus signaleront ses changements de direction.</p>",
+      "images": [
+        "media/serie-02/q15.png"
+      ],
+      "question": "Quel sera l’atout de ce moyen de transport ?",
+      "options": {
+        "A": "Il modifiera son parcours à la demande des usagers",
+        "B": "Il permettra d’éviter les embouteillages en ville",
+        "C": "Il sera équipé d’un nouveau système de sécurité",
+        "D": "Il sera très facile d’entretien et peu coûteux"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que ce bus circulera au-dessus des files de voitures « pour dégager le trafic dans les zones urbaines ». Son atout principal est donc d’éviter les embouteillages en ville. Les autres options ne sont pas mentionnées comme avantage principal.",
+      "justificationQuotes": [
+        "Des ingénieurs travaillent très sérieusement à la réalisation d’un bus, semblable à un tramway tunnel qui circulera au-dessus des files de voitures pour dégager le trafic dans les zones urbaines."
+      ],
+      "source": {
+        "questionId": 20764,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/02f7171e11891c3779603cb4f7b342477774e1ffdd12bdd56ed6ae8413ecdb5c.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Pas facile de trouver le juste équilibre entre respect et liberté. Le principal du lycée Charles-de-Gaulle a décidé de demander à ses élèves de ne plus porter de vêtements de sport en cours. Le principal estime que c’est une question de respect et de propreté. Un survêtement, ce n’est pas assez habillé pour venir au lycée.Les élèves qui n’étaient pas du même avis n’ont pas été acceptés en cours.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Pas facile de trouver le juste équilibre entre respect et liberté.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Le principal du lycée Charles-de-Gaulle a décidé de demander à ses élèves de ne plus porter de vêtements de sport en cours.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Le principal estime que c’est une question de respect et de propreté.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Un survêtement, ce n’est pas assez habillé pour venir au lycée.</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Les élèves qui n’étaient pas du même avis n’ont pas été acceptés en cours.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q16.png"
+      ],
+      "question": "Pourquoi la direction de cet établissement interdit-elle la tenue de sport en classe ?",
+      "options": {
+        "A": "Pour aider les élèves à ne pas s’enrhumer",
+        "B": "Pour enseigner le droit à la tolérance",
+        "C": "Pour respecter des normes d’hygiène",
+        "D": "Pour supprimer les différences sociales"
+      },
+      "correct": "C",
+      "explanation": "Le texte précise que le principal interdit les vêtements de sport « pour une question de respect et de propreté ». Cela correspond à l’idée de normes d’hygiène. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Le principal estime que c’est une question de respect et de propreté."
+      ],
+      "source": {
+        "questionId": 20765,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/792273a37f052d3fc9a62fbf0e13a5554ae3770e6310842d79579c74b562d2dc.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Courir les 42.195 km du marathon de Paris ne s’improvise pas. C’est une course qui nécessite de s’entraîner régulièrement et d’être capable de surmonter le « mur de douleur » qui survient chez tous les marathoniens entre le 32e et le 37e kilomètre « Pour espérer terminer l’épreuve, il faut courir depuis au moins un an et, dans les dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances », insiste un organisateur de stages de préparation.",
+      "textHtml": "<div class=\"space-y-2\">\n  <p style=\"text-align: justify;\">Courir les 42.195 km du marathon de Paris ne s’improvise pas.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est une course qui nécessite de s’entraîner régulièrement&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">et d’être capable de surmonter le « mur de douleur » qui survient&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chez tous les marathoniens entre le 32e et le 37e kilomètre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">« Pour espérer terminer l’épreuve, il faut courir depuis au moins&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un an et, dans les dernières semaines, faire trois à quatre heures&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d’entraînement hebdomadaires réparties en autant de séances »,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">insiste un organisateur de stages de préparation.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q17.png"
+      ],
+      "question": "Quel est le conseil de cet organisateur avant de participer au marathon ?",
+      "options": {
+        "A": "Avoir comme seul objectif de terminer l’épreuve",
+        "B": "Pratiquer la course à pied plusieurs fois par semaine",
+        "C": "Prendre régulièrement des médicaments anti-douleur",
+        "D": "Se donner de longues périodes de récupération"
+      },
+      "correct": "B",
+      "explanation": "Le texte conseille de courir depuis au moins un an et, dans les dernières semaines, de faire trois à quatre heures d’entraînement hebdomadaires réparties en plusieurs séances. Cela correspond à l’idée de pratiquer la course à pied plusieurs fois par semaine.",
+      "justificationQuotes": [
+        "« Pour espérer terminer l’épreuve, il faut courir depuis au moins un an et, dans les dernières semaines, faire trois à quatre heures d’entraînement hebdomadaires réparties en autant de séances », insiste un organisateur de stages de préparation."
+      ],
+      "source": {
+        "questionId": 20766,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0e812b8431852759e2676ad17c6c0c269ed6137a5b3ea62312fb70cc416d1825.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des entretiens individuels sans consulter au préalable le dossier des candidats. Confrontés à une étude de cas, une discussion d’idées ou un questionnaire croisé, ils peuvent se démarquer grâce à leur savoir-être ou à un talent particulier.\nLes entretiens n’ont pas pour enjeu de poste précis, ils visent à constituer une réserve de talents, dans laquelle il sera possible de puiser.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des entretiens individuels sans consulter au préalable le dossier des candidats. Confrontés à une étude de cas, une discussion d’idées ou un questionnaire croisé, ils peuvent se démarquer grâce à leur savoir-être ou à un talent particulier.</p>\n  <p style=\"text-align: justify;\">Les entretiens n’ont pas pour enjeu de poste précis, ils visent à constituer une réserve de talents, dans laquelle il sera possible de puiser.</p>\n</div>",
+      "images": [
+        "media/serie-02/q18.png"
+      ],
+      "question": "Quelle est la méthode de recrutement retenue par le cabinet ?",
+      "options": {
+        "A": "Auditionner plusieurs candidats en même temps.",
+        "B": "Faire mener l’entrevue des candidats par un futur collègue.",
+        "C": "Laisser les candidats s’exprimer sans les interrompre",
+        "D": "Rencontrer les candidats sans rien savoir d’eux"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que le cabinet organise « des entretiens individuels sans consulter au préalable le dossier des candidats ». Cela correspond à l’idée de rencontrer les candidats sans rien savoir d’eux au départ. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Pour trouver des personnalités sortant du lot à fort potentiel d’évolution, un cabinet de recrutement organise des entretiens individuels sans consulter au préalable le dossier des candidats."
+      ],
+      "source": {
+        "questionId": 20767,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/525a6dc7aebc28915dfea925583d4309bec7c6afd274fa703816643ad470e1e8.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Avis de Sonia sur www.village.vacances.fr\nC’était notre première expérience en Villages Vacances. Nous avons découvert un produit complet :\nhébergement, restauration, activités et services. Des activités sont prévues durant la journée pour les parents et les enfants.\nNotre petite Mathilde a fait gratuitement de la natation et du cheval !",
+      "textHtml": "<div class=\"text-center font-bold underline mb-3\" style=\"text-align: center;\">Avis de Sonia sur www.village.vacances.fr</div>\n<p class=\"text-left\" style=\"text-align: justify;\">\n  C’était notre première expérience en Villages Vacances. Nous avons découvert un produit complet :\n  hébergement, restauration, activités et services. Des activités sont prévues durant la journée pour les parents et les enfants.\n  Notre petite Mathilde a fait gratuitement de la natation et du cheval !\n</p>",
+      "images": [
+        "media/serie-02/q19.png"
+      ],
+      "question": "Que proposent les Villages Vacances aux enfants ?",
+      "options": {
+        "A": "De découvrir la région",
+        "B": "De goûter des spécialités",
+        "C": "De pratiquer un sport",
+        "D": "D’organiser un spectacle"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que des activités sont prévues pour les enfants et que Mathilde a fait gratuitement de la natation et du cheval. Ce sont des sports. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Notre petite Mathilde a fait gratuitement de la natation et du cheval !"
+      ],
+      "source": {
+        "questionId": 20768,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3cfaf446838b8c911120b26155560c5965754b061fd9e8b336e6d5921828d3f2.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et en produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne... bref partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or, les Basques n’aiment pas se faire voler leurs traditions. Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat. Aujourd’hui, le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Le piment d’Espelette, qui célèbre actuellement sa fête, est probablement aujourd’hui le produit le plus emblématique du Pays basque. Il a pourtant failli devenir un produit banal, c’est-à-dire le contraire absolu de ce qu’il est vraiment. Au début des années 90, on trouvait en effet et en produisait du piment, dit d’Espelette, en Afrique du Nord, en Corse, en Espagne... bref partout où on aime ce goût puissant et peu piquant qui fait sa légitime réputation. Or, les Basques n’aiment pas se faire voler leurs traditions. Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat. Aujourd’hui, le diamant rouge d’Espelette est particulièrement apprécié de certains grands chefs qui l’utilisent pour faire « exploser » les saveurs.</p>\n</div>",
+      "images": [
+        "media/serie-02/q20.png"
+      ],
+      "question": "L’appellation d’origine contrôlée accordée au piment d’Espelette permet aux Basques…",
+      "options": {
+        "A": "De lutter contre les imitations.",
+        "B": "D’en accroître la production.",
+        "C": "De développer sa saveur.",
+        "D": "De le faire davantage connaître."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’AOC obtenue en 2000 « interdit tout plagiat ». Elle permet donc aux Basques de lutter contre les imitations du piment d’Espelette.",
+      "justificationQuotes": [
+        "Ils ont donc obtenu en juin 2000 l’appellation d’origine contrôlée (AOC) interdisant tout plagiat."
+      ],
+      "source": {
+        "questionId": 20769,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6a52b0149d6d8688a23fa270e1c0bda91753ae7e67c35e40dd13d1368b959bdd.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Théo, la poupée « inter-affective ». Théo a deux ans. Il mesure 52 cm et communique spontanément avec sa maman.\nLancé par Berchet, ce robot est bourré d’électronique et de capteurs pour interagir avec l’enfant. Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot. Sa voix numérisée est d’un naturel confondant. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Théo, la poupée « inter-affective ». Théo a deux ans. Il mesure 52 cm et communique spontanément avec sa maman.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Lancé par Berchet, ce robot est bourré d’électronique et de capteurs pour interagir avec l’enfant. Ainsi, Théo dort lorsqu’il fait nuit, se réveille au lever du jour, réclame à manger ou à boire et même à aller au pot.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Sa voix numérisée est d’un naturel confondant. Surtout, il s’adapte aux capacités de jeux de chaque enfant : plus il manifestera son désir de jouer, plus le jouet sera réactif.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q21.png"
+      ],
+      "question": "La voix numérisée de Théo est d’un « naturel confondant », ce qui signifie qu’elle…",
+      "options": {
+        "A": "A un timbre qui n’existe pas naturellement",
+        "B": "Se confond avec la voix de l’enfant qui joue",
+        "C": "Enregistre et reproduit les voix entendues",
+        "D": "imite à la perfection la voix d'un enfant."
+      },
+      "correct": "D",
+      "explanation": "L’expression « d’un naturel confondant » signifie que la voix paraît très naturelle, au point de sembler réelle. L’option D est donc la plus juste : elle imite très bien la voix d’un enfant.",
+      "justificationQuotes": [
+        "Sa voix numérisée est d’un naturel confondant."
+      ],
+      "source": {
+        "questionId": 20770,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9e0fca008cc605df0409f14e2b6237eeacaa8072cc276f167901cf4b81637a8d.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Erasmus\nLe programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile. Au point qu’en France près de quatre mille bourses n’ont pas trouvé preneur. Ce phénomène n’est pas spécifique à la France puisqu’une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays.\nToutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût, mais surtout une préférence marquée pour les stages en entreprise.\nVoilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.",
+      "textHtml": "<div class=\"text-center font-semibold mb-2\"><u style=\"\">Erasmus</u></div>\n<p class=\"mb-2\">Le programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile. Au point qu’en France près de quatre mille bourses n’ont pas trouvé preneur. Ce phénomène n’est pas spécifique à la France puisqu’une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays.</p>\n<p class=\"mb-2\">Toutes les études traduisent une absence de désir de mobilité chez les jeunes. Parmi les explications avancées, le coût, mais surtout une préférence marquée pour les stages en entreprise.</p>\n<p>Voilà le grand concurrent d’Erasmus depuis quelques années : l’attention portée à l’insertion professionnelle.</p>",
+      "images": [
+        "media/serie-02/q22.png"
+      ],
+      "question": "Qu’explique le texte au sujet du programme Erasmus ?",
+      "options": {
+        "A": "Il est financé par des universités publiques",
+        "B": "Il est remplacé par un autre programme",
+        "C": "Il facilite l’accès au monde de l’entreprise",
+        "D": "Son succès auprès des étudiants se dégrade"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique qu’Erasmus est en baisse : des milliers de bourses n’ont pas trouvé preneur, et une baisse de 10 % est observée dans plusieurs pays. Cela montre que son succès auprès des étudiants se dégrade. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Le programme d’échange d’étudiants entre les universités européennes a du plomb dans l’aile.",
+        "Au point qu’en France près de quatre mille bourses n’ont pas trouvé preneur.",
+        "Ce phénomène n’est pas spécifique à la France puisqu’une baisse de dix pour cent aurait été enregistrée dans une dizaine de pays."
+      ],
+      "source": {
+        "questionId": 20771,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ae15a18d8afa2863807e290c0701d0459210c125f25b5be5711bfa888b159800.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Savoir opter pour la bonne route n’est pas tout. L’ultime clé pour gagner la course de la Route du Rhum, c’est la connaissance de soi et tout particulièrement de ses rythmes de sommeil. C’est un des aspects les plus méconnus de la voile de compétition, mais c’est sur la faculté de récupération que peut se jouer le podium. Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, dès les premiers jours de la course, gérer correctement ses phases de repos. « À la fin, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Savoir opter pour la bonne route n’est pas tout. L’ultime clé pour gagner la course de la Route du Rhum, c’est la connaissance de soi et tout particulièrement de ses rythmes de sommeil.&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est un des aspects les plus méconnus de la voile de compétition, mais c’est sur la faculté de récupération que peut se jouer le podium.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Ainsi, Alain Gautier reconnaît avoir perdu la dernière Route du Rhum parce qu’il n’a pas su, dès les premiers jours de la course, gérer correctement ses phases de repos. « À la fin, j’ai manqué de lucidité et j’ai commis des erreurs », avoue-t-il après sa défaite.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q23.png"
+      ],
+      "question": "Quel conseil donne le journaliste pour remporter la course ?",
+      "options": {
+        "A": "Connaître ses adversaires",
+        "B": "Cultiver sa concentration",
+        "C": "Dormir efficacement",
+        "D": "Ménager ses efforts"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que « l’ultime clé pour gagner » est la connaissance de soi, surtout de ses rythmes de sommeil, et insiste sur la gestion des phases de repos et la récupération. La bonne réponse est donc C. Dormir efficacement.",
+      "justificationQuotes": [
+        "L’ultime clé pour gagner la course de la Route du Rhum, c’est la connaissance de soi et tout particulièrement de ses rythmes de sommeil.",
+        "C’est un des aspects les plus méconnus de la voile de compétition, mais c’est sur la faculté de récupération que peut se jouer le podium."
+      ],
+      "source": {
+        "questionId": 20772,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/19f9f1a4ff15e38641d2ec91a2cff77a22420fdc66507eb9cd2893fb51d857e4.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Le château de la Bussière est une demeure du 17e siècle située dans le\nLoiret. Surnommé « le château des pêcheurs », il possède des collections\nd’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce\nmonument est confronté à un fléau : un champignon ronge ses édifices.\nLes propriétaires ont déjà lancé une campagne de restauration, mais le\nchampignon s’attaque aussi à d’autres parties du domaine.\nLes maîtres des lieux souhaitent que le bâtiment retrouve son éclat en\nsollicitant les internautes. À partir de 15 €, les contributeurs pourront\nrecevoir des entrées gratuites, l’inscription de leur nom sur une plaque\ndans le château ou bien encore un dîner avec les propriétaires.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p style=\"text-align: justify;\">\n    Le château de la Bussière est une demeure du 17e siècle située dans le\n    Loiret. Surnommé « le château des pêcheurs », il possède des collections\n    d’objets rares sur la pêche. Sans oublier un superbe parc. Aujourd’hui, ce\n    monument est confronté à un fléau : un champignon ronge ses édifices.\n    Les propriétaires ont déjà lancé une campagne de restauration, mais le\n    champignon s’attaque aussi à d’autres parties du domaine.\n  </p>\n  <p style=\"text-align: justify;\">\n    Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en\n    sollicitant les internautes. À partir de 15 €, les contributeurs pourront\n    recevoir des entrées gratuites, l’inscription de leur nom sur une plaque\n    dans le château ou bien encore un dîner avec les propriétaires.\n  </p>\n</div>",
+      "images": [
+        "media/serie-02/q24.png"
+      ],
+      "question": "D’après l’article, à quoi les internautes sont-ils encouragés ?",
+      "options": {
+        "A": "À aider à la rénovation en travaillant au château.",
+        "B": "À entrer en contact avec les occupants du château.",
+        "C": "À financer les travaux du château par un don.",
+        "D": "À visiter le château, ses jardins et expositions."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que les propriétaires « sollicitent les internautes » et que, « à partir de 15€ », les contributeurs reçoivent des contreparties. Cela montre qu’ils sont encouragés à soutenir financièrement la restauration par un don.",
+      "justificationQuotes": [
+        "Les propriétaires ont déjà lancé une campagne de restauration, mais le champignon s’attaque aussi à d’autres parties du domaine.",
+        "Les maîtres des lieux souhaitent que le bâtiment retrouve son éclat en sollicitant les internautes.",
+        "À partir de 15 €, les contributeurs pourront recevoir des entrées gratuites, l’inscription de leur nom sur une plaque dans le château ou bien encore un dîner avec les propriétaires."
+      ],
+      "source": {
+        "questionId": 20773,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/19b44c5c02b0eadfa31a98ec18d7960f6545a04d20968805cecab0974e8edf9d.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Sandrine Mercier et Michel Fonivicn ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires.\nLes auteurs sont allés chercher des personnages tous très différents, mais toujours touchants et sincères en racontant leurs parcours lointains : rappel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... c’est certainement ce qui unit tous ces Français du bout du monde ; par-delà leurs différences et leurs expériences : une ouverture d’esprit, une volonté de partager et au final une richesse et une joie de vivre communicatives.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Sandrine Mercier et Michel Fonivicn ont le voyage dans la peau. Les deux journalistes ont longtemps exploré le monde avant d’écrire un livre ensemble. Ils sont partis vivre ailleurs est constitué des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Les auteurs sont allés chercher des personnages tous très différents, mais toujours touchants et sincères en racontant leurs parcours lointains : rappel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres... c’est certainement ce qui unit tous ces Français du bout du monde ; par-delà leurs différences et leurs expériences :&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">une ouverture d’esprit, une volonté de partager et au final une richesse et une joie de vivre communicatives.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q25.png"
+      ],
+      "question": "D’après l’auteur de cet article, quelle est la particularité de cet ouvrage ?",
+      "options": {
+        "A": "L'originalité des pays visités.",
+        "B": "La description des habitudes quotidiennes.",
+        "C": "La diversité des portraits présentés.",
+        "D": "Les qualités littéraires des écrivains."
+      },
+      "correct": "C",
+      "explanation": "L’article souligne que les auteurs ont choisi « des personnages tous très différents » et racontent « une trentaine d’expatriés » avec des destins variés. La particularité de l’ouvrage est donc la diversité des portraits présentés.",
+      "justificationQuotes": [
+        "Les auteurs sont allés chercher des personnages tous très différents, mais toujours touchants et sincères en racontant leurs parcours lointains : rappel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres...",
+        "Ils sont partis vivre ailleurs est constitué des histoires d’une trentaine d’expatriés et d’autant de destins et de trajectoires."
+      ],
+      "source": {
+        "questionId": 20774,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/edf9fbab01f4096dbf167d4cc9cb7669d4aa6636bccecdf1b9653eeb09fbf863.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Longtemps délaissées, les algues semblent peu à peu séduire les consommateurs.\nEn raison de leur confusion avec les algues vertes qui polluent le littoral, ces légumes de mer sont parfois mal considérés. Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, leur consommation est en progression. « Les Occidentaux sont-ils prêts à en faire un produit courant ? » questionne le docteur Arnaud Cacoul. Pas sûr. « Malgré leurs bienfaits nutritionnels, leur consommation restera sans doute limitée », estime ce nutritionniste.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold italic mb-3\" style=\"text-align: left;\">Longtemps délaissées, les algues semblent peu à peu séduire les consommateurs.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">En raison de leur confusion avec les algues vertes qui polluent&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le littoral, ces légumes de mer sont parfois mal considérés. Pourtant,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">si les algues ne font pas encore partie de notre univers culturel&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">alimentaire, leur consommation est en progression. « Les Occidentaux&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sont-ils prêts à en faire un produit courant ? » questionne le docteur&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Arnaud Cacoul. Pas sûr. « Malgré leurs bienfaits nutritionnels, leur&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">consommation restera sans doute limitée », estime ce nutritionniste.</span></p>\n</div>",
+      "images": [
+        "media/serie-02/q26.png"
+      ],
+      "question": "Quelle place occupent les algues en France ?",
+      "options": {
+        "A": "Elles font partie de la gastronomie régionale.",
+        "B": "Les gens en mangent plus que par le passé.",
+        "C": "Les médecins conseillent leur usage en cuisine",
+        "D": "Leur culture augmente rapidement sur les côtes."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que « leur consommation est en progression », donc les gens en mangent davantage qu’avant. Les autres options ne sont pas affirmées par le texte.",
+      "justificationQuotes": [
+        "Pourtant, si les algues ne font pas encore partie de notre univers culturel alimentaire, leur consommation est en progression."
+      ],
+      "source": {
+        "questionId": 20775,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35913b060dc19a0542957cf6547a967b5ccc7cffb051f72c5390287d4623b83f.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Depuis plusieurs années, Thierry Marc, un grand chef français, intervient pour donner des cours de cuisine en prison. Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui, est un moteur pour relever ce défi.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Depuis plusieurs années, Thierry Marc, un grand chef français, intervient pour donner des cours de cuisine en prison. Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante, est une tâche qui le passionne et nécessite très naturellement une grande énergie. Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui, est un moteur pour relever ce défi.</p>",
+      "images": [
+        "media/serie-02/q27.png"
+      ],
+      "question": "Pourquoi Thierry Marc intervient-il dans les prisons ?",
+      "options": {
+        "A": "Pour améliorer les méthodes de travail de la cantine",
+        "B": "Pour encourager la création de formations professionnelles",
+        "C": "Pour faire naître l’envie de s’investir dans un métier",
+        "D": "Pour sensibiliser le grand public à la réalité de la vie carcérale"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit qu’il donne des cours de cuisine en prison pour faire découvrir qu’une profession peut être épanouissante et pour redonner de l’espoir en vue d’une réinsertion réussie. Cela correspond à l’idée de faire naître l’envie de s’investir dans un métier.",
+      "justificationQuotes": [
+        "Faire découvrir à ce public, contraint de vivre en milieu fermé, qu’une profession, quelle qu’elle soit, peut être épanouissante, est une tâche qui le passionne et nécessite très naturellement une grande énergie.",
+        "Le désir de rallumer cette lueur d’espoir, de montrer « qu’après », il peut y avoir une réinsertion réussie et que chacun la porte en lui, est un moteur pour relever ce défi."
+      ],
+      "source": {
+        "questionId": 20776,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8251c7db6bb57267980905c013ab576905539b76d77a3d0d22c1208aaee10b38.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève. À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève.\nLe rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. On lui demande d’être exigeant et juste.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">L’institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la « société civile » n’aura de cesse de vouloir assujettir l’école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que les règles de l’école ne sont pas celles de la maison. Car l’enfant n’y est plus seulement un enfant, il y est un élève. À l’école, on ne se préoccupe plus du confort et de l’affection pour l’enfant. On s’adresse à l’intelligence de l’élève.</p>\n  <p style=\"text-align: justify;\">Le rapport maître/élève n’est d’ailleurs pas un rapport affectif : on ne demande pas à un professeur d’être sympathique. On lui demande d’être exigeant et juste.</p>\n</div>",
+      "images": [
+        "media/serie-02/q28.png"
+      ],
+      "question": "Quelle est l’opinion de l’auteur ?",
+      "options": {
+        "A": "L’ambiance de l’école doit être calquée sur le modèle familial",
+        "B": "L’autorité du professeur doit être compensée par sa gentillesse",
+        "C": "L’épanouissement de l’enfant doit primer sur sa réussite",
+        "D": "L’impartialité doit être l’une des qualités principales d’un maitre"
+      },
+      "correct": "D",
+      "explanation": "L’auteur affirme que les règles de l’école ne sont pas celles de la maison et qu’on ne demande pas au professeur d’être sympathique, mais d’être « exigeant et juste ». Cela correspond à l’idée d’impartialité comme qualité essentielle du maître.",
+      "justificationQuotes": [
+        "On lui demande d’être exigeant et juste."
+      ],
+      "source": {
+        "questionId": 20777,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/869a3c6f6472334e3b7490153b45f5c50df76742bd3315b179b72fdff4564d7e.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires. C’est une manière pour certains aussi de faire des économies.\nPar ailleurs, cette pratique pose une autre question : celle du statut de la personne filmée à son insu. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires. C’est une manière pour certains aussi de faire des économies.</p>\n  <p style=\"text-align: justify;\">Par ailleurs, cette pratique pose une autre question : celle du statut de la personne filmée à son insu. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler&nbsp;?</p>\n</div>",
+      "images": [
+        "media/serie-02/q29.png"
+      ],
+      "question": "D’après ce texte, pourquoi les journalistes utilisent-ils des caméras cachées ?",
+      "options": {
+        "A": "Pour améliorer la qualité des documentaires.",
+        "B": "Pour dissimuler la pauvreté des contenus.",
+        "C": "Pour moderniser leurs méthodes de travail.",
+        "D": "Pour saper les gens visés par les enquêtes"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la caméra cachée est souvent « un cache-misère », utilisée pour « compenser l’absence d’informations » et « remplir le vide ». Cela correspond à l’idée de dissimuler la pauvreté du contenu. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires."
+      ],
+      "source": {
+        "questionId": 20778,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c156e0a8a8b6a6b6e8848a43bebaaf4bb3bb278808b3639f6c09b99da58e8c8.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d’inscrits dans l’enseignement supérieur. La barrière est parfois infranchissable. Non seulement les loyers sont élevés, mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d’être généralisée à l’ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c’est l’État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.</p>\n</div>",
+      "images": [
+        "media/serie-02/q30.png"
+      ],
+      "question": "Quel est le principal obstacle à l’accès au logement des étudiants selon cette analyse ?",
+      "options": {
+        "A": "La méfiance des propriétaires",
+        "B": "La rareté des offres de logement.",
+        "C": "L’absence d’engagement de l’État",
+        "D": "Le montant de la caution exigée"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 20779,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/aaf22eaa8f74ca2add9ef14983eb2dd6d7196559d7414a80eabd9c5b6ab4a8ba.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Atlantica, située en Espagne, doit rouvrir ses portes, mais de manière expérimentale. Il s’agit d’une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales. Cette expérience se déroulera une fois par semaine pendant huit mois afin de permettre à une équipe de scientifiques d’évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Atlantica, située en Espagne, doit rouvrir ses portes, mais de manière expérimentale. Il s’agit d’une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales. Cette expérience se déroulera une fois par semaine pendant huit mois afin de permettre à une équipe de scientifiques d’évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète.</p>",
+      "images": [
+        "media/serie-02/q31.png"
+      ],
+      "question": "Qu’évoque-t-on dans cet article ?",
+      "options": {
+        "A": "L’inauguration d’une exposition temporaire",
+        "B": "L’inscription d’une œuvre au patrimoine mondial",
+        "C": "L’ouverture au public d’une zone dangereuse",
+        "D": "L’accès réglementé à un emplacement protégé"
+      },
+      "correct": "D",
+      "explanation": "Le texte parle de la réouverture expérimentale d’une grotte préhistorique fermée depuis douze ans, avec un accès très limité à cinq personnes par semaine pour évaluer l’impact des visites. Il s’agit donc d’un accès réglementé à un site protégé.",
+      "justificationQuotes": [
+        "Après avoir été fermée au public pendant douze ans, la grotte préhistorique d’Atlantica, située en Espagne, doit rouvrir ses portes, mais de manière expérimentale.",
+        "Il s’agit d’une expérience réservée à un groupe de cinq personnes tirées au hasard parmi les visiteurs du musée du site, qui vont pouvoir contempler les peintures rupestres originales.",
+        "Cette expérience se déroulera une fois par semaine pendant huit mois afin de permettre à une équipe de scientifiques d’évaluer l’impact des visites sur l’ensemble du site et de donner son avis sur une réouverture complète."
+      ],
+      "source": {
+        "questionId": 20780,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b4b4a7363d333a54464d926bf569fbe9a5287fc2ad69a9b882598e1a49487f8d.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Pas de clash ni de portes qui claquent. À l’issue de la deuxième conférence sociale, le gouvernement peut au moins se réjouir de ce résultat. Les représentants du patronat et des syndicats n’ont pas applaudi à tout rompre l’intervention du premier ministre, mais il n’y avait pas non plus eu de fâcherie comme celle qui avait marqué la première conférence. Si certains se sont dits déçus par la minceur des annonces que le premier ministre a dévoilées ou par les zones de flou qui règnent sur plusieurs dossiers brûlants - les retraites en tête -, personne n’a non plus eu vent de colères. Il faut dire que pendant deux jours, ministres et conseillers se sont échinés à repousser les points qui fâchent à plus tard.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Pas de clash ni de portes qui claquent. À l’issue de la deuxième conférence sociale, le gouvernement peut au moins se réjouir de ce résultat. Les représentants du patronat et des syndicats n’ont pas applaudi à tout rompre l’intervention du premier ministre, mais il n’y avait pas non plus eu de fâcherie comme celle qui avait marqué la première conférence. Si certains se sont dits déçus par la minceur des annonces que le premier ministre a dévoilées ou par les zones de flou qui règnent sur plusieurs dossiers brûlants - les retraites en tête -, personne n’a non plus eu vent de colères. Il faut dire que pendant deux jours, ministres et conseillers se sont échinés à repousser les points qui fâchent à plus tard.</p>\n</div>",
+      "images": [
+        "media/serie-02/q32.png"
+      ],
+      "question": "Quel a été l’aboutissement de la conférence ?",
+      "options": {
+        "A": "L’affrontement entre partenaires sociaux",
+        "B": "L’avancée majeure en termes de fiscalité",
+        "C": "La proclamation de réformes importantes",
+        "D": "L’absence de prise de décisions effectives"
+      },
+      "correct": "D",
+      "explanation": "Le texte insiste sur « la minceur des annonces », les « zones de flou » sur plusieurs dossiers et le fait que les points qui fâchent ont été « repoussés à plus tard ». Cela montre qu’il n’y a pas eu de décisions concrètes importantes à l’issue de la conférence.",
+      "justificationQuotes": [
+        "Si certains se sont dits déçus par la minceur des annonces que le premier ministre a dévoilées ou par les zones de flou qui règnent sur plusieurs dossiers brûlants - les retraites en tête -, personne n’a non plus eu vent de colères.",
+        "Il faut dire que pendant deux jours, ministres et conseillers se sont échinés à repousser les points qui fâchent à plus tard."
+      ],
+      "source": {
+        "questionId": 20781,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35918717a5595912fe785a6cc28bdde2fab14b8da4ab6f19c06e498b1422e5ad.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "« Des taxes vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de permis à polluer, car un pays riche pourrait acheter le droit de polluer à un autre ayant réellement réduit ses émissions.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">« <span class=\"font-bold\">Des taxes vertes</span> » ou taxes carbone sont envisagées pour faire face aux financements nécessaires d’énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment un crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables. Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de permis à polluer, car un pays riche pourrait acheter le droit de polluer à un autre ayant réellement réduit ses émissions.</p>\n</div>",
+      "images": [
+        "media/serie-02/q33.png"
+      ],
+      "question": "Quel est le paradoxe de la taxe carbone ?",
+      "options": {
+        "A": "Elle concerne uniquement les économies fortes",
+        "B": "Elle freine l’utilisation de ressources renouvelables",
+        "C": "Elle permet le dépassement des normes édictées",
+        "D": "Elle ralentit le progrès dans les états émergents"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’un pays qui n’atteint pas son objectif de réduction peut acheter des crédits carbone à un autre. C’est pourquoi ce système est qualifié de « permis à polluer » : il permet donc de dépasser les normes fixées tout en restant dans le système. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif.",
+        "Ce système a été parfois qualifié de permis à polluer, car un pays riche pourrait acheter le droit de polluer à un autre ayant réellement réduit ses émissions."
+      ],
+      "source": {
+        "questionId": 20782,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dfc993abf4b6cb4cdecc8daf3371a09fdbf9e1139f39d07be80152f9dbef9071.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.\nAinsi l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la compagnie parisienne du chauffage urbain. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux... Le vélo a également la part belle :\nLes architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Quel visage Paris pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.</p>\n  <p class=\"mb-2\" style=\"text-align: justify;\">Ainsi l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la compagnie parisienne du chauffage urbain. Des potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux... Le vélo a également la part belle :</p>\n  <p style=\"text-align: justify;\">Les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.</p>\n</div>",
+      "images": [
+        "media/serie-02/q34.png"
+      ],
+      "question": "Quel projet est présenté comme réaliste ?",
+      "options": {
+        "A": "L’extension d’un système de climatisation à tout un quartier",
+        "B": "L’installation des parcs sur les toits des bâtiments parisiens",
+        "C": "La construction de pistes cyclables au sommet des immeubles",
+        "D": "La création de jardins communs pour planter des légumes"
+      },
+      "correct": "A",
+      "explanation": "Le texte présente comme concret/réaliste « l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier ». Cela correspond à l’extension d’un système de chauffage/climatisation à tout un quartier. Les potagers partagés sont plutôt évoqués comme un clin d’œil, et les voies rapides sur les toits relèvent davantage de l’imagination des architectes.",
+      "justificationQuotes": [
+        "Ainsi l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la compagnie parisienne du chauffage urbain."
+      ],
+      "source": {
+        "questionId": 20783,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/50e50bcb2f8b4fa7f5fc96dad4de3833c84c11648e651efa9c5e6c6a00f9f304.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.</p>",
+      "images": [
+        "media/serie-02/q35.png"
+      ],
+      "question": "Quelle est la position de l’auteur de l’article ?",
+      "options": {
+        "A": "Il conteste la fiabilité des sources d’internet.",
+        "B": "Il critique la surabondance de l'information.",
+        "C": "Il dénonce la médiocrité de la presse écrite.",
+        "D": "II doute de l'intérêt des médias traditionnels."
+      },
+      "correct": "D",
+      "explanation": "L’auteur explique qu’un quotidien papier ne peut plus rivaliser avec la rapidité des médias numériques et qu’il risque d’apparaître comme « le journal de la veille ». Il met donc en doute l’intérêt actuel des médias traditionnels, plutôt que la fiabilité d’internet, la surabondance d’information ou la médiocrité de la presse écrite.",
+      "justificationQuotes": [
+        "Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal.",
+        "Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.",
+        "Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà."
+      ],
+      "source": {
+        "questionId": 20784,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35f8cd3a2147040b2c74637ac7bf8529086e377e337518debbbc41d514153d49.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Un vingt-sixième album de Françoise Hardy. La pluie sans parapluie est forcément un événement. On sait que le public qui achète encore des disques passe volontairement à la caisse, pour montrer sa fidélité, ou simplement son envie de vibrer avec cette voix unique et si familière avec laquelle elle semble d’ailleurs plus en confiance que jamais. Elle module, appuie, interprète, joue avec souplesse de son phrasé, alors que les aficionados se contenteraient juste de ce grain unique et révéré. C’est un album pour ceux qui ont le temps, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. Il faut se retrancher pour en saisir la saveur et la goûter. Un disque comme autrefois, avec un son soigné et de l’émotion. Mais surtout une élégance comme on n’en fait plus !",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p class=\"mb-2\" style=\"text-align: justify;\">Un vingt-sixième album de Françoise Hardy. La pluie sans parapluie est forcément un événement. On sait que le public qui achète encore des disques passe volontairement à la caisse, pour montrer sa fidélité, ou simplement son envie de vibrer avec cette voix unique et si familière avec laquelle elle semble d’ailleurs plus en confiance que jamais. Elle module, appuie, interprète, joue avec souplesse de son phrasé, alors que les aficionados se contenteraient juste de ce grain unique et révéré. C’est un album pour ceux qui ont le temps, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle. Il faut se retrancher pour en saisir la saveur et la goûter. Un disque comme autrefois, avec un son soigné et de l’émotion. Mais surtout une élégance comme on n’en fait plus&nbsp;!</p>\n</div>",
+      "images": [
+        "media/serie-02/q36.png"
+      ],
+      "question": "Selon le journaliste, quel type de public pourrait s’intéresser au dernier album de F. Hardy ?",
+      "options": {
+        "A": "Les acheteurs opposés au téléchargement illégal",
+        "B": "Les amateurs de subtilité et de raffinement musical",
+        "C": "Les admirateurs inconditionnels de l’interprète",
+        "D": "Les curieux en mal de musique expérimentale"
+      },
+      "correct": "B",
+      "explanation": "Le journaliste décrit un album « pour ceux qui ont le temps », avec « un son soigné », « de l’émotion » et surtout « une élégance comme on n’en fait plus ». Cela correspond à un public sensible à la subtilité et au raffinement musical. L’option C est trop restrictive, car le texte ne vise pas seulement les admirateurs inconditionnels.",
+      "justificationQuotes": [
+        "C’est un album pour ceux qui ont le temps, qui ne consomment pas la musique en tant qu’application sonore de la vie actuelle.",
+        "Il faut se retrancher pour en saisir la saveur et la goûter.",
+        "Un disque comme autrefois, avec un son soigné et de l’émotion.",
+        "Mais surtout une élégance comme on n’en fait plus !"
+      ],
+      "source": {
+        "questionId": 20785,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3b5f7e9dbe5fc80deb32ebc4c4a6e9bff206b6e3f32ffced6c7e56243abdf583.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celle que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec l’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant la théorie de l’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.",
+      "textHtml": "<p class=\"text-left mb-2\" style=\"text-align: justify;\">Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l’indicible. Le modèle est celle que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir tant l’accusation portée était peu amène. Avec l’autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant la théorie de l’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.</p>",
+      "images": [
+        "media/serie-02/q37.png"
+      ],
+      "question": "À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?",
+      "options": {
+        "A": "À s’acquitter d’un engagement moral",
+        "B": "À s’affranchir d’une histoire ancienne",
+        "C": "À se défaire d’un sentiment de culpabilité",
+        "D": "À se justifier d’une action peu glorieuse"
+      },
+      "correct": "B",
+      "explanation": "Le texte précise que la collection demande « à des auteurs de se libérer d’un vieux [...] ». Annie Ernaux y participe en écrivant à sa sœur morte, dans une démarche de vérité sur un passé familial caché. Cela correspond à l’idée de s’affranchir d’une histoire ancienne.",
+      "justificationQuotes": [
+        "Rejetant la théorie de l’autofiction, l’écrivain se dit fascinée par la réalité, partant à la recherche d’une vérité sur une mort que ses parents lui ont toujours cachée.",
+        "En demandant à des auteurs de se libérer d’un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié."
+      ],
+      "source": {
+        "questionId": 20786,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cea6714572012c7733651eb850c77cfcdbcb23988aae2597e7f36e5605a5fc5d.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Les méfiances à l’égard de la gratuité des transports collectifs demeurent fortes. Sans surprise, l’Union des transports publics affiche son hostilité. Trop onéreuse, ne facilitant pas le report de la voiture vers les transports collectifs, menaçant la qualité de service, la gratuité pour tous ne répondrait pas aux objectifs de développement d’un réseau de transport.\nSelon l’UTP, la gratuité est une « fausse bonne idée » qui « induit des déplacements inutiles, encourage l’étalement urbain et prive de ressources le système de transport au moment où la clientèle augmente et où les recettes fiscales des collectivités diminuent ». Elle lui préfère le système de tarification spéciale pour les jeunes, les sans-emplois ou les familles nombreuses.",
+      "textHtml": "<div class=\"space-y-2 text-left\">\n  <p style=\"text-align: justify;\">Les méfiances à l’égard de la gratuité des transports collectifs demeurent fortes. Sans surprise, l’Union des transports publics affiche son hostilité. Trop onéreuse, ne facilitant pas le report de la voiture vers les transports collectifs, menaçant la qualité de service, la gratuité pour tous ne répondrait pas aux objectifs de développement d’un réseau de transport.</p>\n  <p style=\"text-align: justify;\">Selon l’UTP, la gratuité est une « fausse bonne idée » qui « induit des déplacements inutiles, encourage l’étalement urbain et prive de ressources le système de transport au moment où la clientèle augmente et où les recettes fiscales des collectivités diminuent ». Elle lui préfère le système de tarification spéciale pour les jeunes, les sans-emplois ou les familles nombreuses.</p>\n</div>",
+      "images": [
+        "media/serie-02/q38.png"
+      ],
+      "question": "Pourquoi la gratuité des transports publics est-elle critiquée ?",
+      "options": {
+        "A": "Ce choix creuse les inégalités sociales",
+        "B": "Ce projet omet des questions de sécurité",
+        "C": "Cette démarche déresponsabilise les usagers",
+        "D": "Cette initiative coûte beaucoup trop cher"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit explicitement que l’UTP juge la gratuité « trop onéreuse ». C’est donc parce qu’elle coûte trop cher qu’elle est critiquée. Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [
+        "Trop onéreuse, ne facilitant pas le report de la voiture vers les transports collectifs, menaçant la qualité de service, la gratuité pour tous ne répondrait pas aux objectifs de développement d’un réseau de transport."
+      ],
+      "source": {
+        "questionId": 20787,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1f21664e3abd1421d0c486c16d414ecdac478e4219ddce57c63902425ad7d92f.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Depuis l’adolescence, je fréquente assidûment les dictionnaires.\nChaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages. Je possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture : par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on brasse la notice d’un produit pharmaceutique destiné à soigner ceci ou cela et de self-service de la pensée.",
+      "textHtml": "<p class=\"font-bold underline mb-3\">Depuis l’adolescence, je fréquente assidûment les dictionnaires.</p>\n<p class=\"mb-2\" style=\"text-align: justify;\">Chaque fois que je bute sur un mot, que je suis dans le flou culturel,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ils m’apportent la réponse et ouvrent de nouveaux horizons à ma&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">curiosité en me renvoyant souvent à d’autres ouvrages. Je possède&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">une centaine et chacun est une bibliothèque à lui seul. Tous sont&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">autant de béquilles de ma culture : par exemple, quand vous cherchez&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">un dictionnaire pour se renseigner sur une question précise comme&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">on brasse la notice d’un produit pharmaceutique destiné à soigner&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ceci ou cela et de self-service de la pensée.</span></p>",
+      "images": [
+        "media/serie-02/q39.png"
+      ],
+      "question": "Pourquoi Jean-Claude aime-t-il les dictionnaires ?",
+      "options": {
+        "A": "Pour découvrir de nouvelles références",
+        "B": "Pour posséder une bibliothèque fournie",
+        "C": "Pour s’évader vers des horizons lointains",
+        "D": "Pour trouver des remèdes à ses maux"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les dictionnaires « apportent la réponse » et « ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages ». Cela correspond à l’idée de découvrir de nouvelles références. Les autres options déforment le sens du texte.",
+      "justificationQuotes": [
+        "Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages."
+      ],
+      "source": {
+        "questionId": 20788,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f19316c2e231bb1d99ea44f8d0a22a295bddf86b983b06ac5a8c3fcece1625fe.png"
+      }
+    }
+  ]
+}

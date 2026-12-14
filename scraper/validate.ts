@@ -61,7 +61,11 @@ for (const f of files) {
     if (!q.text?.trim() && !q.images?.length) err(id, `${where} sans texte ni image`);
     else if (!q.text?.trim()) warn(id, `${where} sans texte (image seulement)`);
     if (/^\$[0-9a-f]+$/i.test(q.text ?? '') || /^\$[0-9a-f]+$/i.test(q.question ?? '')) err(id, `${where} référence RSC non résolue`);
-    if (!q.question?.trim()) err(id, `${where} sans énoncé de question`);
+    if (!q.question?.trim()) {
+      if (q.images?.length) warn(id, `${where} énoncé seulement dans l’image`);
+      else err(id, `${where} sans énoncé de question ni image`);
+    }
+    if (/<img[^>]+src="https?:/i.test(q.textHtml ?? '')) warn(id, `${where} image intégrée distante (lancer npm run images)`);
     for (const L of LETTERS) if (!q.options?.[L]?.trim()) err(id, `${where} option ${L} vide`);
     if (Object.keys(q.options ?? {}).length !== 4) err(id, `${where} ${Object.keys(q.options ?? {}).length} options`);
     if (!LETTERS.includes(q.correct)) err(id, `${where} bonne réponse invalide : ${q.correct}`);

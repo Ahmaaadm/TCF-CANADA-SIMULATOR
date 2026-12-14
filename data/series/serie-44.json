@@ -1,0 +1,870 @@
+{
+  "id": "serie-44",
+  "number": 44,
+  "title": "Série 44",
+  "sourceSlug": "comprehension-ecrite-test-44",
+  "sourceSeriesId": 743,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:41:18.225Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Pourquoi est-ce que Laura écrit ?",
+      "options": {
+        "A": "Pour proposer une promenade en bateau",
+        "B": "Pour raconter son séjour en Bretagne",
+        "C": "Pour répondre à son cousin Benjamin",
+        "D": "Pour réserver une place dans un camping"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25003,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6b458ce9db10808d777d1c39d3b2c002f6796fbf4cac38fab1b7f92355805e8b.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’est-ce que les parents doivent donner aux enfants ?",
+      "options": {
+        "A": "Quelque chose à boire",
+        "B": "Quelque chose à manger",
+        "C": "Quelque chose pour la pluie",
+        "D": "Quelque chose pour le soleil"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25004,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c8faea566683be141c071582c3fe77afde2393e39c527122c2ac94f8119d5d2b.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Combien coûte la formule avec boisson ?",
+      "options": {
+        "A": "9 euros",
+        "B": "12,50 euros",
+        "C": "16 euros",
+        "D": "20 euros"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25005,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c6321876702016c791ebafd9cbb2df21cd231cb249f11dc9cfb6cf256498ab7f.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’est-ce que ce site Internet propose ?",
+      "options": {
+        "A": "Des adresses d’artisans",
+        "B": "Des idées de décoration",
+        "C": "Des leçons de bricolage",
+        "D": "Des modèles de meubles"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25006,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d5ac9b27375950ac4aa3d07577d0022a61296297c6d95b8b7dbdf8acc356a6c1.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
+      "options": {
+        "A": "Découvrir la nourriture locale",
+        "B": "Gagner un repas traditionnel",
+        "C": "Prendre un cours de cuisine",
+        "D": "Visiter une ferme française"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25007,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cf66ff589739265299cad8b95c1e27550cc3737bdbd32501e60410ad958bbad7.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que demande Cannelle à son amie ?",
+      "options": {
+        "A": "D’écrire aux invités",
+        "B": "D’organiser la fête",
+        "C": "De garder des enfants",
+        "D": "De préparer des danses"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25008,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7e9ebd010cda51c48d689c2ff4f9231b9ff822ff1e7a45fb2635dd0b5df638c3.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
+      "options": {
+        "A": "Pour changer un horaire",
+        "B": "Pour organiser une fête",
+        "C": "Pour présenter des élèves",
+        "D": "Pour proposer une sortie"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25009,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/637b7d7e2d0c100ee52921c5b9d60e2c4730ecfc9540914dc2750ec37cc1a2e7.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que doit faire madame Chanmont ?",
+      "options": {
+        "A": "Écrire un message",
+        "B": "Prendre un billet d’avion",
+        "C": "Réserver un hôtel",
+        "D": "S’inscrire à un jeu"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25010,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fc92e74aea58a8bbc8f0a7c133174d553343cf2653015615bf890158cee6d30a.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Pourquoi cette ville est-elle particulière ?",
+      "options": {
+        "A": "C’est la destination préférée des touristes français",
+        "B": "De plus en plus de jeunes souhaitent s’y installer",
+        "C": "Elle réunit les caractéristiques de deux continents",
+        "D": "On y entend des langues du monde entier"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25011,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3e4c564b3c82a6c439ec36124f44575b193b99cface80cd5f0e1aa4349b29c27.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De donner des cours",
+        "B": "De garder des enfants",
+        "C": "De rencontrer des voisins",
+        "D": "De suivre des formations"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25012,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7e0761cd6ecff7befe8c132aedea923b7707667403fc54dccf1f63b564c7014e.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "À quoi sert cette application ?",
+      "options": {
+        "A": "À acheter sur Internet",
+        "B": "À choisir ses produits",
+        "C": "À noter les magasins",
+        "D": "À trouver des recettes"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25013,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8a3e96db174b7ef3587863f57218ca8bc1a1be14641f3d2372e203cf1f3554ad.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’est-ce qu’on fête ?",
+      "options": {
+        "A": "L’anniversaire d’un magasin",
+        "B": "L’augmentation des ventes",
+        "C": "L’ouverture d’un commerce",
+        "D": "Le début des soldes d’été"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25014,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a7122cfd6a284b2149cbfdf8641363ed96a20d95fd3d8cfd3b67c239fe3c7d4c.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est l’objectif de cet article ?",
+      "options": {
+        "A": "Annoncer la sortie d’un roman",
+        "B": "Défendre les petits commerces",
+        "C": "Donner la parole à des enfants",
+        "D": "Faire connaitre la ville de Quimper"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25015,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bac943ba8c923918831ae15f5944dba9c9692585d78177a6be491d826cd03b57.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que propose cette émission ?",
+      "options": {
+        "A": "Une familiarisation avec les codes socio-professionnels français",
+        "B": "Une formation à de nouvelles méthodes technico-commerciales",
+        "C": "Une préparation pour travailler dans une entreprise à l’étranger",
+        "D": "Une présentation des emplois dans des sociétés internationales"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25016,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e345ce6602defa0d2571438a416946950671da6756c5b77a7df748bcb4ddefd3.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est l’objet de ce courrier ?",
+      "options": {
+        "A": "Demander des informations sur des produits",
+        "B": "Passer une commande de produits",
+        "C": "Présenter de nouveaux produits",
+        "D": "Proposer une dégustation de produits"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25017,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5af7e85f03523f028be2baba5211b1139a8cf4437d9658de6685b5fa3dbbcd0e.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’est-ce que les donateurs peuvent espérer ?",
+      "options": {
+        "A": "Un rendez-vous avec le sportif",
+        "B": "Une place offerte pour les JO",
+        "C": "Une séance de badminton",
+        "D": "Une victoire de Brice Leverdez"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25018,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b05e1a503f53b37bb8af8f96de6cd0f395d9975d56d14c26f25a82212c2d3d6d.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est le conseil de cet organisateur avant de participer au marathon ?",
+      "options": {
+        "A": "Avoir comme seul objectif de terminer l’épreuve",
+        "B": "Pratiquer la course à pied plusieurs fois par semaine",
+        "C": "Prendre régulièrement des médicaments anti-douleur",
+        "D": "Se donner de longues périodes de récupération"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25019,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ecbae218b96cb8830197c2473a5c988982416af0e6f0a3a7334752abac52c225.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que peut-on acheter au marché des saveurs ?",
+      "options": {
+        "A": "Des objets d’art",
+        "B": "Des spécialités locales",
+        "C": "Des produits écologiques",
+        "D": "Des marchandises exotiques"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25020,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0686b4edc05649bc0b8e0c4117f5eccb6292e7bfd87aef96375fbac4153e2e02.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quelle est la conclusion de cette étude ?",
+      "options": {
+        "A": "L’anxiété en avion diminue la sensation de faim",
+        "B": "La qualité de la nourriture se détériore en altitude",
+        "C": "Le bruit altère le sens du goût des passagers",
+        "D": "Les plats proposés en vol manquent de saveur"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25021,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/54c01e42fe2f4539b30b9186ffd5e225390e82777076cb02e0de806bf73c0746.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est le but de cette expérience ?",
+      "options": {
+        "A": "Apprendre à gérer une entrevue importante avec un banquier",
+        "B": "Déterminer le lien, positif ou non, que les gens ont avec l’argent",
+        "C": "Identifier les conditions et facteurs d’addiction aux jeux de hasard",
+        "D": "Montrer l’importance de la chimie dans les rapports humains"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25022,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e90e17bcbdc0a634893baa5d9f5d3f7cb17d2b413df9ebdd6cb856346631fc47.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est l’objet de la lettre de monsieur Cellier ?",
+      "options": {
+        "A": "Le remboursement de son article",
+        "B": "L’échange de son téléphone",
+        "C": "L’envoi de son téléphone par la poste",
+        "D": "Une réclamation sur son achat"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25023,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7445990c9e963ffd86be51edb74bdb5359314066771f6e001fdf91c88d56a49b.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quelle idée défend le voyageur John Muir ?",
+      "options": {
+        "A": "Il faut interdire les zones préservées à l’homme",
+        "B": "Le besoin d’environnement naturel est fondamental",
+        "C": "On profite mieux d’un voyage sans personne à ses côtés",
+        "D": "Pour sauver la planète, l’écologie est l’unique recours"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25024,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6e467690bd32190ef9682205517a3d6623290b0467df1ea7bfbc9bb2db37506d.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "D’après l’article, à quoi les internautes sont-ils encouragés ?",
+      "options": {
+        "A": "À aider à la rénovation en travaillant au château",
+        "B": "À entrer en contact avec les occupants du château",
+        "C": "À financer les travaux au château par un don",
+        "D": "À visiter le château, ses jardins et expositions"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25025,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7f954b8433e5f217cdc7859613e8c861ff18e74d550645874890781d7eb64c18.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Selon cet article, quel type d’action faudrait-il poursuivre ?",
+      "options": {
+        "A": "De nouvelles pratiques de vente",
+        "B": "Des comportements d’achat différents",
+        "C": "Des habitudes alimentaires saines",
+        "D": "Des modes de recyclage innovants"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25026,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7eeac5014de1e2e38c70c1ffbfa05c364ba2e855cb67d11dae18ba89b365d2aa.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel objectif de la loi est souligné par l’ex-ministre ?",
+      "options": {
+        "A": "Défendre les petits distributeurs",
+        "B": "Donner de l’autonomie aux éditeurs",
+        "C": "Faire baisser les prix de vente",
+        "D": "Promouvoir la littérature moderne"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25027,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bb6798e7b14e8dc2e105bac047dd7215be17eb8de9502c42fc27f0e6140c7a76.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quelle position l’auteur adopte-t-il par rapport aux cyclistes ?",
+      "options": {
+        "A": "Il désapprouve leur attitude désinvolte",
+        "B": "Il milite pour faciliter leur circulation dans le centre-ville",
+        "C": "Il regrette l’insuffisance de voies qui leur sont réservées",
+        "D": "Il salue l’augmentation de leur nombre"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25028,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7a134364c4ffc6ba3a2c8a959a86f8d09ef75464a03fb5aa233a83eb9b3c3c7c.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "D’après l’article, qu’est-ce qui caractérise les aventures policières du commissaire Maigret ?",
+      "options": {
+        "A": "Il intimide les suspects avec son revolver",
+        "B": "Il parcourt le monde pour ses enquêtes",
+        "C": "Il s’associe à d’autres détectives célèbres",
+        "D": "Il se glisse dans la peau des meurtriers"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25029,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8bbdc5ca3582eb35b3dbd607e2684db2274337ab90a32d8694383fbf6947cc5e.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que met en avant cet article sur Benjamin ?",
+      "options": {
+        "A": "La qualité gustative de ses plats",
+        "B": "La réussite de son insertion professionnelle",
+        "C": "Le combat pour faire reconnaître son handicap",
+        "D": "Le prestige de son travail actuel"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25030,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d7bf825f9b49021322663f90fdb48d61e39bdc770faf8aeca0bd48f531ebfab3.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que peut-on faire grâce à ce site Internet ?",
+      "options": {
+        "A": "Échanger des produits rares sur le marché",
+        "B": "Emprunter des articles de la vie quotidienne",
+        "C": "Faire venir des professionnels chez soi",
+        "D": "Obtenir les bonnes adresses de son quartier"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25031,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1a8516e11493d562800d4e72fec10188fae14fa7d7ee236916522c9bd7bac095.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est l’objectif de l’ASPAS ?",
+      "options": {
+        "A": "Ouvrir de nouveaux circuits de randonnée",
+        "B": "Préserver des espaces de toute exploitation",
+        "C": "Promouvoir le développement d’une agriculture de type bio",
+        "D": "Réinsérer des animaux d’élevage dans leur milieu d’origine"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25032,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/247dc970f682d8988bc52d21049d7ce38461c676805617dcf3091c0404e2e89d.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’apprend-on sur les musées de la ville du Mans ?",
+      "options": {
+        "A": "Il y aura une baisse des tarifs d’entrée",
+        "B": "Les bâtiments vont être en travaux",
+        "C": "On pourra voir des œuvres inédites",
+        "D": "Un nouveau site va ouvrir ses portes"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25033,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ed55418ee7768409f80564fe91b9525cf92728b7066f56eb19d00b73298657eb.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Selon le journaliste, quelle est l’origine du néo-nomadisme ?",
+      "options": {
+        "A": "L’attirance pour les espaces naturels",
+        "B": "L’insécurité des zones urbaines",
+        "C": "La précarité du monde professionnel",
+        "D": "Le désir de vivre en communauté"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25034,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/42300ac0cd186f706a4205e94a962668e88820fe18615b7cec4029510d0f19c0.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "En quoi ce nouveau système d’évaluation peut-il être déstabilisant ?",
+      "options": {
+        "A": "Il est imposé sans explications aux enseignants",
+        "B": "Il manque de finesse dans l’analyse des résultats",
+        "C": "Il propose des questions inadaptées aux enfants",
+        "D": "Il remet en question des traditions profondément ancrées"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25035,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7476107ddbae0d7d468e5c1197163e86379ab3a373a345430e4829cef359374e.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’apprend-on sur les microagressions ?",
+      "options": {
+        "A": "Ce sont des blessures corporelles superficielles",
+        "B": "Elles sont commises par des groupes minoritaires",
+        "C": "Les autorités universitaires s’en préoccupent peu",
+        "D": "Lutter contre elles peut nuire à certaines libertés"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25036,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/93cf7d6d359e15b960eb354be2be9fb2b975063ae536fd308be4daf477e9d960.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Selon l’intervenant, qu’est-ce qui caractérise le discours écologique actuel ?",
+      "options": {
+        "A": "Il apaise les tensions de la société",
+        "B": "Il insiste sur le point de vue matériel",
+        "C": "Il propose des programmes utopiques",
+        "D": "Il traite des problèmes liés aux sols"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25037,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c252bc60ed9fa746e97eab13cc40cc16df4b772a1dce564ec161e37ca5e8d075.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Quel est le parti pris de ces journalistes ?",
+      "options": {
+        "A": "Être au plus près de l’actualité",
+        "B": "Présenter des histoires positives",
+        "C": "Proposer des anecdotes amusantes",
+        "D": "Recenser les dérives de la société"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25038,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9e7be8b4098e47cfbb261635fe834ce3d16d08fcd521e477c319d8794dc8d794.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que pense Éliane Viennot de l’écriture inclusive ?",
+      "options": {
+        "A": "Elle favorise l’évolution des mentalités",
+        "B": "Elle incarne une première historique",
+        "C": "Elle permet de moderniser le lexique",
+        "D": "Elle reflète les clivages de la société"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25039,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/765561f477511fe2e262b7685720ab51de29c874f207f188ca50ee07115e36ad.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Que cherchent à faire ces scientifiques ?",
+      "options": {
+        "A": "À établir un lien entre robotique et individualisme",
+        "B": "À évaluer l’action des robots dans la lutte contre la solitude",
+        "C": "À repérer les dérives issues de la robotique dans le quotidien",
+        "D": "À vérifier l’empathie ressentie envers les robots"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25040,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/77361260b257ce5f4d02b50a109c3eae9b3e13c2cbc8b15a7e31a918a5eea60d.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "Qu’apprend-on sur les accidents du travail ?",
+      "options": {
+        "A": "Ils ont une influence très préoccupante sur l’économie",
+        "B": "Ils se produisent dans les entreprises industrielles",
+        "C": "Ils sont remplacés par des pathologies professionnelles",
+        "D": "Ils sont source de traumatismes musculaires graves"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25041,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/803f3b80c802b97ea84b0fc648a4d322144886dae40dbc739db562c775e2898a.png"
+      }
+    }
+  ]
+}

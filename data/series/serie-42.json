@@ -1,0 +1,954 @@
+{
+  "id": "serie-42",
+  "number": 42,
+  "title": "Série 42",
+  "sourceSlug": "comprehension-ecrite-test-50",
+  "sourceSeriesId": 732,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:41:06.052Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Bonjour madame Medina,\nSauf erreur, nous n’avons pas reçu le certificat médical et la photocopie de votre carte d’identité pour compléter votre dossier d’inscription au club de judo.\nMerci de nous les envoyer rapidement, par courrier ou par mail.\nLa secrétaire",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-4\">Bonjour madame Medina,</p>\n  <p class=\"mb-4\">Sauf erreur, nous n’avons pas reçu le certificat médical et la photocopie de votre carte d’identité pour compléter votre dossier d’inscription au club de judo.</p>\n  <p class=\"mb-4\">Merci de nous les envoyer rapidement, par courrier ou par mail.</p>\n  <p>La secrétaire</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que madame Medina doit faire ?",
+      "options": {
+        "A": "Appeler la secrétaire",
+        "B": "Consulter un médecin",
+        "C": "Envoyer des documents",
+        "D": "Payer les cours de judo"
+      },
+      "correct": "C",
+      "explanation": "Le message indique que le club n’a pas reçu le certificat médical ni la photocopie de la carte d’identité, et demande à madame Medina de les envoyer rapidement par courrier ou par mail. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Merci de nous les envoyer rapidement, par courrier ou par mail."
+      ],
+      "source": {
+        "questionId": 24691,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9928173d8f5a7c6ec856d7fb627e0fa5c1380d24cf2757e9b74372270cb0744e.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut tout le monde !\nMon téléphone est cassé depuis ce matin. J’ai commandé un nouveau portable, mais je dois attendre une semaine avant de le recevoir ! Vous pouvez m’écrire ici en attendant ☺\nNaïla",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-semibold mb-4\">Salut tout le monde !</p><p class=\"mb-4\">Mon téléphone est cassé depuis ce matin. J’ai commandé un nouveau portable, mais je dois attendre une semaine avant de le recevoir ! Vous pouvez m’écrire ici en attendant ☺</p><p>Naïla</p></div>",
+      "images": [],
+      "question": "Pourquoi est-ce que Naïla a écrit ce message ?",
+      "options": {
+        "A": "Annuler un rendez-vous",
+        "B": "Demander des nouvelles",
+        "C": "Expliquer un problème",
+        "D": "Proposer des services"
+      },
+      "correct": "C",
+      "explanation": "Naïla explique que son téléphone est cassé, qu’elle a commandé un nouveau portable et qu’on peut lui écrire ici en attendant. Elle écrit donc pour expliquer un problème.",
+      "justificationQuotes": [
+        "Mon téléphone est cassé depuis ce matin.",
+        "J’ai commandé un nouveau portable, mais je dois attendre une semaine avant de le recevoir !"
+      ],
+      "source": {
+        "questionId": 24692,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/66c55335c475b46eb2d8ed88cc172e471b33e70dceded2a1263141c1e1d4a207.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut Julie,\nUn bonjour amical des belles plages de Corse où Anne et moi passons d’excellentes vacances ! Nous pensons à toi qui travailles pendant que nous sommes au soleil ! J’espère que tout va bien au bureau.\nÀ bientôt.\nTom",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-6\">Salut Julie,</p>\n  <p class=\"mb-6\">Un bonjour amical des belles plages de Corse où Anne et moi passons d’excellentes vacances ! Nous pensons à toi qui travailles pendant que nous sommes au soleil ! J’espère que tout va bien au bureau.</p>\n  <p class=\"mb-6\">À bientôt.</p>\n  <p>Tom</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que Tom écrit à Julie ?",
+      "options": {
+        "A": "Il est au soleil tout seul",
+        "B": "Il profite des vacances",
+        "C": "Il travaille durant l’été",
+        "D": "Il visite une belle ville"
+      },
+      "correct": "B",
+      "explanation": "Tom écrit qu’il passe d’excellentes vacances en Corse avec Anne, sur de belles plages et au soleil. Cela correspond à l’idée qu’il profite des vacances.",
+      "justificationQuotes": [
+        "Un bonjour amical des belles plages de Corse où Anne et moi passons d’excellentes vacances !"
+      ],
+      "source": {
+        "questionId": 24693,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f5c925aa437a875fd86994678351705ace1b7209426921182f6de4133630c4df.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Grenoble est la première ville d’Europe qui a interdit la publicité dans ses rues. La mairie a deux projets pour la remplacer : planter des arbres ou laisser des lieux d’expression libre, pour des informations culturelles par exemple.",
+      "textHtml": "<p class=\"font-normal text-left\">Grenoble est la première ville d’Europe qui a interdit la publicité dans ses rues. La mairie a deux projets pour la remplacer : planter des arbres ou laisser des lieux d’expression libre, pour des informations culturelles par exemple.</p>",
+      "images": [],
+      "question": "Qu’est-ce que la mairie de Grenoble veut faire ?",
+      "options": {
+        "A": "Arrêter de couper les arbres",
+        "B": "Changer l’apparence de la ville",
+        "C": "Inviter des artistes européens",
+        "D": "Ouvrir un musée de la publicité"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la mairie veut remplacer la publicité dans les rues par des arbres ou des espaces d’expression libre. Cela signifie qu’elle veut modifier l’aspect de la ville. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "La mairie a deux projets pour la remplacer : planter des arbres ou laisser des lieux d’expression libre, pour des informations culturelles par exemple."
+      ],
+      "source": {
+        "questionId": 24694,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2bdefdc9fe5d752c7f55b2e92c5f7832a5a8d08d566950ea47538d953fcc3fa2.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Vous voulez apprendre le français et vous amuser ?\nL’association « Le français en action » enseigne la langue de façon différente. Vous jouerez au théâtre comme de vrais acteurs et vous ferez très vite des progrès !",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">Vous voulez apprendre le français et vous amuser ?</p>\n  <p>L’association « Le français en action » enseigne la langue de façon différente. Vous jouerez au théâtre comme de vrais acteurs et vous ferez très vite des progrès !</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette association propose ?",
+      "options": {
+        "A": "Faire des jeux de société",
+        "B": "Prendre un cours de langue",
+        "C": "Rencontrer des comédiens",
+        "D": "Voir une pièce de théâtre"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’association « enseigne la langue » et permet d’apprendre le français autrement, grâce au théâtre. Elle propose donc de prendre un cours de langue.",
+      "justificationQuotes": [
+        "L’association « Le français en action » enseigne la langue de façon différente."
+      ],
+      "source": {
+        "questionId": 24695,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e367ab687a897a3f6001c7d549da71d229a4c57167287869bed762062e42c2b5.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Sophie,\nViens me chercher au stade à 16 h, après mon match de foot. J’ai fini mes devoirs, on peut aller au cinéma.\nMarc",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\">Sophie,</p>\n  <p class=\"mb-4\">Viens me chercher au stade à 16 h, après mon match de foot. J’ai fini mes devoirs, on peut aller au cinéma.</p>\n  <p>Marc</p>\n</div>",
+      "images": [],
+      "question": "Que fait Marc jusqu’à 16 h ?",
+      "options": {
+        "A": "Il achète un livre",
+        "B": "Il apprend ses leçons",
+        "C": "Il fait du sport.",
+        "D": "Il regarde un film"
+      },
+      "correct": "C",
+      "explanation": "Marc écrit : « Viens me chercher au stade à 16 h, après mon match de foot ». Donc, jusqu’à 16 h, il joue au football, c’est-à-dire qu’il fait du sport.",
+      "justificationQuotes": [
+        "Viens me chercher au stade à 16 h, après mon match de foot."
+      ],
+      "source": {
+        "questionId": 24696,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8c8817afd54bd14fc1fc352a661a79cce0cf75861c49671d7c3907677168dd40.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Félicitations !\nC’est bientôt votre anniversaire !\nVenez vite retirer votre surprise dans notre boutique.\nÀ très bientôt !\nVotre coiffeur Michel",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-bold\">Félicitations !</p>\n  <p class=\"font-bold\">C’est bientôt votre anniversaire !</p>\n  <p>Venez vite retirer votre surprise dans notre boutique.</p>\n  <p>À très bientôt !</p>\n  <p>Votre coiffeur Michel</p>\n</div>",
+      "images": [],
+      "question": "Que fait Michel dans cette carte ?",
+      "options": {
+        "A": "Il donne un conseil",
+        "B": "Il indique une fermeture",
+        "C": "Il invite à un dîner",
+        "D": "Il promet un cadeau"
+      },
+      "correct": "D",
+      "explanation": "Michel écrit : « Venez vite retirer votre surprise dans notre boutique » pour l’anniversaire. Il annonce donc une surprise/cadeau à venir, et non un conseil, une fermeture ou une invitation à dîner.",
+      "justificationQuotes": [
+        "Venez vite retirer votre surprise dans notre boutique."
+      ],
+      "source": {
+        "questionId": 24697,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f2d9398149983987db34908509b5199e0434f76f35efe4efd0fcf30fdbdfd24d.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame Charnet,\nJe vous prie de bien vouloir vous présenter\naux lieu, date et heure indiqués ci-dessous.\nMerci de vous munir de cette convocation et\nd’une pièce d’identité qui vous seront\ndemandées au début de l’épreuve.\nLycée Balzac,\n5, boulevard Heurteloup,\n37 000 Tours.\nCertificat de langue française,\nSalle 301,\nlundi 25 mai à 8 h 30.\nDurée 1 h 30.\nMme Soubrov\nRecteur de l’Académie Orléans-Tours.",
+      "textHtml": "<div class=\"text-left\"><p class=\"mb-2\">Madame Charnet,</p><p class=\"mb-2\">Je vous prie de bien vouloir vous présenter<br>aux lieu, date et heure indiqués ci-dessous.</p><p class=\"mb-2\">Merci de vous munir de cette convocation et<br>d’une pièce d’identité qui vous seront<br>demandées au début de l’épreuve.</p><p class=\"font-bold mb-1\">Lycée Balzac,</p><p class=\"font-bold mb-1\">5, boulevard Heurteloup,</p><p class=\"font-bold mb-2\">37 000 Tours.</p><p class=\"underline mb-1\">Certificat de langue française,</p><p class=\"mb-1\">Salle 301,</p><p class=\"mb-1\">lundi 25 mai à 8 h 30.</p><p class=\"mb-2\">Durée 1 h 30.</p><p class=\"mb-1\">Mme Soubrov</p><p>Recteur de l’Académie Orléans-Tours.</p></div>",
+      "images": [],
+      "question": "Pourquoi madame Charnet est-elle convoquée ?",
+      "options": {
+        "A": "Pour passer un examen",
+        "B": "Pour prendre son diplôme",
+        "C": "Pour surveiller des candidats",
+        "D": "Pour s’inscrire à des cours"
+      },
+      "correct": "A",
+      "explanation": "Madame Charnet est convoquée pour le « Certificat de langue française », avec une salle, une date, une heure et une durée d’épreuve. Elle doit aussi apporter sa convocation et une pièce d’identité « au début de l’épreuve ». Il s’agit donc de passer un examen.",
+      "justificationQuotes": [
+        "Merci de vous munir de cette convocation et d’une pièce d’identité qui vous seront demandées au début de l’épreuve."
+      ],
+      "source": {
+        "questionId": 24698,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6c548790289a928915cdfb56cdf1c82a16c3407f77a50b0356f020bffd54c481.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau message\nDe : René Duroc\nÀ : Louise Armand\nObjet : M. Lambera\nMessage : Salut Louise !\nJ’ai bien reçu ton mot. Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.\nCordialement\nRené Duroc",
+      "textHtml": "<div class=\"mb-4\"><p class=\"font-bold mb-4\">Nouveau message</p><p class=\"mb-3\">De : René Duroc</p><p class=\"mb-3\">À : Louise Armand</p><p class=\"mb-3\">Objet : M. Lambera</p><p class=\"mb-3\">Message : Salut Louise !</p><p class=\"mb-3\">J’ai bien reçu ton mot. Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur. On en reparlera à midi à la cantine.</p><p class=\"mb-3\">Cordialement</p><p>René Duroc</p></div>",
+      "images": [],
+      "question": "Pourquoi est-ce que René Duroc écrit à Louise ?",
+      "options": {
+        "A": "Il accepte de l’aider",
+        "B": "Il cherche une information",
+        "C": "Il l’invite à déjeuner",
+        "D": "Il organise un entretien"
+      },
+      "correct": "A",
+      "explanation": "René écrit qu’« on pourra vérifier ensemble le dossier de M. Lambera », donc il accepte d’aider Louise. Le passage sur la cantine indique seulement qu’ils en reparleront à midi, pas une invitation à déjeuner.",
+      "justificationQuotes": [
+        "Pas de problème, on pourra vérifier ensemble le dossier de M. Lambera avant ton rendez-vous avec le directeur."
+      ],
+      "source": {
+        "questionId": 24699,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f26a524944c693a17fa9ae4ab71b91a1bcfc97deb17052209dc2bc6999b77889.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau Message\nÀ : belveau@mail.fr\nMonsieur Belveau,\nVous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain.\nPouvez-vous passer samedi après-midi à mon bureau pour rendre votre clé et signer un document ?\nCordialement,\nMarc Drevet\nAgent Immobilier",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p class=\"font-bold\">Nouveau Message</p><p>À : belveau@mail.fr</p><p>Monsieur Belveau,</p><p>Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain.</p><p>Pouvez-vous passer samedi après-midi à mon bureau pour rendre votre clé et signer un document ?</p><p>Cordialement,</p><p>Marc Drevet</p><p>Agent Immobilier</p></div>",
+      "images": [],
+      "question": "Pourquoi Monsieur Belveau reçoit-il ce message ?",
+      "options": {
+        "A": "Il a un nouveau travail",
+        "B": "Il change d’adresse",
+        "C": "Il part en vacances",
+        "D": "Il s’inscrit à l’université"
+      },
+      "correct": "B",
+      "explanation": "Le message indique que Monsieur Belveau quitte l’appartement qu’il loue dans la résidence universitaire et qu’il doit rendre sa clé. Cela montre qu’il déménage, donc qu’il change d’adresse.",
+      "justificationQuotes": [
+        "Vous quittez l’appartement que vous louez dans notre résidence universitaire samedi prochain."
+      ],
+      "source": {
+        "questionId": 24700,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d56007db55e608ca70485e13713a8783ae2a90d8e475386b6998d92f03da10c1.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.",
+      "textHtml": "<p class=\"text-left font-normal\">La semaine dernière, les écoles de commerce ont organisé leur traditionnel rendez-vous « Avenir Jeunesse ». Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves. Ces derniers ont pu se renseigner sur les différents secteurs d’activité et déposer leur candidature pour les postes qui les intéressent. Des ateliers conseil étaient animés par des professionnels.</p>",
+      "images": [],
+      "question": "Quel était le but de l’événement « Avenir Jeunesse » ?",
+      "options": {
+        "A": "Accueillir les étudiants étrangers",
+        "B": "Faciliter la recherche d’emploi",
+        "C": "Préparer la rentrée universitaire",
+        "D": "Présenter de nouvelles formations"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’objectif était de « favoriser la rencontre entre les entreprises qui recrutent et les élèves », avec possibilité de se renseigner et de déposer sa candidature. Cela correspond à faciliter la recherche d’emploi.",
+      "justificationQuotes": [
+        "Comme tous les ans, son objectif a été de favoriser la rencontre entre les entreprises qui recrutent et les élèves."
+      ],
+      "source": {
+        "questionId": 24701,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/95a86741bd59ee02a4a52389215290ab7f78e89a754d6103cf5a25aaa08e6231.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ? Rejoignez l’orchestre des agents de la ville de Rouen !\nLes répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p>Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d’un instrument depuis plusieurs années ? Rejoignez l’orchestre des agents de la ville de Rouen&nbsp;!</p><p>Les répétitions reprennent en septembre (à la fin des congés d’été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.</p></div>",
+      "images": [],
+      "question": "Qu’est-ce qui est proposé aux agents de la mairie ?",
+      "options": {
+        "A": "D’assister à un concert à Rouen",
+        "B": "De devenir membre de l’orchestre municipal",
+        "C": "De suivre des cours de musique à la rentrée",
+        "D": "De visiter le conservatoire"
+      },
+      "correct": "B",
+      "explanation": "Le texte invite les agents de la mairie de Rouen qui sont musiciens à « rejoindre l’orchestre des agents de la ville de Rouen ». Il s’agit donc de devenir membre de l’orchestre, et non d’assister à un concert, de suivre des cours ou de visiter le conservatoire.",
+      "justificationQuotes": [
+        "Rejoignez l’orchestre des agents de la ville de Rouen !"
+      ],
+      "source": {
+        "questionId": 24702,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c382f5d11dd238373951b0937b22e58426f8828bfbb0f04a756ce38f5fc8f324.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton…), on lui donne une monnaie qu’il peut échanger contre de l’argent réel.",
+      "textHtml": "<p class=\"text-left font-normal\">Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton…), on lui donne une monnaie qu’il peut échanger contre de l’argent réel.</p>",
+      "images": [],
+      "question": "De quoi parle cet article ?",
+      "options": {
+        "A": "D’une banque pour les mineurs",
+        "B": "D’une idée nouvelle de recyclage",
+        "C": "Des enfants qui doivent travailler",
+        "D": "Du problème créé par les déchets"
+      },
+      "correct": "B",
+      "explanation": "Le texte présente le projet de José : une « banque écologique » où des enfants ramassent des déchets et reçoivent une monnaie échangeable contre de l’argent. Il s’agit donc d’une idée nouvelle de recyclage. A est trop général, C est faux, et D n’est pas le sujet principal.",
+      "justificationQuotes": [
+        "Il a imaginé une banque écologique dans son pays.",
+        "Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton…), on lui donne une monnaie qu’il peut échanger contre de l’argent réel."
+      ],
+      "source": {
+        "questionId": 24703,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c4d44e4ec98d2171326c2e0f37d894fbb8538b8f51555bc03b0658a2b17b2398.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Attention : la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux.\nLes réservations de livres sont possibles en ligne sur labiblio.fr\nVous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30.\nLes inscriptions ne seront pas possibles.\nLa direction",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-4\"><span class=\"font-bold\">Attention :</span> la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux.</p>\n  <p class=\"mb-4\">Les réservations de livres sont possibles en ligne sur labiblio.fr</p>\n  <p class=\"mb-4\">Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30.</p>\n  <p class=\"mb-4\">Les inscriptions ne seront pas possibles.</p>\n  <p>La direction</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qui est annoncé ?",
+      "options": {
+        "A": "De nouveaux horaires",
+        "B": "De nouveaux tarifs",
+        "C": "Un nouveau site Internet",
+        "D": "Une nouvelle adresse"
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce une fermeture l’après-midi pendant un mois et précise qu’on peut venir seulement entre 9 h et 12 h 30 : il s’agit donc de nouveaux horaires temporaires. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Attention : la bibliothèque sera fermée l’après-midi pour un mois pendant les travaux.",
+        "Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30."
+      ],
+      "source": {
+        "questionId": 24704,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/209e1afe4b5a302a9f8a6c991090fa81d482032e1495bfdc41dd491d8b3df165.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI\nLe Grand Culturo c’est l’échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique… Les échanges se font sans intermédiaire et sans argent. Un rendez-vous culturel ouvert à tous et entièrement gratuit.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">LA TROISIÈME ÉDITION DU GRAND CULTURO AURA LIEU LE PREMIER DIMANCHE DE MAI</p>\n  <p class=\"font-normal\">Le Grand Culturo c’est l’échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique… Les échanges se font sans intermédiaire et sans argent. Un rendez-vous culturel ouvert à tous et entièrement gratuit.</p>\n</div>",
+      "images": [],
+      "question": "Que peut-on faire à cet événement ?",
+      "options": {
+        "A": "Acheter des produits bon marché",
+        "B": "Admirer des collections rares",
+        "C": "Obtenir des articles variés",
+        "D": "Rencontrer des artisans d’art"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’au Grand Culturo, on peut échanger entre particuliers divers objets culturels et de loisirs, « sans intermédiaire et sans argent ». On peut donc obtenir des articles variés. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Le Grand Culturo c’est l’échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d’affiches, de tableaux ou d’instruments de musique…"
+      ],
+      "source": {
+        "questionId": 24705,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/47dbceccab06b5da3726d4ba385fbd2eb42447b4b082fb049a5e3eebe779d894.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant.\n« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, co-construire la ville avec les citoyens en s’inspirant des idées des riverains. »",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-normal text-left\">La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant.</p><p class=\"italic text-left\">« Faire autrement, explique l’adjoint en charge de l’urbanisme, c’est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, co-construire la ville avec les citoyens en s’inspirant des idées des riverains. »</p></div>",
+      "images": [],
+      "question": "Que propose la mairie de Paris au public ?",
+      "options": {
+        "A": "De développer des projets collectifs pour la ville",
+        "B": "De donner un avis sur les nouveaux bâtiments",
+        "C": "De participer à des débats sur l’environnement",
+        "D": "De visiter des expositions dans des lieux insolites"
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce « un concours mondial de créations urbaines innovantes », ouvert à tous, pour « imaginer le Paris de demain » et « co-construire la ville avec les citoyens ». Cela correspond à l’idée de développer des projets pour la ville. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ouvert à tous, professionnel ou citoyen, du moment qu’un architecte est associé au projet, le concours a pour objectif d’imaginer le Paris de demain en innovant."
+      ],
+      "source": {
+        "questionId": 24706,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/518e88bc7eda4115958db3a9d87711f34ca3b5ce04ee19f79d9ed7b4c4ee0c7a.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "DU 4 AU 26 JUIN\nvenez visiter\nLE SALON DE L’AGRICULTURE À\nSTRASBOURG\n• ▪ Ateliers pour les adultes, balades avec des animaux pour les enfants.\n• ▪ Stands de nourriture et boissons sur place.\n• ▪ Tarif spécial pour les groupes et enfants de moins de 12 ans.\nInformations sur\nsalon-agriculture-strasbourg.fr",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">DU 4 AU 26 JUIN</p>\n  <p class=\"mb-4\">venez visiter</p>\n  <p class=\"font-bold mb-4\">LE SALON DE L’AGRICULTURE À<br>STRASBOURG</p>\n  <ul class=\"mb-4\">\n    <li class=\"mb-3\">▪ Ateliers pour les adultes, balades avec des animaux pour les enfants.</li>\n    <li class=\"mb-3\">▪ Stands de nourriture et boissons sur place.</li>\n    <li>▪ Tarif spécial pour les groupes et enfants de moins de 12 ans.</li>\n  </ul>\n  <p class=\"font-bold\">Informations sur<br>salon-agriculture-strasbourg.fr</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De découvrir un parc d’animation",
+        "B": "De gagner un séjour en famille",
+        "C": "De se promener dans une ferme",
+        "D": "De visiter une grande exposition"
+      },
+      "correct": "D",
+      "explanation": "L’annonce invite à visiter « le salon de l’agriculture à Strasbourg ». Un salon est une grande exposition. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "venez visiter"
+      ],
+      "source": {
+        "questionId": 24707,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f70521d6ff37b5eada1e3d29586ea9737ba9a2889019fd678cc1bdea37b4546f.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Mme Aline Vaquet\nGérante du service locations\nAgence Immo Paris\nTél. : 01 48 55 21 36\nChers locataires,\nComme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire pour l’année à venir. Ce document nous permettra de mettre à jour votre dossier.\nSi toutefois vous nous l’avez déjà adressée, merci de ne pas tenir compte de ce courrier.\nVous remerciant par avance, nous vous prions d’accepter nos sincères salutations.\nAline Vaquet",
+      "textHtml": "<div class=\"mb-4\">\n  <p class=\"mb-2\">Mme Aline Vaquet</p>\n  <p class=\"mb-2\">Gérante du service locations</p>\n  <p class=\"mb-2\">Agence Immo Paris</p>\n  <p class=\"mb-4\">Tél. : 01 48 55 21 36</p>\n\n  <p class=\"mb-2\">Chers locataires,</p>\n\n  <p class=\"mb-2\">Comme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire pour l’année à venir. Ce document nous permettra de mettre à jour votre dossier.</p>\n\n  <p class=\"mb-2\">Si toutefois vous nous l’avez déjà adressée, merci de ne pas tenir compte de ce courrier.</p>\n\n  <p class=\"mb-4\">Vous remerciant par avance, nous vous prions d’accepter nos sincères salutations.</p>\n\n  <p class=\"text-right italic\">Aline Vaquet</p>\n</div>",
+      "images": [],
+      "question": "Quel est l’objet de cette lettre ?",
+      "options": {
+        "A": "Communiquer une adresse",
+        "B": "Demander un justificatif",
+        "C": "Proposer une assurance",
+        "D": "Réclamer un paiement"
+      },
+      "correct": "B",
+      "explanation": "La lettre demande aux locataires d’envoyer leur nouvelle attestation d’assurance responsabilité civile locataire. Il s’agit donc de demander un justificatif.",
+      "justificationQuotes": [
+        "Comme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d’assurance responsabilité civile locataire pour l’année à venir."
+      ],
+      "source": {
+        "questionId": 24708,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/574a19705d85fe5b6853e889aa5e8e8174d6827b312414e35c756bfa26475101.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.",
+      "textHtml": "<p class=\"text-left font-normal\">La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.</p>",
+      "images": [],
+      "question": "Quel est le but des « villes apprenantes » ?",
+      "options": {
+        "A": "Créer des lieux d’échanges culturels",
+        "B": "Développer la formation continue",
+        "C": "Favoriser la mobilité professionnelle",
+        "D": "Standardiser les programmes scolaires"
+      },
+      "correct": "B",
+      "explanation": "Le texte précise que l’UNESCO aide des projets pour « une éducation de qualité tout au long de la vie », ce qui correspond à la formation continue. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie."
+      ],
+      "source": {
+        "questionId": 24709,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/30731de3f93e09856ecf2e51a6faa7939ff97dc271fbadce8308701f597b27c5.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "C’est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme.\n« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon.\nLe point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.",
+      "textHtml": "<div class=\"space-y-3\"><p>C’est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme.</p><p>« Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon.</p><p>Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.</p></div>",
+      "images": [],
+      "question": "Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?",
+      "options": {
+        "A": "L’adaptation de l’offre culinaire à la mode actuelle",
+        "B": "La baisse de la qualité des établissements",
+        "C": "La disparition graduelle de la cuisine traditionnelle",
+        "D": "L’hostilité des critiques spécialisés locaux"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique qu’à Lyon, de plus en plus de restaurants proposent désormais des plats végétariens originaux et de qualité, ce qui montre une adaptation de l’offre culinaire à une nouvelle tendance. Les autres options ne sont pas mentionnées ou contredisent le texte.",
+      "justificationQuotes": [
+        "Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux."
+      ],
+      "source": {
+        "questionId": 24710,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b8c3f68919f976e16398f884670a30631e4884fb8f79303955a823bf23c872a1.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Paris, le 13 mars\nMadame, Monsieur,\nCe courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.\nAinsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.\nDans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.\nAndré Cellier",
+      "textHtml": "<p class=\"mb-4 text-right\">Paris, le 13 mars</p><p class=\"mb-4\">Madame, Monsieur,</p><p class=\"mb-4\">Ce courrier fait suite à mon achat d’un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre car j’ai finalement décidé d’acheter un appareil avec messagerie intégrée.</p><p class=\"mb-4\">Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.</p><p class=\"mb-4\">Dans l’attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.</p><p class=\"text-right italic\">André Cellier</p>",
+      "images": [],
+      "question": "Quel est l’objet de la lettre de monsieur Cellier ?",
+      "options": {
+        "A": "Le remboursement de son article",
+        "B": "L’échange de son téléphone",
+        "C": "L’envoi de son téléphone par la poste",
+        "D": "Une réclamation sur son achat"
+      },
+      "correct": "A",
+      "explanation": "Monsieur Cellier explique qu’il souhaite rendre le téléphone et demande qu’on lui restitue la somme de 80 euros. L’objet de la lettre est donc le remboursement de son article.",
+      "justificationQuotes": [
+        "Ainsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque."
+      ],
+      "source": {
+        "questionId": 24711,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c680a0f215c34405f566e47b537504e6de97789061b42281c84e610740e72bb2.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "La majorité des enfants tissent des liens avec des enfants qui leur ressemblent le plus. Ces ressemblances sont celles qui distinguent et hiérarchisent le plus évidemment la cour de récréation. Être du même âge et avoir les mêmes caractères physiques apparaissent comme les deux principales conditions nécessaires à la formation des liens affectifs enfantins. Sans l’une d’elles, pas d’amitié et a fortiori pas de meilleure amitié possible. Elles constituent les premières modalités à partir desquelles les enfants peuvent ensuite élire et sélectionner leurs copains ou « amis préférés » selon différents critères d’évaluation et de jugements.",
+      "textHtml": "<p class=\"text-left font-normal\">La majorité des enfants tissent des liens avec des enfants qui leur ressemblent le plus. Ces ressemblances sont celles qui distinguent et hiérarchisent le plus évidemment la cour de récréation. Être du même âge et avoir les mêmes caractères physiques apparaissent comme les deux principales conditions nécessaires à la formation des liens affectifs enfantins. Sans l’une d’elles, pas d’amitié et a fortiori pas de meilleure amitié possible. Elles constituent les premières modalités à partir desquelles les enfants peuvent ensuite élire et sélectionner leurs copains ou « amis préférés » selon différents critères d’évaluation et de jugements.</p>",
+      "images": [],
+      "question": "Qu’explique ce texte sur les liens d’amitié entre enfants ?",
+      "options": {
+        "A": "Ils évoluent rapidement à l’école",
+        "B": "Ils naissent de traits communs",
+        "C": "Ils renforcent l’estime de soi",
+        "D": "Ils sont difficiles à faire perdurer"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que les enfants se lient surtout avec ceux qui leur ressemblent, notamment par l’âge et les caractères physiques. Les liens d’amitié naissent donc de traits communs. La bonne réponse est B.",
+      "justificationQuotes": [
+        "La majorité des enfants tissent des liens avec des enfants qui leur ressemblent le plus."
+      ],
+      "source": {
+        "questionId": 24712,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4b8c563743f58b94fc73dfe6c9bfc9bac6a42fa4d2228b8a25f69919d7d852f3.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "L’échec est inhérent à l’aventure humaine. Ceux qui prétendent n’avoir jamais trébuché sont souvent des arrogants auxquels il manque une épreuve du réel et une certaine humanité. Or, avoir été confrontés à l’échec peut nous rendre plus combatifs ou plus sages. Elle peut être une occasion de mieux entendre notre désir profond, de nous rendre disponibles pour de nouvelles voies, plus libres de nous tromper et de progresser. Il y a une corrélation entre les échecs dont on a su tirer les leçons et la réussite à long terme, sociale et humaine. Lorsque l’on a connu des épreuves, on apprécie mieux son bonheur.",
+      "textHtml": "<p class=\"text-left font-normal\">L’échec est inhérent à l’aventure humaine. Ceux qui prétendent n’avoir jamais trébuché sont souvent des arrogants auxquels il manque une épreuve du réel et une certaine humanité. Or, avoir été confrontés à l’échec peut nous rendre plus combatifs ou plus sages. Elle peut être une occasion de mieux entendre notre désir profond, de nous rendre disponibles pour de nouvelles voies, plus libres de nous tromper et de progresser. Il y a une corrélation entre les échecs dont on a su tirer les leçons et la réussite à long terme, sociale et humaine. Lorsque l’on a connu des épreuves, on apprécie mieux son bonheur.</p>",
+      "images": [],
+      "question": "Comment l’échec est-il analysé par l’auteur ?",
+      "options": {
+        "A": "Il développe l’amertume",
+        "B": "Il enrichit l’expérience",
+        "C": "Il freine l’esprit d’initiative",
+        "D": "Il renforce l’indulgence"
+      },
+      "correct": "B",
+      "explanation": "L’auteur présente l’échec comme une expérience formatrice : il peut nous rendre « plus combatifs ou plus sages », aider à entendre notre désir profond, ouvrir de nouvelles voies et favoriser la réussite à long terme. Cela correspond à l’idée qu’il enrichit l’expérience.",
+      "justificationQuotes": [
+        "Or, avoir été confrontés à l’échec peut nous rendre plus combatifs ou plus sages.",
+        "Elle peut être une occasion de mieux entendre notre désir profond, de nous rendre disponibles pour de nouvelles voies, plus libres de nous tromper et de progresser."
+      ],
+      "source": {
+        "questionId": 24713,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b44cb5511b1e35b832b6631b97c8daf448e69b4dc941b0683eb46cee96a5944b.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.",
+      "textHtml": "<p class=\"text-left font-normal\">Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l’école maternelle Rochechouart à Paris s’asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l’issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu’étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d’où l’intérêt de commencer dès le plus jeune âge.</p>",
+      "images": [],
+      "question": "Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?",
+      "options": {
+        "A": "Ils allègent la tâche du personnel de cantine",
+        "B": "Ils attendent le repas avec impatience",
+        "C": "Ils servent d’exemple aux élèves plus âgés",
+        "D": "Ils incitent leur entourage à les imiter"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les enfants deviennent des « ambassadeurs du tri » et que les parents peuvent se faire rappeler à l’ordre à la maison s’ils ne trient pas leurs déchets. Cela montre qu’ils incitent leur entourage à faire pareil.",
+      "justificationQuotes": [
+        "Ils deviennent ainsi des ambassadeurs du tri.",
+        "Les parents risquent désormais de se faire rappeler à l’ordre s’ils ne trient pas leurs déchets à la maison."
+      ],
+      "source": {
+        "questionId": 24714,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/705d9aab88bb4acbbd9a3592bff1de45f50c1830c55473ab09666ac5469459ca.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel. Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali. Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.",
+      "textHtml": "<div class=\"mb-4\">\n  \n  <p class=\"text-left\">La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie. Tour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel. Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali. Entre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.</p>\n</div>",
+      "images": [],
+      "question": "Sur quoi repose le travail photographique de Malick Sidibé ?",
+      "options": {
+        "A": "Un engagement politique",
+        "B": "Une contemplation abstraite",
+        "C": "Une mise en valeur de l’autre",
+        "D": "Une technique de retouche"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que Malick Sidibé a « le talent pour mettre en lumière le meilleur de chacun » et qu’il avait pour « règle d’or d’embellir ses modèles ». Son travail repose donc sur la valorisation de l’autre.",
+      "justificationQuotes": [
+        "Mali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité."
+      ],
+      "source": {
+        "questionId": 24715,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/00a2b1db5467ee2684fc3b9fc800df1b799ed80d0c05fd1dce5aa94ba5677616.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Les musées deviennent des marques.\nAujourd’hui, on va au musée pour boire un café ou acheter un cadeau. Cette mue vers ce que certains critiques d’art nomment « le musée hypermoderne » date de la fin des années 80.\nMusées et galeries d’art sont désormais sommés de répondre aux attentes variées d’un public hétérogène tout en leur offrant quelque chose d’unique. Pour Nick Prior, sociologue de la culture à l’université d’Édimbourg, « les conservateurs et directeurs de musée les plus innovants sont ceux qui créent différents niveaux d’expérience esthétique.\nIls ont anticipé la tendance vers l’hypermodernité de la culture contemporaine, à savoir l’omniprésence de l’art visuel, le développement massif de l’éducation supérieure et la globalisation du marché de l’art ».",
+      "textHtml": "<div class=\"mb-4  p-6\"><p class=\"mb-2\">Les musées deviennent des marques.</p><p class=\"mb-2\">Aujourd’hui, on va au musée pour boire un café ou acheter un cadeau. Cette mue vers ce que certains critiques d’art nomment « le musée hypermoderne » date de la fin des années 80.</p><p class=\"mb-2\">Musées et galeries d’art sont désormais sommés de répondre aux attentes variées d’un public hétérogène tout en leur offrant quelque chose d’unique. Pour Nick Prior, sociologue de la culture à l’université d’Édimbourg, « les conservateurs et directeurs de musée les plus innovants sont ceux qui créent différents niveaux d’expérience esthétique.</p><p>Ils ont anticipé la tendance vers l’hypermodernité de la culture contemporaine, à savoir l’omniprésence de l’art visuel, le développement massif de l’éducation supérieure et la globalisation du marché de l’art ».</p></div>",
+      "images": [],
+      "question": "Vers quelle évolution tendent les musées et les galeries d’art ?",
+      "options": {
+        "A": "La multiplication des visites virtuelles",
+        "B": "Le développement de la coopération scientifique",
+        "C": "Le renforcement des partenariats avec le privé",
+        "D": "L’élargissement des champs d’activité"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les musées ne servent plus seulement à voir des œuvres : on y va aussi pour boire un café, acheter un cadeau et vivre différents niveaux d’expérience. Cela montre un élargissement de leurs fonctions et activités. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Aujourd’hui, on va au musée pour boire un café ou acheter un cadeau."
+      ],
+      "source": {
+        "questionId": 24716,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3fe8b22481e409c09c261d18868caec5e14fad297dfc8407d97870581e6eb2da.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique cette confiance totale accordée au médecin. Cet abandon du patient à son médecin ou à l’hôpital exige donc en retour une éthique et un professionnalisme sans faille de l’univers médical qui doit notamment se protéger du marketing très agressif des fabricants du matériel.\nD’après Le Soir",
+      "textHtml": "<div class=\"space-y-3\"><p class=\"text-left\">Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s’agit d’une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique cette confiance totale accordée au médecin. Cet abandon du patient à son médecin ou à l’hôpital exige donc en retour une éthique et un professionnalisme sans faille de l’univers médical qui doit notamment se protéger du marketing très agressif des fabricants du matériel.</p><p class=\"text-right mt-4\">D’après <span class=\"italic\">Le Soir</span></p></div>",
+      "images": [],
+      "question": "Que souligne l’article au sujet des prothèses ?",
+      "options": {
+        "A": "Le coût des dispositifs pose un problème d’éthique",
+        "B": "Le respect de la déontologie médicale est primordial",
+        "C": "Les fabricants d’implants doivent signer une charte",
+        "D": "Les patients ont le devoir de s’informer davantage"
+      },
+      "correct": "B",
+      "explanation": "Le texte insiste sur la confiance totale du patient envers le médecin et sur la nécessité, en retour, d’« une éthique et un professionnalisme sans faille » de la part du monde médical. Cela correspond à l’idée que le respect de la déontologie médicale est essentiel.",
+      "justificationQuotes": [
+        "Cet abandon du patient à son médecin ou à l’hôpital exige donc en retour une éthique et un professionnalisme sans faille de l’univers médical qui doit notamment se protéger du marketing très agressif des fabricants du matériel."
+      ],
+      "source": {
+        "questionId": 24717,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/25ebf4edb72c897774dda8177754d29dac8bc7831ed675cee5c21d118acf224f.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville.\nCette solution favorise la mixité des usages. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ville-dortoir et décidée à préserver l’identité artistique de la ville, la municipalité entend soutenir l’installation de ces activités en rez-de-chaussée.",
+      "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-4\">La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville.</p><p>Cette solution favorise la mixité des usages. En effet, la construction de logements est plus rentable que celle de locaux commerciaux ou artistiques, ce qui incite les promoteurs à ne construire que ce type de biens. Refusant de créer une ville-dortoir et décidée à préserver l’identité artistique de la ville, la municipalité entend soutenir l’installation de ces activités en rez-de-chaussée.</p></div>",
+      "images": [],
+      "question": "Quel est l’objectif de la politique urbaine de Montreuil ?",
+      "options": {
+        "A": "Développer la mixité sociale dans les quartiers",
+        "B": "Diversifier les activités en centre-ville",
+        "C": "Encourager la croissance du secteur immobilier",
+        "D": "Stabiliser le nombre de logements"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que Montreuil impose des règles pour favoriser l’installation de commerces et d’ateliers d’artistes en centre-ville, afin d’éviter une ville-dortoir et de préserver une mixité des usages. L’objectif est donc de diversifier les activités en centre-ville.",
+      "justificationQuotes": [
+        "La ville de Montreuil impose de nouvelles règles aux projets immobiliers du centre-ville pour promouvoir l’installation de commerces et d’ateliers d’artistes sur les axes centraux de la ville.",
+        "Cette solution favorise la mixité des usages."
+      ],
+      "source": {
+        "questionId": 24718,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f2015adced1d7b4f0859411a37e2bfaf6f5b96a869c6f0ad8f6b60a938c76c47.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession. Mais l’origine de l’élève en médecine a peu changé : 40 % de ces étudiants ont des parents cadres supérieurs ou exerçant une profession libérale – contre 30 % à l’université. Des chiffres stables qui en font une des formations les plus clivées socialement, derrière les classes préparatoires aux grandes écoles.\nD’après lemonde.fr",
+      "textHtml": "<p class=\"text-left mb-4\">Minoritaires au sein des filières scientifiques universitaires et dans les écoles d’ingénieurs, les filles sont de plus en plus nombreuses à suivre des études de médecine. Elles représentent désormais près de 70 % des inscrits en première année. Attirance pour le secteur sanitaire et social, plus grande motivation et maturité sont des raisons invoquées pour expliquer cette forte féminisation de la profession. Mais l’origine de l’élève en médecine a peu changé : 40 % de ces étudiants ont des parents cadres supérieurs ou exerçant une profession libérale – contre 30 % à l’université. Des chiffres stables qui en font une des formations les plus clivées socialement, derrière les classes préparatoires aux grandes écoles.</p><p class=\"text-right\">D’après <span class=\"italic\">lemonde.fr</span></p>",
+      "images": [],
+      "question": "Que constate le journaliste à propos des études de médecine ?",
+      "options": {
+        "A": "Elles ont moins de succès que les cursus scientifiques",
+        "B": "Elles représentent inégalement les milieux sociaux",
+        "C": "Elles séduisent des étudiants aux profils variés",
+        "D": "Elles sont source de discrimination envers les femmes"
+      },
+      "correct": "B",
+      "explanation": "Le texte souligne que les études de médecine sont « une des formations les plus clivées socialement », avec une forte surreprésentation d’étudiants issus de milieux favorisés. Cela correspond à l’idée qu’elles représentent inégalement les milieux sociaux.",
+      "justificationQuotes": [
+        "Des chiffres stables qui en font une des formations les plus clivées socialement, derrière les classes préparatoires aux grandes écoles."
+      ],
+      "source": {
+        "questionId": 24719,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ad5afff7c3178759db917970e2b333dc41bb801dccd50d43f65a5563b65c63d2.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n’existe pas d’autre solution. Notre enquête montre le contraire : l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.\nD’après Libération.fr",
+      "textHtml": "<div class=\"text-left\"><p class=\"mb-2\">Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n’existe pas d’autre solution. Notre enquête montre le contraire : l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C’est la voie de la sagesse autant que de la modernité.</p><p class=\"text-right\">D’après <span class=\"italic\">Libération.fr</span></p></div>",
+      "images": [],
+      "question": "Que défend le journaliste ?",
+      "options": {
+        "A": "L’accès universel à des aliments bon marché",
+        "B": "L’innovation des procédés de production",
+        "C": "Le développement du commerce équitable",
+        "D": "Le partage d’expériences traditionnelles"
+      },
+      "correct": "B",
+      "explanation": "Le journaliste défend une « alliance de la technologie et de l’écologie » fondée sur des « techniques inédites » pour remplacer les substances chimiques nocives. Cela correspond à l’innovation des procédés de production.",
+      "justificationQuotes": [
+        "Notre enquête montre le contraire : l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous."
+      ],
+      "source": {
+        "questionId": 24720,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a210af572be0c4a168610883083f162853c9656a9938655e1839830248259f31.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "La dématérialisation de toutes les démarches administratives de santé est présentée comme allant de soi et n’ayant d’autre inconvénient que de générer un nouveau « handicap » chez les personnes âgées ou socialement démunies.\nPour moi, des ateliers au numérique sont utiles, mais il faudrait plutôt que l’accueil du public continue d’être assuré par des agents aux guichets ou par téléphone, afin que l’on obtienne des réponses à nos interrogations.\nJe remarque que le contact en chair et en os facilite grandement la résolution des problèmes. Il est de plus toujours plaisant de rencontrer ses semblables.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-normal text-left\">La dématérialisation de toutes les démarches administratives de santé est présentée comme allant de soi et n’ayant d’autre inconvénient que de générer un nouveau « handicap » chez les personnes âgées ou socialement démunies.</p><p class=\"font-normal text-left\">Pour moi, des ateliers au numérique sont utiles, mais il faudrait plutôt que l’accueil du public continue d’être assuré par des agents aux guichets ou par téléphone, afin que l’on obtienne des réponses à nos interrogations.</p><p class=\"font-normal text-left\">Je remarque que le contact en chair et en os facilite grandement la résolution des problèmes. Il est de plus toujours plaisant de rencontrer ses semblables.</p></div>",
+      "images": [],
+      "question": "Que constate l’auteur au sujet des démarches administratives dématérialisées ?",
+      "options": {
+        "A": "Elles doivent être complétées par un contact réel",
+        "B": "Elles permettent de simplifier les formalités des usagers",
+        "C": "Elles réduisent le temps de traitement des dossiers",
+        "D": "Elles vont être à l’origine de suppressions de postes"
+      },
+      "correct": "A",
+      "explanation": "L’auteur estime que la dématérialisation ne suffit pas seule : il souhaite que l’accueil du public reste assuré par des agents, au guichet ou par téléphone, car le contact humain facilite la résolution des problèmes. L’option A correspond donc au texte.",
+      "justificationQuotes": [
+        "Pour moi, des ateliers au numérique sont utiles, mais il faudrait plutôt que l’accueil du public continue d’être assuré par des agents aux guichets ou par téléphone, afin que l’on obtienne des réponses à nos interrogations.",
+        "Je remarque que le contact en chair et en os facilite grandement la résolution des problèmes."
+      ],
+      "source": {
+        "questionId": 24721,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/767ad0c05ade4e8579d494fc8413008c9e2e011cfbd8cccb379d9977ae0ef28a.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Mon souci a toujours été d’inciter mes étudiants à ne pas s’enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est se priver de liberté. En choisissant d’étudier une autre langue, on se donne une chance inouïe : tout d’un coup, on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte.",
+      "textHtml": "<p class=\"text-left font-normal\">Mon souci a toujours été d’inciter mes étudiants à ne pas s’enfermer dans une seule vision du monde. Parce que finalement chacun vit dans sa prison. C’est à la fin de mon livre : « Il faut parler deux langues au moins pour savoir qu’on en parle une, que c’est une langue que l’on parle ». J’ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre. Accepter de n’exister qu’avec une langue, qu’avec une culture, c’est se priver de liberté. En choisissant d’étudier une autre langue, on se donne une chance inouïe : tout d’un coup, on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte.</p>",
+      "images": [],
+      "question": "Qu’explique cette personne sur l’apprentissage d’une langue étrangère ?",
+      "options": {
+        "A": "Il favorise un enrichissement lexical",
+        "B": "Il incite à entreprendre des voyages",
+        "C": "Il met à jour un enfermement ignoré",
+        "D": "Il permet d’élargir son réseau social"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’apprendre une autre langue permet de prendre conscience de « cette prison dans laquelle on vivait sans forcément s’en rendre compte ». Cela correspond à l’idée de révéler un enfermement ignoré.",
+      "justificationQuotes": [
+        "En choisissant d’étudier une autre langue, on se donne une chance inouïe : tout d’un coup, on voit apparaître cette prison dans laquelle on vivait sans forcément s’en rendre compte."
+      ],
+      "source": {
+        "questionId": 24722,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ad814a5bcd07bdf91412498cd249558789bda354ff25af0c1a7d8b3e48473bb5.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "L’incubateur d’entreprises, c’est un réseau, une équipe, un calendrier et un hébergement qui permettent de lancer son projet et de créer son entreprise. Or dans ce secteur très inégalitaire, le constat est sans appel : il y a 50 % de femmes dans les conseils d’administration des grandes firmes. On retrouve… 5 % de femmes dans les incubateurs d’entreprises innovantes ! Cherchez l’erreur… Avec Pionnières, le taux est monté à 20 % dans la capitale. C’est pourquoi sa fondatrice revendique haut et fort la nécessité de faire bouger les lignes et briser le plafond de verre. Un des grands enjeux de l’accompagnement des femmes qui innovent est de stimuler leur ambition pour qu’elles aillent au devant des financeurs. Car le nerf de la guerre est là !",
+      "textHtml": "<p class=\"text-left\"><span class=\"font-bold\">L’incubateur d’entreprises,</span> c’est un réseau, une équipe, un calendrier et un hébergement qui permettent de lancer son projet et de créer son entreprise. Or dans ce secteur très inégalitaire, le constat est sans appel : il y a 50 % de femmes dans les conseils d’administration des grandes firmes. On retrouve… 5 % de femmes dans les incubateurs d’entreprises innovantes ! Cherchez l’erreur… Avec Pionnières, le taux est monté à 20 % dans la capitale. C’est pourquoi sa fondatrice revendique haut et fort la nécessité de faire bouger les lignes et briser le plafond de verre. Un des grands enjeux de l’accompagnement des femmes qui innovent est de stimuler leur ambition pour qu’elles aillent au devant des financeurs. Car le nerf de la guerre est là !</p>",
+      "images": [],
+      "question": "Quel est le but de l’association Pionnières ?",
+      "options": {
+        "A": "Aider les femmes au chômage à se réinsérer",
+        "B": "Atteindre l’égalité des salaires entre hommes et femmes",
+        "C": "Permettre à davantage de femmes d’entreprendre",
+        "D": "Promouvoir les femmes à des postes à responsabilité"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que Pionnières agit dans les incubateurs d’entreprises pour augmenter la présence des femmes, « faire bouger les lignes » et accompagner « les femmes qui innovent » afin qu’elles créent leur entreprise. L’option C correspond donc au but de l’association.",
+      "justificationQuotes": [
+        "Avec Pionnières, le taux est monté à 20 % dans la capitale.",
+        "Un des grands enjeux de l’accompagnement des femmes qui innovent est de stimuler leur ambition pour qu’elles aillent au devant des financeurs."
+      ],
+      "source": {
+        "questionId": 24723,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ab2d47e26c3f23ea3745a317d943e3de139a7ddf2346511cd257c70cbdadcd9b.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "La fabrication d’un véhicule électrique consomme deux fois plus d’énergie que celle d’un véhicule thermique à cause des métaux rares utilisés pour la batterie : pas très « vert » pour un véhicule présenté comme propre. Selon Florence Lefebvre-Joud, experte scientifique dans le domaine, des marges d’amélioration existent pour ces batteries même si le matériau miracle n’existe pas. Elle mentionne, entre autres, l’énorme diminution des quantités de métaux rares, comme le cobalt, dans certains alliages et les méthodes performantes de recyclage de batteries. Il faut encore que les modèles économiques de ces procédés se mettent en place.",
+      "textHtml": "<p class=\"text-left\">La fabrication d’un véhicule électrique consomme deux fois plus d’énergie que celle d’un véhicule thermique à cause des métaux rares utilisés pour la batterie : pas très « vert » pour un véhicule présenté comme propre. Selon Florence Lefebvre-Joud, experte scientifique dans le domaine, des marges d’amélioration existent pour ces batteries même si le matériau miracle n’existe pas. Elle mentionne, entre autres, l’énorme diminution des quantités de métaux rares, comme le cobalt, dans certains alliages et les méthodes performantes de recyclage de batteries. Il faut encore que les modèles économiques de ces procédés se mettent en place.</p>",
+      "images": [],
+      "question": "Qu’explique cet article à propos des batteries de voiture électrique ?",
+      "options": {
+        "A": "Elles ont un bilan écologique mitigé",
+        "B": "Elles ont un coût de production élevé",
+        "C": "Elles sont difficiles à recharger",
+        "D": "Elles sont impossibles à détruire"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que la fabrication des batteries consomme beaucoup d’énergie et utilise des métaux rares, ce qui rend leur caractère « vert » discutable, même s’il existe des améliorations possibles. Cela correspond à un bilan écologique mitigé.",
+      "justificationQuotes": [
+        "La fabrication d’un véhicule électrique consomme deux fois plus d’énergie que celle d’un véhicule thermique à cause des métaux rares utilisés pour la batterie : pas très « vert » pour un véhicule présenté comme propre."
+      ],
+      "source": {
+        "questionId": 24724,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f2306d77690a03a37517224ff42eb6703a04a2dbfd665c579e024c33e4032eb6.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Côté BD\nAdaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans. L’album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin sachant que plusieurs dénouements sont possibles.",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"font-bold text-left\">Côté BD</p><p class=\"text-left\">Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés à 50.000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans. L’album, déjà vendu à 130.000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin sachant que plusieurs dénouements sont possibles.</p></div>",
+      "images": [],
+      "question": "Quelle est la particularité de cette BD ?",
+      "options": {
+        "A": "Elle a été adaptée pour la télévision",
+        "B": "Elle s’inspire de la vie des jeunes",
+        "C": "La clé de l’énigme sera éditée plus tard",
+        "D": "L’auteur a imaginé différents scénarios"
+      },
+      "correct": "D",
+      "explanation": "La particularité indiquée dans le texte est que « plusieurs dénouements sont possibles ». Cela correspond à l’option D : l’auteur a imaginé différents scénarios. Les autres propositions ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "En effet, il faut découper les dernières pages du livre pour en connaître la fin sachant que plusieurs dénouements sont possibles."
+      ],
+      "source": {
+        "questionId": 24725,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f8a6650bdc88cd9478b118e8b3867259f58007cc7f4bc47e5316244e7f8184d7.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ? « C’étaient d’excellents forgerons qui savaient fabriquer des armes solides, explique Joseph Le Gall, archéologue. Mais ce n’était pas qu’un peuple de valeureux guerriers, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, pacifique par nature. S’ils sont cultivateurs, les Gaulois sont aussi habiles commerçants. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses. »\nQu’en est-il alors de cette réputation de bagarreurs que l’on leur prête facilement ? « Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, comme à toutes les époques. »",
+      "textHtml": "<div class=\"rounded-[2rem]  py-8\"><p class=\"text-left font-normal\">Les Gaulois étaient un peuple celte qui vivait sur le territoire aujourd’hui appelé France. Que sait-on d’eux ? <span class=\"italic\">« C’étaient d’excellents forgerons qui savaient fabriquer des armes solides,</span> explique Joseph Le Gall, archéologue. <span class=\"italic\">Mais ce n’était pas qu’un peuple de valeureux guerriers, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, pacifique par nature. S’ils sont cultivateurs, les Gaulois sont aussi habiles commerçants. Ils sont encore excellents artisans : les outils, poteries ou bijoux retrouvés lors de fouilles archéologiques révèlent un peuple qui aime les belles choses.</span> »</p><p class=\"mt-4 text-left font-normal\">Qu’en est-il alors de cette réputation de bagarreurs que l’on leur prête facilement ? <span class=\"italic\">« Il y a des conflits au temps des Gaulois, dit Joseph Le Gall, comme à toutes les époques. »</span></p></div>",
+      "images": [],
+      "question": "Que remet en cause cet article à propos des Gaulois ?",
+      "options": {
+        "A": "Leur capacité à négocier",
+        "B": "Leur esprit belliqueux",
+        "C": "Leur sens de l’esthétique",
+        "D": "Leur talent d’agriculteurs"
+      },
+      "correct": "B",
+      "explanation": "L’article remet en cause l’image des Gaulois comme simples « bagarreurs » ou guerriers. Il insiste au contraire sur le fait qu’ils étaient aussi paysans, commerçants et artisans. La bonne réponse est donc B : leur esprit belliqueux.",
+      "justificationQuotes": [
+        "Mais ce n’était pas qu’un peuple de valeureux guerriers, c’étaient des paysans qui pratiquaient l’élevage, cultivaient la terre : une activité humaine, pacifique par nature."
+      ],
+      "source": {
+        "questionId": 24726,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9907cddfa3227b612316dcd705b58ac6608a8a452cf7127bc82b1ef3a26cec84.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est tout le contraire. Fruit d’une pensée élaborée depuis la Renaissance, l’individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement.\nD’après scienceshumaines.com",
+      "textHtml": "<div class=\"text-left\"><p>L’individualisme a souvent mauvaise presse dans les discours actuels. On a tendance à lui imputer tous les maux de nos sociétés : égoïsme, compétition, exclusion, communautarisme, voire déliquescence morale… Erreur, explique le sociologue François de Singly dans un petit essai percutant. On assimile l’individualisme à ces réactions adolescentes du type « j’ai bien le droit de faire ce que je veux », alors qu’il est tout le contraire. Fruit d’une pensée élaborée depuis la Renaissance, l’individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement.</p><p class=\"mt-6 text-right\">D’après <span class=\"italic\">scienceshumaines.com</span></p></div>",
+      "images": [],
+      "question": "Qu’explique François de Singly à propos de l’individualisme ?",
+      "options": {
+        "A": "Il appartient à une réflexion philosophique",
+        "B": "Il fait souvent la une des journaux",
+        "C": "Il résulte des modes de vie contemporains",
+        "D": "Il véhicule des valeurs obsolètes"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que l’individualisme est « le fruit d’une pensée élaborée depuis la Renaissance » et « un projet de société ». Cela correspond à l’idée d’une réflexion philosophique. Les autres options ne sont pas appuyées par le texte.",
+      "justificationQuotes": [
+        "Fruit d’une pensée élaborée depuis la Renaissance, l’individualisme est un projet de société dans lequel chacun devrait trouver les meilleures conditions de son épanouissement."
+      ],
+      "source": {
+        "questionId": 24727,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/44d031ef50761f30c69990fb4c2f4188526ee04264052880c0c618ab63722635.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Des jours plus courts et les variations de l’intensité du rayonnement solaire peuvent déclencher un déséquilibre biochimique dans le cerveau : le Trouble affectif saisonnier (TAS) est un rendez-vous peu agréable qui attend de nombreuses personnes dès le début de la saison froide. Parmi les symptômes les plus fréquents, on retrouve la perte d’énergie et le manque d’initiative, la somnolence et l’insomnie, l’évitement des situations sociales et la diminution d’intérêt pour les passions habituelles. Pour le prévenir et essayer de le traiter, il existe des solutions pratiques et efficaces : vous pouvez tester la méditation, qui améliore la concentration, intensifier la consommation de fibres et de protéines, qui entretiennent une humeur égale, ou prendre des compléments et des vitamines, qui augmentent le taux de sérotonine.",
+      "textHtml": "<p class=\"text-left font-normal\">Des jours plus courts et les variations de l’intensité du rayonnement solaire peuvent déclencher un déséquilibre biochimique dans le cerveau : le Trouble affectif saisonnier (TAS) est un rendez-vous peu agréable qui attend de nombreuses personnes dès le début de la saison froide. Parmi les symptômes les plus fréquents, on retrouve la perte d’énergie et le manque d’initiative, la somnolence et l’insomnie, l’évitement des situations sociales et la diminution d’intérêt pour les passions habituelles. Pour le prévenir et essayer de le traiter, il existe des solutions pratiques et efficaces : vous pouvez tester la méditation, qui améliore la concentration, intensifier la consommation de fibres et de protéines, qui entretiennent une humeur égale, ou prendre des compléments et des vitamines, qui augmentent le taux de sérotonine.</p>",
+      "images": [],
+      "question": "Quelle est la cause profonde du trouble affectif saisonnier ?",
+      "options": {
+        "A": "L’individualisme croissant",
+        "B": "Le dérèglement climatique",
+        "C": "Le manque de luminosité",
+        "D": "Les carences alimentaires"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que « des jours plus courts et les variations de l’intensité du rayonnement solaire peuvent déclencher un déséquilibre biochimique dans le cerveau ». La cause profonde évoquée est donc le manque de lumière/luminosité. L’option C est la bonne.",
+      "justificationQuotes": [
+        "Des jours plus courts et les variations de l’intensité du rayonnement solaire peuvent déclencher un déséquilibre biochimique dans le cerveau : le Trouble affectif saisonnier (TAS) est un rendez-vous peu agréable qui attend de nombreuses personnes dès le début de la saison froide."
+      ],
+      "source": {
+        "questionId": 24728,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/90d188caab4ef6b9c8b992fbd3090e493083cfe0bae6e183488fab58d0af8fe5.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Le conseil suédois de la mode a annoncé ne plus vouloir cautionner les pratiques particulièrement polluantes de l’industrie textile et a donc décidé de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle. L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’encourager le développement de marques qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre des objectifs écologiques et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.",
+      "textHtml": "<p class=\"text-left font-normal\">Le conseil suédois de la mode a annoncé ne plus vouloir cautionner les pratiques particulièrement polluantes de l’industrie textile et a donc décidé de ne plus organiser de semaine de la mode cette année dans sa forme traditionnelle. L’industrie suédoise de la mode étant en pleine expansion, il lui semble crucial d’encourager le développement de marques qui façonneront respectueusement le monde de demain. Il s’agit de cette façon de s’adapter aux nouvelles demandes, d’atteindre des objectifs écologiques et d’instaurer de nouveaux modèles de développement durable au sein de cette industrie.</p>",
+      "images": [],
+      "question": "Qu’a décidé le conseil suédois de la mode ?",
+      "options": {
+        "A": "D’arrêter les présentations de collections",
+        "B": "De diminuer la production de vêtements",
+        "C": "De sensibiliser les jeunes consommateurs",
+        "D": "De soutenir les entreprises responsables"
+      },
+      "correct": "A",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24729,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/904bc9813df06cfa98c42fe7234cd9a0a98d419e9a1f7616a9c843cd08ed55eb.png"
+      }
+    }
+  ]
+}

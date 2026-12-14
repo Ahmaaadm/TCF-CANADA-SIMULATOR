@@ -1,0 +1,953 @@
+{
+  "id": "serie-31",
+  "number": 31,
+  "title": "Série 31",
+  "sourceSlug": "comprehension-ecrite-test-31",
+  "sourceSeriesId": 678,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:40:06.425Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Pour l'été, voici quelques gestes simples\ns'il fait très chaud:\n• - boire un litre et demi d'eau par jour;\n• - limiter les efforts physiques ;\n• - manger des fruits et des légumes ;\n• - garder sa maison au frais.",
+      "textHtml": "<div class=\"text-center space-y-6\"><p class=\"font-semibold italic\">Pour l'été, voici quelques gestes simples</p><p class=\"font-semibold italic\">s'il fait très chaud:</p><ul class=\"space-y-4\" style=\"list-style: none; padding-left: 0;\"><li>- boire un litre et demi d'eau par jour;</li><li>- limiter les efforts physiques&nbsp;;</li><li>- manger des fruits et des légumes&nbsp;;</li><li>- garder sa maison au frais.</li></ul></div>",
+      "images": [],
+      "question": "Quel est le but de cette annonce ?",
+      "options": {
+        "A": "Donner des conseils.",
+        "B": "Informer sur la météo.",
+        "C": "Présenter des activités.",
+        "D": "Proposer un menu."
+      },
+      "correct": "A",
+      "explanation": "L’annonce donne des recommandations à suivre en cas de forte chaleur : boire de l’eau, limiter les efforts, manger des fruits et légumes, garder la maison au frais. Son but est donc de donner des conseils.",
+      "justificationQuotes": [
+        "Pour l'été, voici quelques gestes simples",
+        "s'il fait très chaud:"
+      ],
+      "source": {
+        "questionId": 22583,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ac93444e6256ea4f9af754a43014def35297f72aa8ad8f1159535d19a5c31ab4.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Chers parents,\nLes inscriptions à l'école et au centre de loisirs pour la rentrée prochaine sont ouvertes. Remplissez le dossier sur le site de la ville ou retirez-le à la mairie et renvoyez-le avec toutes les informations avant le 17 mars.",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-bold italic text-left\">Chers parents,</p><p class=\"text-left\" style=\"text-align: justify;\">Les inscriptions à l'école et au centre de loisirs pour la rentrée prochaine sont ouvertes. Remplissez le dossier sur le site de la ville ou retirez-le à la mairie et renvoyez-le avec toutes les informations avant le 17 mars.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que les parents doivent faire ?",
+      "options": {
+        "A": "Compléter des documents.",
+        "B": "Demander un programme.",
+        "C": "Prendre un rendez-vous.",
+        "D": "Visiter un établissement."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « Remplissez le dossier [...] et renvoyez-le ». Les parents doivent donc compléter des documents. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Remplissez le dossier sur le site de la ville ou retirez-le à la mairie et renvoyez-le avec toutes les informations avant le 17 mars."
+      ],
+      "source": {
+        "questionId": 22584,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8c6da06ca12327c8f7557e48890a4153161c2be7283ec2d5125e972d399654d1.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "À Chamonix, à 10 minutes à pied des pistes de ski, grand 3 pièces de 65 m², tout équipé, confortable et calme. Proche de nombreux commerces et d'une garderie. 620 euros la semaine en été, 1050 euros en hiver.",
+      "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">À Chamonix, à 10 minutes à pied des&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pistes de ski, grand 3 pièces de 65 m²,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">tout équipé, confortable et calme.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Proche de nombreux commerces et&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">d'une garderie. 620 euros la semaine&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">en été, 1050 euros en hiver.</span></p>\n</div>",
+      "images": [],
+      "question": "Que doivent faire les parents ?",
+      "options": {
+        "A": "Des ateliers pour enfants.",
+        "B": "Du matériel de sport.",
+        "C": "Un emploi à la montagne.",
+        "D": "Une location de vacances."
+      },
+      "correct": "D",
+      "explanation": "Le texte est une annonce pour un appartement à Chamonix, loué à la semaine, proche des pistes, des commerces et d’une garderie. Des parents seraient donc intéressés par une location de vacances.",
+      "justificationQuotes": [
+        "620 euros la semaine en été, 1050 euros en hiver."
+      ],
+      "source": {
+        "questionId": 22585,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bcfdbfb58ba80e088756882d5b4a43d08be11318c4aaf841b4c061daf93e55ce.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "L'Association « Bon appétit !» vous propose de\nmieux manger. Elle vient chez vous avec des\nbons petits plats tous les jours de la semaine.\nTous nos menus sont préparés avec des\nlégumes de saison ! Choisissez votre menu sur\nnotre site : www.bonappetit.fr !",
+      "textHtml": "<div class=\"text-center space-y-8\"><p>L'Association «&nbsp;Bon appétit&nbsp;!» vous propose de</p><p>mieux manger. Elle vient chez vous avec des</p><p>bons petits plats tous les jours de la semaine.</p><p>Tous nos menus sont préparés avec des</p><p>légumes de saison&nbsp;! Choisissez votre menu sur</p><p>notre site&nbsp;: <span class=\"font-bold italic\"><span style=\"color:#0ea5e9;text-decoration:underline\">www.bonappetit.fr</span>&nbsp;!</span></p></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette association propose?",
+      "options": {
+        "A": "Des achats de produits frais.",
+        "B": "Des conseils pour maigrir.",
+        "C": "Des recettes de cuisine.",
+        "D": "Des repas livrés à domicile."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que l’association « vient chez vous avec des bons petits plats tous les jours de la semaine », donc elle propose des repas livrés à domicile. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Elle vient chez vous avec des bons petits plats tous les jours de la semaine."
+      ],
+      "source": {
+        "questionId": 22586,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e010f0087c51ee9699a50d01b4536dce5a1a0e988267d0f4d1a56de51d8f9a36.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Je t'écris du Canada. J'ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l'Espagne me manque beaucoup ! En juin, nous suivons ensemble une formation en Italie. Je t'appelle bientôt.\nBises,\nElsa",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Je t'écris du Canada. J'ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l'Espagne me manque beaucoup&nbsp;! En juin, nous suivons ensemble une formation en Italie. Je t'appelle bientôt.</p><p>Bises,</p><p class=\"font-bold\">Elsa</p></div>",
+      "images": [],
+      "question": "Quelle est la nationalité d'Elsa ?",
+      "options": {
+        "A": "Canadienne.",
+        "B": "Espagnole.",
+        "C": "Italienne",
+        "D": "Mexicaine."
+      },
+      "correct": "B",
+      "explanation": "Elsa écrit du Canada, donc elle n’est pas forcément canadienne. Elle dit qu’elle est contente de parler « ma langue » avec un étudiant mexicain et que « l’Espagne me manque beaucoup » : cela indique qu’elle est espagnole. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Je suis contente de parler ma langue avec lui, car l'Espagne me manque beaucoup !"
+      ],
+      "source": {
+        "questionId": 22587,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8c6b3c35f585358d17839a197b9ada3dae4c76444f25035ae457868594c65c80.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "De: cannelle@lilo.com\nÀ: Elke@mail.com\nSalut Elke,\nC'est bientôt la fête de nos 20 ans de mariage ! Beaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée? Quand ils seront couchés, nous pourrons danser tous ensemble !\nMerci, bisous.\nCannelle",
+      "textHtml": "<div class=\"space-y-6 text-left\"><div class=\"space-y-2\"><p><span class=\"font-bold\">De:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">cannelle@lilo.com</span></p><p><span class=\"font-bold\">À:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">Elke@mail.com</span></p></div><div class=\"space-y-4\"><p>Salut Elke,</p><p style=\"text-align: justify;\">C'est bientôt la fête de nos 20 ans de mariage&nbsp;! Beaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée? Quand ils seront couchés, nous pourrons danser tous ensemble&nbsp;!</p><p>Merci, bisous.</p><p class=\"font-bold\">Cannelle</p></div></div>",
+      "images": [],
+      "question": "Que demande Cannelle à son amie ?",
+      "options": {
+        "A": "D'écrire aux invités.",
+        "B": "D'organiser la fête.",
+        "C": "De garder des enfants.",
+        "D": "De préparer des danses."
+      },
+      "correct": "C",
+      "explanation": "Cannelle demande à Elke de « s'occuper » des enfants pendant la journée, puisque beaucoup d'invités viendront avec leurs enfants. L’option C correspond donc exactement au texte.",
+      "justificationQuotes": [
+        "Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée?"
+      ],
+      "source": {
+        "questionId": 22588,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6e060e2c82a67834112cc9edfd7889c8a4a19b3caa0cbff2eb7530411a63dbfe.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Bonjour,\nVotre colis vous attend dans votre magasin pendant sept jours. Allez à l'accueil où vous présenterez ce courriel. Si vous n'avez pas le temps de passer, vous pouvez demander un envoi à domicile sur www.envoyez-moi.com\nMerci pour votre confiance.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p>Bonjour,</p><p style=\"text-align: justify;\">Votre colis vous attend dans votre magasin pendant sept jours. Allez à l'accueil où vous présenterez ce courriel. Si vous n'avez pas le temps de passer, vous pouvez demander un envoi à domicile sur <span style=\"color:#0ea5e9;text-decoration:underline\">www.envoyez-moi.com</span></p><p class=\"font-bold\">Merci pour votre confiance.</p></div>",
+      "images": [],
+      "question": "Quelle information donne ce message?",
+      "options": {
+        "A": "La boutique est fermée.",
+        "B": "La commande est arrivée.",
+        "C": "La facture est disponible.",
+        "D": "La livraison est en retard."
+      },
+      "correct": "B",
+      "explanation": "Le message indique : « Votre colis vous attend dans votre magasin pendant sept jours ». Cela signifie que la commande est arrivée et peut être récupérée en magasin. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Votre colis vous attend dans votre magasin pendant sept jours."
+      ],
+      "source": {
+        "questionId": 22589,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5e1109aea12b198837c33f98a3da3d2d206377eee92d10b4c70641f80271a21e.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Lucie,\nJe t'écris de l'île d'Yeu où je passe une semaine formidable: plage, mer, soleil et surtout beaucoup de calme et de repos.\nJ'espère que tu vas bien, à bientôt.\nJe t'embrasse,\nAgathe.",
+      "textHtml": "<div class=\"space-y-8\"><p class=\"font-bold\">Salut Lucie,</p><div class=\"space-y-6 font-light\"><p style=\"text-align: justify;\">Je t'écris de l'île d'Yeu où je passe une semaine formidable: plage, mer, soleil et surtout beaucoup de calme et de repos.</p><p style=\"text-align: justify;\">J'espère que tu vas bien, à bientôt.</p></div><div class=\"flex justify-between items-end\"><p class=\"font-bold\">Je t'embrasse,</p><p class=\"font-light\">Agathe.</p></div></div>",
+      "images": [],
+      "question": "Pourquoi Agathe écrit-elle ?",
+      "options": {
+        "A": "Pour annoncer son déménagement.",
+        "B": "Pour donner de ses nouvelles.",
+        "C": "Pour inviter Lucie en vacances.",
+        "D": "Pour remercier son amie."
+      },
+      "correct": "B",
+      "explanation": "Agathe écrit à Lucie pour lui raconter où elle est et comment se passent ses vacances (« Je t'écris de l'île d'Yeu où je passe une semaine formidable »). Elle donne donc de ses nouvelles.",
+      "justificationQuotes": [
+        "Je t'écris de l'île d'Yeu où je passe une semaine formidable: plage, mer, soleil et surtout beaucoup de calme et de repos."
+      ],
+      "source": {
+        "questionId": 22590,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7c40f9c7533400c54ca4a807f208729bfaa025b0672bdbb00220be64f5dc4f9c.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Monsieur Giannorsi,\nNous vous informons que votre commande est arrivée à La Poste.\nVous pouvez venir la retirer du lundi au vendredi, de 8h à 18h. N'oubliez pas de prendre votre pièce d'identité.\nNous vous remercions pour votre commande chez Culture et Compagnie !",
+      "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-bold\">Monsieur Giannorsi,</p><p>Nous vous informons que votre commande est arrivée à La Poste.</p><p>Vous pouvez venir la retirer du lundi au vendredi, de 8h à 18h. N'oubliez pas de prendre votre pièce d'identité.</p><p>Nous vous remercions pour votre commande chez Culture et Compagnie&nbsp;!</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que M. Giannorsi doit faire ?",
+      "options": {
+        "A": "Aller chercher un colis.",
+        "B": "Échanger son achat.",
+        "C": "Envoyer une lettre.",
+        "D": "Réserver son article."
+      },
+      "correct": "A",
+      "explanation": "Le message informe M. Giannorsi que sa commande est arrivée à La Poste et qu’il peut venir la retirer. Il doit donc aller chercher un colis.",
+      "justificationQuotes": [
+        "Vous pouvez venir la retirer du lundi au vendredi, de 8h à 18h."
+      ],
+      "source": {
+        "questionId": 22591,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4a0e27dd5685d8ca83f1b69142f6fcdebf76f2a7c2916d7fb6b705ebd1dcc6ae.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "La commune de Saint-Brieuc participe au concours Europan sur le thème << De la gare à la mer >>. De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l'espace entre piétons, vélos et véhicules. Les gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.",
+      "textHtml": "<p class=\"text-left\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>a commune de Saint-Brieuc participe au concours Europan sur le thème &lt;&lt; De la gare à la mer &gt;&gt;. De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l'espace entre piétons, vélos et véhicules. Les gagnants présenteront leur projet aux habitants qui choisiront le plus intéressant.</p>",
+      "images": [],
+      "question": "Quel est le but du concours Europan ?",
+      "options": {
+        "A": "Dessiner des bâtiments publics originaux.",
+        "B": "Donner le goût du voyage aux habitants.",
+        "C": "Inventer une ville facile à vivre pour tous.",
+        "D": "Prévoir de nouveaux moyens de transport."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que de jeunes architectes imaginent « la ville de demain », avec « de nouveaux espaces publics » et « un meilleur partage de l'espace entre piétons, vélos et véhicules ». Le but est donc de concevoir une ville plus agréable et pratique pour tous. L’option C correspond le mieux.",
+      "justificationQuotes": [
+        "De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l'espace entre piétons, vélos et véhicules."
+      ],
+      "source": {
+        "questionId": 22592,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c766b14a5631c5959c259d6eafdbecce36dff815d138413938d2c9bc265c6c8.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À\nLA POUBELLE,\nDONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE\nDES BICYCLETTES !\nAVEC DIX MILLIONS DE BOUTEILLES, ON PEUT\nFAIRE 1 BICYCLETTE !\nRENSEIGNEZ-VOUS SUR LE SITE INTERNET DE\nVOTRE MAIRIE !",
+      "textHtml": "<div class=\"text-left font-normal space-y-8\"><p class=\"leading-tight\">NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À<br>LA POUBELLE,</p><p class=\"leading-tight\">DONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE<br>DES BICYCLETTES&nbsp;!</p><p class=\"leading-tight\">AVEC DIX MILLIONS DE BOUTEILLES, ON PEUT<br>FAIRE 1 BICYCLETTE&nbsp;!</p><p class=\"leading-tight\">RENSEIGNEZ-VOUS SUR LE SITE INTERNET DE<br>VOTRE MAIRIE&nbsp;!</p></div>",
+      "images": [],
+      "question": "Qu'est-ce que cette annonce propose?",
+      "options": {
+        "A": "De changer les poubelles.",
+        "B": "De collecter du plastique.",
+        "C": "De gagner une bicyclette.",
+        "D": "De travailler pour la mairie."
+      },
+      "correct": "B",
+      "explanation": "L’annonce demande de ne plus jeter les bouteilles en plastique à la poubelle, mais de les donner à la ville pour qu’elles soient transformées en bicyclettes. Elle propose donc une collecte de plastique.",
+      "justificationQuotes": [
+        "NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE,",
+        "DONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE DES BICYCLETTES !"
+      ],
+      "source": {
+        "questionId": 22593,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ead8a81843e335ee636133131190168f28658a88d5df7d52374bfd27341ab0ef.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "CHERS CLIENTS\nVotre supermarché vous accueille depuis 60 ANS.\nLe propriétaire et son équipe vous invitent à une semaine de festivités.\nÀ partir du 10 août, plus de 1000 OFFRES EXCEPTIONNELLES et des réductions JUSQU'À 50% sur les articles vous attendent.",
+      "textHtml": "<div class=\"space-y-6\"><div class=\"text-center font-bold\">CHERS CLIENTS</div><div class=\"space-y-6 font-normal text-left\"><p style=\"text-align: justify;\">Votre supermarché vous accueille depuis 60 ANS.</p><p style=\"text-align: justify;\">Le propriétaire et son équipe vous invitent à une semaine de festivités.</p><p style=\"text-align: justify;\">À partir du 10 août, plus de 1000 OFFRES EXCEPTIONNELLES et des réductions JUSQU'À 50% sur les articles vous attendent.</p></div></div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on fête?",
+      "options": {
+        "A": "L'anniversaire d'un magasin.",
+        "B": "L'augmentation des ventes.",
+        "C": "L'ouverture d'un commerce.",
+        "D": "Le début des soldes d'été."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « Votre supermarché vous accueille depuis 60 ANS » et annonce « une semaine de festivités ». On fête donc l’anniversaire du magasin, pas une ouverture ni simplement des soldes.",
+      "justificationQuotes": [
+        "Votre supermarché vous accueille depuis 60 ANS."
+      ],
+      "source": {
+        "questionId": 22594,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/048362d10dd2f49c13c359a081145761a11636955e438be1e899ac5c58fbb8ac.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous faites partie des heureux élus qui ont réussi à obtenir une entrevue avec un employeur.\nVous avez les diplômes et l'expérience, et il est temps à présent de vous mettre en valeur, de prouver que vous êtes le bon candidat! En effet, ce n'est pas tout qu'on ait retenu votre curriculum vitae (CV). Avant de vous y rendre, il est nécessaire de bien réfléchir à ce que vous allez dire pour ne pas être surpris, le moment venu. Vous devez avoir pensé à l'avance à toutes les questions qu'on pourra vous poser sur vous et sur votre parcours.",
+      "textHtml": "<div class=\"space-y-6\"><div style=\"background: linear-gradient(to right, #bfdbfe, #1d4ed8); padding: 0.75rem 1rem;\"><p class=\"font-bold text-left\">Vous faites partie des heureux élus qui ont réussi à obtenir une entrevue avec un employeur.</p></div><p class=\"font-normal text-left\" style=\"text-align: justify;\">Vous avez les diplômes et l'expérience, et il est temps à présent de vous mettre en valeur, de prouver que vous êtes le bon candidat! En effet, ce n'est pas tout qu'on ait retenu votre curriculum vitae (CV). Avant de vous y rendre, il est nécessaire de bien réfléchir à ce que vous allez dire pour ne pas être surpris, le moment venu. Vous devez avoir pensé à l'avance à toutes les questions qu'on pourra vous poser sur vous et sur votre parcours.</p></div>",
+      "images": [],
+      "question": "Quel conseil donne ce texte?",
+      "options": {
+        "A": "De parler de ses qualités personnelles.",
+        "B": "De préparer un entretien d'embauche.",
+        "C": "D'élaborer un curriculum vitae original.",
+        "D": "D'insister sur sa formation universitaire."
+      },
+      "correct": "B",
+      "explanation": "Le texte conseille de bien réfléchir à l’avance à ce qu’on va dire lors d’une entrevue avec un employeur et de préparer les réponses aux questions possibles. Cela correspond à « préparer un entretien d'embauche ».",
+      "justificationQuotes": [
+        "Avant de vous y rendre, il est nécessaire de bien réfléchir à ce que vous allez dire pour ne pas être surpris, le moment venu.",
+        "Vous devez avoir pensé à l'avance à toutes les questions qu'on pourra vous poser sur vous et sur votre parcours."
+      ],
+      "source": {
+        "questionId": 22595,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/acdbd8c9f3327fbc40c023aa6d40070c2b937095640a801a61fe3d993340893e.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Scène+\nLa nouvelle carte Scène+\nAprès les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces. On achète la carte, valable un mois ou un semestre, et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.\nD'après Télérama.",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-light\">Scène+</p>\n  <div class=\"space-y-4\">\n    <p class=\"font-bold\">La nouvelle carte Scène+</p>\n    <p class=\"font-normal\">Après les cartes de cinéma illimitées, la carte Scène+ ! Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces. On achète la carte, valable un mois ou un semestre, et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.</p>\n    <p class=\"font-normal\">D'après Télérama.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Que peut-on faire avec la carte Scène+ ?",
+      "options": {
+        "A": "Assister à des spectacles.",
+        "B": "Obtenir de meilleures places.",
+        "C": "Rencontrer des comédiens.",
+        "D": "Suivre des visites guidées."
+      },
+      "correct": "A",
+      "explanation": "La carte Scène+ permet d’obtenir des places à tarifs réduits pour aller voir plus de 150 pièces dans des théâtres parisiens. On peut donc assister à des spectacles. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Paris est la première ville à tester cette formule : des places à tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces."
+      ],
+      "source": {
+        "questionId": 22596,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/43ef8088713d7e69b63b21354a617c92ae7491cc02373335a89e46b64a7758a4.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "En Sardaigne (Italie), les piétons qui traversent tout en regardant leur téléphone peuvent recevoir une amende. Cette mesure fait suite à une augmentation du nombre d'accidents entre des véhicules et des piétons inattentifs.\nEn effet, ils n'entendent pas les voitures parce qu'ils sont concentrés sur leur écran au lieu de regarder autour d'eux.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">En Sardaigne (Italie), les piétons qui traversent tout en regardant leur téléphone peuvent recevoir une amende. Cette mesure fait suite à une augmentation du nombre d'accidents entre des véhicules et des piétons inattentifs.</p><p style=\"text-align: justify;\">En effet, ils n'entendent pas les voitures parce qu'ils sont concentrés sur leur écran au lieu de regarder autour d'eux.</p></div>",
+      "images": [],
+      "question": "De quoi est-ce qu'on parle dans cet article?",
+      "options": {
+        "A": "De l'utilisation du portable.",
+        "B": "De la sécurité au volant.",
+        "C": "Du bruit de la circulation.",
+        "D": "Du vote d'une nouvelle loi."
+      },
+      "correct": "A",
+      "explanation": "L’article parle des piétons qui regardent leur téléphone en traversant et des amendes liées à cet usage. Le sujet principal est donc l’utilisation du portable, pas la sécurité au volant, le bruit ou le vote d’une loi.",
+      "justificationQuotes": [
+        "En Sardaigne (Italie), les piétons qui traversent tout en regardant leur téléphone peuvent recevoir une amende."
+      ],
+      "source": {
+        "questionId": 22597,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7681afefac1b9b0bf1d2fb286cc55554d8e49532ef9ad968c4b1523b1440f207.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "« L'art et ses modes de production contribuent à sensibiliser les gens au développement durable »,\ncommente Elise Morin, créatrice de l'œuvre Waste Landscape composée de vieux CD.\n« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « Les déchets sont partout, on ne peut pas y échapper, on est envahi. Alors pourquoi ne pas m'en servir pour aller plus loin ? Pour montrer aux gens qu'à un moment, ces questions sur l'environnement vont arriver chez eux ».",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-2\" style=\"text-align: justify;\">« L'art et ses modes de production contribuent à sensibiliser les gens au développement durable »,</p><p class=\"font-normal mb-4\" style=\"text-align: justify;\">commente Elise Morin, créatrice de l'œuvre Waste Landscape composée de vieux CD.</p><p class=\"font-normal\" style=\"text-align: justify;\">« Le recyclage, ça ne se passe pas que dans la poubelle », intervient le photographe Joachim Romain, dont le travail est centré sur les affiches promotionnelles. « Les déchets sont partout, on ne peut pas y échapper, on est envahi. Alors pourquoi ne pas m'en servir pour aller plus loin ? Pour montrer aux gens qu'à un moment, ces questions sur l'environnement vont arriver chez eux ».</p></div>",
+      "images": [],
+      "question": "Que proposent ces artistes ?",
+      "options": {
+        "A": "De diffuser de la musique.",
+        "B": "De réutiliser des objets.",
+        "C": "De s'engager en politique.",
+        "D": "De tourner des publicités."
+      },
+      "correct": "B",
+      "explanation": "Les deux artistes parlent d’utiliser des déchets ou des objets usagés dans leur travail artistique : vieux CD pour Elise Morin, affiches promotionnelles pour Joachim Romain. Ils proposent donc de réutiliser des objets.",
+      "justificationQuotes": [
+        "« L'art et ses modes de production contribuent à sensibiliser les gens au développement durable », commente Elise Morin, créatrice de l'œuvre Waste Landscape composée de vieux CD."
+      ],
+      "source": {
+        "questionId": 22598,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/126341b379a55ef0a9dadb3e5e9b19ed71bd49c640a5b7016872a020167ce971.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Chère Lucie,\nJe t'écris de chez ma tante où je passe quelques jours. Elle est britannique mais vit à Toulon depuis dix ans. Comme ça, je peux parler anglais avec elle. Tout va bien. Je fais des balades au soleil. À bientôt.\nHélène",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold\">Chère Lucie,</p><p class=\"font-normal\" style=\"text-align: justify;\">Je t'écris de chez ma tante où je passe quelques jours. Elle est britannique mais vit à Toulon depuis dix ans. Comme ça, je peux parler anglais avec elle. Tout va bien. Je fais des balades au soleil. À bientôt.</p><p class=\"font-bold\">Hélène</p></div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on apprend sur Hélène ?",
+      "options": {
+        "A": "Elle apprend le français.",
+        "B": "Elle est dans sa famille..",
+        "C": "Elle prépare un long voyage.",
+        "D": "Elle visite le Royaume-Uni."
+      },
+      "correct": "B",
+      "explanation": "La lettre dit : « Je t'écris de chez ma tante où je passe quelques jours. » On apprend donc qu’Hélène est chez un membre de sa famille. A est faux, C et D ne sont pas mentionnés.",
+      "justificationQuotes": [
+        "Je t'écris de chez ma tante où je passe quelques jours."
+      ],
+      "source": {
+        "questionId": 22599,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6eb92e866003bd4066daaf608ff0db8d56707393f5b76220c31c77e785603df1.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "PÉDAGOGIE\nTwitter dès l'école primaire, pour donner le goût d'écrire, de lire et de l'orthographe. Un instituteur raconte :\n« J'utilise Twitter dans ma classe depuis un an. Les productions d'élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.\nLes activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l'écriture ? Les enfants n'y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix. »",
+      "textHtml": "<div class=\"text-center font-bold mb-6\">PÉDAGOGIE</div><div class=\"space-y-4 text-left font-normal\"><p>Twitter dès l'école primaire, pour donner le goût d'écrire, de lire et de l'orthographe. Un instituteur raconte :</p><p>« J'utilise Twitter dans ma classe depuis un an. Les productions d'élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.</p><p>Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l'écriture ? Les enfants n'y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix. »</p></div>",
+      "images": [],
+      "question": "D'après cet article, qu'apporte l'utilisation de Twitter aux élèves ?",
+      "options": {
+        "A": "Ils apprennent à se servir correctement des réseaux sociaux.",
+        "B": "Ils communiquent plus facilement avec l'instituteur.",
+        "C": "Ils comprennent mieux l'intérêt des apprentissages proposés.",
+        "D": "Ils sont plus attentifs après un moment de détente."
+      },
+      "correct": "C",
+      "explanation": "L’article explique que, grâce à Twitter, les activités deviennent plus concrètes et moins artificielles : les élèves peuvent partager leurs productions, les confronter et argumenter leurs choix. Cela leur fait mieux comprendre le sens et l’intérêt des apprentissages. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Grâce à Twitter, je peux approfondir les notions de façon concrète."
+      ],
+      "source": {
+        "questionId": 22600,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6c31c2ee6d04a27335438a5129728a7361e13adde409743623b9eff4866ab861.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge.\nDevenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ? Hajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans. Dans son reportage, la star n'est pas le château mais ceux qui le construisent et qui racontent leur envie d'exercer un métier manuel. Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\"><p style=\"text-align: justify;\">Depuis 1997, des passionnés construisent un château fort en utilisant exclusivement les techniques du Moyen Âge.</p><p style=\"text-align: justify;\">Devenu célèbre, le chantier de Guédelon accueille 300 000 visiteurs annuels. Qui sont les bâtisseurs de ce monument sorti du passé ? Hajera Mohammad, qui les a rencontrés pour France Inter, interroge ces artisans. Dans son reportage, la star n'est pas le château mais ceux qui le construisent et qui racontent leur envie d'exercer un métier manuel. Beaucoup de bénévoles parisiens se joignent pour quelques jours à cette entreprise où tout prend plus de temps que dans la vie moderne.</p></div>",
+      "images": [],
+      "question": "Sur quel aspect du chantier de Guédelon Hajera Mohammad a-t-elle mis l'accent ?",
+      "options": {
+        "A": "Le rôle joué par les historiens.",
+        "B": "Le rythme de son avancement.",
+        "C": "Le succès auprès du public.",
+        "D": "Les personnes qui y travaillent."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit clairement que « la star n'est pas le château mais ceux qui le construisent ». Hajera Mohammad met donc l'accent sur les artisans, bénévoles et bâtisseurs du chantier, c'est-à-dire les personnes qui y travaillent.",
+      "justificationQuotes": [
+        "Dans son reportage, la star n'est pas le château mais ceux qui le construisent et qui racontent leur envie d'exercer un métier manuel."
+      ],
+      "source": {
+        "questionId": 22601,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/38fa25d0a5cffe2cc7a70e28b428bf585b7751c086381b804a35aa7403dbb802.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "À l'ère des réseaux sociaux, il n'y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette. Peu importe qu'elle refroidisse, que ce soit bon ou pas. Sur la toile, la cuisine est devenue l'univers le plus plébiscité avec le voyage.\nEt même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n'est pas sans interroger. « Pour moi, la bonne cuisine, c'est quand on soulève le couvercle, que ça fume, que ça sent bon et qu'on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c'est un plat qui en met plein la vue et qu'on vous sert sur écran plat.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">À l'ère des réseaux sociaux, il n'y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette. Peu importe qu'elle refroidisse, que ce soit bon ou pas. Sur la toile, la cuisine est devenue l'univers le plus plébiscité avec le voyage.</p>\n  <p style=\"text-align: justify;\">Et même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n'est pas sans interroger. « Pour moi, la bonne cuisine, c'est quand on soulève le couvercle, que ça fume, que ça sent bon et qu'on peut se resservir », disait le grand cuisinier Paul Bocuse. Pour les réseaux sociaux, c'est un plat qui en met plein la vue et qu'on vous sert sur écran plat.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on dans cet article ?",
+      "options": {
+        "A": "La réputation de restaurants touristiques est menacée par Internet.",
+        "B": "La technologie modifie la relation à la gastronomie.",
+        "C": "Les grands chefs livrent leurs secrets sur des sites.",
+        "D": "Les traditions culinaires peuvent se perpétuer grâce au numérique."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique qu’avec les réseaux sociaux, on photographie et publie les plats, ce qui transforme la manière de vivre la cuisine : elle devient plus visuelle que sensorielle. Cela correspond à l’idée que la technologie modifie la relation à la gastronomie.",
+      "justificationQuotes": [
+        "À l'ère des réseaux sociaux, il n'y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette.",
+        "Pour les réseaux sociaux, c'est un plat qui en met plein la vue et qu'on vous sert sur écran plat."
+      ],
+      "source": {
+        "questionId": 22602,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c0ba83bbd7f4fe0978a72c7e44b127aa090ef91cd121149ac3f033bfc5cfad25.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "C'est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme.\n« Maintenant, un végétarien peut vraiment manger à Lyon, qui a longtemps été une ville de viande ! Il existe de véritables alternatives aux plats carnés », assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d'orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d'un an. Ce restaurant gastronomique végétarien pourrait concourir à l'obtention d'une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-4\">\n  <p style=\"text-align: justify;\">C'est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme.</p>\n  <p style=\"text-align: justify;\">« Maintenant, un végétarien peut vraiment manger à Lyon, qui a longtemps été une ville de viande ! Il existe de véritables alternatives aux plats carnés », assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d'orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d'un an. Ce restaurant gastronomique végétarien pourrait concourir à l'obtention d'une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.</p>\n</div>",
+      "images": [],
+      "question": "Que constate l'auteur concernant la nouvelle tendance de la restauration lyonnaise ?",
+      "options": {
+        "A": "L'adaptation de l'offre culinaire à la mode actuelle.",
+        "B": "La baisse de la qualité des établissements.",
+        "C": "La disparition graduelle de la cuisine traditionnelle.",
+        "D": "L'hostilité des critiques spécialisés locaux."
+      },
+      "correct": "A",
+      "explanation": "L’auteur constate que Lyon s’adapte à une nouvelle demande : les restaurants proposent désormais de vraies alternatives végétariennes, originales et de qualité. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux."
+      ],
+      "source": {
+        "questionId": 22603,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/60ce8c421856a6f8e3be26860fd78d16fa04b33455d2c3b1321a87a18a4807cf.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d'un genre inédit: coiffés d'un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d'algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l'est aussi !",
+      "textHtml": "<div style=\"border-left: 2px solid #1d4ed8; border-right: 2px solid #1d4ed8; padding-left: 1.5rem; padding-right: 1.5rem;\"><p class=\"text-left font-normal\" style=\"text-align: justify;\">En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d'un genre inédit: coiffés d'un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d'algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l'est aussi&nbsp;!</p></div>",
+      "images": [],
+      "question": "Quel est le rôle des participants à cette expérience ?",
+      "options": {
+        "A": "Effectuer un calcul.",
+        "B": "Évoquer un fait divers.",
+        "C": "Fournir un support.",
+        "D": "Sélectionner un souvenir."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les participants, coiffés d’un casque, « doivent se remémorer une histoire personnelle durant trente à soixante secondes ». Leur rôle est donc de choisir/faire revenir un souvenir personnel. A, B et C ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes."
+      ],
+      "source": {
+        "questionId": 22604,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/da7b0f31122d96f487915ce43eb70d380ea50da292903ebe0ab01d99fac6d8c0.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Clémence et son mari ont commencé par monter une société de design industriel pour donner un nouvel aspect à des objets du quotidien. Mais, peu à peu, les industriels se sont désintéressés du design et, en hommes d'affaires, se sont davantage préoccupés de la rentabilité que de l'inventivité. Le couple s'est alors lancé dans une nouvelle aventure en fondant une galerie, une sorte de laboratoire d'expérimentation où ils ont donné carte blanche à des designers libres d'exprimer leurs élans artistiques. Aujourd'hui, leur galerie compte 12 salariés et affiche un chiffre d'affaires en progression.\nD'après Madame Figaro",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-4\" style=\"text-align: justify;\">Clémence et son mari ont commencé par monter une société de design industriel pour donner un nouvel aspect à des objets du quotidien. Mais, peu à peu, les industriels se sont désintéressés du design et, en hommes d'affaires, se sont davantage préoccupés de la rentabilité que de l'inventivité. Le couple s'est alors lancé dans une nouvelle aventure en fondant une galerie, une sorte de laboratoire d'expérimentation où ils ont donné carte blanche à des designers libres d'exprimer leurs élans artistiques. Aujourd'hui, leur galerie compte 12 salariés et affiche un chiffre d'affaires en progression.</p>\n  <p class=\"text-right\" style=\"text-align: justify;\">D'après Madame Figaro</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on au sujet de cette galerie?",
+      "options": {
+        "A": "Elle attire beaucoup d'investisseurs.",
+        "B": "Elle enregistre des ventes record.",
+        "C": "Elle recherche une clientèle aisée",
+        "D": "Elle soutient l'esprit de création."
+      },
+      "correct": "D",
+      "explanation": "La galerie est décrite comme « une sorte de laboratoire d'expérimentation » où des designers ont « carte blanche » pour exprimer leurs élans artistiques. Cela montre qu’elle soutient la créativité. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Le couple s'est alors lancé dans une nouvelle aventure en fondant une galerie, une sorte de laboratoire d'expérimentation où ils ont donné carte blanche à des designers libres d'exprimer leurs élans artistiques."
+      ],
+      "source": {
+        "questionId": 22605,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5d034737cd70169507a935ac237466353748ae98356fdcc2b5756d0ffa3d6a27.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Lors de l'inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats...\nayant déjà connu des échecs. Ils considèrent en effet que ces erreurs d'orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation - bref, de mieux se connaître.\nPlus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu'ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, il est moins probable qu'ils en changent une seconde fois.",
+      "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-4\" style=\"text-align: justify;\"><span class=\"font-bold inline-block align-top mr-4\">L</span><span>ors de l'inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats...</span></p><p class=\"mb-4\" style=\"text-align: justify;\">ayant déjà connu des échecs. Ils considèrent en effet que ces erreurs d'orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation - bref, de mieux se connaître.</p><p style=\"text-align: justify;\">Plus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu'ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, il est moins probable qu'ils en changent une seconde fois.</p></div>",
+      "images": [],
+      "question": "Pourquoi les candidats qui se réorientent sont-ils privilégiés dans cette faculté?",
+      "options": {
+        "A": "Ils ont plus de facilités d'apprentissage.",
+        "B": "Ils ont une idée claire de leur futur métier.",
+        "C": "Ils sont déterminés à travailler beaucoup.",
+        "D": "Ils sont plus sûrs de leur nouveau choix."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les candidats ayant déjà changé de voie se connaissent mieux et risquent moins d’abandonner ensuite médecine. Ils sont donc privilégiés parce qu’ils sont plus sûrs de leur nouveau choix. La bonne réponse est D.",
+      "justificationQuotes": [
+        "Plus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu'ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, il est moins probable qu'ils en changent une seconde fois."
+      ],
+      "source": {
+        "questionId": 22606,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c3e71a413eb66607d761fd2a42b0e96cb01cbb5ed40d17a1ad4f80925bf35267.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans cette belle institution qu'est l'Éducation nationale, ce sont les profs qui font tourner la boutique. Ce sont eux qui, chaque jour, nourrissent intellectuellement ceux qui feront la France de demain. Sans eux et leur amour du métier, l'école française se serait effondrée depuis belle lurette et ferait encore moins bien que ses résultats actuels. Notre journal veut donc leur dire merci en publiant quelques portraits et en vous demandant de nous signaler d'autres « héros de l'école ».\nENVOYEZ-NOUS VOS MESSAGES, NOUS LES PUBLIERONS.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Dans cette belle institution qu'est l'Éducation nationale, ce sont les profs qui font tourner la boutique. Ce sont eux qui, chaque jour, nourrissent intellectuellement ceux qui feront la France de demain. Sans eux et leur amour du métier, l'école française se serait effondrée depuis belle lurette et ferait encore moins bien que ses résultats actuels. Notre journal veut donc leur dire merci en publiant quelques portraits et en vous demandant de nous signaler d'autres «&nbsp;héros de l'école&nbsp;».</p><p class=\"font-bold\">ENVOYEZ-NOUS VOS MESSAGES, NOUS LES PUBLIERONS.</p></div>",
+      "images": [],
+      "question": "D'après ce texte, quel rôle jouent les enseignants dans l'institution scolaire ?",
+      "options": {
+        "A": "Ils influencent les élèves au-delà de la classe.",
+        "B": "Ils instillent le goût du travail en équipe.",
+        "C": "Ils permettent au système de se maintenir.",
+        "D": "Ils suscitent de nombreuses vocations."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit explicitement : « ce sont les profs qui font tourner la boutique » et « sans eux [...] l'école française se serait effondrée ». Cela signifie qu’ils permettent au système scolaire de fonctionner et de se maintenir. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Dans cette belle institution qu'est l'Éducation nationale, ce sont les profs qui font tourner la boutique.",
+        "Sans eux et leur amour du métier, l'école française se serait effondrée depuis belle lurette et ferait encore moins bien que ses résultats actuels."
+      ],
+      "source": {
+        "questionId": 22607,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0790a50c1631c741b8876840e4b1ebb54b7d9dbb51ce4526cca4a0084842b8d5.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "La revue Science et Avenir cite une étude de l'université de Cambridge dans laquelle des chercheurs en psychologie et en éducation rapportaient les attitudes des écoliers à l'égard des mathématiques.\nLes scientifiques décrivent chez les petits Britanniques un sentiment de dégoût, de frustration ou de peur. Des observations qui reflètent exactement ce qui se passe en France. De nombreux enfants sont confrontés à un véritable blocage en manifestant tous les signes du stress, ce qui entraîne des effets négatifs sur les fonctions cognitives.\nSelon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">La revue Science et Avenir cite une étude de l'université de Cambridge dans laquelle des chercheurs en psychologie et en éducation rapportaient les attitudes des écoliers à l'égard des mathématiques.</p><p style=\"text-align: justify;\">Les scientifiques décrivent chez les petits Britanniques un sentiment de dégoût, de frustration ou de peur. Des observations qui reflètent exactement ce qui se passe en France. De nombreux enfants sont confrontés à un véritable blocage en manifestant tous les signes du stress, ce qui entraîne des effets négatifs sur les fonctions cognitives.</p><p style=\"text-align: justify;\">Selon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien.</p></div>",
+      "images": [],
+      "question": "Qu'explique ce texte à propos de l'enseignement des mathématiques ?",
+      "options": {
+        "A": "De nouvelles pédagogies semblent nécessaires.",
+        "B": "Il conviendrait d'améliorer les résultats des élèvés.",
+        "C": "L'Europe doit engager une réforme des programmes.",
+        "D": "Un soutien scolaire journalier serait bénéfique."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les mathématiques sont perçues comme trop techniques et déconnectées du quotidien, et qu’il faudrait les enseigner autrement, comme un outil de réflexion ancré dans la vie courante. Cela indique qu’une nouvelle approche pédagogique semble nécessaire. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Selon certains professeurs, les mathématiques apparaissent beaucoup trop techniques et déconnectées du monde qui nous entoure, alors que pour réconcilier les écoliers avec les maths, il faudrait les enseigner comme un outil de réflexion ancré dans le quotidien."
+      ],
+      "source": {
+        "questionId": 22608,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9717834d93e63c45819455dac917024416b843d088f082be075612d339764a4b.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d'un résultat catastrophique pour le chiffre d'affaires des libraires l'an dernier - au point que l'on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu'est la rentrée littéraire en France... -, l'édition a décidé, cette année, d'opter pour la sobriété :\n524 nouveaux romans paraîtront entre la mi-août et octobre, parmi lesquels 336 romans français et 188 romans traduits.\nOn est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p class=\"mb-3\"><span class=\"font-bold\">P</span><span>renant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d'un résultat catastrophique pour le chiffre d'affaires des libraires l'an dernier - au point que l'on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu'est la rentrée littéraire en France... -, l'édition a décidé, cette année, d'opter pour la sobriété :</span></p><p class=\"mb-3\">524 nouveaux romans paraîtront entre la mi-août et octobre, parmi lesquels 336 romans français et 188 romans traduits.</p><p>On est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.</p></div>",
+      "images": [],
+      "question": "Quelle est la particularité de la nouvelle rentrée littéraire ?",
+      "options": {
+        "A": "Des librairies menacent de fermer des boutiques",
+        "B": "La qualité des livres publiés est catastrophique.",
+        "C": "Le nombre d'ouvrages à paraître a diminué.",
+        "D": "Un éditeur refuse de participer à cette tradition."
+      },
+      "correct": "C",
+      "explanation": "Le texte précise que l’édition « a décidé, cette année, d’opter pour la sobriété » et parle de « la rentrée française la plus modeste en nombre de titres depuis vingt ans ». La particularité est donc la baisse du nombre d’ouvrages à paraître. Les autres options déforment ou inventent des informations.",
+      "justificationQuotes": [
+        "On est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans."
+      ],
+      "source": {
+        "questionId": 22609,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e834cf178f5e1208ad34442c5716020f080894177491d26174e57e75f85ce5a9.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Supprimer les concours des grandes écoles ? Changera-t-il nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.\nPendant longtemps, on a cru que les concours étaient d'indépassables garants de l'idéal républicain d'égalité. On a mis beaucoup de temps à se rendre compte qu'ils pouvaient entretenir la reproduction des élites ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique.\nDe ce constat, certains déduisent qu'il faut introduire des discriminations positives au sein des concours existants. Mais il existe une alternative pour répondre rapidement à cette nécessité de démocratisation : reconnaître d'autres compétences dans les processus de sélection, comme l'esprit d'entraide, de solidarité et de coopération.",
+      "textHtml": "<div class=\"space-y-8\">\n  <p class=\"font-bold text-left\" style=\"text-align: justify;\">Supprimer les concours des grandes écoles ? Changera-t-il nos élites ? Le débat a ouvert grand la porte aux envies de bousculer la formation de la jeunesse.</p>\n  <p class=\"font-normal text-left\" style=\"text-align: justify;\">Pendant longtemps, on a cru que les concours étaient d'indépassables garants de l'idéal républicain d'égalité. On a mis beaucoup de temps à se rendre compte qu'ils pouvaient entretenir la reproduction des élites ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique.</p>\n  <p class=\"font-normal text-left\" style=\"text-align: justify;\">De ce constat, certains déduisent qu'il faut introduire des discriminations positives au sein des concours existants. Mais il existe une alternative pour répondre rapidement à cette nécessité de démocratisation : reconnaître d'autres compétences dans les processus de sélection, comme l'esprit d'entraide, de solidarité et de coopération.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les concours ?",
+      "options": {
+        "A": "Ils perpétuent une forme d'exclusion.",
+        "B": "Le nombre de candidats s'amenuise.",
+        "C": "Leur niveau d'exigence diminue.",
+        "D": "On les réforme régulièrement."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les concours peuvent « entretenir la reproduction des élites » et « écarter insidieusement une partie des jeunes » selon leur origine sociale ou ethnique. Cela correspond à l’idée qu’ils perpétuent une forme d’exclusion.",
+      "justificationQuotes": [
+        "On a mis beaucoup de temps à se rendre compte qu'ils pouvaient entretenir la reproduction des élites ou écarter insidieusement une partie des jeunes, en fonction de leur origine sociale, voire ethnique."
+      ],
+      "source": {
+        "questionId": 22610,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0cfae68f24f71407e7c19221c9bd779c36cc301612a992c129893e1d419b3e91.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Les montres connectées ont longtemps été boudées par le public, du fait de leur utilité limitée. Les nouvelles générations de ces produits offrent donc des services de plus en plus variés, comme payer ses achats ou passer des appels. Mais aujourd'hui, la motivation première des consommateurs pour acquérir ce type de produit réside dans toutes les fonctionnalités ayant trait au sport, au bien-être et à la santé.\nLes constructeurs en sont conscients et surenchérissent d'arguments sur ce thème. Un fabricant français qui a lancé sa nouvelle montre décrit celle-ci comme «le partenaire idéal de tous les sportifs » et «l'allié du sommeil réparateur». Un concurrent américain affirme avoir entièrement repensé son produit pour aider le consommateur à être plus actif et en meilleure santé.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"leading-relaxed\" style=\"text-align: justify;\">Les montres connectées ont longtemps été boudées par le public, du fait de leur utilité limitée. Les nouvelles générations de ces produits offrent donc des services de plus en plus variés, comme payer ses achats ou passer des appels. Mais aujourd'hui, la motivation première des consommateurs pour acquérir ce type de produit réside dans toutes les fonctionnalités ayant trait au sport, au bien-être et à la santé.</p><p class=\"leading-relaxed\" style=\"text-align: justify;\">Les constructeurs en sont conscients et surenchérissent d'arguments sur ce thème. Un fabricant français qui a lancé sa nouvelle montre décrit celle-ci comme «le partenaire idéal de tous les sportifs&nbsp;» et «l'allié du sommeil réparateur». Un concurrent américain affirme avoir entièrement repensé son produit pour aider le consommateur à être plus actif et en meilleure santé.</p></div>",
+      "images": [],
+      "question": "Qu'est-ce qui fait le succès des montres connectées aujourd'hui ?",
+      "options": {
+        "A": "Elles contribuent à une bonne hygiène de vie.",
+        "B": "Elles facilitent les transactions sur Internet.",
+        "C": "Elles permettent de communiquer à moindre frais.",
+        "D": "Elles sont recommandées par le corps médical."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que la motivation première des consommateurs concerne les fonctionnalités liées « au sport, au bien-être et à la santé ». Cela correspond à l’idée d’une bonne hygiène de vie. Les autres options ne sont pas soutenues par le texte.",
+      "justificationQuotes": [
+        "Mais aujourd'hui, la motivation première des consommateurs pour acquérir ce type de produit réside dans toutes les fonctionnalités ayant trait au sport, au bien-être et à la santé."
+      ],
+      "source": {
+        "questionId": 22611,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c0bce5ecfff796e97564bb7f54f53ed83a9be0788d61c809a03121d9ddbe80a0.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Deux mondes s'affrontent : ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire : l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.\nD'après Libération.fr",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span class=\"font-bold\">D</span>eux mondes s'affrontent : ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire : l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.</p><p class=\"text-right mt-6\" style=\"text-align: justify;\">D'après Libération.fr</p></div>",
+      "images": [],
+      "question": "Que défend le journaliste ?",
+      "options": {
+        "A": "L'accès universel à des aliments bon marché.",
+        "B": "L'innovation des procédés de production.",
+        "C": "Le développement du commerce équitable.",
+        "D": "Le partage d'expériences traditionnelles."
+      },
+      "correct": "B",
+      "explanation": "Le journaliste défend une « alliance de la technologie et de l’écologie » avec des « techniques inédites » pour remplacer les substances chimiques nocives. Cela correspond à l’innovation des procédés de production. Les autres options ne reflètent pas l’idée principale du texte.",
+      "justificationQuotes": [
+        "Notre enquête montre le contraire : l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous."
+      ],
+      "source": {
+        "questionId": 22612,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6fcfda0bdf36991f11bf0e4c618b4de0b471e5582bb25fe89c6a25993afe12c6.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Deux petites saisons et puis s'en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n'en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles. Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu'à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l'audimat.\nD'après lemonde.fr",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\">\n  <div class=\"flex\">\n    <div class=\"border-l-4 border-blue-600 pl-8\">\n      <p class=\"mb-4\" style=\"text-align: justify;\">Deux petites saisons et puis s'en vont. Sur les plates-formes de streaming vidéo par abonnement, les séries ont beau être reines, elles n'en sont pas moins soumises à rude concurrence. Et leur durée de vie peut se révéler bien plus courte que sur les chaînes traditionnelles. Cette stratégie ne doit rien au hasard. Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu'à la longévité. Quitte à décevoir certains fans qui payent un service de streaming spécialisé dont le baromètre de satisfaction devrait en théorie être plus important que celui de l'audimat.</p>\n      <p class=\"text-right mt-8\" style=\"text-align: justify;\">D'après lemonde.fr</p>\n    </div>\n  </div>\n</div>",
+      "images": [],
+      "question": "D'après l'article, que privilégient les plates-formes de streaming ?",
+      "options": {
+        "A": "La longévité des programmes.",
+        "B": "La qualité des services offerts.",
+        "C": "Le changement régulier des séries.",
+        "D": "Le contentement de leurs abonnés."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que les plates-formes « accordent plus de vertus à la nouveauté qu'à la longévité ». Elles privilégient donc le renouvellement régulier des séries, et non leur durée, la qualité du service ou la satisfaction des abonnés.",
+      "justificationQuotes": [
+        "Dans leur objectif de conquête de nouveaux abonnés, les plates-formes accordent en effet plus de vertus à la nouveauté qu'à la longévité."
+      ],
+      "source": {
+        "questionId": 22613,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7aa514f716788478cee5ff347b7f8609b270f582f351a1c61b06cb2182fef338.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Les néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d'anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d'un lieu à l'autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène. Ils résolvent la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent en se posant en marge de notre paysage contemporain: aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.",
+      "textHtml": "<div style=\"border-left: 2px solid #1d4ed8; padding-left: 1.5rem;\"><p class=\"text-left\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>es néo-nomades ont souvent moins de 30 ans et vivent dans leur camion ou d'anciens cars scolaires transformés en caravane ou camping-car. Ces nouveaux voyageurs intermittents vont d'un lieu à l'autre, au gré des impératifs de leur travail, souvent saisonnier et forment une population hétérogène. Ils résolvent la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent en se posant en marge de notre paysage contemporain: aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés. Les néo-nomades forment de fait une entité structurée au cœur de notre société individualiste.</p></div>",
+      "images": [],
+      "question": "Selon le journaliste, quelle est l'origine du néo-nomadisme?",
+      "options": {
+        "A": "L'attirance pour les espaces naturels.",
+        "B": "L'insécurité des zones urbaines.",
+        "C": "La précarité du monde professionnel.",
+        "D": "Le désir de vivre en communauté"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que ces voyageurs se déplacent « au gré des impératifs de leur travail, souvent saisonnier » et qu’ils cherchent à résoudre « la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent ». L’origine du néo-nomadisme est donc liée à la précarité professionnelle.",
+      "justificationQuotes": [
+        "Ils résolvent la difficulté d'accéder à un logement lorsque l'on n'a pas de travail permanent en se posant en marge de notre paysage contemporain: aux abords des routes secondaires, dans la périphérie des villes, le long des rails, sur des friches ou des terrains privés."
+      ],
+      "source": {
+        "questionId": 22614,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/872fa090b387acdd2d655f611fa0a51185512a57c8d863a4ca5dcddf7fe71f9b.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "La Chine est championne du monde des transactions par mobile. Désormais, les Chinois privilégient le paiement par mobile pour la moindre course, « même pour acheter une bouteille d'eau minérale » comme l'explique une kiosquière à Pékin.\nLe paiement mobile s'est invité partout dans l'économie, même dans les coutumes les plus ancrées. Aux anniversaires ou lors des festivités du nouvel an, on s'envoie des enveloppes rouges dématérialisées, traditionnellement remplies de pièces ou billets de banque. Mais l'utilisation du liquide perdure, notamment par les plus âgés, ce qui alimente le débat sur les laissés-pour-compte des avancées technologiques. Au parc Zhongshan, l'entrée de 3 yuans se fait uniquement en espèces. Une bonne nouvelle pour les nombreuses personnes âgées qui fréquentent le jardin.",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">La Chine est championne du monde des transactions par mobile. Désormais, les Chinois privilégient le paiement par mobile pour la moindre course, «&nbsp;même pour acheter une bouteille d'eau minérale&nbsp;» comme l'explique une kiosquière à Pékin.</p><p style=\"text-align: justify;\">Le paiement mobile s'est invité partout dans l'économie, même dans les coutumes les plus ancrées. Aux anniversaires ou lors des festivités du nouvel an, on s'envoie des enveloppes rouges dématérialisées, traditionnellement remplies de pièces ou billets de banque. Mais l'utilisation du liquide perdure, notamment par les plus âgés, ce qui alimente le débat sur les laissés-pour-compte des avancées technologiques. Au parc Zhongshan, l'entrée de 3 yuans se fait uniquement en espèces. Une bonne nouvelle pour les nombreuses personnes âgées qui fréquentent le jardin.</p></div>",
+      "images": [],
+      "question": "Qu'apprend-on sur les nouveaux moyens de paiement en Chine ?",
+      "options": {
+        "A": "Ils créent un climat de méfiance envers la technologie.",
+        "B": "Ils entraînent la disparition de pratiques traditionnelles.",
+        "C": "Ils facilitent la vie quotidienne des personnes âgées.",
+        "D": "Ils sont à l'origine de l'expansion économique du pays."
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22615,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fb3becd8e4582fa8a560283e09930a3dc8c45cfb8a93bd202d498f84a1fc3a63.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Monsieur et Madame Martin n'ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l'aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. Quand il se cale devant la télé, l'épouse modèle se colle aux fourneaux. Une illustration exhumée d'un manuel des années 1950? Non, les images d'un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la « journée d'une famille ». Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. « Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Monsieur et Madame Martin n'ont pas un emploi du temps également captivant. Quand Monsieur se rend au travail, Madame manie l'aspirateur. Quand il est au bureau, elle achète des surgelés au supermarché. Quand il se cale devant la télé, l'épouse modèle se colle aux fourneaux. Une illustration exhumée d'un manuel des années 1950? Non, les images d'un exercice pour une classe de CP afin de «&nbsp;comprendre la simultanéité&nbsp;» en étudiant les moments de la «&nbsp;journée d'une famille&nbsp;». Quand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues. «&nbsp;Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective.&nbsp;»</p>",
+      "images": [],
+      "question": "Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés dans la classe de sa fille ?",
+      "options": {
+        "A": "Ils correspondent à des programmes scolaires obsolètes",
+        "B": "Ils méconnaissent l’existence des familles recomposées",
+        "C": "Ils présentent un partage sexiste des tâches dans le couple",
+        "D": "Ils se moquent du quotidien des personnes sans emploi"
+      },
+      "correct": "C",
+      "explanation": "Virginie Sassoon est choquée car la fiche montre des rôles très stéréotypés : l’homme travaille ou regarde la télé, tandis que la femme fait le ménage, les courses et la cuisine. Le texte parle d’un document « ultra-stéréotypé » et de « violence symbolique ». La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Quand Monsieur se rend au travail, Madame manie l'aspirateur.",
+        "Quand il est au bureau, elle achète des surgelés au supermarché.",
+        "Quand il se cale devant la télé, l'épouse modèle se colle aux fourneaux."
+      ],
+      "source": {
+        "questionId": 22616,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/08b2457c852988dcb5a42436c2dab612d21d088e221a210b7d0eede2e49ac258.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "« Un produit qui ne s'userait pas serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d'obsolescence programmée n'a pas pris une ride ! Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L'exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que «la conception des téléphones est délibérément défavorable au réemploi et au recyclage».",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">«&nbsp;Un produit qui ne s'userait pas serait une tragédie pour les affaires&nbsp;», lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d'obsolescence programmée n'a pas pris une ride&nbsp;! Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel&nbsp;: les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L'exemple du téléphone portable en dit long&nbsp;: dans un rapport, une sénatrice souligne que «la conception des téléphones est délibérément défavorable au réemploi et au recyclage».</p>",
+      "images": [],
+      "question": "Que constate ce journaliste à propos des articles proposés par les fabricants ?",
+      "options": {
+        "A": "Ils se détériorent après un certain temps.",
+        "B": "Ils sont dangereux pour la santé.",
+        "C": "Ils sont nuisibles pour l'environnement.",
+        "D": "Ils sont vendus à des prix élevés."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique l’« obsolescence programmée » : les fabricants réduisent volontairement la durée de vie des produits pour qu’ils soient remplacés plus vite. Donc le journaliste constate que ces articles se détériorent après un certain temps. L’option C est évoquée comme conséquence écologique, mais ce n’est pas l’idée principale sur les articles eux-mêmes.",
+      "justificationQuotes": [
+        "Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement."
+      ],
+      "source": {
+        "questionId": 22617,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f7b287b564e7378ec3cb9b68d2c63e1aa82effc1728f05978ca6e24ef168cbcd.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Il est rare que les journalistes de notre mensuel ou moi-même\nrentrions de reportage en renonçant à rédiger un article. La\nplupart du temps, les découvertes que nous faisons sont\ncomme de grands bols d'air : elles annihilent tout défaitisme,\nfont disparaître la fatalité ambiante et ouvrent de nouveaux\nhorizons. Nous rencontrons des hommes et des femmes qui\nnous expliquent leurs envies, leurs rêves, leur utopie,\net comment ils s'y prennent pour, à leur échelle, faire évoluer le\nmonde. C'est simple, c'est lent, c'est « proprement humain ». Il\nest tellement jouissif de pouvoir se dire que nous allons pouvoir\npartager tous ces « petits riens » avec nos abonnés !",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">Il est rare que les journalistes de notre mensuel ou moi-même</p><p style=\"text-align: justify;\">rentrions de reportage en renonçant à rédiger un article. La</p><p style=\"text-align: justify;\">plupart du temps, les découvertes que nous faisons sont</p><p style=\"text-align: justify;\">comme de grands bols d'air : elles annihilent tout défaitisme,</p><p style=\"text-align: justify;\">font disparaître la fatalité ambiante et ouvrent de nouveaux</p><p style=\"text-align: justify;\">horizons. Nous rencontrons des hommes et des femmes qui</p><p style=\"text-align: justify;\">nous expliquent leurs envies, leurs rêves, leur utopie,</p><p style=\"text-align: justify;\">et comment ils s'y prennent pour, à leur échelle, faire évoluer le</p><p style=\"text-align: justify;\">monde. C'est simple, c'est lent, c'est « proprement humain ». Il</p><p style=\"text-align: justify;\">est tellement jouissif de pouvoir se dire que nous allons pouvoir</p><p style=\"text-align: justify;\">partager tous ces « petits riens » avec nos abonnés !</p></div>",
+      "images": [],
+      "question": "Quel est le parti pris de ces journalistes?",
+      "options": {
+        "A": "Être au plus près de l’actualité.",
+        "B": "Présenter des histoires positives.",
+        "C": "Proposer des anecdotes amusantes.",
+        "D": "Recenser les dérives de la société."
+      },
+      "correct": "B",
+      "explanation": "Le texte insiste sur des découvertes qui « annihilent tout défaitisme », « ouvrent de nouveaux horizons » et sur des personnes qui font évoluer le monde à leur échelle. Le parti pris est donc de présenter des histoires positives.",
+      "justificationQuotes": [
+        "La plupart du temps, les découvertes que nous faisons sont comme de grands bols d'air : elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons."
+      ],
+      "source": {
+        "questionId": 22618,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dfef996edd2c86b88e0ae9359ca1da7363cb8d0da208b99903524186efe5ae4b.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du «roman national» français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du «roman national» français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.</p>",
+      "images": [],
+      "question": "Selon l'article, que fait Dominique Barthélemy?",
+      "options": {
+        "A": "Il analyse l'établissement d'une dynastie royale.",
+        "B": "Il explique l'origine d'une légende médiévale.",
+        "C": "Il explore la construction identitaire des Français.",
+        "D": "Il renforce le mythe de la bataille de Bouvines."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que Dominique Barthélemy confronte les légendes à la réalité des faits et qu'il «nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes». Cela correspond à l’exploration de la construction identitaire des Français. A et B sont trop partielles, D est l’inverse du texte puisqu’il déconstruit le mythe.",
+      "justificationQuotes": [
+        "Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes."
+      ],
+      "source": {
+        "questionId": 22619,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2d526b2efebcc9eeaa0f5cee63cec7826e13e75b5bd9bc76068efd51aad63eae.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "En imposant de nouveaux comportements, la société civile a en partie réorganisé la distribution et amorcé une transition vers des modes de vie plus économiques et plus écologiques.Les classes moyennes des pays industrialisés ont largement adopté la « consommation collaborative», qui consiste à acheter moins, mais mieux, et entre soi: on achète d'occasion,on partage, on loue, on troque, on répare au sein d'ateliers participatifs, on échange des services sans argent. On se tourne aussi vers le local et le bio, pour connaître l'origine de ce que l'on mange et soutenir les petits producteurs.\nD'après rue89.com",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">En imposant de nouveaux comportements, la société civile a en partie réorganisé la distribution et amorcé une transition vers des modes de vie plus économiques et plus écologiques.Les classes moyennes des pays industrialisés ont largement adopté la «&nbsp;consommation collaborative», qui consiste à acheter moins, mais mieux, et entre soi: on achète d'occasion,on partage, on loue, on troque, on répare au sein d'ateliers participatifs, on échange des services sans argent. On se tourne aussi vers le local et le bio, pour connaître l'origine de ce que l'on mange et soutenir les petits producteurs.</p><p class=\"text-right\">D'après <span style=\"color:#0ea5e9;text-decoration:underline\">rue89.com</span></p></div>",
+      "images": [],
+      "question": "Sur quoi s'appuie ce mode de consommation?",
+      "options": {
+        "A": "Des associations de consommmteurs.",
+        "B": "Des techniques de production nouvelles.",
+        "C": "Des valeurs et des intentions claires.",
+        "D": "Une population citadine et fortunée."
+      },
+      "correct": "C",
+      "explanation": "Le texte décrit la « consommation collaborative » comme une manière de consommer fondée sur des choix volontaires : acheter moins mais mieux, partager, louer, réparer, privilégier le local et le bio, soutenir les petits producteurs. Cela repose donc sur des valeurs et des intentions claires. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "On se tourne aussi vers le local et le bio, pour connaître l'origine de ce que l'on mange et soutenir les petits producteurs."
+      ],
+      "source": {
+        "questionId": 22620,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/06b4d041d3de6d15649355b159accd0be19e1b9d05537d2946bd83f130cf9ef7.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "VENT DE CONTROVERSE SUR LES ÉOLIENNES\nD'après un article récent, l'argument écologique serait le principal prétexte pour la construction de parcs d'éoliennes.\nCependant, leur installation supposerait le bétonnage des sols, la construction de routes et de centrales permettant de combler la production d'électricité en cas d'absence de vent.\nDe plus, les éoliennes seraient à l'origine de désastres esthétiques, sonores et d'un danger pour la faune.\nPourtant, les projets éoliens foisonnent. L'intérêt serait avant tout financier puisque les producteurs éoliens ne seraient pas à la recherche de zones venteuses mais plutôt de terrains peu chers dans des communes qui ont besoin d'accroître leurs revenus.",
+      "textHtml": "<div class=\"text-left\">\n  <h2 class=\"font-bold mb-2\">VENT DE CONTROVERSE SUR LES ÉOLIENNES</h2>\n  <div class=\"border-b-2 border-blue-600 mb-3\"></div>\n  <p class=\"mb-2\">D'après un article récent, l'argument écologique serait le principal prétexte pour la construction de parcs d'éoliennes.</p>\n  <p class=\"mb-2\">Cependant, leur installation supposerait le bétonnage des sols, la construction de routes et de centrales permettant de combler la production d'électricité en cas d'absence de vent.</p>\n  <p class=\"mb-2\">De plus, les éoliennes seraient à l'origine de désastres esthétiques, sonores et d'un danger pour la faune.</p>\n  <p>Pourtant, les projets éoliens foisonnent. L'intérêt serait avant tout financier puisque les producteurs éoliens ne seraient pas à la recherche de zones venteuses mais plutôt de terrains peu chers dans des communes qui ont besoin d'accroître leurs revenus.</p>\n</div>",
+      "images": [],
+      "question": "Comment l'auteur de l'article explique-t-il la multiplication des parcs éoliens ?",
+      "options": {
+        "A": "Ils augmentent les ressources des municipalités.",
+        "B": "Ils contribuent à la protection de l'environnement.",
+        "C": "Ils garantissent la fourniture continue d'énergie.",
+        "D": "Ils participent à l'élimination des animaux nuisibles."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que « l’intérêt serait avant tout financier » et que les éoliennes sont installées dans des communes qui « ont besoin d’accroître leurs revenus ». Cela correspond à l’idée qu’elles augmentent les ressources des municipalités.",
+      "justificationQuotes": [
+        "L'intérêt serait avant tout financier puisque les producteurs éoliens ne seraient pas à la recherche de zones venteuses mais plutôt de terrains peu chers dans des communes qui ont besoin d'accroître leurs revenus."
+      ],
+      "source": {
+        "questionId": 22621,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/78a915906bf67956da61e9a5c16c2cc590f9df8e3cdaf7bcf6827a666bf2bf40.png"
+      }
+    }
+  ]
+}

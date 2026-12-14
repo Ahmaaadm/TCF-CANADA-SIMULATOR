@@ -1,0 +1,1047 @@
+{
+  "id": "serie-17",
+  "number": 17,
+  "title": "Série 17",
+  "sourceSlug": "comprehension-ecrite-test-17",
+  "sourceSeriesId": 645,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:38:55.176Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "La bibliothèque de Chatou vous invite à passer un moment parent-enfant mercredi prochain.\nVenez avec votre enfant écrire une histoire avec des dessins. À la fin de la journée, nous imprimerons ces histoires et vous pourrez repartir avec un petit livre !",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">La bibliothèque de Chatou vous invite à passer un moment parent-enfant mercredi prochain.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Venez avec votre enfant écrire une histoire avec des dessins. À la fin de la journée, nous imprimerons ces histoires et vous pourrez repartir avec un petit livre&nbsp;!</p>\n</div>",
+      "images": [
+        "media/serie-17/q1.png"
+      ],
+      "question": "Qu'est-ce que la bibliothèque de Chatou organise ?",
+      "options": {
+        "A": "La décoration de ses salles.",
+        "B": "La lecture d’une romane jeunesse.",
+        "C": "Une activité à faire en famille.",
+        "D": "Une rencontre avec un auteur."
+      },
+      "correct": "C",
+      "explanation": "Le texte annonce « un moment parent-enfant » et propose de venir « avec votre enfant écrire une histoire avec des dessins ». Il s’agit donc d’une activité à faire en famille. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "La bibliothèque de Chatou vous invite à passer un moment parent-enfant mercredi prochain.",
+        "Venez avec votre enfant écrire une histoire avec des dessins."
+      ],
+      "source": {
+        "questionId": 21296,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/165d453eb30b56d3904b94cf85539cb36fb0086443b265536a5366a98f7ba9db.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "La société des transports T2C offre plusieurs moyens de transport\npublics : trente-quatre stations de\ntramway, de train et de métro en journée, 23 lignes de bus, dont une de nuit.\nPlus de renseignements sur notre site\nwww.t2c.fr !",
+      "textHtml": "<div class=\"text-center font-normal space-y-8\">\n  <p>La société des transports <span class=\"font-bold\">T2C</span> offre&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">plusieurs moyens de transport</span></p>\n  <p>publics : trente-quatre stations de</p>\n  <p>tramway, de train et de métro en&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">journée, 23 lignes de bus,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dont une de nuit.&nbsp;</span></p><p><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Plus de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">renseignements sur notre site</span></p>\n  <p>www.t2c.fr !</p>\n</div>",
+      "images": [
+        "media/serie-17/q2.png"
+      ],
+      "question": "Quel transport circule après 23h ?",
+      "options": {
+        "A": "Le bus.",
+        "B": "Le métro.",
+        "C": "Le train.",
+        "D": "Le tramway."
+      },
+      "correct": "A",
+      "explanation": "Le texte indique « 23 lignes de bus, dont une de nuit ». Cela montre que le transport qui circule après 23h est le bus.",
+      "justificationQuotes": [
+        "23 lignes de bus, dont une de nuit."
+      ],
+      "source": {
+        "questionId": 21297,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1f35adc7d274def211bd702d9f213154a120fa51ffb17c315cccf073809eb1c7.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut Anthony,\nJe t’annonce une bonne nouvelle : j’ai trouvé un poste de vendeur pour cet été. C’est dans une boutique du centre-ville de Bordeaux. C’est un peu loin de la maison, mais en voiture j’y serai en 20 minutes. On fêtera ça samedi !\nSimon",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">Salut Anthony,</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">Je t’annonce une bonne nouvelle : j’ai trouvé un poste&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de vendeur pour cet été.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est dans une boutique du centre-ville de Bordeaux.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">C’est un peu loin de la maison, mais en voiture j’y serai&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">en 20 minutes.&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">On fêtera ça samedi !</span></p>\n  <p class=\"font-bold\">Simon</p>\n</div>",
+      "images": [
+        "media/serie-17/q3.png"
+      ],
+      "question": "Qu’est-ce que Simon va faire ?",
+      "options": {
+        "A": "Acheter une voiture.",
+        "B": "Aller chez Anthony.",
+        "C": "Faire des courses samedi.",
+        "D": "Travailler à Bordeaux."
+      },
+      "correct": "D",
+      "explanation": "Simon annonce qu’il a trouvé « un poste de vendeur pour cet été » dans « une boutique du centre-ville de Bordeaux ». La bonne réponse est donc D : il va travailler à Bordeaux.",
+      "justificationQuotes": [
+        "J’ai trouvé un poste de vendeur pour cet été.",
+        "C’est dans une boutique du centre-ville de Bordeaux."
+      ],
+      "source": {
+        "questionId": 21298,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b700adf70e61f9a4e60a2510754b43d50f6a02aacc1fbda4365ed525ff4fe6e9.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "IMAGES\nVous êtes passionné de photographie et vous voulez partager vos créations ?\nInscrivez-vous au prix du « Petit Reporter » : envoyez une photo sur le thème de l’amitié au club « Images » !\nUn appareil photo à gagner !\nInscription :\nwww.clubImages.fr/PrixPetitReporter",
+      "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-bold\">IMAGES</p>\n  <p>Vous êtes passionné de photographie et vous voulez partager vos créations&nbsp;?</p>\n  <p>Inscrivez-vous au prix du «&nbsp;Petit Reporter&nbsp;»&nbsp;: envoyez une photo sur le thème de l’amitié au club «&nbsp;Images&nbsp;»&nbsp;!</p>\n  <p>Un appareil photo à gagner&nbsp;!</p>\n  <p>Inscription&nbsp;:</p>\n  <p class=\"font-bold\"><span style=\"color:#0ea5e9;text-decoration:underline\">www.clubImages.fr/PrixPetitReporter</span></p>\n</div>",
+      "images": [
+        "media/serie-17/q4.png"
+      ],
+      "question": "Que propose le club « Images » ?",
+      "options": {
+        "A": "D'acheter du matériel en soldes.",
+        "B": "De participer à un concours.",
+        "C": "De rencontrer des professionnels.",
+        "D": "De suivre des cours débutants."
+      },
+      "correct": "B",
+      "explanation": "Le texte invite à s’inscrire au prix du « Petit Reporter » et à envoyer une photo, avec « un appareil photo à gagner ». Il s’agit donc de participer à un concours.",
+      "justificationQuotes": [
+        "Inscrivez-vous au prix du « Petit Reporter » : envoyez une photo sur le thème de l’amitié au club « Images » !",
+        "Un appareil photo à gagner !"
+      ],
+      "source": {
+        "questionId": 21299,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2081ca3cb601c5963846e29d8b2e153a4242b4f87df7bad4259550a8e1062cb6.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION « TOUS ENSEMBLE POUR LA PAIX ».\nRENDEZ-VOUS À 10H, AU PARC DE VINCENNES.\nAMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX !",
+      "textHtml": "<div class=\"text-center font-bold uppercase space-y-4\">\n  <p>SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION «&nbsp;TOUS ENSEMBLE POUR LA PAIX&nbsp;».</p>\n  <p>RENDEZ-VOUS À 10H, AU PARC DE VINCENNES.</p>\n  <p>AMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS, VENEZ NOMBREUX&nbsp;!</p>\n</div>",
+      "images": [
+        "media/serie-17/q5.png"
+      ],
+      "question": "Qu'est-ce que cette annonce propose ?",
+      "options": {
+        "A": "D’aider à organiser une fête.",
+        "B": "De devenir membre d'une association.",
+        "C": "De distribuer des repas gratuits.",
+        "D": "De participer à un événement sportif."
+      },
+      "correct": "D",
+      "explanation": "L’annonce invite à « venir courir 10 km » au parc de Vincennes pour aider une association. Il s’agit donc de participer à un événement sportif. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "SAMEDI 29 JUIN, VENEZ COURIR 10 KM POUR AIDER L'ASSOCIATION « TOUS ENSEMBLE POUR LA PAIX »."
+      ],
+      "source": {
+        "questionId": 21300,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b7325c82830b3efdd252a68e2eefb736b0ff276e20e1a0a29db31e5e2a75c37c.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "De: cannelle@lilo.com\nÀ : Elke@mail.com\nSalut Elke,\nC'est bientôt la fête de nos 20 ans de mariage !\nBeaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble ! Merci, bisous.\nCannelle",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p>De: <span style=\"color:#0ea5e9;text-decoration:underline\">cannelle@lilo.com</span></p>\n  <p>À : <span style=\"color:#0ea5e9;text-decoration:underline\">Elke@mail.com</span></p>\n  <p>Salut Elke,</p>\n  <p>C'est bientôt la fête de nos 20 ans de mariage&nbsp;!</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Beaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée&nbsp;? Quand ils seront couchés, nous pourrons danser tous ensemble&nbsp;! Merci, bisous.</p>\n  <p>Cannelle</p>\n</div>",
+      "images": [
+        "media/serie-17/q6.png"
+      ],
+      "question": "Que demande Cannelle à son amie ?",
+      "options": {
+        "A": "D'écrire aux invités.",
+        "B": "D'organiser la fête.",
+        "C": "De garder des enfants.",
+        "D": "De préparer des danses."
+      },
+      "correct": "C",
+      "explanation": "Cannelle demande à son amie de « s'occuper » des enfants pendant la journée, puisque beaucoup d'invités viendront avec leurs enfants. L'option correcte est donc C.",
+      "justificationQuotes": [
+        "Beaucoup d'invités viendront avec leurs enfants.",
+        "Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée ?"
+      ],
+      "source": {
+        "questionId": 21301,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b949662638ec5ce937539cb27d274e13e43d6a15fecdc8803d5e1cfa2a2e7575.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Chers professeurs,\nChers étudiants,\nVenez rencontrer les nouveaux étudiants de la semaine !\nCe mardi, de 8 h 30 à 10 h 30. Rendez-vous salle « Les Mimosas »\nJ. Lebon, directrice\nÉcole de langues ABC.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p>Chers professeurs,</p>\n  <p>Chers étudiants,</p>\n  <p class=\"font-bold\">Venez rencontrer les nouveaux étudiants de la semaine&nbsp;!</p>\n  <p>Ce mardi, de 8 h 30 à 10 h 30. Rendez-vous salle «&nbsp;Les Mimosas&nbsp;»</p>\n  <p>J. Lebon, directrice</p>\n  <p>École de langues ABC.</p>\n</div>",
+      "images": [
+        "media/serie-17/q7.png"
+      ],
+      "question": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
+      "options": {
+        "A": "Pour changer un horaire.",
+        "B": "Pour organiser une fête.",
+        "C": "Pour présenter des élèves.",
+        "D": "Pour proposer une sortie."
+      },
+      "correct": "C",
+      "explanation": "L’annonce invite les professeurs et les étudiants à « rencontrer les nouveaux étudiants de la semaine ». Madame Lebon écrit donc pour présenter des élèves. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Venez rencontrer les nouveaux étudiants de la semaine !"
+      ],
+      "source": {
+        "questionId": 21302,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cdc1f94226018e6bba23905c9e91d1a711d32ef110e0ccf3b199a904f64e842a.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame Chanmont,\nVous avez participé à notre concours et vous avez gagné un séjour d'une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie ! Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.\nLe service commercial.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Madame Chanmont,</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Vous avez participé à notre concours et vous avez gagné un séjour d'une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie&nbsp;! Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.</p>\n  <p class=\"font-bold text-right\">Le service commercial.</p>\n</div>",
+      "images": [
+        "media/serie-17/q8.png"
+      ],
+      "question": "Que doit faire madame Chanmont ?",
+      "options": {
+        "A": "Écrire un message.",
+        "B": "Prendre un billet d’avion.",
+        "C": "Réserver un hôtel.",
+        "D": "S’inscrire à un jeu."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « Prenez contact par courriel avec notre service clientèle ». Madame Chanmont doit donc écrire un message. Les autres options sont fausses car le transport et l’hébergement sont déjà compris, et elle a déjà participé au concours.",
+      "justificationQuotes": [
+        "Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations."
+      ],
+      "source": {
+        "questionId": 21303,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7b0b3ac441efc1cf49caa0ef7a46e641106a56da76f6f08d1f853e4ba4d59c48.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Vous avez une expérience dans l'éducation ? Vous avez du temps libre, et vous avez envie d'aider des élèves en difficulté ?\nOffrez vos services de soutien scolaire dans notre association de quartier !\nÉcrivez-nous à avotreservice@amandarine.fr",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-semibold leading-relaxed\" style=\"text-align: justify;\">Vous avez une expérience dans l'éducation&nbsp;? Vous avez du temps libre, et vous avez envie d'aider des élèves en difficulté&nbsp;?</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Offrez vos services de soutien scolaire dans notre association de quartier&nbsp;!</p>\n  <p>Écrivez-nous à <span style=\"color:#0ea5e9;text-decoration:underline\">avotreservice@amandarine.fr</span></p>\n</div>",
+      "images": [
+        "media/serie-17/q9.png"
+      ],
+      "question": "Qu'est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De donner des cours.",
+        "B": "De garder des enfants.",
+        "C": "De rencontrer des voisins.",
+        "D": "De suivre des formations."
+      },
+      "correct": "A",
+      "explanation": "L’annonce propose d’« offrir vos services de soutien scolaire » pour aider des élèves en difficulté. Cela correspond à donner des cours. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Offrez vos services de soutien scolaire dans notre association de quartier !"
+      ],
+      "source": {
+        "questionId": 21304,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5c574fe6e559e341ad31f858e2be06faca657581dd2ff046fb111528a21d94a7.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Marché facile est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: left;\"><span class=\"font-bold\">Marché facile</span> est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés. Elle donne aussi des informations sur le fromage, la viande et le poisson.</p>",
+      "images": [
+        "media/serie-17/q10.png"
+      ],
+      "question": "À quoi sert cette application ?",
+      "options": {
+        "A": "À acheter sur Internet.",
+        "B": "À choisir ses produits.",
+        "C": "À noter les magasins.",
+        "D": "À trouver des recettes."
+      },
+      "correct": "B",
+      "explanation": "L’application « Marché facile » conseille les bons fruits et légumes de saison et donne des informations sur d’autres produits. Elle sert donc à aider l’utilisateur à choisir ses produits. La bonne réponse est B.",
+      "justificationQuotes": [
+        "Marché facile est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés.",
+        "Elle donne aussi des informations sur le fromage, la viande et le poisson."
+      ],
+      "source": {
+        "questionId": 21305,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5757a9f8573ff8bcaf8786169b74fa4af867c32ea6b5d3d8e7f903e8140bfe5b.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Montréal, la plus grande ville du Québec, figure en tête de liste des métropoles francophones.\nPatrons à la découverte de ce\nplus américaine des francophones.\nmorceau du Vieux Continent intégré\nEt c'est d'abord cet aspect-là qui\nau Nouveau Monde ! On le décrit\nsurprend les Européens tout juste\ncomme la cité la plus européenne\narrivés dans cette ville pleine\nd'Amérique mais, surtout, comme la\nd'énergie et de caractère",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"leading-relaxed mb-4\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">M</span>ontréal, la plus grande ville du Québec, figure en tête de liste des métropoles francophones.</p>\n  <div class=\"grid grid-cols-2 gap-x-8 gap-y-2\" style=\"clear: both;\">\n    <p>Patrons à la découverte de ce</p>\n    <p>plus américaine des francophones.</p>\n    <p>morceau du Vieux Continent intégré</p>\n    <p>Et c'est d'abord cet aspect-là qui</p>\n    <p>au Nouveau Monde ! On le décrit</p>\n    <p>surprend les Européens tout juste</p>\n    <p>comme la cité la plus européenne</p>\n    <p>arrivés dans cette ville pleine</p>\n    <p>d'Amérique mais, surtout, comme la</p>\n    <p>d'énergie et de caractère</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-17/q11.png"
+      ],
+      "question": "Pourquoi cette ville est-elle particulière ?",
+      "options": {
+        "A": "C'est la destination préférée des touristes français.",
+        "B": "De plus en plus de jeunes souhaitent s'y installer.",
+        "C": "Elle réunit les caractéristiques de deux continents.",
+        "D": "On y entend des langues du monde entier."
+      },
+      "correct": "C",
+      "explanation": "Le texte présente Montréal comme « la cité la plus européenne d'Amérique » et « le morceau du Vieux Continent intégré au Nouveau Monde ». Cela montre qu’elle combine des caractéristiques de l’Europe et de l’Amérique. La bonne réponse est donc C.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21306,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/29cf70851c75db587e342450dc7bfa754a4ba0c80c6065e06ebadeea29a66c5f.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "SAUVEZ DES VIES\nTous les samedis pendant l'été, vous pouvez donner votre sang pour les malades et les blessés.\nOù ?\nDans un camion spécialisé garé devant la mairie.\nNOUS AVONS BESOIN DE VOUS !",
+      "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-bold\">SAUVEZ DES VIES</p>\n  <p>Tous les samedis pendant l'été, vous pouvez donner votre sang pour les malades et les blessés.</p>\n  <p>Où&nbsp;?</p>\n  <p>Dans un camion spécialisé garé devant la mairie.</p>\n  <p class=\"font-bold\">NOUS AVONS BESOIN DE VOUS&nbsp;!</p>\n</div>",
+      "images": [
+        "media/serie-17/q12.png"
+      ],
+      "question": "Que propose cette annonce ?",
+      "options": {
+        "A": "D'aider des malades.",
+        "B": "De faire un don.",
+        "C": "De s'informer à la mairie.",
+        "D": "De travailler l'été."
+      },
+      "correct": "B",
+      "explanation": "L’annonce propose de « donner votre sang pour les malades et les blessés ». Il s’agit donc de faire un don. A est trop indirect, C et D ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Tous les samedis pendant l'été, vous pouvez donner votre sang pour les malades et les blessés."
+      ],
+      "source": {
+        "questionId": 21307,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/26cd85f99e1a92ba644b61b078b47cf53cd99c8aa0237225d4400c105f72644f.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Nous cherchons des acteurs sportifs entre 18 et 45 ans. Expérience comme chanteur et danseur souhaitée. Le tournage se fera à Limoges. Si vous êtes intéressé(e), envoyez votre CV à casting@art.com.",
+      "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p>Nous cherchons des acteurs sportifs entre 18 et 45 ans. Expérience comme chanteur et danseur souhaitée. Le tournage se fera à Limoges. Si vous êtes intéressé(e), envoyez votre CV à <span style=\"color:#0ea5e9;text-decoration:underline\">casting@art.com</span>.</p></div>",
+      "images": [
+        "media/serie-17/q13.png"
+      ],
+      "question": "Quelle activité est proposée dans cette annonce ?",
+      "options": {
+        "A": "Écrire une pièce.",
+        "B": "Jouer dans un film.",
+        "C": "Organiser un concert.",
+        "D": "Participer à une course."
+      },
+      "correct": "B",
+      "explanation": "L’annonce recherche des « acteurs » pour un « tournage », ce qui correspond à jouer dans un film. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Le tournage se fera à Limoges."
+      ],
+      "source": {
+        "questionId": 21308,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c662545fae1b8731c74feae883f9894b38a9fd47fe113c6b9ca123aeeb7ae849.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "VOUS MANGEZ ITALIEN, DANSEZ LE FLAMENCO OU APPRENEZ LE SUÉDOIS ?\nPartagez vos images qui montrent que l'Europe fait partie de votre vie. Participez au concours « Fenêtres sur l'Europe ». À gagner : un séjour à Bruxelles ou un atelier cuisine.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold text-center\">VOUS MANGEZ ITALIEN, DANSEZ LE FLAMENCO OU APPRENEZ LE SUÉDOIS&nbsp;?</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Partagez vos images qui montrent que l'Europe fait partie de votre vie. Participez au concours «&nbsp;Fenêtres sur l'Europe&nbsp;». À gagner&nbsp;: un séjour à Bruxelles ou un atelier cuisine.</p>\n</div>",
+      "images": [
+        "media/serie-17/q14.png"
+      ],
+      "question": "Que propose ce concours ?",
+      "options": {
+        "A": "D’envoyer des photos",
+        "B": "De faire un spectacle.",
+        "C": "De découvrir une langue",
+        "D": "D’inventer une recette."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « Partagez vos images » et présente un concours. Il propose donc d’envoyer/partager des photos. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Partagez vos images qui montrent que l'Europe fait partie de votre vie."
+      ],
+      "source": {
+        "questionId": 21309,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4bc1952346be35b72aea5cfe70fca9d171cc13a8ae2c2f45cd82aa3a7fe320b3.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse. Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.",
+      "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p><span class=\"font-bold\">Lundi</span> prochain, en France, les librairies organisent une soirée du livre de jeunesse. Au programme, des activités pour enfants et des dégustations de desserts. On pourra aussi voir sur grand écran les princes et princesses du cinéma.</p></div>",
+      "images": [
+        "media/serie-17/q15.png"
+      ],
+      "question": "Que pourra-t-on faire aux soirées du livre de jeunesse ?",
+      "options": {
+        "A": "Écouter des chansons.",
+        "B": "Gagner des cadeaux.",
+        "C": "Goûter des recettes.",
+        "D": "Jouer dans un film."
+      },
+      "correct": "C",
+      "explanation": "Le texte indique clairement « des dégustations de desserts ». Cela correspond à l’idée de goûter des recettes. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Au programme, des activités pour enfants et des dégustations de desserts."
+      ],
+      "source": {
+        "questionId": 21310,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fe523579eb9202d3560e804dd436231287b1269b1962996501fee07ee1c7d08a.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Et si on partait vivre à la campagne ?\nBeaucoup d'habitants de la ville rêvent d'une maison, d'un jardin potager. Et justement, de plus en plus de régions et de villes s'organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd'hui à Paris. Selon un sondage, 30 % des habitants de l'agglomération parisienne seraient prêts à partir. S'ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <h1 class=\"font-bold leading-tight\">Et si on partait vivre à la campagne&nbsp;?</h1>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Beaucoup d'habitants de la ville rêvent d'une maison, d'un jardin potager. Et justement, de plus en plus de régions et de villes s'organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd'hui à Paris. Selon un sondage, 30 % des habitants de l'agglomération parisienne seraient prêts à partir. S'ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.</p>\n</div>",
+      "images": [
+        "media/serie-17/q16.png"
+      ],
+      "question": "Selon cet article, à quelle condition les gens quitteraient la ville ?",
+      "options": {
+        "A": "Avoir un logement spacieux.",
+        "B": "Exercer un travail satisfaisant.",
+        "C": "Modifier le rythme quotidien,",
+        "D": "Se rapprocher du monde agricole"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit : « S'ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter. » La condition est donc d'exercer un travail satisfaisant. La bonne réponse est B.",
+      "justificationQuotes": [
+        "S'ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter."
+      ],
+      "source": {
+        "questionId": 21311,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9d001d2bac921467a623490edcb696a49d090b9b961da0b2219dd16cd9dfc6e8.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté. Nantes, \"la bourgeoise cité des ducs de Bretagne,\" est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble ». Pas étonnant qu'elle connaisse une des plus fortes croissances des métropoles de France.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">La ville de Nantes a de quoi séduire grâce à son dynamisme culturel. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté. Nantes, \"la bourgeoise cité des ducs de Bretagne,\" est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le «&nbsp;vivre ensemble&nbsp;». Pas étonnant qu'elle connaisse une des plus fortes croissances des métropoles de France.</p>",
+      "images": [
+        "media/serie-17/q17.png"
+      ],
+      "question": "Qu'est-ce qui attire les gens à Nantes ?",
+      "options": {
+        "A": "Sa position géographique.",
+        "B": "Ses traditions régionales.",
+        "C": "Son ambiance créative.",
+        "D": "Son économie stable."
+      },
+      "correct": "C",
+      "explanation": "Le texte insiste sur le « dynamisme culturel », le « renouveau », le « goût du risque », « un grain de folie » et le fait que Nantes est « une vraie boîte à idées ». Cela correspond à une ambiance créative, pas à la géographie, aux traditions régionales ou à l’économie stable.",
+      "justificationQuotes": [
+        "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel.",
+        "Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté.",
+        "Nantes, \"la bourgeoise cité des ducs de Bretagne,\" est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble »."
+      ],
+      "source": {
+        "questionId": 21312,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/19ea54fcaf073b4f181ef690148418c3a9b760e0912ebbae7abfc1f03563425a.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "PÉDAGOGIE\nTwitter dès l'école primaire, pour donner le goût d'écrire, de lire et de l'orthographe. Un instituteur raconte : « J'utilise Twitter dans ma classe depuis un an. Les productions d'élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète. Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l'écriture ? Les enfants n'y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix. »",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">PÉDAGOGIE</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Twitter dès l'école primaire, pour donner le goût d'écrire, de lire et de l'orthographe. Un instituteur raconte&nbsp;: «&nbsp;J'utilise Twitter dans ma classe depuis un an. Les productions d'élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète. Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l'écriture&nbsp;? Les enfants n'y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix.&nbsp;»</p>\n</div>",
+      "images": [
+        "media/serie-17/q18.png"
+      ],
+      "question": "D'après cet article, qu'apporte l'utilisation de Twitter aux élèves ?",
+      "options": {
+        "A": "Ils apprennent à se servir correctement des réseaux sociaux.",
+        "B": "Ils communiquent plus facilement avec l'instituteur.",
+        "C": "Ils comprennent mieux l'intérêt des apprentissages proposés.",
+        "D": "Ils sont plus attentifs après un moment de détente."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que grâce à Twitter, les activités deviennent plus concrètes et moins artificielles : les élèves peuvent partager leurs productions, les confronter et argumenter leurs choix. Cela leur fait mieux comprendre le sens et l’intérêt des apprentissages. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Grâce à Twitter, je peux approfondir les notions de façon concrète.",
+        "Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens.",
+        "Ils n'ont pas l'occasion de partager leurs productions, de les confronter, d'argumenter leurs choix."
+      ],
+      "source": {
+        "questionId": 21313,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/72c62b95fe7660fe3ee9f5ae523f36e3abee584b995ea361fd9297dec5e63152.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Les recherches sur le cerveau et le numérique n'en sont qu'à leurs débuts. Si le cerveau reste génétiquement constant, il s'adapte culturellement aux innovations de l'époque. Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé. Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d'être bombardé d'informations, et enfin celui d'être interrompu fréquemment par des notifications. Par conséquent, les apprentissages, l'assimilation des informations et la capacité d'enchaîner les tâches s'en trouvent ralentis.",
+      "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p>Les recherches sur le cerveau et le numérique n'en sont qu'à leurs débuts. Si le cerveau reste génétiquement constant, il s'adapte culturellement aux innovations de l'époque. Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé. Quant à la concentration, trois facteurs perturbent son fonctionnement&nbsp;: le fait de tenter de faire plusieurs tâches à la fois, celui d'être bombardé d'informations, et enfin celui d'être interrompu fréquemment par des notifications. Par conséquent, les apprentissages, l'assimilation des informations et la capacité d'enchaîner les tâches s'en trouvent ralentis.</p></div>",
+      "images": [
+        "media/serie-17/q19.png"
+      ],
+      "question": "Qu'explique ce texte au sujet des outils numériques ?",
+      "options": {
+        "A": "Ils améliorent l'efficacité au travail.",
+        "B": "Ils dérèglent les rythmes biologiques.",
+        "C": "Ils fluidifient les relations sociales.",
+        "D": "Ils modifient les aptitudes mentales."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les outils numériques changent le rapport à la mémoire, perturbent la concentration et ralentissent les apprentissages. Ils modifient donc les aptitudes mentales. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé.",
+        "Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d'être bombardé d'informations, et enfin celui d'être interrompu fréquemment par des notifications.",
+        "Par conséquent, les apprentissages, l'assimilation des informations et la capacité d'enchaîner les tâches s'en trouvent ralentis."
+      ],
+      "source": {
+        "questionId": 21314,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cb13fabe302eb8d5b5ac4c041dcf50a8187b87c47ee768390714339f8a387997.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d'un artiste américain qui veut photographier des paysans dévêtus -, « Normandie nue » aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Il y a quelque chose de rare dans «&nbsp;Normandie nue&nbsp;»&nbsp;: ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite - celle d'un artiste américain qui veut photographier des paysans dévêtus -, «&nbsp;Normandie nue&nbsp;» aborde la crise des éleveurs avec beaucoup d'humanité, notamment grâce au maire du village qui voit dans la venue du photographe l'occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.</p>",
+      "images": [
+        "media/serie-17/q20.png"
+      ],
+      "question": "Quelle est l'opinion du journaliste sur le film « Normandie nue » ?",
+      "options": {
+        "A": "Il est facile de s'identifier aux personnages.",
+        "B": "Les lieux de tournage sont authentiques.",
+        "C": "On y dresse un portrait juste de la société.",
+        "D": "Son humour fait passer un message sérieux."
+      },
+      "correct": "D",
+      "explanation": "Le journaliste dit que le film est « résolument léger, tout en ayant du fond » et qu’il aborde la crise des éleveurs « avec beaucoup d’humanité ». Cela montre que l’humour/comédie sert à transmettre un sujet sérieux. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.",
+        "Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure."
+      ],
+      "source": {
+        "questionId": 21315,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3dba24f07fbca41f43a4c2bc3b6327fca7b94652e18c9f051e6ad352bdb30223.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer\ndes rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l'odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\">Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer</p><p class=\"mt-2\" style=\"text-align: justify;\">des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l'odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.</p></div>",
+      "images": [
+        "media/serie-17/q21.png"
+      ],
+      "question": "Quel était l'objectif de Mathieu et Élodie ?",
+      "options": {
+        "A": "Découvrir des recettes locales",
+        "B": "Entrer en contact avec les gens",
+        "C": "Réaliser une opération publicitaire",
+        "D": "Vendre des spécialités françaises"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit clairement que le roquefort était « un moyen de faire connaissance avec les habitants » et de « provoquer des rencontres ». Leur objectif était donc d’entrer en contact avec les gens.",
+      "justificationQuotes": [
+        "Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région.",
+        "« Le roquefort était simplement un moyen de faire connaissance avec les habitants."
+      ],
+      "source": {
+        "questionId": 21316,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4bdc920ed1efba7067a0a4361874d083c2607992a3b44d3c18aca8186f5704f8.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans le monde de l'éducation, la mode est au\n« ludique »\nPas une description d'un nouveau matériel informatique mais l'utilisation de cet adjectif miraculeux. N'ayant rien de mieux à offrir, les publicitaires insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d'exercices et à l'ennui qu'ils suscitent. En changeant l'apparence, on suscitera l'intérêt et la réussite sera assurée. La rééducation risque d'être perçue comme la modernisation de la pédagogie sans autre questionnement sur l'échec de la pédagogie traditionnelle.",
+      "textHtml": "<div class=\"text-center mb-6\">\n  <p class=\"mb-2\" style=\"text-align: center;\">Dans le monde de l'éducation, la mode est au</p>\n  <p class=\"font-bold\" style=\"text-align: center;\">« ludique »</p>\n</div>\n<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Pas une description d'un nouveau matériel informatique mais l'utilisation de cet adjectif miraculeux. N'ayant rien de mieux à offrir, les publicitaires insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d'exercices et à l'ennui qu'ils suscitent. En changeant l'apparence, on suscitera l'intérêt et la réussite sera assurée. La rééducation risque d'être perçue comme la modernisation de la pédagogie sans autre questionnement sur l'échec de la pédagogie traditionnelle.</p>",
+      "images": [
+        "media/serie-17/q22.png"
+      ],
+      "question": "Que reproche l'auteur du texte à la mode du ludique ?",
+      "options": {
+        "A": "Elle demande des connaissances techniques poussées.",
+        "B": "Elle empêche les jeunes utilisateurs de se concentrer.",
+        "C": "Elle masque les problèmes pédagogiques essentiels.",
+        "D": "Elle sert sans succès d'argument commercial."
+      },
+      "correct": "C",
+      "explanation": "L’auteur critique le fait que le « ludique » donne l’illusion qu’en changeant seulement la présentation, on résoudra les difficultés des enfants. Il reproche donc à cette mode de cacher les vraies questions sur l’échec de la pédagogie traditionnelle. L’option C est la plus juste.",
+      "justificationQuotes": [
+        "La rééducation risque d'être perçue comme la modernisation de la pédagogie sans autre questionnement sur l'échec de la pédagogie traditionnelle."
+      ],
+      "source": {
+        "questionId": 21317,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d6693a535ba7b5c8328834475513b143bc9b33c41c52b64fc241ce6b843d1c85.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Elle devait être démolie et un nouveau lieu de culte reconstruit à l'arrière de l'église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l'îlot avec la création de logements sociaux, ne verra finalement pas le jour. La Ville et le diocèse ont pris la décision de conserver l'église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d'un élément important du patrimoine nantais. Des travaux d'urgence vont être réalisés avant le lancement d'un véritable programme de restauration et de mise en valeur du bâtiment.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Elle devait être démolie et un nouveau lieu de culte reconstruit à l'arrière de l'église actuelle, le long du boulevard. Le projet, qui prévoyait la restructuration complète de l'îlot avec la création de logements sociaux, ne verra finalement pas le jour. La Ville et le diocèse ont pris la décision de conserver l'église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d'un élément important du patrimoine nantais. Des travaux d'urgence vont être réalisés avant le lancement d'un véritable programme de restauration et de mise en valeur du bâtiment.</p>",
+      "images": [
+        "media/serie-17/q23.png"
+      ],
+      "question": "Selon cet article, quelle décision a été prise ?",
+      "options": {
+        "A": "Bâtir une église identique dans le quartier.",
+        "B": "Débuter le réaménagement du boulevard.",
+        "C": "Entreprendre une rénovation du lieu.",
+        "D": "Réhabiliter les logements sociaux existants."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que la Ville et le diocèse ont décidé de conserver l’église et que « des travaux d'urgence » puis « un véritable programme de restauration et de mise en valeur du bâtiment » vont être réalisés. Cela correspond à l’option C.",
+      "justificationQuotes": [
+        "La Ville et le diocèse ont pris la décision de conserver l'église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d'un élément important du patrimoine nantais.",
+        "Des travaux d'urgence vont être réalisés avant le lancement d'un véritable programme de restauration et de mise en valeur du bâtiment."
+      ],
+      "source": {
+        "questionId": 21318,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f5125b4a7732691d1b3b9dd5f9fed5a1ad0b98678fd22261ebdc5dbed7858de0.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "La charte des Jeux olympiques est sans ambiguïté : les deux langues officielles du Comité international olympique sont le français et l'anglais. Une étude permettant d'identifier la place et le statut de la langue française dans les organisations sportives internationales a été lancée en 2008 : les francophones sont présents dans les instances des fédérations sportives internationales mais en nombre insuffisant aux postes de décision, les documents officiels étant rarement rédigés en français. Priorité a donc été accordée à l'aide à la traduction des textes et à la mobilisation des francophones dans leur ensemble, afin qu'ils s'entraident à accéder aux postes décisionnels.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">La charte des Jeux olympiques est sans ambiguïté : les deux langues officielles du Comité international olympique sont le français et l'anglais. Une étude permettant d'identifier la place et le statut de la langue française dans les organisations&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">sportives internationales a été lancée en 2008 : les francophones sont présents dans les instances des fédérations sportives internationales mais en nombre insuffisant aux postes de décision, les documents officiels étant rarement rédigés en français. Priorité a donc été accordée à l'aide à la traduction des textes et à la mobilisation des francophones dans leur ensemble, afin qu'ils s'entraident à accéder aux postes décisionnels.</span></p>\n</div>",
+      "images": [
+        "media/serie-17/q24.png"
+      ],
+      "question": "À quel constat a abouti l'enquête sur la place de la francophonie dans le mouvement sportif mondial ?",
+      "options": {
+        "A": "La langue française et l'anglais jouissent d'un statut équitable.",
+        "B": "Les ligues sportives internationales comptent peu de francophones.",
+        "C": "Les textes officiels et les règlements sont traduits en langue française.",
+        "D": "Très peu de francophones occupent des fonctions à responsabilité."
+      },
+      "correct": "D",
+      "explanation": "L’étude conclut que les francophones sont présents, mais « en nombre insuffisant aux postes de décision » et que les documents officiels sont rarement rédigés en français. La bonne réponse est donc D.",
+      "justificationQuotes": [
+        "les francophones sont présents dans les instances des fédérations sportives internationales mais en nombre insuffisant aux postes de décision"
+      ],
+      "source": {
+        "questionId": 21319,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/aedd178370ede8c6dc8a589f652494e1e0063f9e4c246705667faff24fa2fecd.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Les villes se montrent soucieuses d'améliorer leur qualité de l'air. Une solution : la plantation d'arbres. En effet, les arbres filtrent les particules contenues dans l'atmosphère. Mais la plantation d'arbres doit être réfléchie. Il est pertinent de mettre des arbres le long des axes de circulation pour protéger les habitations des polluants, mais aussi dans les zones piétonnes.\nLe choix des arbres a aussi son importance. Les espèces d'arbres plantées il y a 50 ans ne répondent pas aux besoins d'aujourd'hui, car elles forment un couvercle retenant au sol la pollution. En revanche, les arbres aux feuilles poilues sont, eux, efficaces.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Les villes se montrent soucieuses d'améliorer leur qualité de l'air. Une solution : la plantation d'arbres. En effet, les arbres filtrent les particules contenues dans l'atmosphère. Mais la plantation d'arbres doit être réfléchie. Il est pertinent de mettre des arbres le long des axes de circulation pour protéger les habitations des polluants, mais aussi dans les zones piétonnes.</p><p class=\"text-left font-normal leading-relaxed mt-2\" style=\"text-align: justify;\">Le choix des arbres a aussi son importance. Les espèces d'arbres plantées il y a 50 ans ne répondent pas aux besoins d'aujourd'hui, car elles forment un couvercle retenant au sol la pollution. En revanche, les arbres aux feuilles poilues sont, eux, efficaces.</p>",
+      "images": [
+        "media/serie-17/q25.png"
+      ],
+      "question": "À quelle condition les arbres peuvent-ils aider à combattre la pollution urbaine ?",
+      "options": {
+        "A": "S'ils appartiennent à une espèce adéquate.",
+        "B": "S'ils ont des feuilles persistantes en hiver.",
+        "C": "S'ils ont été plantés il y a longtemps.",
+        "D": "S'ils se trouvent loin des zones de logement."
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que la plantation doit être réfléchie et surtout que le choix des arbres est important : certaines espèces anciennes retiennent la pollution, tandis que les arbres aux feuilles poilues sont efficaces. La bonne réponse est donc A.",
+      "justificationQuotes": [
+        "Le choix des arbres a aussi son importance.",
+        "En revanche, les arbres aux feuilles poilues sont, eux, efficaces."
+      ],
+      "source": {
+        "questionId": 21320,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6d73544123c9441bb8fec23fbfb400c88c7a51cb651421ba2a4094c9aa200f67.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Les bénéfices du bio pour la santé et pour l'environnement sont aujourd'hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d'une planète à la démographie galopante. Une idée répandue que réfutent des chercheurs européens qui affirment qu'il est possible de nourrir plus de 9 milliards d'êtres humains en 2050 avec 100% d'agriculture biologique, à deux conditions : réduire le gaspillage alimentaire et limiter la consommation de produits d'origine animale. Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Les bénéfices du bio pour la santé et pour l'environnement sont aujourd'hui prouvés. Mais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d'une planète à la démographie galopante. Une idée répandue que réfutent des chercheurs européens qui affirment qu'il est possible de nourrir plus de 9 milliards d'êtres humains en 2050 avec 100% d'agriculture biologique, à deux conditions&nbsp;: réduire le gaspillage alimentaire et limiter la consommation de produits d'origine animale. Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.</p>",
+      "images": [
+        "media/serie-17/q26.png"
+      ],
+      "question": "De quel défi est-il question ?",
+      "options": {
+        "A": "Augmenter la surface des terres agricoles.",
+        "B": "Garantir la qualité des aliments pour animaux.",
+        "C": "Généraliser l’agriculture biologique.",
+        "D": "Lutter contre la démographie galopante."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique qu’il serait possible de nourrir 9 milliards d’humains en 2050 avec 100 % d’agriculture biologique, mais précise que c’est « un défi de taille », surtout puisque le bio ne représente actuellement que 1 % des surfaces agricoles. Le défi évoqué est donc de généraliser l’agriculture biologique.",
+      "justificationQuotes": [
+        "Un défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde."
+      ],
+      "source": {
+        "questionId": 21321,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b2af62e0119368024770e5714e0bfe83cbfd89d9be12099b13a0efa3b50131f2.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe. Maîtriser l'exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c'est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris. Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile",
+      "textHtml": "<div class=\"text-left leading-relaxed\" style=\"text-align: justify;\"><p>Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe. Maîtriser l'exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c'est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris. Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile</p></div>",
+      "images": [
+        "media/serie-17/q27.png"
+      ],
+      "question": "Quel est l'objectif de la ville de Paris ?",
+      "options": {
+        "A": "Améliorer la puissance de la réception.",
+        "B": "Diminuer les risques sanitaires",
+        "C": "Limiter les dépenses de la ville.",
+        "D": "Respecter les normes internationales."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que Paris veut « réduire de 30% l'exposition aux ondes » et trouver un équilibre avec les « préoccupations de santé publique ». L'objectif correspond donc à la diminution des risques sanitaires. Les autres options ne sont pas mentionnées comme objectif principal.",
+      "justificationQuotes": [
+        "Paris veut réduire de 30% l'exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d'Europe.",
+        "Il s'agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile"
+      ],
+      "source": {
+        "questionId": 21322,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2ebcd8fc7c26ea2adafad8640b802bf9dda958f070b2e2e95174973f16a33296.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Les conséquences de l'analphabétisme sont profondes, au point qu'elles peuvent mettre la vie en danger. Elles s'enracinent dans le refus d'un droit humain fondamental : le droit à l'éducation. À l'échelle de la société, dénier le droit à l'éducation, c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationale. En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes. L'analphabétisme prive également l'individu d'autres joies, comme celles de la culture et de l'art en général.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Les conséquences de l'analphabétisme sont profondes, au point qu'elles peuvent mettre la vie en danger. Elles s'enracinent dans le refus d'un droit humain fondamental : le droit à l'éducation. À l'échelle de la société, dénier le droit à l'éducation, c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationale. En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes. L'analphabétisme prive également l'individu d'autres joies, comme celles de la culture et de l'art en général.</p>",
+      "images": [
+        "media/serie-17/q28.png"
+      ],
+      "question": "Selon ce texte, que favorise le respect du droit à l'éducation ?",
+      "options": {
+        "A": "La constitution d'une culture nationale.",
+        "B": "La stimulation de la croissance économique.",
+        "C": "L'amélioration des comportements sanitaires.",
+        "D": "Le développement d'une conscience civique."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que refuser le droit à l’éducation compromet « le progrès démocratique et social » ainsi que la compréhension des « valeurs de paix et d’égalité ». Donc, respecter ce droit favorise une conscience citoyenne et civique. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "À l'échelle de la société, dénier le droit à l'éducation, c'est hypothéquer le progrès démocratique et social - et par conséquent, la paix et la sécurité internationale.",
+        "En empêchant les enfants de se développer pleinement, l'analphabétisme sème d'embûches leur chemin vers l'âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d'égalité entre les personnes."
+      ],
+      "source": {
+        "questionId": 21323,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a8ebea075f53690ef4244d49acd0f25944413d7757e6e7838473c32583cc92c7.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité ». « Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies », écrivent les chercheurs.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition «&nbsp;aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité&nbsp;». «&nbsp;Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies&nbsp;», écrivent les chercheurs.</p>",
+      "images": [
+        "media/serie-17/q29.png"
+      ],
+      "question": "D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?",
+      "options": {
+        "A": "Les changements de climat.",
+        "B": "Les méthodes de culture.",
+        "C": "Les oiseaux prédateurs.",
+        "D": "Les politiques publiques"
+      },
+      "correct": "B",
+      "explanation": "Le texte indique : « Si les modes de production alimentaire ne changent pas, les insectes [...] s'engageront sur la voie de l'extinction ». Cela renvoie aux méthodes de culture. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies », écrivent les chercheurs."
+      ],
+      "source": {
+        "questionId": 21324,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c3baf908d3dba30ebea2a96c2c2c274193070505511d0e0d6c7dc37a602e9ed0.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Deux mondes s'affrontent : ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire : l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.",
+      "textHtml": "<div class=\"text-left\"><p class=\"leading-relaxed\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">D</span>eux mondes s'affrontent&nbsp;: ceux de l'ancienne agriculture et de la nouvelle. Le productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées. Mais il a fait son temps. Les tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu'il n'existe pas d'autre solution. Notre enquête montre le contraire&nbsp;: l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous. C'est la voie de la sagesse autant que de la modernité.</p></div>",
+      "images": [
+        "media/serie-17/q30.png"
+      ],
+      "question": "Que défend le journaliste ?",
+      "options": {
+        "A": "L'accès universel à des aliments bon marché.",
+        "B": "L'innovation des procédés de production.",
+        "C": "Le développement du commerce équitable.",
+        "D": "Le partage d'expériences traditionnelles."
+      },
+      "correct": "B",
+      "explanation": "Le journaliste défend une « alliance de la technologie et de l’écologie » fondée sur des « techniques inédites » pour remplacer les substances nocives. Il soutient donc l’innovation dans les procédés de production agricole. Les autres options ne correspondent pas à l’idée principale du texte.",
+      "justificationQuotes": [
+        "Notre enquête montre le contraire : l'alliance de la technologie et de l'écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous.",
+        "C'est la voie de la sagesse autant que de la modernité."
+      ],
+      "source": {
+        "questionId": 21325,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6cdc413915c275cdc1205172c84a7bb3e1a444f47868ae53fb0850323d154ba0.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "\"Il faut te le dire en quelle langue ?\" Cette question, que des milliers de mères posent à leur enfant lorsqu'elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">\"Il faut te le dire en quelle langue&nbsp;?\" Cette question, que des milliers de mères posent à leur enfant lorsqu'elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante&nbsp;: nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité.</p>",
+      "images": [
+        "media/serie-17/q31.png"
+      ],
+      "question": "Que permet l'utilisation d'une langue autre que la langue maternelle ?",
+      "options": {
+        "A": "D'attirer l'attention de l'interlocuteur.",
+        "B": "D'imaginer des solutions originales.",
+        "C": "De solliciter davantage la raison.",
+        "D": "De trouver des réponses rapides."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que lorsqu’on utilise une autre langue que sa langue maternelle, le résultat est « plus réfléchi, moins dicté par les émotions ». Cela signifie qu’on fait davantage appel à la raison. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle.",
+        "Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité."
+      ],
+      "source": {
+        "questionId": 21326,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/01e7184c6aa19579b53cbf3f881fc90d0435c2708b569068daad9cbd998398ef.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Depuis un an, l'association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d'une pièce inédite. Pour cela, l'association a convié une auteure professionnelle à venir en résidence pour l'écrire. Elle a recueilli le témoignage d'une trentaine d'habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L'enjeu pour cette association est que les spectateurs s'approprient la pièce : quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span class=\"ml-1\">Depuis un an, l'association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d'une pièce inédite. Pour cela, l'association a convié une auteure professionnelle à venir en résidence pour l'écrire. Elle a recueilli le témoignage d'une trentaine d'habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L'enjeu pour cette association est que les spectateurs s'approprient la pièce : quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.</span></p></div>",
+      "images": [
+        "media/serie-17/q32.png"
+      ],
+      "question": "Quel objectif poursuit cette association avec ce projet ?",
+      "options": {
+        "A": "Encourager le dialogue avec le public.",
+        "B": "Former des acteurs en banlieue.",
+        "C": "Réaliser une œuvre à plusieurs mains.",
+        "D": "Sensibiliser à l’égalité des sexes."
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que l’enjeu est que les spectateurs s’approprient la pièce et que « la parole se libère lors de la rencontre qui suit la représentation ». L’objectif est donc d’encourager l’échange avec le public. Les autres options ne correspondent pas à l’objectif explicitement indiqué.",
+      "justificationQuotes": [
+        "L'enjeu pour cette association est que les spectateurs s'approprient la pièce : quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation.",
+        "Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens."
+      ],
+      "source": {
+        "questionId": 21327,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2a5c63300290f1e6194f2be40d642dfd9b38eb75fcd04ff741279af97a30db43.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Le stress est l'ennemi numéro 1 du bien-être.\nQuand il prend le dessus, on perd sa motivation\net on manque continuellement d'énergie.\nLes médecins sont formels : le stress est souvent à l'origine de dysfonctionnements physiques.\nC'est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales.\nVoici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">Le stress est l'ennemi numéro 1 du bien-être.</p>\n  <p class=\"font-bold mb-4\">Quand il prend le dessus, on perd sa motivation</p>\n  <p class=\"font-bold mb-8\">et on manque continuellement d'énergie.</p>\n\n  <div class=\"flex items-start\"> \n    <div>\n      <p class=\"mb-2\">Les médecins sont formels : le stress est souvent à l'origine de dysfonctionnements physiques.</p>\n      <p class=\"mb-2\">C'est aussi une cause directe du vieillissement prématuré. Une personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales.</p>\n      <p>Voici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.</p>\n    </div>\n  </div>\n</div>",
+      "images": [
+        "media/serie-17/q33.png"
+      ],
+      "question": "Qu’apprend-on sur le stress dans cet article ?",
+      "options": {
+        "A": "C’est un handicap qui peut se transformer en atout.",
+        "B": "Il décuple l’ensemble des aptitudes cérébrales.",
+        "C": "Il est officiellement reconnu comme une maladie.",
+        "D": "Ses effets touchent plus particulièrement les seniors."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que le stress nuit au bien-être, provoque des dysfonctionnements physiques et un vieillissement prématuré, mais qu’on peut le « canaliser » pour le « transformer en énergie positive ». Cela correspond à l’idée d’un handicap pouvant devenir un atout. Les autres options contredisent ou ajoutent des informations absentes du texte.",
+      "justificationQuotes": [
+        "Le stress est l'ennemi numéro 1 du bien-être.",
+        "Voici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien."
+      ],
+      "source": {
+        "questionId": 21328,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/962a84647173fcc9eda9c2c15d0f22b5991877626b5a2dee7afa3a128e09b91a.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant 500 paires de « chaussures-billets » aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro - bus - tram (hors trains de banlieue), contre 761 euros pour un forfait classique. Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente. Certains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.",
+      "textHtml": "<div class=\"text-left font-semibold leading-relaxed\" style=\"text-align: justify;\"><p>Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant 500 paires de «&nbsp;chaussures-billets&nbsp;» aux couleurs des banquettes du métro berlinois. Vendues 180 euros, ces baskets incluent un abonnement annuel métro - bus - tram (hors trains de banlieue), contre 761 euros pour un forfait classique. Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente. Certains ont même tenté de revendre en ligne leur paire «&nbsp;collector&nbsp;», à un tarif de base quintuplé.</p></div>",
+      "images": [
+        "media/serie-17/q34.png"
+      ],
+      "question": "Quel est l'objectif de la société berlinoise des transports?",
+      "options": {
+        "A": "Attirer l'attention grâce à un coup de publicité.",
+        "B": "Concurrencer les autres moyens de locomotion.",
+        "C": "Multiplier le nombre de souscriptions par Internet.",
+        "D": "Permettre de voyager extramuros à moindre frais."
+      },
+      "correct": "A",
+      "explanation": "La société « a fait parler d'elle » en proposant des « chaussures-billets » très originales : il s'agit clairement d'un coup de publicité pour attirer l'attention. Les autres options ne correspondent pas au texte.",
+      "justificationQuotes": [
+        "Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d'elle, en proposant 500 paires de « chaussures-billets » aux couleurs des banquettes du métro berlinois.",
+        "Les consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d'attente."
+      ],
+      "source": {
+        "questionId": 21329,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/80512f8622a5556934b32512e44251c6c473b286d6f4395dc81387c5a73ffe39.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "« Un produit qui ne s'userait pas serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d'obsolescence programmée n'a pas pris une ride ! Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L'exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">«&nbsp;Un produit qui ne s'userait pas serait une tragédie pour les affaires&nbsp;», lisait-on dans une ancienne revue américaine. Des années plus tard, le concept d'obsolescence programmée n'a pas pris une ride&nbsp;! Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement. Ici se cache le cœur de la course à la consommation. Le bilan écologique est également sans appel&nbsp;: les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis. L'exemple du téléphone portable en dit long&nbsp;: dans un rapport, une sénatrice souligne que «&nbsp;la conception des téléphones est délibérément défavorable au réemploi et au recyclage&nbsp;».</p>",
+      "images": [
+        "media/serie-17/q35.png"
+      ],
+      "question": "Que constate ce journaliste à propos des articles proposés par les fabricants ?",
+      "options": {
+        "A": "Ils se détériorent après un certain temps.",
+        "B": "Ils sont dangereux pour la santé.",
+        "C": "Ils sont nuisibles pour l'environnement.",
+        "D": "Ils sont vendus à des prix élevés."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique l’« obsolescence programmée » : les fabricants réduisent volontairement la durée de vie des produits pour qu’ils soient remplacés plus vite. Donc les articles se détériorent après un certain temps. L’option C est évoquée aussi, mais la question porte sur ce que le journaliste constate à propos des articles proposés par les fabricants, et l’idée centrale est bien leur durée de vie volontairement limitée.",
+      "justificationQuotes": [
+        "Il s'agit pour les fabricants de réduire volontairement la durée de vie ou d'emploi d'un produit afin d'en augmenter le taux de remplacement."
+      ],
+      "source": {
+        "questionId": 21330,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/34f5b1a62b38b945ff355ad89c17aceba13da3a599f0fef05823e80caa6a358f.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Le Sénat a adopté une proposition de loi visant à lutter contre l'exposition précoce des enfants aux écrans. Elle prévoit qu'un message avertissant des dangers des écrans chez les enfants de moins de 3 ans devra apparaître sur les emballages des outils et jeux numériques. Cette initiative salutaire n'a rien d'un gadget : de nombreux psychologues et pédopsychiatres considèrent que l'exposition aux écrans avant 3 ans peut être nocive pour un cerveau en construction, notamment parce qu'elle parasite l'interaction avec autrui. Verra-t-on bientôt un autocollant « à utiliser avec modération » sur les consoles de jeu et les tablettes ?",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Le Sénat a adopté une proposition de loi visant à lutter contre l'exposition précoce des enfants aux écrans. Elle prévoit qu'un message avertissant des dangers des écrans chez les enfants de moins de 3 ans devra apparaître sur les emballages des outils et jeux numériques. Cette initiative salutaire n'a rien d'un gadget&nbsp;: de nombreux psychologues et pédopsychiatres considèrent que l'exposition aux écrans avant 3 ans peut être nocive pour un cerveau en construction, notamment parce qu'elle parasite l'interaction avec autrui. Verra-t-on bientôt un autocollant «&nbsp;à utiliser avec modération&nbsp;» sur les consoles de jeu et les tablettes&nbsp;?</p>",
+      "images": [
+        "media/serie-17/q36.png"
+      ],
+      "question": "D'après cet article, quel est l'objectif de cette loi ?",
+      "options": {
+        "A": "Encadrer le marché du numérique.",
+        "B": "Prévenir l'addiction aux jeux vidéo.",
+        "C": "Protéger les enfants des ondes.",
+        "D": "Restreindre l'impact des écrans."
+      },
+      "correct": "D",
+      "explanation": "La loi vise à lutter contre l’exposition précoce des enfants aux écrans et à avertir des dangers pour les moins de 3 ans. L’objectif est donc de limiter les effets nocifs des écrans sur les jeunes enfants. La bonne réponse est D.",
+      "justificationQuotes": [
+        "Le Sénat a adopté une proposition de loi visant à lutter contre l'exposition précoce des enfants aux écrans.",
+        "de nombreux psychologues et pédopsychiatres considèrent que l'exposition aux écrans avant 3 ans peut être nocive pour un cerveau en construction, notamment parce qu'elle parasite l'interaction avec autrui."
+      ],
+      "source": {
+        "questionId": 21331,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0fb1b4a3ea82c15fa294a626b556ce6b4a4cc7c684f8f0664973f612ffa0a1f5.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l'influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore. À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisiniaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s'arrêtaient ou se déplaçaient au pas du loisir. Au gré de la soif, au goût du hasard.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\" style=\"text-align: justify;\">Maintenant elles étaient là. Non plus en éveil, en méfiance, et rassemblées sous l'influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore. À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisiniaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte. Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s'arrêtaient ou se déplaçaient au pas du loisir. Au gré de la soif, au goût du hasard.</p>",
+      "images": [
+        "media/serie-17/q37.png"
+      ],
+      "question": "Quelle phrase résume exactement cet extrait de roman ?",
+      "options": {
+        "A": "Je ressentais pleinement l'anxiété des bêtes.",
+        "B": "Je percevais parfaitement la quiétude de cet instant.",
+        "C": "Je découvrais inopinément un spectacle effrayant et inquiétant.",
+        "D": "J’éprouvais un sentiment de crainte face à ces troupeaux d’animaux sauvages."
+      },
+      "correct": "B",
+      "explanation": "Le texte insiste sur la paix et la sécurité : « sécurité ineffable », « en paix », « ne connaissait pas la peur ou la hâte ». Le narrateur perçoit donc surtout la tranquillité de la scène. Les autres options parlent d’anxiété, de spectacle effrayant ou de crainte, ce qui contredit l’extrait.",
+      "justificationQuotes": [
+        "mais confondues et mêlées au sein d'une sécurité ineffable dans la trêve de l'eau, en paix avec la brousse, elles-mêmes et l'aurore.",
+        "À la distance où je me trouvais, il n'était pas possible de distinguer l'inflexion des mouvements ou l'harmonie des couleurs, mais cette distance ne m'empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisiniaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte.",
+        "Gazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants : les animaux s'arrêtaient ou se déplaçaient au pas du loisir."
+      ],
+      "source": {
+        "questionId": 21332,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/89f016c07b3405f6982c181b2b15fad45d0c7885615e98dcf69452ad3972a2a9.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Les études le montrent : loin de disparaître, la pause-déjeuner reste un moment sacré pour une très grande majorité du personnel. Et pas seulement pour se restaurer et recharger ses batteries.\nCette coupure rituelle est aussi l'occasion de partager un moment avec ses collègues, d'échanger, de nouer des liens de convivialité. Immuable, la pause-déjeuner connaît pourtant depuis quelques années d'importantes mutations. La crise économique a évidemment eu ses effets, en pesant sur le budget du consommateur. Mais les bouleversements vont au-delà de ces aspects purement financiers et s'étendent au domaine alimentaire. Autrefois prépondérant, le souci de quantité a laissé la place à la sélection, gage selon les consommateurs de plus de qualité. Dans les restaurants d'entreprises, les salariés vont privilégier une offre moins large mais mieux choisie.",
+      "textHtml": "<div class=\"text-left space-y-3\">\n  <p class=\"font-bold leading-relaxed\" style=\"text-align: justify;\">Les études le montrent&nbsp;: loin de disparaître, la pause-déjeuner reste un moment sacré pour une très grande majorité du personnel. Et pas seulement pour se restaurer et recharger ses batteries.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Cette coupure rituelle est aussi l'occasion de partager un moment avec ses collègues, d'échanger, de nouer des liens de convivialité. Immuable, la pause-déjeuner connaît pourtant depuis quelques années d'importantes mutations. La crise économique a évidemment eu ses effets, en pesant sur le budget du consommateur. Mais les bouleversements vont au-delà de ces aspects purement financiers et s'étendent au domaine alimentaire. Autrefois prépondérant, le souci de quantité a laissé la place à la sélection, gage selon les consommateurs de plus de qualité. Dans les restaurants d'entreprises, les salariés vont privilégier une offre moins large mais mieux choisie.</p>\n</div>",
+      "images": [
+        "media/serie-17/q38.png"
+      ],
+      "question": "Qu'apprend-on sur la pause-déjeuner au travail ?",
+      "options": {
+        "A": "Elle engendre une baisse du rendement du personnel",
+        "B": "Elle est en partie prise en charge par les entreprises",
+        "C": "Les employés sont attachés à l'origine des aliments.",
+        "D": "Les salariés ont tendance à la prendre à l'extérieur"
+      },
+      "correct": "C",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21333,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9fb858893dfe19df38f73403fc0ca171d0b1fe94f44b0a8361bac0d0ea84e9bc.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "La créativité instinctive, qui serait naturelle, est souvent opposée à la créativité plus rationalisée, cérébrale, éduquée, notamment en musique. Les musiciens ont tendance à surestimer la première, avec l'idée que moins on en sait, mieux c'est. Comme si la connaissance risquait de mettre des œillères et d'enfermer la créativité dans un cadre, à la manière d'un adulte qui s'autoriserait moins à imaginer des choses fantaisistes qu'un enfant.\nCe n'est pas impossible, mais la créativité est la capacité du cerveau à faire des associations mentales originales et cohérentes. Une éducation musicale, associée à l'intelligence, peut faciliter ces associations puisqu'elle nourrit le cerveau d'expériences, notamment esthétiques pour les artistes, et d'idées que l'on peut ensuite lier.",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">La créativité instinctive, qui serait naturelle, est souvent opposée à la créativité plus rationalisée, cérébrale, éduquée, notamment en musique. Les musiciens ont tendance à surestimer la première, avec l'idée que moins on en sait, mieux c'est. Comme si la connaissance risquait de mettre des œillères et d'enfermer la créativité dans un cadre, à la manière d'un adulte qui s'autoriserait moins à imaginer des choses fantaisistes qu'un enfant.</p>\n  <p class=\"leading-relaxed\" style=\"text-align: justify;\">Ce n'est pas impossible, mais la créativité est la capacité du cerveau à faire des associations mentales originales et cohérentes. Une éducation musicale, associée à l'intelligence, peut faciliter ces associations puisqu'elle nourrit le cerveau d'expériences, notamment esthétiques pour les artistes, et d'idées que l'on peut ensuite lier.</p>\n</div>",
+      "images": [
+        "media/serie-17/q39.png"
+      ],
+      "question": "Que souligne ce journaliste à propos du processus de création musicale ?",
+      "options": {
+        "A": "Il mobilise une zone spécifique du cerveau.",
+        "B": "Il s'avère plus spontané chez les enfants.",
+        "C": "Il s'enrichit des connaissances théoriques.",
+        "D": "Il semble réservé aux esprits imaginatifs."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que, même si certains opposent créativité instinctive et créativité éduquée, une éducation musicale peut au contraire faciliter la créativité en nourrissant le cerveau d’expériences et d’idées. Cela correspond à l’idée que le processus de création musicale s’enrichit des connaissances théoriques.",
+      "justificationQuotes": [
+        "Une éducation musicale, associée à l'intelligence, peut faciliter ces associations puisqu'elle nourrit le cerveau d'expériences, notamment esthétiques pour les artistes, et d'idées que l'on peut ensuite lier."
+      ],
+      "source": {
+        "questionId": 21334,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fc915a1d29367988189b7ac4afeba3b8bcd28996b3d4699763ff489fe5eedb45.png"
+      }
+    }
+  ]
+}

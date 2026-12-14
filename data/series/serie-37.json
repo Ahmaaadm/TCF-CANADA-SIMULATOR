@@ -1,0 +1,945 @@
+{
+  "id": "serie-37",
+  "number": 37,
+  "title": "Série 37",
+  "sourceSlug": "comprehension-ecrite-test-37",
+  "sourceSeriesId": 692,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:40:38.925Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres ?\nPourquoi ne pas vivre chez une personne âgée pendant vos études ?\nPlus d'informations sur jeunes.gouv.fr.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold\" style=\"text-align: justify;\">Vous êtes étudiant, vous cherchez un logement, et vous aimez aider les autres&nbsp;?</p><p style=\"text-align: justify;\">Pourquoi ne pas vivre chez une personne âgée pendant vos études&nbsp;?</p><p class=\"text-left\" style=\"font-weight: 300;\">Plus d'informations sur <span style=\"color:#0ea5e9;text-decoration:underline\">jeunes.gouv.fr</span>.</p></div>",
+      "images": [],
+      "question": "Que propose le site jeunes.gouv.fr ?",
+      "options": {
+        "A": "D’acheter un appartement.",
+        "B": "D’habiter avec quelqu’un.",
+        "C": "De rencontrer ses voisins.",
+        "D": "De visiter son quartier."
+      },
+      "correct": "B",
+      "explanation": "Le texte propose aux étudiants de « vivre chez une personne âgée pendant vos études ». Cela correspond à l’idée d’habiter avec quelqu’un. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Pourquoi ne pas vivre chez une personne âgée pendant vos études ?"
+      ],
+      "source": {
+        "questionId": 23129,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/40dccaffc6674e859a235b74cbde0fc16d14ff5bb74975d1bf00fca65d1feea9.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Nouveau message\nMathilde,\nJe t'attends devant l'entrée du stade rue Victor Hugo.\nFais vite, le match va commencer !\nLaura",
+      "textHtml": "<div class=\"text-left space-y-4\"><p class=\"font-semibold\">Nouveau message</p><p class=\"italic\">Mathilde,</p><p>Je t'attends devant l'entrée du stade rue Victor Hugo.</p><p>Fais vite, le match va commencer&nbsp;!</p><p class=\"italic\">Laura</p></div>",
+      "images": [],
+      "question": "Pourquoi est-ce que Laura attend Mathilde?",
+      "options": {
+        "A": "Pour aller visiter un musée",
+        "B": "Pour participer à un concours.",
+        "C": "Pour prendre un café ensemble.",
+        "D": "Pour voir un événement sportif."
+      },
+      "correct": "D",
+      "explanation": "Laura écrit : « Je t'attends devant l'entrée du stade » et « le match va commencer ». Elle attend donc Mathilde pour voir un événement sportif.",
+      "justificationQuotes": [
+        "Fais vite, le match va commencer !"
+      ],
+      "source": {
+        "questionId": 23130,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/57e8d82c54cfc79ccd251e322f2f23847a444443ae5b85b24b080b021d2cc6f8.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Jean n’oublie pas d’aller chercher les enfants\nà l'école !\nJ’ai un rendez-vous jusqu’à 17h\nBisous\nClaudia",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-8\">Jean n’oublie pas d’aller chercher les enfants<br>à l'école !</p>\n  <p class=\"mb-8\">J’ai un rendez-vous jusqu’à 17h</p>\n  <p class=\"mb-1\">Bisous</p>\n  <p class=\"font-semibold italic\">Claudia</p>\n</div>",
+      "images": [],
+      "question": "Que doit faire Jean ?",
+      "options": {
+        "A": "Aller à une réunion.",
+        "B": "Déjeuner avec Claudia.",
+        "C": "S'occuper des enfants.",
+        "D": "Téléphoner à l'école."
+      },
+      "correct": "C",
+      "explanation": "Le mot de Claudia dit : « Jean n’oublie pas d’aller chercher les enfants à l’école ! ». Jean doit donc s’occuper des enfants en allant les chercher. L’option C est la bonne.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 23131,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/36493d61b46c3c0476a31b62432b0777e02c51169e0f383540e5ea10acdfad5e.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Prière de n'emporter ni les draps de bain, ni les objets appartenant au bar de la chambre.\nNous vous remercions de votre compréhension.\nLa direction de l'hôtel",
+      "textHtml": "<div class=\"text-center space-y-6\"><p>Prière de n'emporter ni les draps de bain, ni les objets appartenant au bar de la chambre.</p><p>Nous vous remercions de votre compréhension.</p><p class=\"font-semibold italic\">La direction de l'hôtel</p></div>",
+      "images": [],
+      "question": "À qui est destinée cette annonce ?",
+      "options": {
+        "A": "Aux clients de l’hôtel.",
+        "B": "Au service de nettoyage.",
+        "C": "Au directeur de l’hôtel.",
+        "D": "Aux serveurs du bar."
+      },
+      "correct": "A",
+      "explanation": "L’annonce parle des « draps de bain » et des « objets appartenant au bar de la chambre », avec la signature de « La direction de l’hôtel ». Elle s’adresse donc aux personnes qui séjournent dans l’hôtel, c’est-à-dire aux clients.",
+      "justificationQuotes": [
+        "Prière de n'emporter ni les draps de bain, ni les objets appartenant au bar de la chambre."
+      ],
+      "source": {
+        "questionId": 23132,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d7643e372e76e329ca0ed6d0bc701439f49e3923b18754d2d8b2d37c02528ff3.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Salon gastronomique le 17 mars.\nVenez à la rencontre des agriculteurs, producteurs et chefs de votre région ! Vous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !\nParticipez au concours de la meilleure recette !",
+      "textHtml": "<div class=\"text-left space-y-4\"><p class=\"font-bold italic\">Salon gastronomique le 17 mars.</p><p style=\"text-align: justify;\">Venez à la rencontre des agriculteurs, producteurs et chefs de votre région&nbsp;! Vous pourrez discuter avec eux et goûter leurs délicieux produits&nbsp;: pommes, fromages, beurre, miel, etc.&nbsp;!</p><p class=\"font-bold italic\">Participez au concours de la meilleure recette&nbsp;!</p></div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on peut faire dans ce salon ?",
+      "options": {
+        "A": "Découvrir la nourriture locale",
+        "B": "Gagner un repas traditionnel.",
+        "C": "Prendre un cours de cuisine.",
+        "D": "Visiter une ferme française."
+      },
+      "correct": "A",
+      "explanation": "Le texte annonce un salon gastronomique où l’on peut rencontrer des agriculteurs, producteurs et chefs, discuter avec eux et goûter leurs produits (pommes, fromages, beurre, miel, etc.). Cela correspond à « découvrir la nourriture locale ». Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 23133,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d6aca4d65ecda7cf8c92546b1537a33d10ebb9031816c0624f073008812ab965.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "De : cannelle@lilo.com\nÀ : Elke@mail.com\nSalut Elke,\nC'est bientôt la fête de nos 20 ans de mariage ! Beaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !\nMerci, bisous.\nCannelle",
+      "textHtml": "<div class=\"space-y-8\">\n  <div class=\"space-y-6\">\n    <p><span class=\"font-bold\">De :</span> cannelle@lilo.com</p>\n    <p><span class=\"font-bold\">À :</span> Elke@mail.com</p>\n  </div>\n  <div class=\"space-y-6\">\n    <p class=\"font-bold italic\">Salut Elke,</p>\n    <p>C'est bientôt la fête de nos 20 ans de mariage ! Beaucoup d'invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !</p>\n    <p>Merci, bisous.</p>\n    <p class=\"font-bold italic\">Cannelle</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Que demande Cannelle à son amie ?",
+      "options": {
+        "A": "D'écrire aux invités.",
+        "B": "D'organiser la fête.",
+        "C": "De garder des enfants.",
+        "D": "De préparer des danses."
+      },
+      "correct": "C",
+      "explanation": "Cannelle demande à son amie de « s'occuper » des enfants pendant la journée, car beaucoup d'invités viendront avec leurs enfants. Cela correspond à garder des enfants.",
+      "justificationQuotes": [
+        "Comme tu adores les petits, pourrais-tu t'occuper d'eux en journée ?"
+      ],
+      "source": {
+        "questionId": 23134,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b6a04f18fce6d88e5a9805be22de237032938df70e637a055ed398c6fd8ddaa4.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Devenez reporter pour le mensuel de notre ville !\nEnvoyez-nous votre article sur les thèmes suivants : vie du quartier, sport, cuisine, poésie... S'il est sélectionné, il sera publié le mois prochain. Notre contact : publications@nanterre.fr",
+      "textHtml": "<div class=\"text-left space-y-4\"><p class=\"font-semibold italic\">Devenez reporter pour le mensuel de notre ville&nbsp;!</p><p style=\"text-align: justify;\">Envoyez-nous votre article sur les thèmes suivants&nbsp;: vie du quartier, sport, cuisine, poésie... S'il est sélectionné, il sera publié le mois prochain. Notre contact&nbsp;: <span class=\"font-semibold italic\" style=\"color:#0ea5e9;text-decoration:underline\">publications@nanterre.fr</span></p></div>",
+      "images": [],
+      "question": "Qui a écrit cette proposition ?",
+      "options": {
+        "A": "Un journal.",
+        "B": "Un restaurant.",
+        "C": "Une association.",
+        "D": "Une école."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « Devenez reporter pour le mensuel de notre ville » et propose d’envoyer un article pour qu’il soit « publié le mois prochain ». Cela correspond à un journal ou un mensuel. La bonne réponse est donc A.",
+      "justificationQuotes": [
+        "Devenez reporter pour le mensuel de notre ville !"
+      ],
+      "source": {
+        "questionId": 23135,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f05da82707008c2ff5a8724fab745f1cfedca331789e9b7fa41b27e59da344d7.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Pour la fête de fin d'année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle !\nParticipez à la fête : venez avec des gâteaux, des boissons et votre bonne humeur !",
+      "textHtml": "<div style=\"display: flex; align-items: stretch;\"><div style=\"flex: 1; padding-right: 1.5rem;\"><div class=\"border-2 border-black italic font-semibold\" style=\"padding: 1.5rem; text-align: justify; height: 100%;\">Pour la fête de fin d'année, les enfants du club de théâtre vous offrent un spectacle musical extraordinaire et très drôle&nbsp;!</div></div><div style=\"width: 2px; background: #000; align-self: stretch;\"></div><div style=\"flex: 1; padding-left: 1.5rem;\"><div class=\"border-2 border-black italic font-semibold\" style=\"padding: 1.5rem; text-align: justify; height: 100%;\">Participez à la fête&nbsp;: venez avec des gâteaux, des boissons et votre bonne humeur&nbsp;!</div></div></div>",
+      "images": [],
+      "question": "Que peuvent apporter les parents ?",
+      "options": {
+        "A": "De la nourriture.",
+        "B": "Des cadeaux.",
+        "C": "Des chansons.",
+        "D": "Des jeux."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit : « venez avec des gâteaux, des boissons ». Les parents peuvent donc apporter de la nourriture et des boissons. L’option A est la bonne.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 23136,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9ab3ba2f402b84a78bcd4544981390f350a433a2be3a6a61e0f8f342ad6b07b5.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "De : Jean.Roussel@epicesexotiques.com\nÀ : georges.Rouault@epicesexotiques.com\nGeorges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place ? Appelle-moi si tu as besoin.\nJean",
+      "textHtml": "<div class=\"space-y-6 text-left\"><div class=\"space-y-2\"><p><span class=\"font-bold italic\">De&nbsp;:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">Jean.Roussel@epicesexotiques.com</span></p><p><span class=\"font-bold italic\">À&nbsp;:</span> <span style=\"color:#0ea5e9;text-decoration:underline\">georges.Rouault@epicesexotiques.com</span></p></div><div style=\"height: 2px; background: linear-gradient(to right, #dbeafe, #3b82f6, #dbeafe);\"></div><p style=\"text-align: justify;\">Georges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes. Est-ce que tu peux rencontrer les gens des magasins Biotopia à ma place&nbsp;? Appelle-moi si tu as besoin.</p><p class=\"font-bold italic\">Jean</p><div style=\"height: 2px; background: linear-gradient(to right, #dbeafe, #3b82f6, #dbeafe);\"></div></div>",
+      "images": [],
+      "question": "Que va faire Jean Roussel ?",
+      "options": {
+        "A": "Continuer ses ventes.",
+        "B": "Déménager à Montélimar.",
+        "C": "Rencontrer des clients.",
+        "D": "Téléphoner à Biotopia."
+      },
+      "correct": "A",
+      "explanation": "Jean écrit qu’il « reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes ». Cela signifie qu’il va continuer ses ventes. Les rencontres avec Biotopia sont demandées à Georges, pas à Jean.",
+      "justificationQuotes": [
+        "Georges, je reste à Montélimar une semaine de plus parce que les ventes sur les marchés sont très bonnes."
+      ],
+      "source": {
+        "questionId": 23137,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6f535c9f545e64952d438933f44baae20a6ec145af54136035b570e4ea93d583.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame,\nSuite à votre appel téléphonique, je vous informe que nous pourrons nous rencontrer mardi prochain afin de parler des problèmes scolaires de Guillaume. J'aurai les informations concernant les autres matières.\nCordialement,\nMadame Fernand,\nProfesseur principal.",
+      "textHtml": "<div class=\"italic font-semibold text-left space-y-6\"><p>Madame,</p><p class=\"not-italic font-normal leading-relaxed\" style=\"text-align: justify;\">Suite à votre appel téléphonique, je vous informe que nous pourrons nous rencontrer mardi prochain afin de parler des problèmes scolaires de Guillaume. J'aurai les informations concernant les autres matières.</p><p>Cordialement,</p><div class=\"text-right\"><p>Madame Fernand,</p><p>Professeur principal.</p></div></div>",
+      "images": [],
+      "question": "Quelle est l'information contenue dans la lettre du professeur ?",
+      "options": {
+        "A": "La confirmation d'un rendez-vous.",
+        "B": "La date des évaluations en français.",
+        "C": "Les résultats scolaires de son élève.",
+        "D": "L'explication d'une punition donnée."
+      },
+      "correct": "A",
+      "explanation": "La lettre dit : « nous pourrons nous rencontrer mardi prochain afin de parler des problèmes scolaires de Guillaume ». Il s’agit donc de la confirmation d’un rendez-vous. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Suite à votre appel téléphonique, je vous informe que nous pourrons nous rencontrer mardi prochain afin de parler des problèmes scolaires de Guillaume."
+      ],
+      "source": {
+        "questionId": 23138,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e6b88fe208fb2171c5c0cda370fbb55fc1e40be8888dd8980800466c9fa5448f.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Le département d'études anglo-américaines, en collaboration avec l'université de Houston, organise la semaine du cinéma.\nLes étudiant(e)s intéressé(e)s peuvent faire un exposé sur un film au choix.\nLe meilleur exposé sera publié dans le journal de l'université partenaire.\nInscrivez-vous au secrétariat.",
+      "textHtml": "<div class=\"text-left space-y-6\"><p>Le département d'études anglo-américaines, en collaboration avec l'université de Houston, organise la semaine du cinéma.</p><p>Les étudiant(e)s intéressé(e)s peuvent faire un exposé sur un film au choix.</p><p>Le meilleur exposé sera publié dans le journal de l'université partenaire.</p><p class=\"italic font-semibold\">Inscrivez-vous au secrétariat.</p></div>",
+      "images": [],
+      "question": "Que faut-il faire pour participer à la semaine du cinéma ?",
+      "options": {
+        "A": "Aller à Houston.",
+        "B": "Prendre un abonnement.",
+        "C": "Présenter un film.",
+        "D": "Répondre à un questionnaire."
+      },
+      "correct": "C",
+      "explanation": "Le texte précise que les étudiant(e)s intéressé(e)s peuvent faire un exposé sur un film au choix. Pour participer, il faut donc présenter un film. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Les étudiant(e)s intéressé(e)s peuvent faire un exposé sur un film au choix."
+      ],
+      "source": {
+        "questionId": 23139,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4d46392b002b0a02879d3a9b5ebeeff66c33ca9a9c1c788ebe4535d036ff5397.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu'« une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ». Pour cela, il n'est pas nécessaire de recouvrir son corps de cacao: d'après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat. Cela n'empêche pas de se protéger avec de la crème solaire et d'avoir une bonne alimentation.",
+      "textHtml": "<p class=\"font-semibold italic leading-relaxed\" style=\"text-align: justify;\">On savait déjà que le chocolat était bon pour la tension. Les scientifiques affirment maintenant qu'«&nbsp;une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil&nbsp;». Pour cela, il n'est pas nécessaire de recouvrir son corps de cacao: d'après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat. Cela n'empêche pas de se protéger avec de la crème solaire et d'avoir une bonne alimentation.</p>",
+      "images": [],
+      "question": "Que conseillent ces chercheurs pour se protéger du soleil ?",
+      "options": {
+        "A": "D’utiliser des crèmes solaires à base de chocolat",
+        "B": "De diminuer sa consommation de chocolat",
+        "C": "De manger quotidiennement du chocolat",
+        "D": "De suivre un traitement de pilules au chocolat"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit qu'« il suffirait de consommer trois carrés par jour » pour bénéficier des bienfaits du chocolat contre les rayons du soleil. Cela correspond à l’idée de manger quotidiennement du chocolat. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Pour cela, il n'est pas nécessaire de recouvrir son corps de cacao: d'après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat."
+      ],
+      "source": {
+        "questionId": 23140,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/913cfb6cc14ab93331e1a623e6d6a3d13b4fa6463fb0bbdea3c23506b4fa3c1f.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Bonjour, j'ai commandé une robe (réf. 35100) sur votre site « mamode.com » il y a deux mois. Je devais la recevoir le 5 octobre.\nOr nous sommes le 5 novembre et, malgré mes nombreuses réclamations, je ne l'ai toujours pas reçue. Je vous demande de me rembourser le plus rapidement possible.\nUn geste commercial sous la forme d'un cadeau serait bienvenu. Merci.",
+      "textHtml": "<div><div style=\"height: 2px; background: linear-gradient(to right, #dbeafe, #3b82f6, #dbeafe);\"></div><div class=\"italic font-semibold text-left space-y-6 leading-relaxed\" style=\"margin: 1.5rem 0;\"><p style=\"text-align: justify;\">Bonjour, j'ai commandé une robe (réf. 35100) sur votre site «&nbsp;<span style=\"color:#0ea5e9;text-decoration:underline\">mamode.com</span>&nbsp;» il y a deux mois. Je devais la recevoir le 5 octobre.</p><p style=\"text-align: justify;\">Or nous sommes le 5 novembre et, malgré mes nombreuses réclamations, je ne l'ai toujours pas reçue. Je vous demande de me rembourser le plus rapidement possible.</p><p style=\"text-align: justify;\">Un geste commercial sous la forme d'un cadeau serait bienvenu. Merci.</p></div><div style=\"height: 2px; background: linear-gradient(to right, #dbeafe, #3b82f6, #dbeafe);\"></div></div>",
+      "images": [],
+      "question": "Que veut la cliente ?",
+      "options": {
+        "A": "Annuler son achat.",
+        "B": "Échanger son article.",
+        "C": "Obtenir une réduction.",
+        "D": "Rendre le vêtement."
+      },
+      "correct": "A",
+      "explanation": "La cliente n’a toujours pas reçu la robe et demande à être remboursée rapidement. Cela correspond à l’annulation de son achat. Les autres options ne conviennent pas : elle ne veut ni échange, ni réduction, ni retour du vêtement puisqu’elle ne l’a jamais reçu.",
+      "justificationQuotes": [
+        "Je vous demande de me rembourser le plus rapidement possible."
+      ],
+      "source": {
+        "questionId": 23141,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4c84da52d8c1fbc2256616a0c418df409b33f908118cae8ea525e6e7c337240d.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Ah ! Le bel été ! Par trente-cinq degrés à l'ombre, les enfants réclament le goûter après la baignade et, coup de chance, le vendeur de beignets se profile à l'horizon. Résultat : visite aux urgences car les beignets à la crème avaient passé la journée au soleil. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.\nLa direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d'endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, en matière d'hygiène, le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-0\">\n  <div class=\"pr-8 border-r border-sky-500\">\n    <p class=\"font-normal italic text-left leading-relaxed mb-4\" style=\"text-align: left;\">Ah ! Le bel été ! Par trente-cinq degrés à l'ombre, les enfants réclament le goûter après la baignade et, coup de chance, le vendeur de beignets se profile à l'horizon. Résultat : visite aux urgences car les beignets à la crème avaient passé la journée au soleil. Des histoires comme celle-là circulent dans toutes les associations de consommateurs.</p>\n  </div>\n  <div class=\"pl-8\">\n    <p class=\"font-normal italic text-left leading-relaxed\" style=\"text-align: left;\">La direction générale de la répression des fraudes dresse tout de même un bilan encourageant. Peu d'endroits publics échappent aux vérifications et les escroqueries ont diminué. Mais tout de même, en matière d'hygiène, le bon sens du consommateur doit prévaloir et lui permettre de prévenir tout incident.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "L'anecdote racontée dans cet article dénonce ...",
+      "options": {
+        "A": "le grand nombre de vendeurs ambulants",
+        "B": "les dangers des aliments mal conservés.",
+        "C": "les méfaits des collations après le bain.",
+        "D": "l'inconscience des enfants imprudents."
+      },
+      "correct": "B",
+      "explanation": "L’anecdote parle de beignets à la crème restés toute la journée au soleil, ce qui provoque une visite aux urgences. Elle dénonce donc les risques liés à une mauvaise conservation des aliments.",
+      "justificationQuotes": [
+        "Résultat : visite aux urgences car les beignets à la crème avaient passé la journée au soleil."
+      ],
+      "source": {
+        "questionId": 23142,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/17244483d8b5ad32ccb66902d08abcea895b90a82b63eaa02a005102e55266b4.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Une page se tourne ou plutôt ne se tournera plus pour les députés. Des tablettes numériques remplacent désormais les épaisses liasses de papier.\nDepuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l'examen des textes, avec des amendements systématiquement imprimés. Avec environ 52000 paquets utilisés chaque année, l'Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.",
+      "textHtml": "<div class=\"text-left space-y-6 leading-relaxed\"><p class=\"font-semibold italic\" style=\"text-align: justify;\">Une page se tourne ou plutôt ne se tournera plus pour les députés. Des tablettes numériques remplacent désormais les épaisses liasses de papier.</p><p style=\"text-align: justify;\">Depuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l'examen des textes, avec des amendements systématiquement imprimés. Avec environ 52000 paquets utilisés chaque année, l'Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis 5 ans avec la dématérialisation de certains travaux.</p></div>",
+      "images": [],
+      "question": "Pourquoi les députés utilisent-ils des tablettes numériques ?",
+      "options": {
+        "A": "Pour diminuer l’empreinte carbone.",
+        "B": "Pour donner une image moderne de l’Assemblée.",
+        "C": "Pour étudier plus rapidement les amendements.",
+        "D": "Pour faire des économies de papier."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les tablettes numériques remplacent les liasses de papier, car l’Assemblée utilise énormément de feuilles et cherche à réduire cette consommation. La bonne réponse est donc D : « Pour faire des économies de papier. »",
+      "justificationQuotes": [
+        "Des tablettes numériques remplacent désormais les épaisses liasses de papier.",
+        "Depuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l'examen des textes, avec des amendements systématiquement imprimés."
+      ],
+      "source": {
+        "questionId": 23143,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d6d37684b73888cb3d47d9014a4e2bb8a6e73b97f4f648332c1d20d5d23c5cf8.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Tout le personnel est vivement invité à participer à la réunion du vendredi 4 mai à 10h entre les délégués syndicaux et les différents responsables du service. Plusieurs points seront abordés pour tenter de désamorcer les tensions qui, depuis quelques jours, gênent la bonne marche de l'entreprise, à savoir : la non-prise en compte de la pénibilité du travail, les problèmes croissants de sécurité. Un terrain d'entente doit être trouvé rapidement.",
+      "textHtml": "<p class=\"font-semibold italic leading-relaxed\" style=\"text-align: justify;\">Tout le personnel est vivement invité à participer à la réunion du vendredi 4 mai à 10h entre les délégués syndicaux et les différents responsables du service. Plusieurs points seront abordés pour tenter de désamorcer les tensions qui, depuis quelques jours, gênent la bonne marche de l'entreprise, à savoir&nbsp;: la non-prise en compte de la pénibilité du travail, les problèmes croissants de sécurité. Un terrain d'entente doit être trouvé rapidement.</p>",
+      "images": [],
+      "question": "Quel est l'objectif de cette réunion ?",
+      "options": {
+        "A": "Améliorer l'environnement professionnel.",
+        "B": "Éviter des licenciements abusifs.",
+        "C": "Modifier les termes d'accords obsolètes.",
+        "D": "Obtenir des créations de postes."
+      },
+      "correct": "A",
+      "explanation": "Le texte indique que la réunion vise à « désamorcer les tensions » liées à la pénibilité du travail et aux problèmes de sécurité, afin de rétablir la bonne marche de l’entreprise. Cela correspond à l’idée d’améliorer l’environnement professionnel. Les autres propositions ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Plusieurs points seront abordés pour tenter de désamorcer les tensions qui, depuis quelques jours, gênent la bonne marche de l'entreprise, à savoir : la non-prise en compte de la pénibilité du travail, les problèmes croissants de sécurité."
+      ],
+      "source": {
+        "questionId": 23144,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6142bb1bd8698c16d3af730f5eabc2704988f4650e6ddc76938f37e41baddd02.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Par correspondance, les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : vérifiez toujours que le montant du cadeau ou de la réduction est supérieur aux frais de port exigés. Sinon, votre achat risque de vous coûter plus cher que vous ne le pensiez.\nCertains laboratoires ont des offres particulièrement intéressantes (jusqu'à 50 % de réduction ou 2 produits pour le prix d'un, ce qui revient au même !) De plus, à partir d'un certain montant d'achats, vous ne payez pas de frais de port : alors, pensez à grouper vos achats avec des amis !",
+      "textHtml": "<div class=\"text-left font-normal italic leading-relaxed space-y-6\"><p style=\"text-align: justify;\"><b style=\"font-style: normal;\">Par correspondance, les produits de beauté sont souvent moins chers, car vous pouvez bénéficier de cadeaux gratuits. Attention, toutefois : vérifiez toujours que le montant du cadeau ou de la réduction est supérieur aux frais de port exigés. Sinon, votre achat risque de vous coûter plus cher que vous ne le pensiez.</b></p><p style=\"text-align: justify;\"><b style=\"font-style: normal;\">Certains laboratoires ont des offres particulièrement intéressantes (jusqu'à 50 % de réduction ou 2 produits pour le prix d'un, ce qui revient au même !) De plus, à partir d'un certain montant d'achats, vous ne payez pas de frais de port : alors, pensez à grouper vos achats avec des amis !</b></p></div>",
+      "images": [],
+      "question": "Pourquoi faut-il se méfier en achetant des produits de beauté par correspondance ?",
+      "options": {
+        "A": "Les produits sont toujours plus chers.",
+        "B": "Les frais d'envoi peuvent en augmenter le coût.",
+        "C": "Les laboratoires offrent souvent des cadeaux sans valeur.",
+        "D": "Les produits ne sont pas toujours de très bonne qualité."
+      },
+      "correct": "B",
+      "explanation": "Le texte met en garde contre les frais de port : il faut vérifier que la réduction ou le cadeau compense bien ces frais, sinon l’achat peut coûter plus cher. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Attention, toutefois : vérifiez toujours que le montant du cadeau ou de la réduction est supérieur aux frais de port exigés.",
+        "Sinon, votre achat risque de vous coûter plus cher que vous ne le pensiez."
+      ],
+      "source": {
+        "questionId": 23145,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b07fc3d9c1b7bdbaea19af3c19b724831d82ad3ca892611a4c3a28dd4a82026a.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Pendant tout l'été, votre supermarché organise un concours gratuit pour gagner des milliers d'articles, livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.\nComplétez votre bulletin et envoyez-le à :\nspecial.ete@monsupermarche.com",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-6\">Pendant tout l'été, votre supermarché organise un concours gratuit pour gagner des milliers d'articles, livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air.</p>\n  <p class=\"text-center font-bold italic mb-4\" style=\"text-align: left;\">Complétez votre bulletin et envoyez-le à :</p>\n  <p class=\"text-center font-bold italic\" style=\"text-align: left;\">special.ete@monsupermarche.com</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que ce supermarché propose à ses clients ?",
+      "options": {
+        "A": "Des promotions.",
+        "B": "Des vacances.",
+        "C": "Un jeu.",
+        "D": "Une fête."
+      },
+      "correct": "C",
+      "explanation": "Le texte indique que le supermarché « organise un concours gratuit pour gagner » différents lots. Un concours correspond à un jeu. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Pendant tout l'été, votre supermarché organise un concours gratuit pour gagner des milliers d'articles, livres, places de spectacles pour enfants, dîners au restaurant, entrées pour activités en plein air."
+      ],
+      "source": {
+        "questionId": 23146,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/41f28291a7c52b7743eb99efd1cd07115382bee993c502b8aa7229aaf8cb0da8.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "La peur de se tromper est excessivement élevée chez les jeunes Français. En témoigne leur comportement face aux QCM : alors qu'ils maîtrisent les connaissances mieux que la moyenne des candidats de toutes nationalités, ils préfèrent ne rien répondre plutôt que risquer de mal répondre.\nC'est que l'erreur est trop peu valorisée dans leur formation et même considérée comme un drame. Il faudrait leur rappeler combien les génies, les savants mais aussi les artistes se sont trompés. Leur faire découvrir tout ce qu'ils ont compris en se penchant sur leurs erreurs, tout ce qu'ils n'auraient jamais compris s'ils ne s'étaient pas trompés.",
+      "textHtml": "<div class=\"italic font-semibold text-left leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">La peur de se tromper est excessivement élevée chez les jeunes Français. En témoigne leur comportement face aux QCM : alors qu'ils maîtrisent les connaissances mieux que la moyenne des candidats de toutes nationalités, ils préfèrent ne rien répondre plutôt que risquer de mal répondre.</p>\n  <p style=\"text-align: justify;\">C'est que l'erreur est trop peu valorisée dans leur formation et même considérée comme un drame. Il faudrait leur rappeler combien les génies, les savants mais aussi les artistes se sont trompés. Leur faire découvrir tout ce qu'ils ont compris en se penchant sur leurs erreurs, tout ce qu'ils n'auraient jamais compris s'ils ne s'étaient pas trompés.</p>\n</div>",
+      "images": [],
+      "question": "Dans cet article, que dit-on sur l’erreur ?",
+      "options": {
+        "A": "Elle a des conséquences négatives sur l'apprentissage.",
+        "B": "Elle doit être sévèrement sanctionnée durant la formation.",
+        "C": "Elle est moins bien tolérée dans le domaine scientifique.",
+        "D": "Elle est sous-estimée en tant que moyen d'amélioration."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que l’erreur est « trop peu valorisée » dans la formation, alors qu’elle permet de comprendre et d’apprendre. Cela correspond à l’idée qu’elle est sous-estimée comme moyen de progression. Les autres options contredisent ou déforment le texte.",
+      "justificationQuotes": [
+        "C'est que l'erreur est trop peu valorisée dans leur formation et même considérée comme un drame.",
+        "Leur faire découvrir tout ce qu'ils ont compris en se penchant sur leurs erreurs, tout ce qu'ils n'auraient jamais compris s'ils ne s'étaient pas trompés."
+      ],
+      "source": {
+        "questionId": 23147,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ffe2651b593ab4dd3f62d014856eb3ca9efc06790247750aabb163714cdcc176.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Quelle est la principale ressource qui manque aux chercheurs ? Le temps.\n« Informatiser les données de l'herbier du Muséum d'histoire naturelle\naurait pris cinq cents ans à un chercheur »,\nexplique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes et que l'apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d'une page de l'herbier national.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-semibold italic text-left\">Quelle est la principale ressource qui manque aux chercheurs ? Le temps.</p>\n  <div class=\"bg-black text-white px-4 py-3 space-y-2\">\n    <p>« Informatiser les données de l'herbier du Muséum d'histoire naturelle</p>\n    <p>aurait pris cinq cents ans à un chercheur »,</p>\n  </div>\n  <p class=\"text-left\">explique Marc Pignal, botaniste au Muséum. Le Muséum a donc trouvé une alternative : une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes et que l'apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d'une page de l'herbier national.</p>\n</div>",
+      "images": [],
+      "question": "Qu'a décidé de faire en ligne le Muséum d'histoire naturelle ?",
+      "options": {
+        "A": "Créer un site collaboratif de données.",
+        "B": "Mener une enquête sur les plantes.",
+        "C": "Organiser des visites de l'herbier.",
+        "D": "Proposer des cours de botanique."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que le Muséum a mis en place « une plate-forme » où les internautes retranscrivent les informations des étiquettes de plantes. Il s’agit donc d’un site collaboratif de données. Les autres options ne correspondent pas au passage.",
+      "justificationQuotes": [
+        "Le Muséum a donc trouvé une alternative : une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes et que l'apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d'une page de l'herbier national."
+      ],
+      "source": {
+        "questionId": 23148,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0b8a646b8f58e8881a035f906affc0b48726d93e205318181668f7cd244dfedc.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Le passage à l'heure d'hiver est beaucoup mieux vécu que celui à l'heure d'été parce qu'il donne l'occasion de dormir une heure supplémentaire et qu'il se déroule pendant une période de vacances scolaires. Mais s'il donne l'occasion de se lever plus tard, il amène logiquement à se coucher plus tard si l'on veut respecter son rythme. De ce fait, ce sont ceux dont l'organisme est naturellement réglé qui sont le plus gênés.",
+      "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 0.28rem; background: #3b82f6; flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"font-normal italic leading-relaxed\"><p class=\"text-left\" style=\"text-align: justify;\">Le passage à l'heure d'hiver est beaucoup mieux vécu que celui à l'heure d'été parce qu'il donne l'occasion de dormir une heure supplémentaire et qu'il se déroule pendant une période de vacances scolaires. Mais s'il donne l'occasion de se lever plus tard, il amène logiquement à se coucher plus tard si l'on veut respecter son rythme. De ce fait, ce sont ceux dont l'organisme est naturellement réglé qui sont le plus gênés.</p></div></div></div>",
+      "images": [],
+      "question": "Que dit-on du passage à l'heure d'hiver ?",
+      "options": {
+        "A": "Il convient aux enfants d'âge scolaire.",
+        "B": "Il dérègle l'organisation des élèves.",
+        "C": "Il est adapté au rythme biologique.",
+        "D": "Il modifie le moment du coucher."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que le passage à l’heure d’hiver « amène logiquement à se coucher plus tard si l’on veut respecter son rythme ». Cela correspond directement à l’option D. Les autres options ajoutent des idées non affirmées par le texte.",
+      "justificationQuotes": [
+        "Mais s'il donne l'occasion de se lever plus tard, il amène logiquement à se coucher plus tard si l'on veut respecter son rythme."
+      ],
+      "source": {
+        "questionId": 23149,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7532d1c6e25a07abb0657a0c48db7f7001f2942b1863559367baeea94ed952a9.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Ce matin, les collègues de Barbara auront peut-être la chance d'avoir des croissants en arrivant au bureau. Cette jeune cadre passe régulièrement chercher des viennoiseries dans un hôtel situé à côté de son lieu de travail. L'hôtel participe à une opération actuellement en vogue en France. Le principe ? Par le biais d'une application mobile, l'utilisateur peut accéder à plus de 1500 enseignes dans trente villes en France qui cèdent leurs produits invendus au moins à moitié prix. On peut même connaître l'heure de collecte fixée par le commerçant de son choix. L'application, qui aurait déjà « sauvé » 65 000 repas, satisfait les acheteurs qui bénéficient des promotions et les commerçants qui n'ont plus à regretter de devoir jeter des produits faits à la main avec d'excellentes matières premières.",
+      "textHtml": "<div class=\"font-medium italic leading-relaxed\"><p class=\"text-left\" style=\"text-align: justify;\">Ce matin, les collègues de Barbara auront peut-être la chance d'avoir des croissants en arrivant au bureau. Cette jeune cadre passe régulièrement chercher des viennoiseries dans un hôtel situé à côté de son lieu de travail. L'hôtel participe à une opération actuellement en vogue en France. Le principe&nbsp;? Par le biais d'une application mobile, l'utilisateur peut accéder à plus de 1500 enseignes dans trente villes en France qui cèdent leurs produits invendus au moins à moitié prix. On peut même connaître l'heure de collecte fixée par le commerçant de son choix. L'application, qui aurait déjà «&nbsp;sauvé&nbsp;» 65 000 repas, satisfait les acheteurs qui bénéficient des promotions et les commerçants qui n'ont plus à regretter de devoir jeter des produits faits à la main avec d'excellentes matières premières.</p></div>",
+      "images": [],
+      "question": "Que permet l’application ?",
+      "options": {
+        "A": "De limiter le gaspillage alimentaire.",
+        "B": "De livrer des plats dans les entreprises.",
+        "C": "De soutenir les magasins de proximité.",
+        "D": "D'organiser des ventes groupées."
+      },
+      "correct": "A",
+      "explanation": "L’application permet d’acheter des produits invendus à prix réduit, ce qui évite de les jeter. Elle sert donc à limiter le gaspillage alimentaire. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "L'application, qui aurait déjà « sauvé » 65 000 repas, satisfait les acheteurs qui bénéficient des promotions et les commerçants qui n'ont plus à regretter de devoir jeter des produits faits à la main avec d'excellentes matières premières."
+      ],
+      "source": {
+        "questionId": 23150,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d980fd91ad65ff045a623d81db0d41b82b0e5d13d888d81a20201154a843618d.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Un jour, en réfléchissant aux raisons qui m'avaient\néloigné d'une carrière universitaire pourtant bien partie\nafin de me consacrer à mon travail de médecin praticien,\nj'ai compris que mon choix tenait en partie au fait que\nl'on riait beaucoup plus au contact des êtres humains\nplongés dans la vie qu'au contact de celui des chercheurs.\nComme un animal qui migre vers le sud en hiver, j'avais\nsuivi le soleil de cette vibration qui fabrique du bonheur,\ndu lien, de la santé.\nJe ne l'ai jamais regretté.",
+      "textHtml": "<div class=\"text-left font-normal space-y-6\">\n  <p style=\"text-align: justify;\">Un jour, en réfléchissant aux raisons qui m'avaient</p>\n  <p style=\"text-align: justify;\">éloigné d'une carrière universitaire pourtant bien partie</p>\n  <p style=\"text-align: justify;\">afin de me consacrer à mon travail de médecin praticien,</p>\n  <p style=\"text-align: justify;\">j'ai compris que mon choix tenait en partie au fait que</p>\n  <p style=\"text-align: justify;\">l'on riait beaucoup plus au contact des êtres humains</p>\n  <p style=\"text-align: justify;\">plongés dans la vie qu'au contact de celui des chercheurs.</p>\n  <p style=\"text-align: justify;\">Comme un animal qui migre vers le sud en hiver, j'avais</p>\n  <p style=\"text-align: justify;\">suivi le soleil de cette vibration qui fabrique du bonheur,</p>\n  <p style=\"text-align: justify;\">du lien, de la santé.</p>\n  <p class=\"font-bold pt-4\" style=\"text-align: justify;\">Je ne l'ai jamais regretté.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qui a guidé l'auteur dans ses choix professionnels ?",
+      "options": {
+        "A": "L’attirance pour les études",
+        "B": "L’appel des pays chauds",
+        "C": "Le besoin d’interaction sociale",
+        "D": "Le désir de reconnaissance"
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que l’auteur a quitté la carrière universitaire parce qu’il riait davantage « au contact des êtres humains plongés dans la vie » et qu’il a suivi ce qui crée « du bonheur, du lien ». Cela correspond au besoin d’interaction sociale.",
+      "justificationQuotes": [
+        "j'ai compris que mon choix tenait en partie au fait que l'on riait beaucoup plus au contact des êtres humains plongés dans la vie qu'au contact de celui des chercheurs."
+      ],
+      "source": {
+        "questionId": 23151,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/87715cedcba73bd1e3e3c75ea85fc2b2e551a806da4b1f332b8bbd95d866cc9b.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "On les appelle « farfadets » ou encore « sylphes rouges ». Les spécialistes les rangent parmi les phénomènes lumineux éphémères. Et ces apparitions trompent leur monde. On les prenait, à tort, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ces lueurs proviendraient d'orages grondant dans la haute atmosphère entre 50 et 120 kilomètres d'altitude. Ceux-ci engendreraient, l'espace de quelques millisecondes, des phénomènes de fluorescence optique « dansant » dans l'espace.",
+      "textHtml": "<div style=\"border: 2px solid #1e3a5f; padding: 2rem 2.5rem;\"><p class=\"font-semibold italic leading-relaxed\" style=\"text-align: justify;\">On les appelle «&nbsp;farfadets&nbsp;» ou encore «&nbsp;sylphes rouges&nbsp;». Les spécialistes les rangent parmi les phénomènes lumineux éphémères. Et ces apparitions trompent leur monde. On les prenait, à tort, pour des lueurs émises par des ovnis. Or, selon les recherches menées par une équipe de jeunes diplômés, ces lueurs proviendraient d'orages grondant dans la haute atmosphère entre 50 et 120 kilomètres d'altitude. Ceux-ci engendreraient, l'espace de quelques millisecondes, des phénomènes de fluorescence optique «&nbsp;dansant&nbsp;» dans l'espace.</p></div>",
+      "images": [],
+      "question": "À quoi fait référence le terme de « farfadets » dans cet extrait ?",
+      "options": {
+        "A": "Aux équipes d'universitaires qui travaillent sur la lumière.",
+        "B": "Aux étincelles produites par des perturbations orageuses.",
+        "C": "Aux scientifiques qui guettent des signaux dans l'espace.",
+        "D": "Aux vibrations transmises par des corps extra-terrestres."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que les « farfadets » sont des phénomènes lumineux éphémères, des lueurs provenant d’orages dans la haute atmosphère, créant des phénomènes de fluorescence optique pendant quelques millisecondes. Cela correspond à des étincelles produites par des perturbations orageuses.",
+      "justificationQuotes": [
+        "Les spécialistes les rangent parmi les phénomènes lumineux éphémères.",
+        "Or, selon les recherches menées par une équipe de jeunes diplômés, ces lueurs proviendraient d'orages grondant dans la haute atmosphère entre 50 et 120 kilomètres d'altitude."
+      ],
+      "source": {
+        "questionId": 23152,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2b7357c1aef1b8954dc696d940173fecebffc08f349f9a1914fdd18c7920d86e.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Je suis un Parisien de Paris. J'y suis né, en 1840, sous le bon roi Louis-Philippe, dans un milieu d'affaires où l'on affichait un dédain méprisant pour les arts. Mais ma jeunesse s'est écoulée au Havre, où mon père s'était installé, vers 1845, pour suivre ses intérêts de plus près, et cette jeunesse a été essentiellement vagabonde. J'étais un indiscipliné de naissance ; on n'a jamais pu me plier, même dans ma petite enfance, à une règle. C'est chez moi que j'ai appris le peu que je sais.",
+      "textHtml": "<div class=\"italic font-semibold text-left leading-relaxed\">\n  <p class=\"mb-6\" style=\"text-align: justify;\"><span style=\"font-weight: normal;\">Je suis un Parisien de Paris. J'y suis né, en 1840, sous le bon roi&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Louis-Philippe, dans un milieu d'affaires où l'on affichait un&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dédain méprisant pour les arts. Mais ma jeunesse s'est écoulée&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">au Havre, où mon père s'était installé, vers 1845, pour suivre ses&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">intérêts de plus près, et cette jeunesse a été essentiellement&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">vagabonde. J'étais un indiscipliné de naissance ; on n'a jamais&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pu me plier, même dans ma petite enfance, à une règle. C'est&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">chez moi que j'ai appris le peu que je sais.</span></span></p>\n</div>",
+      "images": [],
+      "question": "Comment cet homme décrit-il l'enfant qu'il était ?",
+      "options": {
+        "A": "Malheureux de vivre en province.",
+        "B": "Persévérant dans ses études.",
+        "C": "Rebelle à toute forme d'autorité.",
+        "D": "Respectueux des valeurs de sa famille."
+      },
+      "correct": "C",
+      "explanation": "L’homme dit : « J'étais un indiscipliné de naissance ; on n'a jamais pu me plier [...] à une règle ». Cela montre qu’il était rebelle à l’autorité et aux règles. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "J'étais un indiscipliné de naissance ; on n'a jamais pu me plier, même dans ma petite enfance, à une règle."
+      ],
+      "source": {
+        "questionId": 23153,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/10f83cd3b336a509fe97fc5be4f3c6e4cffac37538468f2eb1d29e82e9af65a5.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Supplique pour trouver Brassens au Cimetière marin !\nNon, malgré sa chanson bien connue, Georges Brassens n’est pas enterré au Cimetière marin. Il repose sous un pin, au cimetière Le Py.\nCela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l'information. « Au Cimetière marin, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, les trois quarts nous demandent où se trouve la tombe de Brassens », dit Michel Cappettat, conservateur des cimetières sétois.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-semibold italic mb-6\" style=\"text-align: justify;\">Supplique pour trouver Brassens au Cimetière marin !</p>\n  <p class=\"mb-3\" style=\"text-align: justify;\">Non, malgré sa chanson bien connue, Georges Brassens n’est pas enterré au Cimetière marin. Il repose sous un pin, au cimetière Le Py.</p>\n  <p style=\"text-align: justify;\">Cela a été dit, écrit des centaines de fois, mais visiblement, les touristes ont du mal à enregistrer l'information. « Au Cimetière marin, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres. Et sur ce nombre, les trois quarts nous demandent où se trouve la tombe de Brassens », dit Michel Cappettat, conservateur des cimetières sétois.</p>\n</div>",
+      "images": [],
+      "question": "Que décrit Michel Cappettat ?",
+      "options": {
+        "A": "L'afflux des fans de Brassens dans un espace intime.",
+        "B": "L'intérêt exclusif des visiteurs du cimetière pour Brassens.",
+        "C": "La situation peu accessible de la tombe de Brassens.",
+        "D": "Le malentendu sur le lieu où est enterré Brassens."
+      },
+      "correct": "D",
+      "explanation": "Michel Cappettat explique que beaucoup de visiteurs du Cimetière marin demandent la tombe de Brassens alors qu’il n’y est pas enterré. Il décrit donc le malentendu sur le lieu de son enterrement.",
+      "justificationQuotes": [
+        "« Au Cimetière marin, nous avons une cinquantaine de personnes toutes les demi-journées qui viennent voir les tombes des hommes célèbres.",
+        "Et sur ce nombre, les trois quarts nous demandent où se trouve la tombe de Brassens », dit Michel Cappettat, conservateur des cimetières sétois."
+      ],
+      "source": {
+        "questionId": 23154,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c4495309e540ecfa574116a591068701105e74646cf921c974c57b1b3be2357e.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Pourrait-on nourrir les 9 milliards d'humains que comptera la Terre en 2050 uniquement par l'agriculture biologique ? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et même à ces conditions, il resterait encore des obstacles au « tout bio ». Alors, agriculture biologique ou conventionnelle ? Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues.",
+      "textHtml": "<p class=\"font-normal italic leading-relaxed\" style=\"text-align: justify;\">Pourrait-on nourrir les 9 milliards d'humains que comptera la Terre en 2050 uniquement par l'agriculture biologique&nbsp;? Oui, répondent certains chercheurs. Mais selon eux, la tâche sera difficile car pour se défaire des pesticides, des engrais de synthèse et des OGM, il faudrait absolument diminuer la consommation de viande et le gaspillage alimentaire. Et même à ces conditions, il resterait encore des obstacles au «&nbsp;tout bio&nbsp;». Alors, agriculture biologique ou conventionnelle&nbsp;? Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues.</p>",
+      "images": [],
+      "question": "Sur quoi insiste l'auteur de ce texte ?",
+      "options": {
+        "A": "Les conséquences d'un régime végétarien.",
+        "B": "Les doutes sur les méthodes de production.",
+        "C": "Les effets de l'usage de produits chimiques.",
+        "D": "Les problèmes causés par la surpopulation."
+      },
+      "correct": "B",
+      "explanation": "L’auteur insiste surtout sur les incertitudes et les hésitations entre agriculture biologique et conventionnelle : « les incertitudes scientifiques demeurent » et « les prédictions [...] sont encore floues ». La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Les incertitudes scientifiques demeurent quant à leurs réels impacts sur les rendements et les prédictions sur ce sujet sont encore floues."
+      ],
+      "source": {
+        "questionId": 23155,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a279e6973ce66d7f2a93aefc707010e3b1b10358fbdd69d5bbc9d16fd80f97ff.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "L'alpinisme reste une affaire de mâles : les femmes sont très minoritaires en haute montagne et se cantonnent souvent au rôle de second de cordée. Mais au royaume de la testostérone, de la puissance physique et de l'héroïsation, une génération de femmes alpinistes est en train de bouleverser la donne.\nEn Himalaya, une des performances les plus importantes est l'ascension du Nanga Parbat par Elisabeth Revol. Si son exploit a été éclipsé par une tragédie à la descente, elle n'en reste pas moins la première femme à avoir gravi un tel sommet en hiver et en style alpin. Le message est limpide : les femmes ont leur place dans l'élite de l'himalayisme.",
+      "textHtml": "<div class=\"text-left font-normal italic space-y-6\">\n  <p style=\"text-align: justify;\">L'alpinisme reste une affaire de mâles : les femmes sont très minoritaires en haute montagne et se cantonnent souvent au rôle de second de cordée. Mais au royaume de la testostérone, de la puissance physique et de l'héroïsation, une génération de femmes alpinistes est en train de bouleverser la donne.</p>\n  <p style=\"text-align: justify;\">En Himalaya, une des performances les plus importantes est l'ascension du Nanga Parbat par Elisabeth Revol. Si son exploit a été éclipsé par une tragédie à la descente, elle n'en reste pas moins la première femme à avoir gravi un tel sommet en hiver et en style alpin. Le message est limpide : les femmes ont leur place dans l'élite de l'himalayisme.</p>\n</div>",
+      "images": [],
+      "question": "Selon cet article, quelle est la situation des femmes alpinistes ?",
+      "options": {
+        "A": "Elles gagnent en visibilité dans ce milieu.",
+        "B": "Elles remportent des compétitions mixtes.",
+        "C": "Elles sont rabaissées par les hommes.",
+        "D": "Elles sont victimes d'accidents fréquents."
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les femmes sont encore minoritaires, mais qu’une nouvelle génération « bouleverse la donne » et montre qu’elles ont leur place dans l’élite. Cela signifie qu’elles gagnent en reconnaissance et en visibilité dans ce milieu. Les autres options ne sont pas mentionnées par le texte.",
+      "justificationQuotes": [
+        "Mais au royaume de la testostérone, de la puissance physique et de l'héroïsation, une génération de femmes alpinistes est en train de bouleverser la donne.",
+        "Le message est limpide : les femmes ont leur place dans l'élite de l'himalayisme."
+      ],
+      "source": {
+        "questionId": 23156,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/dc0d71e749f3ff54020c93b2bed258f942523fd90c1ac41076afa167582d584c.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "– En tant que philosophe, que répondez-vous à ceux qui s'inquiètent de voir évoluer les jeunes dans l'univers virtuel des nouvelles technologies?\n– Rendez-vous compte que la culture est à la portée de chacun ! Quel progrès ! On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres. Cet organe évolue, de la même façon qu'il avait déjà révélé des capacités nouvelles lorsqu'on est passé de l'oral à l'écrit. Que faisaient nos neurones avant l'invention de l'écriture ? Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant.\nC'est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.",
+      "textHtml": "<div class=\"text-left space-y-6\"><p class=\"font-semibold italic\" style=\"text-align: justify;\">– En tant que philosophe, que répondez-vous à ceux qui s'inquiètent de voir évoluer les jeunes dans l'univers virtuel des nouvelles technologies?</p><div class=\"space-y-4\"><p style=\"text-align: justify;\">– Rendez-vous compte que la culture est à la portée de chacun&nbsp;! Quel progrès&nbsp;! On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres. Cet organe évolue, de la même façon qu'il avait déjà révélé des capacités nouvelles lorsqu'on est passé de l'oral à l'écrit. Que faisaient nos neurones avant l'invention de l'écriture&nbsp;? Les facultés cognitives ne sont pas stables chez l'homme, c'est très intéressant.</p><p style=\"text-align: justify;\">C'est ma réponse aux vieux grognons qui accusent les jeunes de ne plus avoir de mémoire. Ils jugent avec les facultés cognitives qui sont les leurs, sans admettre que le cerveau évolue.</p></div></div>",
+      "images": [],
+      "question": "Quel est l'avis de ce philosophe concernant les nouvelles technologies ?",
+      "options": {
+        "A": "Elles détruisent les cellules du cerveau.",
+        "B": "Elles développent la mémoire à court terme.",
+        "C": "Elles modifient nos processus cognitifs.",
+        "D": "Elles provoquent la disparition de l’écriture."
+      },
+      "correct": "C",
+      "explanation": "Le philosophe explique que les nouvelles technologies « n'activent pas les mêmes régions du cerveau que les livres » et que « le cerveau évolue ». Cela signifie qu’elles transforment le fonctionnement cognitif. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "On sait que les nouvelles technologies n'activent pas les mêmes régions du cerveau que les livres."
+      ],
+      "source": {
+        "questionId": 23157,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/45405bae8819e8388a22b6a11c7f92f9acb62484af07c0cf2ad30b07a38c881d.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d'agir efficacement et joue un rôle crucial dans l'engagement et les performances d'un élève. Cette confiance peut varier d'un domaine à l'autre ainsi que d'une matière scolaire à l'autre. Tout comme on peut se sentir très à l'aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l'occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.",
+      "textHtml": "<p class=\"leading-relaxed\" style=\"text-align: justify;\"><span style=\"float: left; font-size: 3.75rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">L</span>es recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d'agir efficacement et joue un rôle crucial dans l'engagement et les performances d'un élève. Cette confiance peut varier d'un domaine à l'autre ainsi que d'une matière scolaire à l'autre. Tout comme on peut se sentir très à l'aise avec des instruments de musique mais maladroit sur un terrain de basket, on peut se sentir très compétent en français mais peu brillant en mathématiques. Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l'occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.</p>",
+      "images": [],
+      "question": "Comment réagissent les élèves qui sont à l'aise dans certaines disciplines ?",
+      "options": {
+        "A": "Ils finissent par maîtriser l’ensemble des matières.",
+        "B": "Ils font des efforts dans les autres matières étudiées.",
+        "C": "Ils négligent les matières trop faciles pour eux.",
+        "D": "Ils se fixent des objectifs élevés dans ces matières."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les élèves confiants dans une matière « choisissent de préférence des activités présentant pour eux un défi » pour développer leurs habiletés. Cela correspond à l’idée qu’ils se fixent des objectifs élevés dans ces matières. Les autres options ne sont pas mentionnées ou déformant le texte.",
+      "justificationQuotes": [
+        "Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l'occasion de développer leurs habiletés."
+      ],
+      "source": {
+        "questionId": 23158,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5e797ea770ba88827c53778629447f9c7680791374ee6476b40641a9fcceb6de.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "\"Il faut te le dire en quelle langue ?\" Cette question, que des milliers de mères posent à leur enfant lorsqu'elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité.",
+      "textHtml": "<p class=\"font-normal italic leading-relaxed\" style=\"text-align: justify;\">\"Il faut te le dire en quelle langue&nbsp;?\" Cette question, que des milliers de mères posent à leur enfant lorsqu'elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères). Des travaux scientifiques récents ont en effet démontré une réalité étonnante&nbsp;: nous réfléchissons et prenons des décisions différemment lorsque nous traitons l'information dans une autre langue que notre langue maternelle. Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité.</p>",
+      "images": [],
+      "question": "Que permet l'utilisation d'une langue autre que la langue maternelle ?",
+      "options": {
+        "A": "D'attirer l'attention de l'interlocuteur.",
+        "B": "D'imaginer des solutions originales.",
+        "C": "De solliciter davantage la raison.",
+        "D": "De trouver des réponses rapides."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que dans une autre langue, le résultat est « plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité ». Cela signifie qu'on fait davantage appel à la raison. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Nous comprenons tout aussi bien l'idée ou le problème mais, lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l'utilité."
+      ],
+      "source": {
+        "questionId": 23159,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4ad586912ee5c43f6d62862a48c2d4d0b02de326cb305f968fdf9dd119d1ce36.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Au début de l'adolescence, vers 11-12 ans, les enfants aspirent à l'autonomie. C'est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d'excès se profilent. « Les parents doivent abandonner leur position de prescription et passer à une position d'accompagnement ».\nLe docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges. « Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique » conseille-t-il.",
+      "textHtml": "<div class=\"font-normal italic leading-relaxed space-y-6\"><p class=\"text-left\" style=\"text-align: justify;\">Au début de l'adolescence, vers 11-12 ans, les enfants aspirent à l'autonomie. C'est à cette période que les écrans jouent un rôle important au niveau de leur intégration sociale mais aussi que les risques d'excès se profilent. «&nbsp;Les parents doivent abandonner leur position de prescription et passer à une position d'accompagnement&nbsp;».</p><p class=\"text-left\" style=\"text-align: justify;\">Le docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges. «&nbsp;Au lieu d'avoir peur des jeux vidéo, demandez-lui de vous les montrer et n'hésitez pas à jouer avec lui. Certains procurent un réel plaisir visuel et esthétique&nbsp;» conseille-t-il.</p></div>",
+      "images": [],
+      "question": "Que préconise le médecin aux parents ?",
+      "options": {
+        "A": "De participer à l'exploration du monde numérique.",
+        "B": "De restreindre le temps consacré aux jeux vidéo.",
+        "C": "De sélectionner des contenus adaptés aux enfants.",
+        "D": "De surveiller la navigation des jeunes sur la toile."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les parents doivent passer d’une position de prescription à une position d’accompagnement, en explorant avec leur enfant les jeux et sa manière de circuler sur Internet. Cela correspond à l’idée de participer à l’exploration du monde numérique.",
+      "justificationQuotes": [
+        "Le docteur Huerre leur recommande donc d'explorer avec leur enfant les jeux qui l'intéressent et la manière qu'il a de circuler sur la toile, afin de faciliter les échanges."
+      ],
+      "source": {
+        "questionId": 23160,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/60d107d7c544c6381a11b07ae80948ff1b5accd7d3900667872fcbb7fcbcc805.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Il est important d'alimenter l'imagination des enfants. Dans cette perspective, les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l'enfant l'espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d'autres plus contemplatifs. Cela ne signifie pas qu'ils ont un monde intérieur moins riche, mais que leur créativité s'exprime davantage dans la rêverie que dans l'action.\nAlimenter l'imagination des enfants, c'est leur ménager des moments d'ennui où ils auront à se remplir de leur inspiration.",
+      "textHtml": "<div class=\"font-normal italic leading-relaxed space-y-6\"><p class=\"text-left\" style=\"text-align: justify;\">Il est important d'alimenter l'imagination des enfants. Dans cette perspective, les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l'enfant l'espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d'autres plus contemplatifs. Cela ne signifie pas qu'ils ont un monde intérieur moins riche, mais que leur créativité s'exprime davantage dans la rêverie que dans l'action.</p><p class=\"text-left\" style=\"text-align: justify;\">Alimenter l'imagination des enfants, c'est leur ménager des moments d'ennui où ils auront à se remplir de leur inspiration.</p></div>",
+      "images": [],
+      "question": "Selon cet article, que faut-il faire pour stimuler l'imagination des enfants ?",
+      "options": {
+        "A": "Leur donner le goût de l'observation.",
+        "B": "Leur permettre d'inventer des activités.",
+        "C": "Leur procurer des jeux éducatifs.",
+        "D": "Leur proposer des énigmes à résoudre."
+      },
+      "correct": "B",
+      "explanation": "Le texte explique qu’il faut laisser à l’enfant de l’espace pour transformer les objets, développer sa créativité et même vivre des moments d’ennui pour puiser dans son inspiration. Cela correspond à l’idée de lui permettre d’inventer ses propres activités. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "Alimenter l'imagination des enfants, c'est leur ménager des moments d'ennui où ils auront à se remplir de leur inspiration."
+      ],
+      "source": {
+        "questionId": 23161,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3094ca0a6968846bac30c60094e6d522b803535cada61baeeb6e87e3a7d6c07d.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "SUR LE CHEMIN DE LA BIO-CONSTRUCTION\nDepuis quelques temps, la conscience écologique s'est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu'ils veulent comme habitat. En conséquence, les projets de logements 100 % écologiques deviennent l'obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s'agit maintenant d'adapter l'offre du marché et d'élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l'acheteur.",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"text-center font-semibold italic\">SUR LE CHEMIN DE LA BIO-CONSTRUCTION</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Depuis quelques temps, la conscience écologique s'est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu'ils veulent comme habitat. En conséquence, les projets de logements 100&nbsp;% écologiques deviennent l'obsession de tous les cabinets d’architectes&nbsp;: construction basse consommation, rénovation énergétique, maison passive... Il s'agit maintenant d'adapter l'offre du marché et d'élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction bio quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l'acheteur.</p></div>",
+      "images": [],
+      "question": "Selon l'auteur, quel est le défi de la bio-construction ?",
+      "options": {
+        "A": "Convaincre la clientèle ciblée.",
+        "B": "Former les spécialistes du secteur.",
+        "C": "Rentabiliser les projets à venir.",
+        "D": "Restaurer d'anciens bâtiments."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit qu’« il s'agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels ». Le défi évoqué concerne donc la formation / montée en compétences des acteurs du secteur. Les autres options ne correspondent pas au passage.",
+      "justificationQuotes": [
+        "Il s'agit maintenant d'adapter l'offre du marché et d'élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction."
+      ],
+      "source": {
+        "questionId": 23162,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ae2ef6ebdd40f45930148c4f9ed9cf7d43ffa2bcbfd3f6b527a1283a5b8fcf3e.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Plutôt que de multiplier les tests et les mises en situation, certaines entreprises choisissent de déléguer la responsabilité du recrutement... à leurs salariés ! « Personnellement, je suis très favorable à la cooptation, affirme ce responsable. Si vous avez un bon élément dansvotre équipe, vous avez une excellente chance qu'il vous amène un autre bon élément, ça permet de limiter les risques. » Signe des temps, la cooptation est aujourd'hui acceptée et revendiquée par tous. Dans certaines entreprises, elle est même encouragée par une prime : 4 000 euros sont versés à tout employé ayant recommandé un candidat recruté à son tour.",
+      "textHtml": "<div class=\"space-y-6 italic font-semibold text-left leading-relaxed\">\n  <p style=\"text-align: justify;\">Plutôt que de multiplier les tests et les mises en situation, certaines&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">entreprises choisissent de déléguer la responsabilité du recrutement...&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à leurs salariés ! « Personnellement, je suis très favorable à la&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">cooptation, affirme ce responsable. Si vous avez un bon élément dans</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">votre équipe, vous avez une excellente chance qu'il vous amène un&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">autre bon élément, ça permet de limiter les risques. » Signe des temps,&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la cooptation est aujourd'hui acceptée et revendiquée par tous. Dans&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">certaines entreprises, elle est même encouragée par une prime : 4 000&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">euros sont versés à tout employé ayant recommandé un candidat&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); text-align: left; font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">recruté à son tour.</span></p>\n</div>",
+      "images": [],
+      "question": "En adoptant la cooptation pour le recrutement, que recherchent les entreprises ?",
+      "options": {
+        "A": "À gagner du temps.",
+        "B": "À minimiser les aléas.",
+        "C": "À réduire les frais.",
+        "D": "À simplifier les procédures."
+      },
+      "correct": "B",
+      "explanation": "Le texte dit explicitement que la cooptation « permet de limiter les risques ». Cela correspond à l’idée de minimiser les aléas. Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 23163,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6cf5899ae660ca7f7886fdad2326367f84456f1e90594def692470cc3bae09df.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Sexistes, les jeux vidéos ? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n'y a - presque - rien d'autre à voir, si l'on balaye d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l'industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
+      "textHtml": "<p class=\"font-normal italic leading-relaxed\" style=\"text-align: justify;\">Sexistes, les jeux vidéos&nbsp;? Peut-être que oui, peut être que non. En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo. Il y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins. Pour le reste, circulez, il n'y a - presque - rien d'autre à voir, si l'on balaye d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso. Pourtant, l'industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.</p>",
+      "images": [],
+      "question": "Quel constat est dressé sur les jeux vidéo ?",
+      "options": {
+        "A": "La quasi-absence d'héroïnes.",
+        "B": "L'appel constant à la violence.",
+        "C": "L'atténuation des clichés.",
+        "D": "L'uniformité des scénarios."
+      },
+      "correct": "A",
+      "explanation": "Le texte souligne qu’il est très դժվար de trouver un personnage principal féminin dans les jeux vidéo, à part quelques exceptions comme Lara Croft. Le constat dressé est donc la quasi-absence d’héroïnes.",
+      "justificationQuotes": [
+        "En tout cas, à parcourir les allées de la Paris Games Week, l'œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo.",
+        "Pour le reste, circulez, il n'y a - presque - rien d'autre à voir, si l'on balaye d'un coup de manette de jeu, au mieux, les princesses à sauver, au pire les calls girls de mafioso."
+      ],
+      "source": {
+        "questionId": 23164,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/835bbd99f0615535ee876721bf25132815e2dd0d3ba454e9f44eb759ed79b553.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).\nCe nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre. Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures.\nAu travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.",
+      "textHtml": "<div style=\"display: flex; gap: 1.5rem; align-items: stretch;\"><div style=\"width: 0.6rem; background: linear-gradient(to bottom, #1e3a8a, #60a5fa, #1e3a8a); flex-shrink: 0; align-self: stretch;\"></div><div style=\"flex: 1; min-width: 0;\"><div class=\"italic font-semibold leading-relaxed space-y-6\"><p class=\"text-left\" style=\"text-align: justify;\">L'avenir est dans la formation de la jeunesse, dans l'innovation, dans la recherche. Pour prendre pleinement ses responsabilités, l'université de Nantes propose un nouveau modèle universitaire en France, décloisonné, qui rassemble les acteurs de l'enseignement supérieur et de la recherche (grandes écoles, organismes de recherche, centre hospitalier universitaire...).</p><p class=\"text-left\" style=\"text-align: justify;\">Ce nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre. Il a l'ambition de créer les conditions de réussite et d'épanouissement pour tous ses étudiants et de permettre des innovations majeures.</p><p class=\"text-left\" style=\"text-align: justify;\">Au travers de ce projet de nouvelle université, le président et son équipe défendent une vision innovante et proposent un nouveau modèle qui conjugue exigence et main tendue, excellence et lien social.</p></div></div></div>",
+      "images": [],
+      "question": "Quel est l'objectif de cette université ?",
+      "options": {
+        "A": "Attirer davantage d'étudiants brillants.",
+        "B": "Être à la pointe de la technologie.",
+        "C": "Ouvrir ses cours à un public élargi.",
+        "D": "Proposer des disciplines inédites."
+      },
+      "correct": "C",
+      "explanation": "Le texte insiste sur « l'accès à un enseignement supérieur qualitatif pour le plus grand nombre » et sur la réussite « pour tous ses étudiants ». Cela correspond à l’idée d’ouvrir l’enseignement à un public plus large. Les autres options ne sont pas exprimées ainsi dans le texte.",
+      "justificationQuotes": [
+        "Ce nouveau modèle remet au centre des préoccupations la question de l'accès à un enseignement supérieur qualitatif pour le plus grand nombre."
+      ],
+      "source": {
+        "questionId": 23165,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5b84fbb92a31c066643a28ee6dd3e2da45092f60340f9817c76eda14b4d3001a.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode : on l'impose de moins en moins de manière systématique à tout le monde au sein d'une entreprise.\nToutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C'est un symbole d'autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients...\nUn formalisme qui n'est pas toujours très bien compris par les principaux intéressés : Josselin travaille pour une banque d'entreprise, il n'est pas en contact avec les clients et pourtant il doit se plier à la règle.",
+      "textHtml": "<div class=\"font-normal italic leading-relaxed space-y-4\"><p class=\"text-left\" style=\"text-align: justify;\">Inexorablement, la cravate perd de sa superbe. Un abandon progressif constaté par Serge Carreira, maître de conférences à Sciences Po Paris et spécialiste du luxe et de la mode&nbsp;: on l'impose de moins en moins de manière systématique à tout le monde au sein d'une entreprise.</p><p class=\"text-left\" style=\"text-align: justify;\">Toutefois, il existe des secteurs qui résistent à la tendance. Dans le monde de la finance, dans la haute administration, la cravate reste quelque chose de statutaire, estime Serge Carreira. C'est un symbole d'autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients...</p><p class=\"text-left\" style=\"text-align: justify;\">Un formalisme qui n'est pas toujours très bien compris par les principaux intéressés&nbsp;: Josselin travaille pour une banque d'entreprise, il n'est pas en contact avec les clients et pourtant il doit se plier à la règle.</p></div>",
+      "images": [],
+      "question": "Pourquoi certains continuent-ils à porter la cravate au travail ?",
+      "options": {
+        "A": "C'est un accessoire d'élégance masculine.",
+        "B": "C'est un signe de reconnaissance entre pairs.",
+        "C": "C'est une coutume en réunion.",
+        "D": "C'est une marque de courtoisie."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que, dans certains secteurs, la cravate reste « un symbole d’autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients ». Cela correspond à une marque de courtoisie. Les autres options ne sont pas mentionnées dans le texte.",
+      "justificationQuotes": [
+        "C'est un symbole d'autorité et de respect vis-à-vis de ses interlocuteurs, de ses clients..."
+      ],
+      "source": {
+        "questionId": 23166,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/820bf2fdc22e83c207eed33605e0c34722c191ce34a2032e21338cd4cd318c94.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "",
+      "textHtml": null,
+      "images": [],
+      "question": "",
+      "options": {
+        "A": "Il reconnaît ses aspects pratiques.",
+        "B": "Il remet en cause ses bienfaits.",
+        "C": "Il s'inquiète de son usage abusif.",
+        "D": "Il s'émerveille de sa technologie."
+      },
+      "correct": "C",
+      "explanation": "L’auteur ne dit pas que le téléphone intelligent est inutile ou mauvais en soi. Au contraire, il l’appelle ironiquement « si nécessaire, si vital ». Donc il reconnaît qu’il fait partie de la vie moderne. Mais ce qu’il critique, c’est le fait qu’on l’utilise tout le temps, même dans les moments où l’on pourrait réfléchir, observer ou s’ennuyer.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 25046,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4030ca114de0787275abb8ed76afca51108aacceafa26ca66100705d79975f8b.png"
+      }
+    }
+  ]
+}

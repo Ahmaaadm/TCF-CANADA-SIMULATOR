@@ -1,0 +1,940 @@
+{
+  "id": "serie-43",
+  "number": 43,
+  "title": "Série 43",
+  "sourceSlug": "comprehension-ecrite-test-43",
+  "sourceSeriesId": 741,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:41:10.862Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "Comme chaque année, votre entreprise vous invite au dîner de fin d’année.\nPour toute l’équipe, c’est l’occasion de passer ensemble un moment agréable !\nAu programme : repas dans un restaurant de la région avec une animation karaoké, dès 21 heures.\nVenez nombreux !",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Comme chaque année, votre entreprise vous invite au dîner de fin d’année.</p>\n  <p>Pour toute l’équipe, c’est l’occasion de passer ensemble un moment agréable&nbsp;!</p>\n  <p>Au programme&nbsp;: repas dans un restaurant de la région avec une animation karaoké, dès 21 heures.</p>\n  <p>Venez nombreux&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qui est organisé ?",
+      "options": {
+        "A": "Un concert en plein air",
+        "B": "Une fête d’anniversaire",
+        "C": "Une réunion avec des amis",
+        "D": "Une soirée entre collègues"
+      },
+      "correct": "D",
+      "explanation": "Le texte annonce un « dîner de fin d’année » pour « toute l’équipe », avec repas au restaurant et karaoké. Il s’agit donc d’une soirée entre collègues.",
+      "justificationQuotes": [
+        "Comme chaque année, votre entreprise vous invite au dîner de fin d’année.",
+        "Pour toute l’équipe, c’est l’occasion de passer ensemble un moment agréable !"
+      ],
+      "source": {
+        "questionId": 24925,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d0929faa215d89a24cfa2abd613a1ea34ba4bc2980b863e8ff5f5b8685c7fad5.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Perdu chat noir, 3 mois, pattes blanches.\nAppeler Anne au 04 20 48 54 99.",
+      "textHtml": "<div class=\"text-left font-normal\"><p class=\"mb-6\">Perdu chat noir, 3 mois, pattes blanches.</p><p>Appeler Anne au 04 20 48 54 99.</p></div>",
+      "images": [],
+      "question": "Que dit la petite annonce ?",
+      "options": {
+        "A": "Anne achète un chat",
+        "B": "Anne cherche un chat",
+        "C": "Anne donne un chat",
+        "D": "Anne vend un chat"
+      },
+      "correct": "B",
+      "explanation": "L’annonce dit « Perdu chat noir » et donne le numéro d’Anne. Cela signifie qu’Anne a perdu son chat et le cherche. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Perdu chat noir, 3 mois, pattes blanches."
+      ],
+      "source": {
+        "questionId": 24926,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/06598507aef9fa1e725c8a7a2c875c0caa350f54bffa87dd3f6a58d055ac8da3.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Depuis lundi, le centre-ville de Nancy a retrouvé la laverie automatique Linge.54, avec plus de machines à laver pour le confort de ses usagers.\nElle est toujours ouverte du mardi au dimanche de 7 h à 21 h.\nLe paiement se fait par carte.",
+      "textHtml": "<div class=\"space-y-8 text-left font-normal\">\n  <p>Depuis lundi, le centre-ville de Nancy a retrouvé la laverie automatique Linge.54, avec plus de machines à laver pour le confort de ses usagers.</p>\n  <p>Elle est toujours ouverte du mardi au dimanche de 7 h à 21 h.</p>\n  <p>Le paiement se fait par carte.</p>\n</div>",
+      "images": [],
+      "question": "Que se passe-t-il à la laverie Linge.54 ?",
+      "options": {
+        "A": "Elle a déménagé dans la banlieue de la ville",
+        "B": "On a installé de nouvelles machines",
+        "C": "Plusieurs types de paiement sont possibles",
+        "D": "Ses horaires d’ouverture ont changé"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que la laverie a « retrouvé ... avec plus de machines à laver pour le confort de ses usagers ». Cela correspond à l’idée qu’on a installé de nouvelles machines. Les autres options contredisent le texte ou ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Depuis lundi, le centre-ville de Nancy a retrouvé la laverie automatique Linge.54, avec plus de machines à laver pour le confort de ses usagers."
+      ],
+      "source": {
+        "questionId": 24927,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/88aa19db52cfe9a036beb4ce81d7cebd6885e585675dfc15095f69c3e7677b3f.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Vous adorez voyager, mais vous n’aimez pas tout prévoir ?\nLa Cabane organise vos vacances !\nDites-nous quelle destination vous intéresse et nous organiserons le voyage pour vous : billets d’avion ou de train, hôtels, visites guidées, etc.\nPour plus d’informations, contactez-nous sur :\nwww.lacabane.fr",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Vous adorez voyager, mais vous n’aimez pas tout prévoir ?</p>\n  <p>La Cabane organise vos vacances !</p>\n  <p>Dites-nous quelle destination vous intéresse et nous organiserons le voyage pour vous : billets d’avion ou de train, hôtels, visites guidées, etc.</p>\n  <p>Pour plus d’informations, contactez-nous sur :</p>\n  <p>www.lacabane.fr</p>\n</div>",
+      "images": [],
+      "question": "Quelle est la spécialité de cette agence ?",
+      "options": {
+        "A": "Des destinations inhabituelles",
+        "B": "Des promotions sur des billets",
+        "C": "Des séjours en hôtel de luxe",
+        "D": "Des voyages personnalisés"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que « La Cabane organise vos vacances » selon la destination qui vous intéresse, en prenant en charge transport, hôtel et visites. Il s’agit donc de voyages organisés selon les besoins du client, donc de voyages personnalisés.",
+      "justificationQuotes": [
+        "Dites-nous quelle destination vous intéresse et nous organiserons le voyage pour vous : billets d’avion ou de train, hôtels, visites guidées, etc."
+      ],
+      "source": {
+        "questionId": 24928,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8e7a8d8147281a9aaf33afcbae4e954d95dcd7fe7c3502fb797e231ff2a4d86d.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau !\nSamedi prochain ouverture dans notre ville d’une médiathèque !\nCet espace propose des livres et des jeux de société pour toute la famille et pour tous les âges !\nInscription gratuite sur le site Internet\nwww.culturepourlafamille.com",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Nouveau&nbsp;!</p>\n  <p>Samedi prochain ouverture dans notre ville d’une médiathèque&nbsp;!</p>\n  <p>Cet espace propose des livres et des jeux de société pour toute la famille et pour tous les âges&nbsp;!</p>\n  <div class=\"space-y-2\">\n    <p>Inscription gratuite sur le site Internet</p>\n    <p>www.culturepourlafamille.com</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Quel est le but de ce message ?",
+      "options": {
+        "A": "Annoncer une fête",
+        "B": "Donner des conseils",
+        "C": "Offrir des emplois",
+        "D": "Présenter un service"
+      },
+      "correct": "D",
+      "explanation": "Le texte annonce l’ouverture d’une médiathèque, avec des livres et des jeux de société, ainsi qu’une inscription gratuite. Il s’agit donc de présenter un service, et non une fête, des conseils ou des emplois.",
+      "justificationQuotes": [
+        "Samedi prochain ouverture dans notre ville d’une médiathèque !",
+        "Cet espace propose des livres et des jeux de société pour toute la famille et pour tous les âges !"
+      ],
+      "source": {
+        "questionId": 24929,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0aeed95b0ded2eaf8dbe5aea89861621202469f3e4d9339660293a22db202915.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Examen de biologie\n...... juin à 15h30 en salle 454.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">Examen de biologie</p>\n  <p class=\"font-normal\">...... juin à 15h30 en salle 454.</p>\n</div>",
+      "images": [],
+      "question": "Quelle information manque au sujet de cet examen ?",
+      "options": {
+        "A": "La date",
+        "B": "La matière",
+        "C": "Le lieu",
+        "D": "L’heure"
+      },
+      "correct": "A",
+      "explanation": "Le texte indique déjà l’heure (« à 15h30 ») et le lieu (« en salle 454 »), ainsi que la matière dans le titre (« Examen de biologie »). L’élément manquant avant « juin » est donc la date.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24930,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e4a19604b77d7d1ebc57428ab0d556034b491ed1e6688c8c512dc082824b4f30.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Anne, gérante d’Amina, nouvelle boutique spécialiséedans la décoration, vous attend pour vous proposer denombreux produits et livres spécialisés.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\"><span class=\"block mb-3\">Anne, gérante d’Amina, nouvelle boutique spécialisée</span><span class=\"block mb-3\">dans la décoration, vous attend pour vous proposer de</span><span class=\"block\">nombreux produits et livres spécialisés.</span></p>",
+      "images": [],
+      "question": "De quoi parle l’annonce ?",
+      "options": {
+        "A": "De la fermeture d’un magasin",
+        "B": "De l’anniversaire d’un magasin",
+        "C": "De la transformation d’un magasin",
+        "D": "De l’ouverture d’un magasin"
+      },
+      "correct": "D",
+      "explanation": "Le texte parle d’« Amina, nouvelle boutique » et indique qu’Anne vous attend pour vous proposer des produits. Cela annonce l’ouverture d’un magasin, et non sa fermeture, son anniversaire ou sa transformation.",
+      "justificationQuotes": [
+        "Anne, gérante d’Amina, nouvelle boutique spécialisée"
+      ],
+      "source": {
+        "questionId": 24931,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e8053d2ccc6d7ca798e6fac42b5c820173b4d8817a51e0f3fe7a72d76b88a0c9.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Noël approche !\nPour que vos colis arrivent avant les fêtes, nous vous proposons de les transporter en mode express.\nRenseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-6\">Noël approche !</p>\n  <p class=\"mb-6\">Pour que vos colis arrivent avant les fêtes, nous vous proposons de les transporter en mode express.</p>\n  <p>Renseignez-vous auprès de nos conseillers ou rendez-vous directement au guichet.</p>\n</div>",
+      "images": [],
+      "question": "À quoi sert ce service ?",
+      "options": {
+        "A": "À acheter des cadeaux",
+        "B": "À envoyer des paquets",
+        "C": "À louer des camions",
+        "D": "À réserver des billets"
+      },
+      "correct": "B",
+      "explanation": "Le texte parle de « vos colis », de les « transporter en mode express » et d’aller au guichet : il s’agit donc d’inciter à envoyer des paquets. L’option B est la bonne.",
+      "justificationQuotes": [
+        "Pour que vos colis arrivent avant les fêtes, nous vous proposons de les transporter en mode express."
+      ],
+      "source": {
+        "questionId": 24932,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a957518a13786c0539c1992463a337a53c437eb0d6776935147959d48fbc3977.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Nous célébrons nos 40 ans ce soir : nous essayerons de ne pas mettre la musique trop fort, sinon n’hésitez pas et venez nous voir ! Les invités partiront vers 2 h du matin.\nMerci.\nAnne et Patrick",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p class=\"mb-4\">Nous célébrons nos 40 ans ce soir : nous essayerons de ne pas mettre la musique trop fort, sinon n’hésitez pas et venez nous voir ! Les invités partiront vers 2 h du matin.</p>\n  <p class=\"mb-4\">Merci.</p>\n  <p>Anne et Patrick</p>\n</div>",
+      "images": [],
+      "question": "Pour quelle raison Anne et Patrick ont-ils écrit ce message ?",
+      "options": {
+        "A": "Pour inviter des amis à leur anniversaire",
+        "B": "Pour organiser une réunion entre locataires",
+        "C": "Pour prévenir leurs voisins de leur fête",
+        "D": "Pour trouver des musiciens pour la soirée"
+      },
+      "correct": "C",
+      "explanation": "Le message annonce une fête d’anniversaire le soir, précise le bruit possible et invite les destinataires à venir les voir si la musique est trop forte. Il sert donc à prévenir les voisins de leur fête.",
+      "justificationQuotes": [
+        "Nous célébrons nos 40 ans ce soir : nous essayerons de ne pas mettre la musique trop fort, sinon n’hésitez pas et venez nous voir !"
+      ],
+      "source": {
+        "questionId": 24933,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/833d0d11cbbf3fd387495251c61778a407985c58c5c476f3749934a7c696e0ba.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Lundi 20 juin\nMme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi.\nPour avoir un rendez-vous, vous pourrez la contacter demain à partir de 14 heures.\nMerci de votre compréhension.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Lundi 20 juin</p>\n  <p>Mme Rico sera absente de son bureau exceptionnellement aujourd’hui, lundi.</p>\n  <p>Pour avoir un rendez-vous, vous pourrez la contacter demain à partir de 14 heures.</p>\n  <p>Merci de votre compréhension.</p>\n</div>",
+      "images": [],
+      "question": "Quand peut-on contacter Mme Rico ?",
+      "options": {
+        "A": "Dans la journée",
+        "B": "Le lendemain",
+        "C": "Le soir même",
+        "D": "Vendredi matin"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24934,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/53d32586e16fad0a49d0000651bf5e7fa73bf4205048eaec07463b82c178228c.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.\nInspiré de www.directmatin.fr",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">Fini les souvenirs de voyages trop flous. Pour s’entraîner, direction Lyon pour un week-end. Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement. L’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville. Vous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon. Il vous explique comment utiliser la lumière naturelle.</p><p class=\"text-right italic mt-8\">Inspiré de www.directmatin.fr</p>",
+      "images": [],
+      "question": "Que propose cette agence ?",
+      "options": {
+        "A": "D’apprendre à s’orienter dans la ville",
+        "B": "De se former au métier de guide",
+        "C": "De visiter des expositions photo",
+        "D": "De voir Lyon d’une façon différente"
+      },
+      "correct": "D",
+      "explanation": "Le texte présente un stage à Lyon pour travailler la photographie tout en découvrant la ville avec un guide, avec l’idée de « découvrir la ville autrement ». Cela correspond à l’option D.",
+      "justificationQuotes": [
+        "Sur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement."
+      ],
+      "source": {
+        "questionId": 24935,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5744446992903ccb488f5fc11c88b55261133b0130ea19961689cc77bc3e0f39.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Nous cherchons des acteurs sportifs entre 18 et 45 ans.\nExpérience comme chanteur et danseur souhaitée. Le\ntournage se fera à Limoges. Si vous êtes intéressé(e),\nenvoyez votre CV à casting@art.com.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\">\n  <p>Nous cherchons des acteurs sportifs entre 18 et 45 ans.</p>\n  <p>Expérience comme chanteur et danseur souhaitée. Le</p>\n  <p>tournage se fera à Limoges. Si vous êtes intéressé(e),</p>\n  <p>envoyez votre CV à casting@art.com.</p>\n</div>",
+      "images": [],
+      "question": "Quelle activité est proposée dans cette annonce ?",
+      "options": {
+        "A": "Écrire une pièce",
+        "B": "Jouer dans un film",
+        "C": "Organiser un concert",
+        "D": "Participer à une course"
+      },
+      "correct": "B",
+      "explanation": "L’annonce recherche des « acteurs » pour un « tournage » à Limoges. Cela correspond à jouer dans un film. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Le tournage se fera à Limoges."
+      ],
+      "source": {
+        "questionId": 24936,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0a9d7f48ca03acd14088ba9af1598f33f87c5720d41a145807f8127f57f597f7.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Vous mangez italien, dansez le flamenco ou apprenez le suédois ?\nPartagez vos images qui montrent que l'Europe fait partie de votre vie. Participez au concours « Fenêtres sur l'Europe ». À gagner : un séjour à Bruxelles ou un atelier cuisine.\nD'après cotesdarmor.fr",
+      "textHtml": "<div class=\"space-y-6\"><p class=\"font-normal text-left\">Vous mangez italien, dansez le flamenco ou apprenez le suédois ?</p><p class=\"font-normal text-left\">Partagez vos images qui montrent que l'Europe fait partie de votre vie. Participez au concours « Fenêtres sur l'Europe ». À gagner : un séjour à Bruxelles ou un atelier cuisine.</p><p class=\"text-right italic font-normal\">D'après cotesdarmor.fr</p></div>",
+      "images": [],
+      "question": "Que propose ce concours ?",
+      "options": {
+        "A": "De découvrir une langue",
+        "B": "De faire un spectacle",
+        "C": "D’envoyer des photos",
+        "D": "D’inventer une recette"
+      },
+      "correct": "C",
+      "explanation": "Le texte invite à « partager vos images » et à « participer au concours ». Il fait donc la publicité de l’envoi de photos. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Partagez vos images qui montrent que l'Europe fait partie de votre vie."
+      ],
+      "source": {
+        "questionId": 24937,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/379aa412436f915ac007ca91ed54c27571268503fa780ee4d510a3308b0293d5.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Lundi prochain, en France, les librairies organisent une soirée dulivre de jeunesse. Au programme, des activités pour enfants etdes dégustations de desserts. On pourra aussi voir sur grandécran les princes et princesses du cinéma.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\"><span class=\"block mb-2\">Lundi prochain, en France, les librairies organisent une soirée du</span><span class=\"block mb-2\">livre de jeunesse. Au programme, des activités pour enfants et</span><span class=\"block mb-2\">des dégustations de desserts. On pourra aussi voir sur grand</span><span class=\"block\">écran les princes et princesses du cinéma.</span></p>",
+      "images": [],
+      "question": "Que pourra-t-on faire aux soirées du livre de jeunesse ?",
+      "options": {
+        "A": "Écouter des chansons",
+        "B": "Gagner des cadeaux",
+        "C": "Goûter des recettes",
+        "D": "Jouer dans un film"
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C. Le texte indique « des dégustations de desserts », ce qui correspond à « Goûter des recettes ». Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24938,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/451eae77a67d5da2eecf53f41f40b0fb87c405f84a798f8af2df8bfabb5f4bb1.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Et si on partait vivre à la campagne ?\nBeaucoup d’habitants de la ville rêvent d’une maison, d’un jardin potager.\nEt justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd’hui à Paris. Selon un sondage, 30 % des habitants de l’agglomération parisienne seraient prêts à partir. S’ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.\nD’après www.franceinfo.fr",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"mb-4\">Et si on partait vivre à la campagne&nbsp;?</p>\n  <p class=\"mb-2\">Beaucoup d’habitants de la ville rêvent d’une maison, d’un jardin potager.</p>\n  <p>Et justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ. Un salon est organisé sur cette question aujourd’hui à Paris. Selon un sondage, 30&nbsp;% des habitants de l’agglomération parisienne seraient prêts à partir. S’ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.</p>\n  <p class=\"mt-6 text-right font-normal\"><span class=\"italic\">D’après www.franceinfo.fr</span></p>\n</div>",
+      "images": [],
+      "question": "Selon cet article, à quelle condition les gens quitteraient la ville ?",
+      "options": {
+        "A": "Avoir un logement spacieux",
+        "B": "Exercer un travail satisfaisant",
+        "C": "Modifier le rythme quotidien",
+        "D": "Vivre près de la nature"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit clairement : « S’ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter. » La bonne réponse est donc B, car il s’agit d’exercer un travail satisfaisant.",
+      "justificationQuotes": [
+        "S’ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter."
+      ],
+      "source": {
+        "questionId": 24939,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8ece9873482b5d89f7a0cecd6894a705afd5165cc7ec341da2df3ee616b0f7ae.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté. Nantes, la bourgeoise cité des ducs de Bretagne, est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">La ville de Nantes a de quoi séduire grâce à son dynamisme culturel. Son renouveau, débuté il y a plus de deux décennies, est exceptionnel. Elle a retrouvé le goût du risque, un grain de folie et un peu de naïveté. Nantes, la bourgeoise cité des ducs de Bretagne, est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble ». Pas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.</p>",
+      "images": [],
+      "question": "Qu’est-ce qui attire les gens à Nantes ?",
+      "options": {
+        "A": "Sa position géographique",
+        "B": "Ses traditions régionales",
+        "C": "Son ambiance créative",
+        "D": "Son économie stable"
+      },
+      "correct": "C",
+      "explanation": "Le texte insiste sur le « dynamisme culturel », le « renouveau », le « goût du risque », « un grain de folie » et le fait que Nantes est « une vraie boîte à idées ». Cela correspond à une ambiance créative. Les autres options ne sont pas mentionnées comme élément principal de séduction.",
+      "justificationQuotes": [
+        "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel.",
+        "Nantes, la bourgeoise cité des ducs de Bretagne, est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble »."
+      ],
+      "source": {
+        "questionId": 24940,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fab691d5bbc9d265628febaa076d2666aed6f33c9fe7fb2e9385d3e62b8fdabf.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Sauvez des vies\nTous les samedis pendant l'été, vous pouvez donner votre\nsang pour les malades et les blessés.\nOù ?\nDans un camion spécialisé garé devant la mairie.\nNous avons besoin de vous !",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-6\">Sauvez des vies</p>\n  <p class=\"mb-4\">Tous les samedis pendant l'été, vous pouvez donner votre</p>\n  <p class=\"mb-6\">sang pour les malades et les blessés.</p>\n  <p class=\"mb-4\">Où ?</p>\n  <p class=\"mb-6\">Dans un camion spécialisé garé devant la mairie.</p>\n  <p>Nous avons besoin de vous !</p>\n</div>",
+      "images": [],
+      "question": "Que propose cette annonce ?",
+      "options": {
+        "A": "D’aider des malades",
+        "B": "De faire un don",
+        "C": "De s’informer à la mairie",
+        "D": "De travailler l’été"
+      },
+      "correct": "B",
+      "explanation": "Le texte annonce une collecte de sang : « vous pouvez donner votre sang ». Il fait donc la publicité d’un don, plus précisément d’un don du sang. L’option B est la plus juste.",
+      "justificationQuotes": [
+        "Tous les samedis pendant l'été, vous pouvez donner votre sang pour les malades et les blessés."
+      ],
+      "source": {
+        "questionId": 24941,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a41d56123d6862d8bef52955bfd2d6e81d635533221bd542ff34d6992988902e.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Pédagogie\nTwitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :\n« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.\nLes activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix. »",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-bold\">Pédagogie</p>\n  <p>Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :</p>\n  <p>« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.</p>\n  <p>Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix. »</p>\n</div>",
+      "images": [],
+      "question": "D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?",
+      "options": {
+        "A": "Ils apprennent à se servir correctement des réseaux sociaux",
+        "B": "Ils communiquent plus facilement avec l’instituteur",
+        "C": "Ils comprennent mieux l’intérêt des apprentissages proposés",
+        "D": "Ils sont plus attentifs après un moment de détente"
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C. Le texte explique que Twitter permet de rendre les apprentissages plus concrets et moins artificiels, ce qui aide les élèves à mieux comprendre le sens et l’intérêt de l’écriture, de la lecture et de l’orthographe.",
+      "justificationQuotes": [
+        "Grâce à Twitter, je peux approfondir les notions de façon concrète."
+      ],
+      "source": {
+        "questionId": 24942,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cfbb1c29e9cd6bd96dbea1b3c0e00c78f11c35e1995aaa56a649024642c688eb.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts. Si le cerveau reste génétiquement constant, il s’adapte culturellement aux innovations de l’époque. Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé. Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d’être bombardé d’informations, et enfin celui d’être interrompu fréquemment par des notifications. Par conséquent, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches s’en trouvent ralentis.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">\n  Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts. Si le cerveau reste génétiquement constant, il s’adapte culturellement aux innovations de l’époque. Ainsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé. Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d’être bombardé d’informations, et enfin celui d’être interrompu fréquemment par des notifications. Par conséquent, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches s’en trouvent ralentis.\n</p>",
+      "images": [],
+      "question": "Qu’explique ce texte au sujet des outils numériques ?",
+      "options": {
+        "A": "Ils améliorent l’efficacité au travail",
+        "B": "Ils dérèglent les rythmes biologiques",
+        "C": "Ils fluidifient les relations sociales",
+        "D": "Ils modifient les aptitudes mentales"
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que les objets connectés changent le rapport à la mémoire et perturbent la concentration, ce qui ralentit les apprentissages. Parmi les choix, seule la réponse D correspond à cette idée de modification des capacités mentales.",
+      "justificationQuotes": [
+        "Quant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d’être bombardé d’informations, et enfin celui d’être interrompu fréquemment par des notifications.",
+        "Par conséquent, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches s’en trouvent ralentis."
+      ],
+      "source": {
+        "questionId": 24943,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4c205198a59d007cc9b980ae7b8ebb6cdf4e5e84521aac3e5ebe8fe52c623726.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite – celle d’un artiste américain qui veut photographier des paysans dévêtus –, « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond. À travers une histoire qui sert de fil conducteur cocasse et insolite – celle d’un artiste américain qui veut photographier des paysans dévêtus –, « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète. Parfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.</p>",
+      "images": [],
+      "question": "Quelle est l’opinion du journaliste sur le film « Normandie nue » ?",
+      "options": {
+        "A": "Il est facile de s’identifier aux personnages",
+        "B": "Les lieux de tournage sont authentiques",
+        "C": "On y dresse un portrait juste de la société",
+        "D": "Son humour fait passer un message sérieux"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que le film est « résolument léger, tout en ayant du fond » et qu’il aborde « la crise des éleveurs avec beaucoup d’humanité ». Cela correspond à l’idée que l’humour sert à transmettre un sujet sérieux. Les autres options ne sont pas exprimées clairement dans le passage.",
+      "justificationQuotes": [
+        "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond."
+      ],
+      "source": {
+        "questionId": 24944,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2959e88565d83a2fa662665da7c001249818d797cf7787943359a4a105fcfa00.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Mathieu Lagouanière et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">Mathieu Lagouanière et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région. « Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu. La société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.</p>",
+      "images": [],
+      "question": "Quel était l’objectif de Mathieu et Élodie ?",
+      "options": {
+        "A": "Découvrir des recettes locales",
+        "B": "Entrer en contact avec les gens",
+        "C": "Réaliser une opération publicitaire",
+        "D": "Vendre des spécialités françaises"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit clairement qu’ils voulaient « provoquer des rencontres » et que « le roquefort était simplement un moyen de faire connaissance avec les habitants ». La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Mathieu Lagouanière et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région."
+      ],
+      "source": {
+        "questionId": 24945,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bfbeb17e040485bfddd5ce510e9d43ea94b82ffe0f124483dd4d111c08677f1b.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !",
+      "textHtml": "<p class=\"text-left font-normal\">En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes. Des données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur. Ainsi, des peintures virtuelles sont créées à partir des émotions de chacun. Et comme chaque histoire est unique, chaque œuvre l’est aussi !</p>",
+      "images": [],
+      "question": "Quel est le rôle des participants à cette expérience ?",
+      "options": {
+        "A": "Effectuer un calcul",
+        "B": "Évoquer un fait divers",
+        "C": "Fournir un support",
+        "D": "Sélectionner un souvenir"
+      },
+      "correct": "D",
+      "explanation": "Le texte décrit une expérience artistique où les participants doivent se remémorer une histoire personnelle, donc sélectionner un souvenir. Les autres options ne correspondent pas au sujet principal du texte.",
+      "justificationQuotes": [
+        "coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes."
+      ],
+      "source": {
+        "questionId": 24946,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3e00a650b01dd1c0e7746d953d1ad848a9d2a0466a9313b099fa60ab23270361.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « Une seule solution, la climatisation », a-t-on entendu à cette occasion. La revue Durable, chantre du développement durable, s’insurge contre cette facilité. « Le but n'est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique ; donc, avant de l’installer, il serait bon de considérer d'autres moyens efficaces tels que systèmes de circulation d'eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »",
+      "textHtml": "<p class=\"text-left font-normal mb-2\">L’épisode meurtrier de canicule, qui a entraîné la mort d’un si grand nombre de personnes du troisième âge en Europe, a imposé un nouveau défi sanitaire. « Une seule solution, la climatisation », a-t-on entendu à cette occasion. La revue Durable, chantre du développement durable, s’insurge contre cette facilité. « Le but n'est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique ; donc, avant de l’installer, il serait bon de considérer d'autres moyens efficaces tels que systèmes de circulation d'eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »</p>",
+      "images": [],
+      "question": "Que reproche la revue Durable à la climatisation ?",
+      "options": {
+        "A": "Elle est simple à mettre en place mais aussi très coûteuse",
+        "B": "Elle est source d’infection pour des patients déjà fragiles",
+        "C": "Elle entraîne une trop grande consommation d’énergie",
+        "D": "Elle concurrence des modes naturels de rafraîchissement de l’air"
+      },
+      "correct": "C",
+      "explanation": "Le texte dit que la revue Durable ne condamne pas la climatisation « par principe », surtout dans les hôpitaux et les foyers de personnes âgées. Mais elle critique le fait qu’elle « crée des tensions sur le réseau électrique », ce qui renvoie à une forte consommation d’énergie. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "« Le but n'est pas de condamner la climatisation par principe, notamment dans les hôpitaux et les foyers de personnes âgées, mais celle-ci crée des tensions sur le réseau électrique ; donc, avant de l’installer, il serait bon de considérer d'autres moyens efficaces tels que systèmes de circulation d'eau, appareillage sophistiqué de stores orientables jouant avec la brise et le rayonnement, etc. »"
+      ],
+      "source": {
+        "questionId": 24947,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a38af2692f717a9f07b178cb9407b8f11f9a63b0e2cae67ef9571315b7b4a55f.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... Les cartes fleurissent sur le web et les internautes y sont accros.\nPlus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne. Ces services gratuits pour les internautes cachent un véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Localiser un boucher, trouver un hôtel, calculer son itinéraire, observer sa maison par satellite... Les cartes fleurissent sur le web et les internautes y sont accros.</p>\n  <p>Plus de 13 millions de Français consultent régulièrement des sites de localisation sur Internet. Sans oublier le succès phénoménal des photos-satellite mises en ligne. Ces services gratuits pour les internautes cachent un véritable business. De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes. C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les services de localisation sur Internet ?",
+      "options": {
+        "A": "Ce sont des réseaux de commerçants qui les ont créés",
+        "B": "Ils sont financés discrètement par des entreprises",
+        "C": "Les prestations qu’ils proposent sont payantes",
+        "D": "Leur maintenance est assurée par des bénévoles"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que « de grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes ». Cela montre qu’ils sont financés par des entreprises afin d’y apparaître avantageusement. L’option B est donc la plus juste.",
+      "justificationQuotes": [
+        "De grandes sociétés rémunèrent les sites de localisation pour être bien placées sur les cartes.",
+        "C’est d’autant plus efficace que les utilisateurs ne perçoivent pas immédiatement ces liens sponsorisés comme une publicité, mais comme un service."
+      ],
+      "source": {
+        "questionId": 24948,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/00abd563da8b390392a7bcbbaa692374711086f50e737befa65f7ba1143e6d79.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "La vision traditionnelle de l’entreprise implique d’avoir pour seule finalité le profit. Toutefois, le discours change. On parle désormais des trois P : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. Néanmoins, la finalité reste toujours le profit.\nL’entreprise « humaniste » inverse ce discours en s’appuyant sur un regroupement de personnes au service du bien commun. Les bénéfices de l’entreprise qui demeurent nécessaires, deviennent un moyen et l’objectif, c’est le bien commun. Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental faible, voire nul.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>La vision traditionnelle de l’entreprise implique d’avoir pour seule finalité le profit. Toutefois, le discours change. On parle désormais des trois P : performance du profit, des personnes et de la planète, ce qui constitue certes un progrès et signifie que l’entreprise doit être responsable socialement et environnementalement pour faire du profit. Néanmoins, la finalité reste toujours le profit.</p>\n  <p>L’entreprise « humaniste » inverse ce discours en s’appuyant sur un regroupement de personnes au service du bien commun. Les bénéfices de l’entreprise qui demeurent nécessaires, deviennent un moyen et l’objectif, c’est le bien commun. Pour l’atteindre, l’entreprise humaniste est construite sur des relations de confiance interpersonnelles, sur des produits et un service de qualité ainsi que sur un impact environnemental faible, voire nul.</p>\n</div>",
+      "images": [],
+      "question": "Comment les entreprises humanistes se distinguent-elles des autres entreprises ?",
+      "options": {
+        "A": "Par l’abolition des relations hiérarchiques classiques",
+        "B": "Par la mise en place d’une charte écologique commune",
+        "C": "Par la primauté de l’intérêt collectif sur les bénéfices",
+        "D": "Par la répartition équitable des profits entre salariés"
+      },
+      "correct": "C",
+      "explanation": "La bonne réponse est C. Le texte explique que l’entreprise « humaniste » met les bénéfices au rang de moyen, tandis que l’objectif principal devient « le bien commun ». Cela correspond à la primauté de l’intérêt collectif sur les bénéfices.",
+      "justificationQuotes": [
+        "Les bénéfices de l’entreprise qui demeurent nécessaires, deviennent un moyen et l’objectif, c’est le bien commun."
+      ],
+      "source": {
+        "questionId": 24949,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/09580f3b38f00f21d3cdc5a8b1d87e729a28b5b5a3ae0a8414b87953857de124.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Il veut réhabiliter la charcuterie.\nLe métier, bien sûr, mais aussi le produit. « On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic. C’est tout le contraire ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. » Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »",
+      "textHtml": "<div class=\"text-left font-normal space-y-6\"><p>Il veut réhabiliter la charcuterie.</p><p>Le métier, bien sûr, mais aussi le produit. « On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic. C’est tout le contraire ! On travaille avec des matières nobles, dans des labos modernes. On s’éclate en cuisinant, on ne s’ennuie jamais. Quand elle est naturelle, la charcuterie est un excellent aliment, les nutritionnistes devraient faire preuve de discernement. » Autre obsession de ce puriste : la frontière des métiers. « Comment peut-on se prétendre à la fois boucher, charcutier et traiteur ? C’est un non-sens ! »</p></div>",
+      "images": [],
+      "question": "Quel message cet homme veut-il transmettre ?",
+      "options": {
+        "A": "L’avenir de son travail est menacé par l’industrie agroalimentaire",
+        "B": "La qualité des produits charcutiers est reconnue par les médecins",
+        "C": "Le passage d’un métier de bouche à un autre se fait facilement",
+        "D": "L’image attachée à sa profession est stéréotypée et peu valorisante"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que Ludovic « veut réhabiliter la charcuterie », à la fois le métier et le produit, car on en a une image caricaturale : « On s’imagine un gros bonhomme... C’est tout le contraire ! ». Son souhait est donc de changer cette image stéréotypée et dévalorisante de sa profession.",
+      "justificationQuotes": [
+        "Il veut réhabiliter la charcuterie.",
+        "« On s’imagine un gros bonhomme avec un tablier taché de sang travaillant dans le froid, ironise Ludovic."
+      ],
+      "source": {
+        "questionId": 24950,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0dbc211956cf9a7b8a82f42b7dcd105d54338cdffd3af20eb2686a04f44aee9f.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Lettre à G, un documentaire passionnant\nLes 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ni alarmiste, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être une renaissance. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’émancipation sociale à l’heure de l’urgence écologique. Car, même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant ».",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold mb-4\">Lettre à G, un documentaire passionnant</p>\n  <p class=\"font-normal\">Les 4 jeunes réalisateurs de ce documentaire consacré au philosophe-journaliste André Gorz ont décidé de tourner ce film, après avoir découvert sa pensée presque par hasard. Ni pédagogique, ni austère, ni alarmiste, c’est une œuvre qui ouvre l’horizon et arrive à point nommé pour nous rappeler que l’écologie politique peut être une renaissance. Elle propose, en même temps qu’une découverte de cet auteur atypique, une lecture claire de son projet d’émancipation sociale à l’heure de l’urgence écologique. Car, même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant ».</p>\n</div>",
+      "images": [],
+      "question": "Dans cet article, qu’apprend-on sur André Gorz ?",
+      "options": {
+        "A": "Il dissocie environnement et questions sociales",
+        "B": "Il envisage avec optimisme les futurs possibles",
+        "C": "Il reste sceptique envers les scientifiques",
+        "D": "Il s’associe à l’écriture d’un documentaire"
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte dit que, malgré la gravité du contexte actuel, André Gorz voit « des possibilités d’émancipation, de développement et d’enrichissement de la vie », ce qui montre une vision optimiste de l’avenir. A est contredit par « écologie politique » et « émancipation sociale ». C est faux car il s’appuie sur des connaissances scientifiques. D est faux : ce sont les réalisateurs qui ont tourné le documentaire.",
+      "justificationQuotes": [
+        "Car, même si le contexte actuel est grave, la somme des connaissances psychologiques et scientifiques favorise, selon lui, « des possibilités d’émancipation, de développement et d’enrichissement de la vie qui n’ont jamais existé avant »."
+      ],
+      "source": {
+        "questionId": 24951,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c51fe0127b4127dc52a5c9461e2fbdd43f59c8f525a4c982ce07dbd00111edff.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Les distributeurs indépendants s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport. Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est à eux de financer la majeure partie de la numérisation des salles. Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films, surtout quand les séances ont lieu le week-end, à l’heure où pour préserver la salle, le cinéma est interdit d’antenne à la télévision.",
+      "textHtml": "<div class=\"space-y-3 text-left font-normal\"><p>Les distributeurs indépendants s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport. Ces distributeurs sont le maillon le plus fragile du paysage cinématographique : ils prennent des risques sur la sortie des films et c’est à eux de financer la majeure partie de la numérisation des salles. Ils voient donc d’un mauvais œil que l’équipement numérique des grands complexes serve à passer autre chose que leurs films, surtout quand les séances ont lieu le week-end, à l’heure où pour préserver la salle, le cinéma est interdit d’antenne à la télévision.</p></div>",
+      "images": [],
+      "question": "À quel problème sont confrontés les distributeurs indépendants ?",
+      "options": {
+        "A": "La diffusion grandissante d’œuvres non cinématographiques",
+        "B": "La forte concurrence des vidéos à la demande à la télévision",
+        "C": "Le désintérêt croissant du public pour les productions indépendantes",
+        "D": "Les nombreux échecs des projections proposées le week-end"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les distributeurs indépendants « s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant [...] ou au sport ». Il s’agit donc de la diffusion croissante d’œuvres non cinématographiques dans les salles. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Les distributeurs indépendants s’inquiètent de voir les salles de cinéma offrir de plus en plus de séances au spectacle vivant (opéras, ballets) ou au sport."
+      ],
+      "source": {
+        "questionId": 24952,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/08530d6fb3c4e1dd882b9df1b7632df91451ea35dcb1a6fa2eb06b122377119c.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des librairies les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.\nLe nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"text-left font-normal\">Soyez vous-mêmes, ou sinon, devenez-le ! La rentrée de septembre voit s’afficher dans les couloirs du métro parisien et les vitrines des librairies les couvertures de livres de développement personnel et autres introductions à la méditation, destinés à faire passer la pilule du retour au bureau des corps vacanciers.</p>\n  <p class=\"text-left font-normal\">Le nouveau film de Cédric Klapisch participe à sa manière à cette vague de bien-être sur fond de grisaille. Vous y verrez défiler votre vie monotone, heureusement suspendue à la promesse d’un grand bonheur croisé in extremis. La référence principale du film reste la psychanalyse. La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre.</p>\n</div>",
+      "images": [],
+      "question": "Quelle tendance est dans l’air du temps ?",
+      "options": {
+        "A": "Commencer une thérapie",
+        "B": "Multiplier les passe-temps",
+        "C": "Rechercher l’âme sœur",
+        "D": "Travailler sur soi-même"
+      },
+      "correct": "D",
+      "explanation": "Le texte évoque le développement personnel, la méditation, la psychanalyse et l’idée d’« apprendre à s’aimer ». Le thème principal est donc le travail sur soi-même. Les autres options sont trop partielles ou non centrales.",
+      "justificationQuotes": [
+        "La sérénité est au bout du chemin, avec son secret : apprendre à s’aimer pour aimer quelqu’un d’autre."
+      ],
+      "source": {
+        "questionId": 24953,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d0fca95c4af78168b870a1e8b1fed7ff4dda9dd56a8b8287981dd187b41e0914.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Parcourir les routes d’Europe l’été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">Parcourir les routes d’Europe l’été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n’est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d’alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.</p>",
+      "images": [],
+      "question": "Que fait l’auteur de cet article ?",
+      "options": {
+        "A": "Il commente une loi",
+        "B": "Il donne un conseil",
+        "C": "Il formule une plainte",
+        "D": "Il raconte une anecdote"
+      },
+      "correct": "B",
+      "explanation": "Le texte informe les touristes sur les différences de règles routières en Europe et indique « ce qu’il faut savoir ». Il s’agit donc d’un conseil/information pratique, pas d’une plainte, d’une anecdote ou du commentaire d’une seule loi.",
+      "justificationQuotes": [
+        "Ce qu’il faut savoir, c’est qu’il existe des différences qui peuvent être notables selon les législations."
+      ],
+      "source": {
+        "questionId": 24954,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e2d531dd1bd37ffd522b7faf86b02605b4d847172b0a0434ae887c4ebab3ded2.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "L’association Bois & Cie est pensée au départ comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets en réutilisant des rebuts de bois. Il y a quelques années, l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires. En effet, Bois & Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées. L’association décide alors de faire de la construction d’habitations son cœur d’activité et lance le projet Toits & Cie.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">L’association Bois &amp; Cie est pensée au départ comme un atelier de partage de savoir-faire autour du bois. Pendant plus d’une décennie, des passionnés se réunissaient pour fabriquer meubles et autres objets en réutilisant des rebuts de bois. Il y a quelques années, l’association a pris un tournant : créer des habitats démontables en bois pour des publics précaires. En effet, Bois &amp; Cie accueille des salariés en contrat d’insertion et constate que les difficultés à s’insérer professionnellement et à trouver un toit sont liées. L’association décide alors de faire de la construction d’habitations son cœur d’activité et lance le projet Toits &amp; Cie.</p>",
+      "images": [],
+      "question": "Quelle décision cette association a-t-elle prise ?",
+      "options": {
+        "A": "Abandonner le travail du bois",
+        "B": "Aider les plus démunis à se loger",
+        "C": "Bâtir des locaux commerciaux",
+        "D": "Développer l’activité de recyclage"
+      },
+      "correct": "B",
+      "explanation": "Le texte explique que l’association a changé d’orientation pour créer des habitats démontables en bois « pour des publics précaires » et a fait de la construction d’habitations son cœur d’activité. La bonne réponse est donc B.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24955,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d39221dadabea05610be93cfd316938255e992323d1ca0b98f045db343841a5a.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Choqués par les cas des consommateurs piégés par l’obsolescence programmée, les fondateurs de la société Kippit lancent la fabrication d’appareils électroménagers technologiquement simples pour qu’ils soient moins polluants et faciles à réparer.\nLes fondateurs ouvrent leur gamme avec un article simple : la bouilloire et veulent ensuite continuer avec le grille-pain multifonction et le lave-linge. Les articles Kippit sont conçus pour être complètement démontables, les plans sont fournis avec de l’aide pour obtenir des pièces de rechange et réparer son appareil si besoin.\nCette entreprise, en plus d’être celle de partisans de l’économie circulaire, a aussi une forte conscience sociale, avec des conditions de travail et des salaires corrects pour ceux qui sont impliqués dans la fabrication.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p>Choqués par les cas des consommateurs piégés par l’obsolescence programmée, les fondateurs de la société Kippit lancent la fabrication d’appareils électroménagers technologiquement simples pour qu’ils soient moins polluants et faciles à réparer.</p>\n  <p>Les fondateurs ouvrent leur gamme avec un article simple : la bouilloire et veulent ensuite continuer avec le grille-pain multifonction et le lave-linge. Les articles Kippit sont conçus pour être complètement démontables, les plans sont fournis avec de l’aide pour obtenir des pièces de rechange et réparer son appareil si besoin.</p>\n  <p>Cette entreprise, en plus d’être celle de partisans de l’économie circulaire, a aussi une forte conscience sociale, avec des conditions de travail et des salaires corrects pour ceux qui sont impliqués dans la fabrication.</p>\n</div>",
+      "images": [],
+      "question": "Quels sont les engagements pris par l’entreprise Kippit ?",
+      "options": {
+        "A": "Adopter une approche durable et éthique",
+        "B": "Être à la pointe de l’innovation et du progrès",
+        "C": "Insérer et former des personnes sans emploi",
+        "D": "Offrir des produits insolites et à bas prix"
+      },
+      "correct": "A",
+      "explanation": "Le texte insiste sur des appareils moins polluants, faciles à réparer, démontables, liés à l’économie circulaire, avec une forte conscience sociale et des salaires corrects. Cela correspond à une démarche durable et éthique. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Choqués par les cas des consommateurs piégés par l’obsolescence programmée, les fondateurs de la société Kippit lancent la fabrication d’appareils électroménagers technologiquement simples pour qu’ils soient moins polluants et faciles à réparer.",
+        "Cette entreprise, en plus d’être celle de partisans de l’économie circulaire, a aussi une forte conscience sociale, avec des conditions de travail et des salaires corrects pour ceux qui sont impliqués dans la fabrication."
+      ],
+      "source": {
+        "questionId": 24956,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/56134baa066d53b2b0da983e5db44b6837caa143cea43a4d91ccfc3c1fe1e380.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Chronique\nUne étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix risqueraient d’être robotisés d’ici vingt ans. Trois millions d’emplois pourraient être détruits. Qu’en est-il en réalité ? À n’en pas douter, la révolution numérique a déjà conduit à la suppression de nombreux emplois. Mais elle en a créé de nouveaux aussi. Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. Cependant, la vérité est que personne ne peut anticiper l’avenir technologique à l’horizon de dix ou vingt ans et encore moins mesurer ses conséquences sur l’emploi.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-6\">Chronique</p><p class=\"font-normal\">Une étude récente alerte sur les risques que la révolution digitale fait peser sur les emplois : quatre postes sur dix risqueraient d’être robotisés d’ici vingt ans. Trois millions d’emplois pourraient être détruits. Qu’en est-il en réalité ? À n’en pas douter, la révolution numérique a déjà conduit à la suppression de nombreux emplois. Mais elle en a créé de nouveaux aussi. Le paysage de l’emploi sera certainement impacté par une nouvelle génération de machines. Cependant, la vérité est que personne ne peut anticiper l’avenir technologique à l’horizon de dix ou vingt ans et encore moins mesurer ses conséquences sur l’emploi.</p></div>",
+      "images": [],
+      "question": "Quelle est la position de l’auteur au sujet de cette étude ?",
+      "options": {
+        "A": "Il critique la méthodologie utilisée",
+        "B": "Il discute la pertinence des exemples",
+        "C": "Il nuance les prévisions alarmistes",
+        "D": "Il rectifie les statistiques présentées"
+      },
+      "correct": "C",
+      "explanation": "La chronique évoque des prévisions inquiétantes sur la robotisation et la destruction d’emplois, mais elle les relativise en rappelant que le numérique crée aussi des emplois et que personne ne peut prévoir précisément l’avenir technologique. Elle nuance donc les prévisions alarmistes.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24957,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3775138a3dfbe9d744caf3d64a011214816a9355a5e5516ee0c699df16c69d6f.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "La langue française n’a pas besoin de se défendre. Elle a surtout besoin de se détendre. Aimons-la et laissons-la flâner, adopter des mots d’argot ou étrangers. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être... cool ! En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, la langue anglaise est peut-être une rivale, mais sûrement pas une ennemie. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». Il n’y a aucune contradiction entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">La langue française n’a pas besoin de se défendre. Elle a surtout besoin de se détendre. Aimons-la et laissons-la flâner, adopter des mots d’argot ou étrangers. Laissons-la respirer et s’inspirer comme elle veut. Avec elle, essayons juste d’être... cool ! En utilisant ce mot, j’imagine déjà l’indignation de ceux qui considèrent l’anglais comme un adversaire. Pour nous, la langue anglaise est peut-être une rivale, mais sûrement pas une ennemie. Elle nous a emprunté nos « rendez-vous », notre « savoir-faire », « déshabillé », « bureau de change », « maître d’hôtel ». Il n’y a aucune contradiction entre, d’une part, encourager la pratique de l’anglais et, d’autre part, adopter une stratégie volontariste en faveur de la francophonie.</p>",
+      "images": [],
+      "question": "Selon ce journaliste, comment la langue française pourrait-elle évoluer ?",
+      "options": {
+        "A": "En diversifiant sa politique linguistique",
+        "B": "En modernisant son enseignement",
+        "C": "En s’enrichissant de tous types d’apports",
+        "D": "En valorisant les particularités régionales"
+      },
+      "correct": "C",
+      "explanation": "Le texte défend une langue française ouverte, qui « adopte des mots d’argot ou étrangers », « respire » et « s’inspire comme elle veut ». L’idée centrale est donc qu’elle se renforce en intégrant des apports variés. L’option C correspond le mieux.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24958,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c80f40654c9fc6a5d4813263cf0729ce585cc8014e7cdbc68d08dd59b4516734.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "La cuisine est, au même titre que les fauteuils de l’époque Louis XVI, les robes d’Yves Saint-Laurent ou le cinéma de Truffaut, l’un des aspects les plus fameux et les plus respectés de la culture... et du nationalisme français. Même si les chefs s’endorment parfois sur leurs lauriers, même si des Français et des Françaises ne savent pas cuire correctement un œuf, même s’ils préfèrent secrètement les sushis, ils auront tendance à soutenir mordicus la cuisine française. Réflexe qui concerne aussi bien l’adepte de la restauration 3 étoiles ou de la cuisine de « bistrot ». Qu’importe. La cuisine française est la fierté de l’Homo hexagonus.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed\">\n  La cuisine est, au même titre que les fauteuils de l’époque Louis XVI, les robes d’Yves Saint-Laurent ou le cinéma de Truffaut, l’un des aspects les plus fameux et les plus respectés de la culture... et du nationalisme français. Même si les chefs s’endorment parfois sur leurs lauriers, même si des Français et des Françaises ne savent pas cuire correctement un œuf, même s’ils préfèrent secrètement les sushis, ils auront tendance à soutenir mordicus la cuisine française. Réflexe qui concerne aussi bien l’adepte de la restauration 3 étoiles ou de la cuisine de « bistrot ». Qu’importe. La cuisine française est la fierté de l’Homo hexagonus.\n</p>",
+      "images": [],
+      "question": "Que révèle le texte à propos de la cuisine française ?",
+      "options": {
+        "A": "Elle est l’expression d’un nationalisme assumé",
+        "B": "Elle est le premier élément du patrimoine culturel",
+        "C": "Elle est revisitée différemment selon les chefs",
+        "D": "Elle est un témoignage vivant de son époque"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit explicitement que la cuisine est un aspect fameux et respecté de la culture « et du nationalisme français », et qu’elle est défendue avec fierté par les Français. L’option A correspond donc le mieux au passage. Les autres idées ne sont pas affirmées dans le texte.",
+      "justificationQuotes": [
+        "La cuisine est, au même titre que les fauteuils de l’époque Louis XVI, les robes d’Yves Saint-Laurent ou le cinéma de Truffaut, l’un des aspects les plus fameux et les plus respectés de la culture... et du nationalisme français."
+      ],
+      "source": {
+        "questionId": 24959,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0a09117eb1ced28b08cfe7b60884e43594ed21a127e747cffba01238e8e1fae6.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "D’emblée, on est frappé par l’absence de décor. Ni verdure, ni soleil, pas même une ligne d’horizon pour distinguer le sol du ciel. Que du blanc. Rien, donc, pour distraire de l’essentiel : le marmot Pocoyo, vêtu de bleu de la tête aux pieds, et ses amis aux couleurs tout aussi pétantes – une éléphante rose portant un cartable bleu, un canard jaune coiffé d’un chapeau vert… L’enjoué Pocoyo, qui a l’âge (2-3 ans) de son public, n’a de cesse de découvrir le monde qui l’entoure. Qu’un papillon virevolte autour de lui et, après avoir contemplé l’étrange créature, la petite bande lui court après, attend qu’il se pose pour s’en approcher à pas feutrés. Le scénario est sacrément mince, il donne pourtant lieu à sept minutes attendrissantes. Le secret de Pocoyo ? Une large palette d’expressions et de postures d’autant plus subtiles que les personnages ne parlent pas – seule une voix off commente, interpelle, félicite. Ajoutons que cette gestuelle très expressive est finement valorisée par les musiques et les bruitages. Car si cette série britannico-espagnole cultive un minimalisme graphique, elle n’en est pas moins très soignée.\nMarc Belpois, « Pocoyo, l’éveil du marmot », Télérama",
+      "textHtml": "<div class=\"text-left font-normal space-y-6\"><p>D’emblée, on est frappé par l’absence de décor. Ni verdure, ni soleil, pas même une ligne d’horizon pour distinguer le sol du ciel. Que du blanc. Rien, donc, pour distraire de l’essentiel : le marmot Pocoyo, vêtu de bleu de la tête aux pieds, et ses amis aux couleurs tout aussi pétantes – une éléphante rose portant un cartable bleu, un canard jaune coiffé d’un chapeau vert… L’enjoué Pocoyo, qui a l’âge (2-3 ans) de son public, n’a de cesse de découvrir le monde qui l’entoure. Qu’un papillon virevolte autour de lui et, après avoir contemplé l’étrange créature, la petite bande lui court après, attend qu’il se pose pour s’en approcher à pas feutrés. Le scénario est sacrément mince, il donne pourtant lieu à sept minutes attendrissantes. Le secret de Pocoyo ? Une large palette d’expressions et de postures d’autant plus subtiles que les personnages ne parlent pas – seule une voix off commente, interpelle, félicite. Ajoutons que cette gestuelle très expressive est finement valorisée par les musiques et les bruitages. Car si cette série britannico-espagnole cultive un minimalisme graphique, elle n’en est pas moins très soignée.</p><p class=\"text-right italic\">Marc Belpois, « Pocoyo, l’éveil du marmot », Télérama</p></div>",
+      "images": [],
+      "question": "Quelle est l’origine du succès de cette série pour enfants ?",
+      "options": {
+        "A": "Des dialogues expressifs",
+        "B": "La simplicité du scénario",
+        "C": "Un graphisme épuré",
+        "D": "Une pantomime subtile"
+      },
+      "correct": "D",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24960,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/c069afd089822265bc645680582a443326cc844422a8210dcc572bca12c17894.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : avant même que je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape quelques lettres et le moteur de recherche nous dit déjà ce qu’on veut savoir. L’un des dangers est de conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité. La curiosité consiste justement à essayer de dépasser ses attentes. Aller vers le bizarre, l’étonnant, le non-aligné.",
+      "textHtml": "<div class=\"text-left font-normal space-y-2\"><p>Les plateformes Internet, presque en temps réel, ajustent ce qui est offert à nos attentes. Or, une attente, c’est quelque chose qui ne vient pas tout de suite. Là, il y a un court-circuit : avant même que je puisse attendre quelque chose, une proposition vient à moi, en fonction de ce que des machines ont calculé de ce qui devrait être mon attente ! On tape quelques lettres et le moteur de recherche nous dit déjà ce qu’on veut savoir. L’un des dangers est de conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité. La curiosité consiste justement à essayer de dépasser ses attentes. Aller vers le bizarre, l’étonnant, le non-aligné.</p></div>",
+      "images": [],
+      "question": "Que dénonce la personne interviewée à propos des moteurs de recherche Internet ?",
+      "options": {
+        "A": "Ils étouffent le libre-arbitre",
+        "B": "Ils livrent des informations douteuses",
+        "C": "Ils multiplient les résultats",
+        "D": "Ils sont envahis d’annonces publicitaires"
+      },
+      "correct": "A",
+      "explanation": "Le texte explique que les plateformes et moteurs de recherche anticipent nos attentes et les orientent selon des intérêts commerciaux, au lieu de laisser place à la curiosité. Cela revient à limiter notre liberté de choix et de pensée. L’option A est donc la plus juste.",
+      "justificationQuotes": [
+        "L’un des dangers est de conditionner nos attentes pour qu’elles soient alignées sur les intérêts commerciaux plutôt que suscitées par notre curiosité."
+      ],
+      "source": {
+        "questionId": 24961,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/45965547cf091e807de5cb383a4625e2cc2fcca86cfd264633611bbc84904528.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique.\nUne étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques. En outre, cette recherche contredit l’hypothèse bien ancrée selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce.\nD’après franceculture.fr",
+      "textHtml": "<div class=\"text-left font-normal space-y-3\"><p>Les sons [v] et [f] produits avec la lèvre inférieure qui va vers les dents supérieures seraient apparus suite à l’invention de l’agriculture au néolithique.</p><p>Une étude récente semble confirmer la théorie élaborée il y a 50 ans par le linguiste Charles Hockett selon laquelle les pratiques agricoles et l’alimentation influencent la manière dont on produit les sons. Cette étude fait débat dans la communauté scientifique. En effet, en linguistique, on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques. En outre, cette recherche contredit l’hypothèse bien ancrée selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce.</p><p class=\"text-right italic mt-6\">D’après franceculture.fr</p></div>",
+      "images": [],
+      "question": "Pourquoi cette étude est-elle critiquée ?",
+      "options": {
+        "A": "Elle plagie la doctrine d’un célèbre linguiste",
+        "B": "Elle remet en cause les théories habituelles",
+        "C": "Elle soutient des hypothèses indémontrables",
+        "D": "Elle utilise des outils scientifiques peu fiables"
+      },
+      "correct": "B",
+      "explanation": "La recherche « fait débat » car elle « contredit l’hypothèse bien ancrée » et va contre l’explication habituelle des évolutions langagières. Donc elle remet en cause les théories habituelles.",
+      "justificationQuotes": [
+        "En effet, en linguistique, on a coutume d’expliquer les évolutions langagières par des changements culturels et non biologiques.",
+        "En outre, cette recherche contredit l’hypothèse bien ancrée selon laquelle la diversité phonétique du langage humain existe depuis l’apparition de notre espèce."
+      ],
+      "source": {
+        "questionId": 24962,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/57c54da38aa5c68894f2459a005f7e981acb4f9f4f3cbee141f385d6953a0a60.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Et si la technologie réinventait l’accès au patrimoine et au tourisme ? Le tourisme augmente les risques de détérioration des sites et des monuments ainsi que la pollution, liée au transport aérien notamment.\n« Sans compter que les musées sont survisités, ce qui nuit à l’expérience des visiteurs. Ces problèmes deviennent critiques », constate Fabien Barati, spécialiste en réalité virtuelle.\nEn transportant dans le temps et dans l’espace, le virtuel ouvre de nouveaux accès à l’histoire, à la découverte. Musées et sites touristiques commencent à adopter ces technologies qui, outre qu’elles contribuent à la protection du patrimoine, séduisent le public.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"text-left font-normal\">Et si la technologie réinventait l’accès au patrimoine et au tourisme ? Le tourisme augmente les risques de détérioration des sites et des monuments ainsi que la pollution, liée au transport aérien notamment.</p>\n  <p class=\"text-left font-normal\">« Sans compter que les musées sont survisités, ce qui nuit à l’expérience des visiteurs. Ces problèmes deviennent critiques », constate Fabien Barati, spécialiste en réalité virtuelle.</p>\n  <p class=\"text-left font-normal\">En transportant dans le temps et dans l’espace, le virtuel ouvre de nouveaux accès à l’histoire, à la découverte. Musées et sites touristiques commencent à adopter ces technologies qui, outre qu’elles contribuent à la protection du patrimoine, séduisent le public.</p>\n</div>",
+      "images": [],
+      "question": "Selon cet article, quel est l’un des intérêts de la réalité virtuelle ?",
+      "options": {
+        "A": "Abréger la durée des circuits de visite",
+        "B": "Améliorer l’attractivité des musées",
+        "C": "Faciliter l’accès à des œuvres fragiles",
+        "D": "Multiplier le nombre d’entrées sur site"
+      },
+      "correct": "B",
+      "explanation": null,
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 24963,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3b14a3a19db3e51abc4693ab03cced3294e6ebaf1908bf007f8714c8480d9662.png"
+      }
+    }
+  ]
+}

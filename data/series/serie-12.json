@@ -1,0 +1,1042 @@
+{
+  "id": "serie-12",
+  "number": 12,
+  "title": "Série 12",
+  "sourceSlug": "comprehension-ecrite-test-12",
+  "sourceSeriesId": 641,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:38:30.251Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "INFIRMERIE\nJe suis en consultation.\nRevenez dans quelques minutes.",
+      "textHtml": "<div class=\"text-center space-y-6\"><p class=\"font-bold italic\">INFIRMERIE</p><p>Je suis en consultation.</p><p>Revenez dans quelques minutes.</p></div>",
+      "images": [
+        "media/serie-12/q1.png"
+      ],
+      "question": "Que faire pour rencontrer l’infirmière ?",
+      "options": {
+        "A": "Frapper et entrer.",
+        "B": "Prendre rendez-vous.",
+        "C": "Revenir plus tard.",
+        "D": "Téléphoner."
+      },
+      "correct": "C",
+      "explanation": "L’affiche dit : « Je suis en consultation. Revenez dans quelques minutes. » Il faut donc revenir plus tard. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Revenez dans quelques minutes."
+      ],
+      "source": {
+        "questionId": 21140,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/93bad8bd715eb379edaa24e70c33d7c1404a3572f6b73625650ed91791bf79e2.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS !\nInscrivez-vous dans l’association de l’Université pour :\n• discuter avec des étudiants français;\n• participer à des groupes de conversation;\n• faire des activités ensemble : sport, shopping, visites, sorties...\nET TOUT EST GRATUIT !",
+      "textHtml": "<div class=\"italic text-center font-normal mb-6\">ÉTUDIANTS INTERNATIONAUX : NE RESTEZ PAS SEULS&nbsp;!</div><p class=\"text-left font-normal mb-4\">Inscrivez-vous dans l’association de l’Université pour :</p><ul class=\"list-disc pl-8 space-y-4 mb-6 text-left\"><li>discuter avec des étudiants français;</li><li>participer à des groupes de conversation;</li><li>faire des activités ensemble : sport, shopping,&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">visites, sorties...</span></li></ul><p class=\"text-center font-bold\">ET TOUT EST GRATUIT !</p>",
+      "images": [
+        "media/serie-12/q2.png"
+      ],
+      "question": "Que propose cette association ?",
+      "options": {
+        "A": "Des cours particuliers.",
+        "B": "Des jobs pendant le week-end.",
+        "C": "Des rencontres entre jeunes.",
+        "D": "Des voyages à l’étranger."
+      },
+      "correct": "C",
+      "explanation": "L’association propose de discuter avec des étudiants français, participer à des groupes de conversation et faire des activités ensemble. Cela correspond à des rencontres entre jeunes. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "discuter avec des étudiants français;",
+        "participer à des groupes de conversation;",
+        "faire des activités ensemble : sport, shopping, visites, sorties..."
+      ],
+      "source": {
+        "questionId": 21141,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/065ff39115cc8257f32807e84c8d82d0651360cea9bc59bb6f0922ea2682a41f.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "Désolé de te le dire si tard !\nJe ne peux pas venir ce soir.\nPierre",
+      "textHtml": "<div class=\"py-6\">\n  <p class=\"font-semibold italic text-left mb-6\">Désolé de te le dire si tard&nbsp;!</p>\n  <p class=\"font-semibold italic text-left mb-6\">Je ne peux pas venir ce soir.</p>\n  <p class=\"font-semibold italic text-right\">Pierre</p>\n</div>",
+      "images": [
+        "media/serie-12/q3.png"
+      ],
+      "question": "Pourquoi Pierre a-t-il écrit ce message ?",
+      "options": {
+        "A": "Il annonce son absence.",
+        "B": "Il donne un rendez-vous.",
+        "C": "Il indique son arrivée.",
+        "D": "Il signale son retard."
+      },
+      "correct": "A",
+      "explanation": "Pierre écrit : « Je ne peux pas venir ce soir. » Il informe donc qu’il sera absent. La bonne réponse est A.",
+      "justificationQuotes": [
+        "Je ne peux pas venir ce soir."
+      ],
+      "source": {
+        "questionId": 21142,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7c95ad5c1ee179a4d63df9881bde5c6feaf9d0379a522e94948d1de49e540269.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Musique jazz et brésilienne durant tout l’été dans le quartier du Musée d’Art Moderne !\nChaque jeudi et vendredi de 17 h à 19 h, profitez d’un été musical sur les nombreuses terrasses de notre beau quartier.",
+      "textHtml": "<div class=\"font-normal text-left\"><p class=\"font-bold italic mb-4\">Musique jazz et brésilienne durant tout l’été dans le quartier du Musée d’Art Moderne&nbsp;!</p><hr class=\"border-black mb-4\"><p style=\"text-align: justify;\">Chaque jeudi et vendredi de 17 h à 19 h, profitez d’un été musical sur les nombreuses terrasses de notre beau quartier.</p></div>",
+      "images": [
+        "media/serie-12/q4.png"
+      ],
+      "question": "Qu’est-ce qu’on peut faire dans ce quartier ?",
+      "options": {
+        "A": "Apprendre à jouer d’un instrument.",
+        "B": "Assister à des concerts.",
+        "C": "Réserver des billets de spectacle.",
+        "D": "S’inscrire à des animations."
+      },
+      "correct": "B",
+      "explanation": "Le texte annonce « Musique jazz et brésilienne durant tout l’été » et invite à « profiter d’un été musical » sur les terrasses du quartier. On peut donc y assister à des concerts. Les autres options ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Chaque jeudi et vendredi de 17 h à 19 h, profitez d’un été musical sur les nombreuses terrasses de notre beau quartier."
+      ],
+      "source": {
+        "questionId": 21143,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bce5c8f500aedba09f12918e50d2ed82735d938b67c36452b56a0612f1bbcec6.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "François,\nPouvons-nous nous rencontrer dans ton bureau demain matin ?\nAriane.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-bold italic mb-2\">François,</p>\n  <p class=\"mb-2\">Pouvons-nous&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">nous rencontrer&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans ton bureau&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">demain matin ?</span></p>\n  <p class=\"font-bold italic\">Ariane.</p>\n</div>",
+      "images": [
+        "media/serie-12/q5.png"
+      ],
+      "question": "Pourquoi Ariane écrit-elle ce message ?",
+      "options": {
+        "A": "Elle doit partir une journée",
+        "B": "Elle propose un déjeuner",
+        "C": "Elle souhaite parler à François",
+        "D": "Elle veut visiter une entreprise"
+      },
+      "correct": "C",
+      "explanation": "Ariane demande à rencontrer François dans son bureau le lendemain matin. Elle écrit donc pour lui parler ou le voir. L’option C correspond exactement au message.",
+      "justificationQuotes": [
+        "Pouvons-nous nous rencontrer dans ton bureau demain matin ?"
+      ],
+      "source": {
+        "questionId": 21144,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0f9a884e6db76ad58b9d522de325e06355661d7fdd77f41b0a1e51dd7241bd1f.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Salut Samira.\nLa fête du cinéma commence samedi prochain, ça t’intéresse ? Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche. Réponds-moi vite !\nLali",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Salut Samira.</p><p style=\"text-align: justify;\">La fête du cinéma commence samedi prochain, ça t’intéresse&nbsp;? Viens chez moi après le travail vendredi, on choisira ce qu’on ira voir samedi ou dimanche. Réponds-moi vite&nbsp;!</p><p class=\"font-semibold italic\">Lali</p></div>",
+      "images": [
+        "media/serie-12/q6.png"
+      ],
+      "question": "Que veut faire Lali ?",
+      "options": {
+        "A": "Aller à un anniversaire.",
+        "B": "Dîner avec son amie.",
+        "C": "Partir en week-end.",
+        "D": "Regarder des films."
+      },
+      "correct": "D",
+      "explanation": "Lali parle de « la fête du cinéma » et propose de choisir ce qu’elles iront voir samedi ou dimanche. Elle veut donc regarder des films.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21145,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/08aea1709edbbbadc5662088e87271116bf26daec84bac30703271d186816026.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "À l’attention des élèves de 5e B\nLe cours de mathématiques aura exceptionnellement lieu à 15 heures ce jour, dans la salle habituelle.\nMerci de votre compréhension.\nLe professeur,\nM. Valmont",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">À l’attention des élèves de 5e B</p><p style=\"text-align: justify;\">Le cours de mathématiques aura exceptionnellement lieu à 15 heures ce jour, dans la salle habituelle.</p><p>Merci de votre compréhension.</p><div class=\"space-y-4\"><p>Le professeur,</p><p class=\"italic\">M. Valmont</p></div></div>",
+      "images": [
+        "media/serie-12/q7.png"
+      ],
+      "question": "Pourquoi M. Valmont a-t-il écrit ce message ?",
+      "options": {
+        "A": "Pour annoncer un changement.",
+        "B": "Pour inviter les élèves à une réunion.",
+        "C": "Pour modifier l’horaire d’un cours.",
+        "D": "Pour remercier les élèves de 5e B."
+      },
+      "correct": "C",
+      "explanation": "Le message indique que le cours de mathématiques aura « exceptionnellement lieu à 15 heures », donc M. Valmont écrit pour informer d’un changement d’horaire du cours. L’option C est la plus précise.",
+      "justificationQuotes": [
+        "Le cours de mathématiques aura exceptionnellement lieu à 15 heures ce jour, dans la salle habituelle."
+      ],
+      "source": {
+        "questionId": 21146,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5fc32a3e4b6acba4321b5c47b8445eb93239a8b41ca75b7031f1b299b5913800.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Vous voulez rire ?\nDécouvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent parce qu’ils sont gais, aiment inventer des jeux et mettent souvent leurs parents en colère : comme tous les enfants !",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-4\">Vous voulez rire&nbsp;?</p><p style=\"text-align: justify;\">Découvrez Mimiquette et Théophilou, des personnages de bande dessinée que tous les petits adorent parce qu’ils sont gais, aiment inventer des jeux et mettent souvent leurs parents en colère&nbsp;: comme tous les enfants&nbsp;!</p></div>",
+      "images": [
+        "media/serie-12/q8.png"
+      ],
+      "question": "Comment sont les personnages de Mimiquette et Théophilou ?",
+      "options": {
+        "A": "Beaux.",
+        "B": "Calmes.",
+        "C": "Courageux.",
+        "D": "Joyeux."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit clairement que Mimiquette et Théophilou « sont gais ». « Gais » signifie joyeux. La bonne réponse est donc D.",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 21147,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/79cb4c17a807724f2fa65ca63768859ac271f4a8d87d8970757007a6e89855a9.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "ATTENTION\nDate limite des demandes de congés pour les vacances d’été : les faire parvenir à Mme Létourneau, bureau du personnel, 2e étage, avant le 20 avril, dernier délai.\nLe Bureau du personnel.",
+      "textHtml": "<div><p class=\"font-bold text-center mb-6\">ATTENTION</p><p style=\"text-align: justify;\">Date limite des demandes de congés pour les vacances d’été&nbsp;: les faire parvenir à Mme Létourneau, bureau du personnel, 2e étage, avant le 20 avril, dernier délai.</p><p class=\"font-semibold italic text-right mt-6\">Le Bureau du personnel.</p></div>",
+      "images": [
+        "media/serie-12/q9.png"
+      ],
+      "question": "À qui s’adresse ce message ?",
+      "options": {
+        "A": "À des clients.",
+        "B": "À madame Létourneau.",
+        "C": "À des élèves.",
+        "D": "À des employés."
+      },
+      "correct": "D",
+      "explanation": "Le message parle des « demandes de congés » pour les vacances d’été à envoyer au « bureau du personnel ». Cela concerne des salariés de l’entreprise, donc des employés. Les autres options ne correspondent pas.",
+      "justificationQuotes": [
+        "Date limite des demandes de congés pour les vacances d’été : les faire parvenir à Mme Létourneau, bureau du personnel, 2e étage, avant le 20 avril, dernier délai."
+      ],
+      "source": {
+        "questionId": 21148,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/60b19525a12a0c2539b0f0d8bab1fba3ef0672a688f21969fad06d4088aa1194.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Chers collègues,\nNous vous informons que la réunion parents-professeurs des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi.\nVotre présence est obligatoire.\nLa direction du lycée",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Chers collègues,</p><div class=\"space-y-4\"><p style=\"text-align: justify;\">Nous vous informons que la réunion parents-professeurs des classes de seconde prévue pour ce samedi est reportée au samedi prochain à midi.</p><p>Votre présence est obligatoire.</p></div><p class=\"font-semibold italic pt-4\">La direction du lycée</p></div>",
+      "images": [
+        "media/serie-12/q10.png"
+      ],
+      "question": "À qui est adressé ce message ?",
+      "options": {
+        "A": "Aux élèves.",
+        "B": "Aux étudiants.",
+        "C": "Aux parents.",
+        "D": "Aux professeurs."
+      },
+      "correct": "D",
+      "explanation": "Le message commence par « Chers collègues », ce qui montre qu’il s’adresse au personnel de l’établissement. De plus, « Votre présence est obligatoire » concerne les destinataires de la réunion. La bonne réponse est donc D. Aux professeurs.",
+      "justificationQuotes": [
+        "Chers collègues,",
+        "Votre présence est obligatoire."
+      ],
+      "source": {
+        "questionId": 21149,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ea070d4a7f9621e2f1807ace0f0b014d9b08e79b9ca12c49c622d31a68290024.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "Nous sommes tous, peu ou prou, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, mais il est possible de le surmonter. Inutile d’absorber des substances plus ou moins efficaces. Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve.",
+      "textHtml": "<div class=\"text-left leading-relaxed\">\n  <p style=\"text-align: justify;\">Nous sommes tous, peu ou prou, sujets au trac. C’est une réaction à la fois physique et mentale, une paralysie qui nous saisit sans nous prévenir. Le trac n’est autre que le résultat de notre désir de bien faire, mais il est possible de le surmonter. Inutile d’absorber des substances plus ou moins efficaces. Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve.</p>\n</div>",
+      "images": [
+        "media/serie-12/q11.png"
+      ],
+      "question": "Selon cet article, est-il possible de lutter contre le trac ?",
+      "options": {
+        "A": "Non, parce que c’est une réaction normale.",
+        "B": "Bien sûr ! il existe des médicaments très efficaces.",
+        "C": "Oui, grâce à des méthodes très simples.",
+        "D": "Certainement pas. Il est insurmontable."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit clairement qu’« il est possible de le surmonter » et conseille des moyens simples : bien respirer, visualiser la scène idéale et se reposer. L’option C correspond exactement au passage.",
+      "justificationQuotes": [
+        "Le trac n’est autre que le résultat de notre désir de bien faire, mais il est possible de le surmonter.",
+        "Il suffit de bien respirer, de visualiser la scène idéale et de se reposer avant l’épreuve."
+      ],
+      "source": {
+        "questionId": 21150,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9fb90588878c05e9310d0952c4d44df7e340706054e03d18a60c7263cef91dc7.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement. Avant, il fallait rester immobile et écouter. Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration. Il renforce également la construction musculaire.",
+      "textHtml": "<p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Les petits Allemands ont de la chance. Depuis quelques années, leurs établissements, de la maternelle au lycée, ont de nouvelles chaises aux formes arrondies et colorées. Ces chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement. Avant, il fallait rester immobile et écouter. Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration. Il renforce également la construction musculaire.</p>",
+      "images": [
+        "media/serie-12/q12.png"
+      ],
+      "question": "Pourquoi a-t-on remplacé le mobilier des écoles allemandes ?",
+      "options": {
+        "A": "Pour accueillir des élèves handicapés.",
+        "B": "Pour favoriser une autre pédagogie.",
+        "C": "Pour limiter les problèmes de santé.",
+        "D": "Pour rénover les salles de classe."
+      },
+      "correct": "B",
+      "explanation": "La bonne réponse est B. Le texte dit que les nouvelles chaises « répondent à une nouvelle philosophie de l’enseignement » : elles permettent aux élèves de bouger, ce qui aide la concentration. Il s’agit donc de favoriser une autre pédagogie.",
+      "justificationQuotes": [
+        "Ces chaises, pensées pour les besoins des écoliers, répondent à une nouvelle philosophie de l’enseignement.",
+        "Avant, il fallait rester immobile et écouter. Aujourd’hui les psychologues pensent qu’il faut laisser les écoliers bouger, en particulier les très jeunes enfants, car le mouvement aide à la concentration."
+      ],
+      "source": {
+        "questionId": 21151,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/261849f296b5bf0eb37cef10ed1420135a0d4e973948fb8349aa19c5be4f4948.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Madame Pierre,\nNous avons bien reçu votre demande de documentation concernant nos services de téléphonie.\nUn conseiller prendra contact avec vous très prochainement au numéro de téléphone que vous nous avez communiqué. Nous vous remercions de votre confiance.\nCordialement,\nService clients, PX",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-6\">Madame Pierre,</p><p class=\"mb-6\" style=\"text-align: justify;\">Nous avons bien reçu votre demande de documentation concernant nos services de téléphonie.</p><p class=\"mb-6\" style=\"text-align: justify;\">Un conseiller prendra contact avec vous très prochainement au numéro de téléphone que vous nous avez communiqué. Nous vous remercions de votre confiance.</p><p class=\"mb-4\">Cordialement,</p><p class=\"italic\">Service clients, <span class=\"font-semibold not-italic\">PX</span></p></div>",
+      "images": [
+        "media/serie-12/q13.png"
+      ],
+      "question": "Pourquoi Madame Pierre a-t-elle contacté la société PX ?",
+      "options": {
+        "A": "Elle demande un remboursement.",
+        "B": "Elle doit prendre un rendez-vous.",
+        "C": "Elle souhaite des renseignements.",
+        "D": "Elle veut faire une réclamation."
+      },
+      "correct": "C",
+      "explanation": "Le texte dit : « Nous avons bien reçu votre demande de documentation concernant nos services de téléphonie. » Madame Pierre a donc contacté la société pour obtenir des informations. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Nous avons bien reçu votre demande de documentation concernant nos services de téléphonie."
+      ],
+      "source": {
+        "questionId": 21152,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/52cdc66113835b04181c70927c72ef87a21c2b6b9d5c045e5082c696f989706f.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Location temporaire. Chambre individuelle de 20 m² dans un appartement de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD). Colocation pour l’été du 1er juillet au 31 août seulement. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, internet).\nPersonne sérieuse et garanties demandées!\nContacter Julie au 06 76 34 39 01.",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\">Location temporaire. Chambre individuelle de 20 m² dans un appartement de 65 m² proche de Paris. Meublé tout confort (lave-linge, lave-vaisselle, écran plat/DVD). Colocation pour l’été du 1er juillet au 31 août seulement. Quartier calme et transports à proximité (métro, bus, RER). 550 € toutes charges comprises (eau, électricité, chauffage, internet).</p><p>Personne sérieuse et garanties demandées!</p><p>Contacter Julie au <span style=\"white-space:nowrap\">06 76 34 39 01</span>.</p></div>",
+      "images": [
+        "media/serie-12/q14.png"
+      ],
+      "question": "Que veut Julie ?",
+      "options": {
+        "A": "Échanger son appartement pendant l’été.",
+        "B": "Louer un appartement meublé de m².",
+        "C": "Partager son appartement pour deux mois.",
+        "D": "Vendre son appartement près de Paris."
+      },
+      "correct": "C",
+      "explanation": "L’annonce propose une chambre en colocation « pour l’été du 1er juillet au 31 août seulement ». Julie veut donc partager son appartement pendant deux mois. Les autres options parlent d’échange, de vente ou décrivent mal l’annonce.",
+      "justificationQuotes": [
+        "Colocation pour l’été du 1er juillet au 31 août seulement."
+      ],
+      "source": {
+        "questionId": 21153,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d2ac6830baeda02e8e40426ea70c03fc39f27455d1fd6b70bd0caa0cd74764a9.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Cher confrère,\nCi-joint notre catalogue de boissons pour cette année. En espérant que vous pourrez satisfaire votre clientèle, nous vous remercions pour vos futurs achats.\nAvec nos salutations les plus cordiales,\nEntreprise Labayle et Chandon.",
+      "textHtml": "<div class=\"mt-6\"><p class=\"font-semibold italic mb-4\">Cher confrère,</p><p class=\"mb-4\" style=\"text-align: justify;\">Ci-joint notre catalogue de boissons pour cette année. En espérant que vous pourrez satisfaire votre clientèle, nous vous remercions pour vos futurs achats.</p><p class=\"mb-4\">Avec nos salutations les plus cordiales,</p><p class=\"text-right font-light italic\">Entreprise Labayle et Chandon.</p></div>",
+      "images": [
+        "media/serie-12/q15.png"
+      ],
+      "question": "Quel est l’objet de ce courrier ?",
+      "options": {
+        "A": "Demander des informations sur des produits",
+        "B": "Passer une commande de produits",
+        "C": "Présenter de nouveaux produits",
+        "D": "Proposer une dégustation de produit."
+      },
+      "correct": "C",
+      "explanation": "Le courrier envoie « notre catalogue de boissons pour cette année » et remercie à l’avance pour de futurs achats. Son objet est donc de présenter des produits à un client professionnel, et non de demander des informations, passer commande ou proposer une dégustation.",
+      "justificationQuotes": [
+        "Ci-joint notre catalogue de boissons pour cette année."
+      ],
+      "source": {
+        "questionId": 21154,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/925c51ed4ce7b280f868207905eab749dc99f528cc3fe465711d472dbb92d505.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie...), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne, les effectifs des entreprises ayant investi dans cette technologie. De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.\nD’après lefigaro.fr",
+      "textHtml": "<div class=\"space-y-4\"><p class=\"text-left font-normal\" style=\"text-align: justify;\">Les termes « intelligence artificielle » entraînent généralement des inquiétudes. Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie...), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne, les effectifs des entreprises ayant investi dans cette technologie. De plus, elle donnerait lieu à un changement radical de modèle et ouvrirait la possibilité pour les entreprises d’inventer des services et de s’ouvrir à de nouvelles opportunités.</p><p class=\"text-left font-light italic\" style=\"text-align: justify;\">D’après lefigaro.fr</p></div>",
+      "images": [
+        "media/serie-12/q16.png"
+      ],
+      "question": "Selon cet article, quelle est l’une des possibilités offertes par l’intelligence artificielle ?",
+      "options": {
+        "A": "Baisser les salaires.",
+        "B": "Créer des emplois.",
+        "C": "Diviser le travail.",
+        "D": "Favoriser la recherche."
+      },
+      "correct": "B",
+      "explanation": "Le texte indique que l’intelligence artificielle « pourrait augmenter de 10 %, en moyenne, les effectifs des entreprises ». Cela signifie qu’elle կարողtrait créer des emplois. La bonne réponse est donc B.",
+      "justificationQuotes": [
+        "Pourtant, une étude menée auprès de 14 078 salariés, dans onze pays différents et dans plusieurs secteurs d’activités (santé, transports, énergie...), tente de prouver que l’intelligence artificielle pourrait augmenter de 10 %, en moyenne, les effectifs des entreprises ayant investi dans cette technologie."
+      ],
+      "source": {
+        "questionId": 21155,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/01cf95e0d1b7c5b3780244c6b33f737f6d4ecd91364893259ea9397da799d932.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Job d’été, la première expérience\nQuand une entreprise fait appel pour la première fois à un Jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job. Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation. Pour un employeur, c’est ce qui reste souvent le critère le plus important.",
+      "textHtml": "<div><p class=\"font-bold italic underline text-center mb-4\">Job d’été, la première expérience</p><p style=\"text-align: justify;\">Quand une entreprise fait appel pour la première fois à un Jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation. Même saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job. Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation. Pour un employeur, c’est ce qui reste souvent le critère le plus important.</p></div>",
+      "images": [
+        "media/serie-12/q17.png"
+      ],
+      "question": "Selon l’article, que faut-il faire pour trouver un job d’été ?",
+      "options": {
+        "A": "Exposer l’ensemble de ses qualités professionnelles",
+        "B": "Faire la preuve de son désir de travailler",
+        "C": "Parler avec enthousiasme de ses projets de formation",
+        "D": "Parler des emplois qu’on a déjà occupés"
+      },
+      "correct": "B",
+      "explanation": "Le texte dit que l’entreprise n’attend pas de compétences professionnelles pour un premier job d’été, mais évalue surtout le comportement, la motivation et l’envie de décrocher un job. Il faut donc faire la preuve de son désir de travailler.",
+      "justificationQuotes": [
+        "Même saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.",
+        "Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation."
+      ],
+      "source": {
+        "questionId": 21156,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bf687c819341a007b078ffa8e6a8388c355be8bdc4f47d969798a1c0bba8ca73.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Parents mode d’emploi\nSérie télévisée – Du lundi au vendredi à 20h40\nNous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents !\nIls essaient de contrôler la situation et seraient même prêts à nous donner des conseils, mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire, pour notre plus grand plaisir !",
+      "textHtml": "<div><div class=\"text-center mb-6\"><h1 class=\"font-bold mb-4\">Parents mode d’emploi</h1><p class=\"font-normal\">Série télévisée – Du lundi au vendredi à 20h40</p></div><div class=\"space-y-3 text-left\"><p style=\"text-align: justify;\">Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents&nbsp;!</p><p style=\"text-align: justify;\">Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire, pour notre plus grand plaisir&nbsp;!</p></div></div>",
+      "images": [
+        "media/serie-12/q18.png"
+      ],
+      "question": "Quel est l’objectif de cette série télévisée ?",
+      "options": {
+        "A": "Informer sur de nouvelles méthodes éducatives.",
+        "B": "Montrer la vie de tous les jours d’un jeune couple.",
+        "C": "Présenter les relations familiales avec humour.",
+        "D": "Proposer des solutions à des situations de crise."
+      },
+      "correct": "C",
+      "explanation": "La série montre le quotidien de Gaby et Isa, parents qui font des erreurs, « ce qui nous amuse et nous fait rire ». L’objectif est donc de présenter la vie familiale de façon humoristique. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Nous découvrons le quotidien de Gaby et Isa, les personnages principaux, quadragénaires d’aujourd’hui, qui cherchent un mode d’emploi pour être de bons parents !",
+        "Ils essaient de contrôler la situation et seraient même prêts à nous donner des conseils, mais comme tous les parents, ils font de grosses erreurs… ce qui nous amuse et nous fait rire, pour notre plus grand plaisir !"
+      ],
+      "source": {
+        "questionId": 21157,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/018d2ef2fb084fe6dbc898fae3d8375ecf881c0b63693b9f6501f16fedbf7078.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est « le retour à la terre ». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic underline text-center mb-6\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.</p><p class=\"mb-4\" style=\"text-align: justify;\">Cette dénomination date des années 70 : c’est « le retour à la terre ». Alors que&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">la désertification des campagnes se poursuit, un mouvement de population&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ne recherchent pas spécialement le confort. Elles veulent avant tout vivre&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">une expérience, ce qui les différencie de la population locale et ne facilite&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pas leur intégration.</span></p></div>",
+      "images": [
+        "media/serie-12/q19.png"
+      ],
+      "question": "Que veulent les néo-ruraux ?",
+      "options": {
+        "A": "Accéder à la propriété privée",
+        "B": "Avoir un mode de vie économique",
+        "C": "Participer à la vie associative",
+        "D": "Tenter une nouvelle aventure"
+      },
+      "correct": "D",
+      "explanation": "Le texte dit qu’« elles veulent avant tout vivre une expérience ». Cela correspond à l’idée de « tenter une nouvelle aventure ». Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [
+        "Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration."
+      ],
+      "source": {
+        "questionId": 21158,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/77f56bea21fa4c0aed78d2d4c61575ecd86e7f6dfab43da57a31ec0b7f95702d.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. Néanmoins, il est également nécessaire de concilier mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, le futur Plan Climat devra être mis en place en concertation avec les habitants mais également avec les entreprises implantées dans la région, afin que chacun ait un objectif à atteindre dans la lutte contre le changement climatique.",
+      "textHtml": "<div class=\"font-normal text-left\"><p style=\"text-align: justify;\">Pour lutter efficacement contre le changement climatique, il est essentiel de trouver des réponses technologiques à notre consommation d’énergie. Néanmoins, il est également nécessaire de concilier mesures environnementales et activités économiques. Si nous ne respectons pas ce point, nous n’atteindrons pas nos objectifs. Ainsi, le futur Plan Climat devra être mis en place en concertation avec les habitants mais également avec les entreprises implantées dans la région, afin que chacun ait un objectif à atteindre dans la lutte contre le changement climatique.</p></div>",
+      "images": [
+        "media/serie-12/q20.png"
+      ],
+      "question": "Que faudrait-il faire pour lutter efficacement contre le changement climatique ?",
+      "options": {
+        "A": "Moderniser les installations anti-pollution.",
+        "B": "Modifier les circuits de production.",
+        "C": "Organiser des formations sur le sujet.",
+        "D": "Responsabiliser les acteurs concernés."
+      },
+      "correct": "D",
+      "explanation": "Le texte insiste sur une action concertée avec les habitants et les entreprises, afin que chacun ait un objectif à atteindre. Cela correspond à l’idée de responsabiliser les acteurs concernés. Les autres options ne sont pas mentionnées dans le passage.",
+      "justificationQuotes": [
+        "Ainsi, le futur Plan Climat devra être mis en place en concertation avec les habitants mais également avec les entreprises implantées dans la région, afin que chacun ait un objectif à atteindre dans la lutte contre le changement climatique."
+      ],
+      "source": {
+        "questionId": 21159,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/52f89c36be1f8660b499f3ae8e7eba3b4a12fc82d46e7ed7aeb024e05f977921.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Le CENTQUATRE a ouvert ses portes\nSamedi dernier, voisins et passants, artistes et curieux, professionnels et amateurs, ont été invités à pénétrer dans le nouvel établissement artistique de la ville de Paris : le CENTQUATRE. Ce lieu de résidence et de création artistiques, unique au monde, s’étend sur près de 40 000 m2 entre le 104 rue d’Aubervilliers et le 5, rue Curial à Paris (19°).",
+      "textHtml": "<div class=\"border-4 border-blue-500 rounded-[2rem] px-10 py-8\">\n  <p class=\"font-bold italic text-left mb-8\" style=\"text-align: center;\">Le CENTQUATRE a ouvert ses portes</p>\n  <div class=\"space-y-6 text-left font-normal\">\n    <p style=\"text-align: center;\">Samedi dernier, voisins et passants, artistes et curieux, professionnels et amateurs, ont été invités à pénétrer dans le nouvel établissement artistique de la ville de Paris : le CENTQUATRE. Ce lieu de résidence et de création artistiques, unique au monde, s’étend sur près de 40 000 m<sup>2</sup> entre le 104 rue d’Aubervilliers et le 5, rue Curial à Paris (19°).</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-12/q21.png"
+      ],
+      "question": "D’après cette annonce, à quoi sert le « CENTQUATRE » ?",
+      "options": {
+        "A": "À accueillir des artistes ainsi que leurs œuvres.",
+        "B": "À créer des ateliers d’arts pour les habitants du quartier.",
+        "C": "À former une nouvelle génération d’artistes.",
+        "D": "À transformer des ateliers d’artistes en logement."
+      },
+      "correct": "A",
+      "explanation": "Le texte précise que le CENTQUATRE est un « lieu de résidence et de création artistiques ». Cela correspond à un espace qui accueille des artistes et leurs créations. Les autres options (ateliers pour habitants, formation, transformation en logement) ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Ce lieu de résidence et de création artistiques, unique au monde, s’étend sur près de 40 000 m2 entre le 104 rue d’Aubervilliers et le 5, rue Curial à Paris (19°)."
+      ],
+      "source": {
+        "questionId": 21160,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2abd584f7887713019bd23ec59ed9a50d5a4740372c142d1c81ed8755a1f4f48.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans un monde rationnel, l’innovation technologique devrait découler d’un besoin et y apporter une solution.\nDepuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis nous en devenons souvent prisonniers. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons les suiveurs inconscients. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire un plaidoyer pour que nous en soyons les maîtres et non les esclaves.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-3\"><div class=\"flex items-start\"><p class=\"font-normal\" style=\"text-align: justify;\"><span class=\"float-left font-normal mr-4 leading-none\">D</span>ans un monde rationnel, l’innovation technologique devrait découler d’un besoin et y apporter une solution.</p></div><p style=\"text-align: justify;\">Depuis quelques décennies, nous observons l’inverse, aussi bien dans le monde professionnel que dans celui de la vie privée. Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis nous en devenons souvent prisonniers. De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons les suiveurs inconscients. Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire un plaidoyer pour que nous en soyons les maîtres et non les esclaves.</p></div>",
+      "images": [
+        "media/serie-12/q22.png"
+      ],
+      "question": "Quelle est l’idée de ce texte ?",
+      "options": {
+        "A": "Le progrès passe par les nouvelles technologies.",
+        "B": "L’attrait de la nouveauté est incontournable.",
+        "C": "L’homme se laisse dominer par la technologie.",
+        "D": "La technologie est le reflet de la modernité."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique que les nouvelles technologies ne répondent plus seulement à un besoin : on leur trouve une place dans notre vie, puis on en devient « prisonniers ». L’idée principale est donc que l’homme se laisse dominer par la technologie.",
+      "justificationQuotes": [
+        "Nous nous voyons proposer un nouveau type de produit à la technologie révolutionnaire, nous lui trouvons avec jubilation une place dans notre vie, puis nous en devenons souvent prisonniers.",
+        "De cette manière, ce que nous appelons le progrès devient incontrôlable et nous en devenons les suiveurs inconscients.",
+        "Mon propos n’est certainement pas de condamner ni le progrès ni la consommation, mais de faire un plaidoyer pour que nous en soyons les maîtres et non les esclaves."
+      ],
+      "source": {
+        "questionId": 21161,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a4c188b5d6228c1419782286acb836322cf0dce874b5bc0bff682c3d0d997e4c.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Madame,\nJe vous remercie pour les fiches de lecture que vous m’avez envoyées pour enrichir ma thèse. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, des événements d’ordre privé ayant perturbé mon emploi du temps, je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous. Dans ces conditions, je pense qu’il est préférable de le reporter. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.\nCordialement,\nGéraldine Dupont",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-semibold italic mb-3\">Madame,</p><p class=\"mb-3\" style=\"text-align: justify;\">Je vous remercie pour les fiches de lecture que vous m’avez envoyées pour enrichir ma thèse. À première vue, elles viennent à point appuyer le concept de ma troisième partie. Cependant, des événements d’ordre privé ayant perturbé mon emploi du temps, je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous. Dans ces conditions, je pense qu’il est préférable de le reporter. Je vous demande de bien vouloir m’excuser pour ce contretemps. J’espère reprendre contact avec vous très prochainement pour enfin pouvoir échanger avec vous mes impressions sur ces lectures.</p><p class=\"mb-3\">Cordialement,</p><p class=\"text-right italic font-light\">Géraldine Dupont</p></div>",
+      "images": [
+        "media/serie-12/q23.png"
+      ],
+      "question": "Qu’annonce Géraldine dans son message ?",
+      "options": {
+        "A": "L’envoi d’un bilan de ses lectures.",
+        "B": "La fin des modifications sur sa thèse.",
+        "C": "Le retard pris dans ses recherches.",
+        "D": "La date de leur prochaine rencontre."
+      },
+      "correct": "C",
+      "explanation": "Géraldine explique que des événements privés ont perturbé son emploi du temps, qu’elle ne pourra pas terminer ses lectures avant le prochain rendez-vous et qu’il vaut mieux le reporter. Elle annonce donc un retard dans l’avancement de son travail de recherche.",
+      "justificationQuotes": [
+        "Cependant, des événements d’ordre privé ayant perturbé mon emploi du temps, je ne serai pas en mesure d’achever mes lectures avant notre prochain rendez-vous."
+      ],
+      "source": {
+        "questionId": 21162,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f10a2dec548380e953ba6ce2b267d0b394ee9d7ecc4d8ef5ad9651df5df5dc98.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman. En vingt ans, il a écrit près de mille cent titres. C’est un touche-à-tout : il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière. Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie. « Je me suis lassé de la médecine. Mais j’écris mes romans avec toute la passion que j’avais pour la chirurgie », explique-t-il.",
+      "textHtml": "<div><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Il change le clavier de ses deux ordinateurs tous les six mois. Les touches cèdent sous ses mains qui, telles des araignées possédées, tissent roman après roman. En vingt ans, il a écrit près de mille cent titres. C’est un touche-à-tout&nbsp;: il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière. Cet ancien chirurgien a abandonné le festin sanglant des blocs opératoires pour les joies de la graphomanie. «&nbsp;Je me suis lassé de la médecine. Mais j’écris mes romans avec toute la passion que j’avais pour la chirurgie&nbsp;», explique-t-il.</p></div>",
+      "images": [
+        "media/serie-12/q24.png"
+      ],
+      "question": "Quelle est la particularité de cet écrivain ?",
+      "options": {
+        "A": "Il a écrit une œuvre abondante et variée.",
+        "B": "Il a toujours rêvé de devenir médecin.",
+        "C": "Il est emballé par les histoires d’épouvante.",
+        "D": "Il peine à écrire depuis quelques temps."
+      },
+      "correct": "A",
+      "explanation": "Le texte souligne qu’il a écrit « près de mille cent titres » en vingt ans et qu’il est « un touche-à-tout », donc son œuvre est à la fois très abondante et variée. Les autres options ne sont pas mentionnées ou contredisent le texte.",
+      "justificationQuotes": [
+        "En vingt ans, il a écrit près de mille cent titres.",
+        "C’est un touche-à-tout : il pond aussi bien de la littérature pour herboristes que de la pharmacopée policière."
+      ],
+      "source": {
+        "questionId": 21163,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b10258b21678fc5a82aba6bb98f174e378cdb4f1a89b85ee195d0386fa2c46b8.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Le sport est avant tout un loisir et doit le rester. Pour chacun, quelle que soit sa pratique. Pour que celle-ci reste toujours agréable, une règle de base : se préparer. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. Il faut progresser lentement dans la durée et dans l’intensité. C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance. Il va sans dire que le matériel doit être bien adapté à votre taille et à votre niveau sportif.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Le sport est avant tout un loisir et doit le rester. Pour chacun, quelle que soit sa pratique. Pour que celle-ci reste toujours agréable, une règle de base&nbsp;: se préparer. Avant tout, assurez-vous que vous êtes apte à faire du sport. Les interdictions sont essentiellement liées à l’âge ou à des pathologies préexistantes. L’entraînement doit être régulier. Il faut progresser lentement dans la durée et dans l’intensité. C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance. Il va sans dire que le matériel doit être bien adapté à votre taille et à votre niveau sportif.</p></div>",
+      "images": [
+        "media/serie-12/q25.png"
+      ],
+      "question": "Quel titre convient le mieux à cet article ?",
+      "options": {
+        "A": "Les sports à risque.",
+        "B": "Le sport sans douleur.",
+        "C": "Les dangers du sport.",
+        "D": "Les bienfaits du sport."
+      },
+      "correct": "B",
+      "explanation": "Le texte donne des conseils pour pratiquer le sport de façon agréable et éviter de souffrir : être apte, s’entraîner régulièrement, progresser lentement, s’échauffer, utiliser un matériel adapté. Le meilleur titre est donc « Le sport sans douleur ».",
+      "justificationQuotes": [
+        "C’est la meilleure garantie pour ne pas souffrir en faisant du sport, à condition aussi de savoir s’échauffer avant chaque séance."
+      ],
+      "source": {
+        "questionId": 21164,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3d1fdfa86aa6e39046d136906023214daf2eb944a4b211bdafb1361a59526eca.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Journée « Portes ouvertes » à Polytech Tours.\nVenez rencontrer les étudiants, enseignants et associations de Polytech Tours. Le samedi 12 février, De 9 h à 16 h\nsans interruption\n➡\nEspaces d’information présents sur les trois sites de l’école.\n➡\nPrésentation des études et des métiers d’ingénieur\npar les responsables des spécialités sur chaque site.\n➡\nVisites guidées des salles de travaux pratiques,\ndes centres de documentation, des laboratoires de\nrecherche et de langues.\n➡\nDémonstration des projets réalisés dans nos cursus.\n➡\nPrésentation des associations étudiantes.",
+      "textHtml": "<div class=\"text-center font-semibold italic mb-6\">\n  <p class=\"mb-4\">Journée « Portes ouvertes »&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">à Polytech Tours.</span></p>\n  <p class=\"mb-4\">Venez rencontrer les étudiants, enseignants et&nbsp;<span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">associations de Polytech Tours.&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">Le samedi 12 février,&nbsp;</span><span style=\"font-weight: var(--font-weight-semibold); font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">De 9 h à 16 h</span></p>\n  <p class=\"font-light\">sans interruption</p>\n</div>\n<div class=\"space-y-5 font-normal\">\n  <div class=\"flex items-start gap-4\">\n    <span>➡</span>\n    <div>\n      <p>Espaces d’information présents sur les trois sites de l’école.</p>\n    </div>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span>➡</span>\n    <div>\n      <p class=\"mb-2\">Présentation des études et des métiers d’ingénieur</p>\n      <p>par les responsables des spécialités sur chaque site.</p>\n    </div>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span>➡</span>\n    <div>\n      <p class=\"mb-2\">Visites guidées des salles de travaux pratiques,</p>\n      <p class=\"mb-2\">des centres de documentation, des laboratoires de</p>\n      <p>recherche et de langues.</p>\n    </div>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span>➡</span>\n    <div>\n      <p>Démonstration des projets réalisés dans nos cursus.</p>\n    </div>\n  </div>\n  <div class=\"flex items-start gap-4\">\n    <span>➡</span>\n    <div>\n      <p>Présentation des associations étudiantes.</p>\n    </div>\n  </div>\n</div>",
+      "images": [
+        "media/serie-12/q26.png"
+      ],
+      "question": "Quel est l’objectif de cette journée ?",
+      "options": {
+        "A": "Découvrir le travail de recherche en laboratoire.",
+        "B": "Faire découvrir les formations pour devenir ingénieur.",
+        "C": "Inaugurer l’ouverture d’un campus universitaire.",
+        "D": "Obtenir des conseils afin de créer une association."
+      },
+      "correct": "B",
+      "explanation": "La journée « Portes ouvertes » vise à présenter l’école, les études et les métiers d’ingénieur : « Présentation des études et des métiers d’ingénieur ». Les autres options sont soit trop partielles, soit hors sujet.",
+      "justificationQuotes": [
+        "Présentation des études et des métiers d’ingénieur",
+        "par les responsables des spécialités sur chaque site."
+      ],
+      "source": {
+        "questionId": 21165,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9b3b2125276ef50c43c11cb0728c0c975feab4ae8ae1a0fb5f4cfcb06bd817b0.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes... Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations. Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.\nPar ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes... Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations. Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins.</p><p style=\"text-align: justify;\">Par ailleurs, les enseignants voient le manuel numérique comme un moyen de capter l’attention des élèves et d’améliorer la participation en classe.</p></div>",
+      "images": [
+        "media/serie-12/q27.png"
+      ],
+      "question": "Quelle information donne cette enquête sur les pratiques des enseignants ?",
+      "options": {
+        "A": "Ils alternent les supports selon le type d’activité.",
+        "B": "Ils hésitent à utiliser les techniques informatiques.",
+        "C": "Ils optent toujours pour des ouvrages imprimés.",
+        "D": "Ils tiennent compte des progrès des apprenants."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les professeurs préfèrent le numérique pour certaines activités (images, cartes) et le papier pour d’autres (exercices, textes, évaluations). Cela montre qu’ils alternent les supports selon le type d’activité.",
+      "justificationQuotes": [
+        "Une enquête réalisée auprès de professeurs révèle que le manuel scolaire numérique est préféré pour l’étude d’images, de photos, de cartes... Au contraire, le papier est privilégié pour la réalisation d’exercices, l’étude de textes et les évaluations.",
+        "Les professeurs choisissent ainsi l’outil le mieux adapté à leurs besoins."
+      ],
+      "source": {
+        "questionId": 21166,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cfd080d7e10ff0e458eb7850b2aa9b03605732baf2537852b20ceba746cb87d6.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. À la tête du Ballet de Francfort, William Forsythe s’attache depuis quinze ans à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel - le chorégraphe n’hésitant pas à utiliser\ndes logiciels pour composer ses pièces de danse - autant qu’avec le théâtre, dont les textes répondent aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement, réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. Paris, qui le suit depuis une décennie, lui passe beaucoup de choses, sauf une : son absence. Le voici donc sur la scène.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-8 leading-relaxed\">\n  <div>\n    <p class=\"mb-4\" style=\"text-align: justify;\">L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne. À la tête du Ballet de Francfort, William Forsythe s’attache depuis quinze ans à décomposer le ballet, ses codes et ses rites. Son écriture flirte avec le virtuel - le chorégraphe n’hésitant pas à utiliser</p>\n  </div>\n  <div>\n    <p class=\"mb-4\" style=\"text-align: justify;\">des logiciels pour composer ses pièces de danse - autant qu’avec le théâtre, dont les textes répondent aux préoccupations des interprètes. Il nous revient avec un travail visionnaire autour du corps en mouvement, réinventant les pointes ou déconstruisant la ligne du buste. Il n’est jamais vraiment là où on l’attend. Paris, qui le suit depuis une décennie, lui passe beaucoup de choses, sauf une : son absence. Le voici donc sur la scène.</p>\n  </div>\n</div>",
+      "images": [
+        "media/serie-12/q28.png"
+      ],
+      "question": "Ses œuvres sont représentées...",
+      "options": {
+        "A": "en grande majorité New York.",
+        "B": "rarement ailleurs qu’à Francfort.",
+        "C": "en Russie et aux États-Unis.",
+        "D": "à Paris et partout en Europe."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que William Forsythe est une figure de la scène chorégraphique européenne, à la tête du Ballet de Francfort, et que Paris le suit depuis une décennie. Cela correspond le mieux à des œuvres représentées à Paris et en Europe. Les autres options contredisent ou extrapolent le texte.",
+      "justificationQuotes": [
+        "L’inverse de George Balanchine, maître du ballet russe qui gagna New York pour réviser ses classiques, William Forsythe quitta les États-Unis pour jouer les électrons libres de la scène chorégraphique européenne.",
+        "Paris, qui le suit depuis une décennie, lui passe beaucoup de choses, sauf une : son absence."
+      ],
+      "source": {
+        "questionId": 21167,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8bec2003d0b50b42b9c60321103b6c33a9d94359ea27a8ff21ff21abd127bf60.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Monsieur,\nNous avons bien reçu votre offre de collaboration. Nous allons l’étudier dans les prochains jours.\nSans nouvelles de notre part d’ici trois semaines, vous pourrez considérer que votre candidature n’aura pas été retenue. Néanmoins, et sauf avis contraire de votre part, nous la conserverons au cas où de nouvelles opportunités se présentent.\nNous tenons à vous remercier de l’intérêt que vous avez porté à notre société.\nSincères salutations.\nLe Service Recrutement",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-semibold italic\">Monsieur,</p><p style=\"text-align: justify;\">Nous avons bien reçu votre offre de collaboration. Nous allons l’étudier dans les prochains jours.</p><p style=\"text-align: justify;\">Sans nouvelles de notre part d’ici trois semaines, vous pourrez considérer que votre candidature n’aura pas été retenue. Néanmoins, et sauf avis contraire de votre part, nous la conserverons au cas où de nouvelles opportunités se présentent.</p><p style=\"text-align: justify;\">Nous tenons à vous remercier de l’intérêt que vous avez porté à notre société.</p><p class=\"font-semibold italic\">Sincères salutations.</p><p class=\"text-right font-light italic\">Le Service Recrutement</p></div>",
+      "images": [
+        "media/serie-12/q29.png"
+      ],
+      "question": "Qu’apprend le destinataire de ce courrier ?",
+      "options": {
+        "A": "Que sa candidature est sélectionnée.",
+        "B": "Que sa proposition est acceptée.",
+        "C": "Que son dossier est examiné.",
+        "D": "Que son recrutement est retardé."
+      },
+      "correct": "C",
+      "explanation": "Le courrier dit : « Nous allons l’étudier dans les prochains jours. » Le destinataire apprend donc que sa candidature/proposition est en cours d’examen. Les autres options sont fausses : rien n’indique qu’elle est sélectionnée, acceptée, ni que le recrutement est retardé.",
+      "justificationQuotes": [
+        "Nous avons bien reçu votre offre de collaboration. Nous allons l’étudier dans les prochains jours."
+      ],
+      "source": {
+        "questionId": 21168,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7c6edbcba39de4df5c9470f04c788a56edbc813de2934894dea39254907ca0bd.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Les recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.\nLes recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.",
+      "textHtml": "<div class=\"space-y-4 text-left\"><p style=\"text-align: justify;\"><span class=\"font-bold\">L</span>es recherches actuelles sur la motivation indiquent que la confiance en ses capacités permet d’agir efficacement et joue un rôle crucial dans l’engagement et les performances d’un élève. Cette confiance peut varier d’un domaine à l’autre ainsi que d’une matière scolaire à l’autre. Tout comme on peut se sentir très à l’aise avec des instruments de musique, mais maladroit sur un terrain de basket, on peut se sentir très compétent en français, mais peu brillant en mathématiques.</p><p style=\"text-align: justify;\">Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés. Inversement, ils ont tendance à se désintéresser des activités dans lesquelles ils se sentent peu efficaces.</p></div>",
+      "images": [
+        "media/serie-12/q30.png"
+      ],
+      "question": "Comment réagissent les élèves qui sont à l’aise dans certaines disciplines ?",
+      "options": {
+        "A": "Ils finissent par maîtriser l’ensemble des matières.",
+        "B": "Ils font des efforts dans les autres matières étudiées.",
+        "C": "Ils négligent les matières trop faciles pour eux.",
+        "D": "Ils se fixent des objectifs élevés dans ces matières."
+      },
+      "correct": "D",
+      "explanation": "Le texte dit que les élèves confiants dans une matière choisissent de préférence des activités qui représentent un défi et permettent de développer leurs habiletés. Cela correspond à l’idée de se fixer des objectifs élevés dans ces matières. Les autres options ne sont pas mentionnées ou déforment le texte.",
+      "justificationQuotes": [
+        "Les recherches ont montré que les élèves confiants en leurs capacités dans une matière choisissent de préférence des activités présentant pour eux un défi et leur donnant l’occasion de développer leurs habiletés."
+      ],
+      "source": {
+        "questionId": 21169,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/42f7b4a57af8e9f7b63697029adc0a6dbaeb58cc429527c30feafbe5bcc16687.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Il ne viendrait à personne l’idée d’entrer dans un cinéma ou un théâtre sans payer sa place, ni à ces industries de ne pas rémunérer leurs auteurs. De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions. D’autant plus que dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe. Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\">\n  <p style=\"text-align: justify;\">Il ne viendrait à personne l’idée d’entrer dans un cinéma&nbsp;<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ou un théâtre sans payer sa place, ni à ces industries de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ne pas rémunérer leurs auteurs. De nombreux festivals&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ou lieux dédiés à la photographie se targuent pourtant&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de la gratuité de leurs expositions. D’autant plus que&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">dans la majorité des cas, il est admis qu’aucun budget&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">ni aucun droit d’auteur ne soient prévus pour le&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">photographe. Même si le motif initial de rendre la&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">photographie accessible à tous est plus que légitime, ce&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">qui choquerait pour tout autre secteur ou corps de métier&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">n’offusque personne dès lors qu’il s’agit du photographe,&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">pourtant producteur de la matière première de ces activités.</span></p>\n</div>",
+      "images": [
+        "media/serie-12/q31.png"
+      ],
+      "question": "Que constate l’auteur de l’article ?",
+      "options": {
+        "A": "C’est la photographie qui est la forme d’art la moins valorisée.",
+        "B": "Il y a peu d’événements culturels consacrés à la photographie.",
+        "C": "Les photographies sont commercialisées à bas prix.",
+        "D": "N’importe qui peut s’improviser photographe."
+      },
+      "correct": "A",
+      "explanation": "L’auteur constate que, contrairement à d’autres secteurs culturels, les photographes ne sont souvent ni rémunérés ni reconnus à leur juste valeur, même lorsque leurs œuvres sont exposées gratuitement. Cela correspond à l’idée que la photographie est moins valorisée que d’autres formes d’art.",
+      "justificationQuotes": [
+        "De nombreux festivals ou lieux dédiés à la photographie se targuent pourtant de la gratuité de leurs expositions.",
+        "D’autant plus que dans la majorité des cas, il est admis qu’aucun budget ni aucun droit d’auteur ne soient prévus pour le photographe.",
+        "Même si le motif initial de rendre la photographie accessible à tous est plus que légitime, ce qui choquerait pour tout autre secteur ou corps de métier n’offusque personne dès lors qu’il s’agit du photographe, pourtant producteur de la matière première de ces activités."
+      ],
+      "source": {
+        "questionId": 21170,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/627a796517d4caf3748490c5cf6a73e4d08b64d8d848dba9e42f50a1f7bf6b6e.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Depuis un an, l’association du théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite.\nPour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation.\nCe phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\"><b>D</b>epuis un an, l’association du théâtre de la Poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite.</p><p style=\"text-align: justify;\">Pour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire. Elle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation.</p><p style=\"text-align: justify;\">Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.</p></div>",
+      "images": [
+        "media/serie-12/q32.png"
+      ],
+      "question": "Quel objectif poursuit cette association avec ce projet ?",
+      "options": {
+        "A": "Encourager le dialogue avec le public.",
+        "B": "Former des acteurs en banlieue.",
+        "C": "Réaliser une œuvre à plusieurs mains.",
+        "D": "Sensibiliser à l’égalité des sexes."
+      },
+      "correct": "A",
+      "explanation": "L’association veut que les spectateurs s’approprient la pièce afin que « la parole se libère lors de la rencontre qui suit la représentation ». Son objectif principal est donc d’encourager l’échange et le dialogue avec le public. Les autres options ne correspondent pas à l’enjeu explicitement indiqué dans le texte.",
+      "justificationQuotes": [
+        "L’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation.",
+        "Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens."
+      ],
+      "source": {
+        "questionId": 21171,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/fa432b86a709597cb267d38a6b9a977bf86694d28a5f0fa0db32c26ee855d116.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires aux énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment le crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables.\nLe crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer » car un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions.",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\"><p style=\"text-align: justify;\">Des taxes « vertes » ou taxes carbone sont envisagées pour faire face aux financements nécessaires aux énergies non polluantes. Les mécanismes prévus dans le protocole de Kyoto concernent notamment le crédit carbone qui représente un volume d’émission de gaz à effet de serre (GES) évité et des permis d’émission négociables.</p><p style=\"text-align: justify;\">Le crédit carbone est doté d’une valeur marchande et s’échange entre pays industrialisés. Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif. Ce système a été parfois qualifié de « permis à polluer » car un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions.</p></div>",
+      "images": [
+        "media/serie-12/q33.png"
+      ],
+      "question": "Quel est le paradoxe de la taxe carbone ?",
+      "options": {
+        "A": "Elle concerne uniquement les économies fortes.",
+        "B": "Elle freine l’utilisation de ressources renouvelables.",
+        "C": "Elle permet le dépassement des normes édictées.",
+        "D": "Elle ralentit le progrès dans les États émergents."
+      },
+      "correct": "C",
+      "explanation": "Le texte explique le paradoxe : grâce aux crédits carbone, un pays qui ne respecte pas son objectif peut en acheter à un autre, ce qui revient à obtenir une sorte de « permis à polluer ». Cela signifie qu’elle permet de dépasser les normes fixées tout en restant dans le système. La bonne réponse est donc C.",
+      "justificationQuotes": [
+        "Un pays n’arrivant pas à atteindre son objectif de réduction des GES pourrait acheter des crédits carbone à un autre qui aurait dépassé son objectif.",
+        "Ce système a été parfois qualifié de « permis à polluer » car un pays riche pourrait « acheter » le droit de polluer à un autre ayant réellement réduit ses émissions."
+      ],
+      "source": {
+        "questionId": 21172,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0074c53118a4d0965f22a3a653b9e1fbff5e02ec98d086cc83c114ffdc7ea8ed.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "Quel visage pourrait-il prendre en 2100 ? C’est ce que le collectif d’architectes « Et alors… » a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.\nAinsi l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la Compagnie Parisienne du Chauffage Urbain.\nDes potagers « partagés » au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux…\nle vélo a également la part belle : les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-8 items-start\"><div class=\"pr-4 space-y-4 text-left\"><p style=\"text-align: justify;\"><span style=\"float: left; font-family: Georgia, 'Times New Roman', serif; font-size: 3.75rem; line-height: 0.72; font-weight: bold; padding-right: 0.4rem;\">Q</span>uel visage pourrait-il prendre en 2100&nbsp;? C’est ce que le collectif d’architectes «&nbsp;Et alors…&nbsp;» a imaginé au travers de vingt cartes postales géantes, exposées à Paris. Ce qui donne un résultat surprenant, parfois utopique, parfois réaliste.</p><p style=\"text-align: justify;\">Ainsi l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la Compagnie Parisienne du Chauffage Urbain.</p></div><div class=\"space-y-4 text-left\" style=\"border-left: 3px solid #000; padding-left: 2rem;\"><p style=\"text-align: justify;\">Des potagers «&nbsp;partagés&nbsp;» au pied des immeubles en plein centre-ville, cela ressemble plus à un clin d’œil malicieux…</p><p style=\"text-align: justify;\">le vélo a également la part belle&nbsp;: les architectes imaginent des voies rapides sur les toits de Paris, au milieu de toitures végétalisées et de jardins.</p></div></div>",
+      "images": [
+        "media/serie-12/q34.png"
+      ],
+      "question": "Quel projet est présenté comme réaliste ?",
+      "options": {
+        "A": "L’extension d’un système de climatisation à tout un quartier",
+        "B": "L’installation des parcs sur les toits des bâtiments parisiens",
+        "C": "La construction de pistes cyclables au sommet des immeubles",
+        "D": "La création de jardins communs pour planter des légumes"
+      },
+      "correct": "A",
+      "explanation": "Le texte précise qu’« une centrale hydrothermique pour chauffer et refroidir tout un quartier » est un projet de la Compagnie Parisienne du Chauffage Urbain, présenté comme relevant du réalisme. Les potagers partagés sont décrits comme un « clin d’œil malicieux », et les voies rapides sur les toits relèvent plutôt de l’imagination. La bonne réponse est donc A.",
+      "justificationQuotes": [
+        "Ainsi l’idée d’une centrale hydrothermique pour chauffer et refroidir tout un quartier, projet de la Compagnie Parisienne du Chauffage Urbain."
+      ],
+      "source": {
+        "questionId": 21173,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d0fe3eb8d2b896f6190238a231e0590ca0b1515f68ad28befb0592e870a0ef8e.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Bonjour,\nVous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension ! La pression est forte à chaque épisode de grand froid… Le risque est réel, cependant les Bretons se serrent la ceinture ! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains! Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels ! C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour ! Qui consomme réellement plus ?\nAndré, fidèle lecteur",
+      "textHtml": "<div class=\"space-y-5\"><p class=\"font-semibold italic\">Bonjour,</p><p class=\"text-left leading-relaxed\" style=\"text-align: justify;\">Vous parlez dans votre article du risque de coupure générale d’électricité pour la Bretagne du fait d’une surconsommation. Or, cette région ne possède pas de source de production locale, ce qui implique une dépendance vis-à-vis du réseau et des lignes à haute tension&nbsp;! La pression est forte à chaque épisode de grand froid… Le risque est réel, cependant les Bretons se serrent la ceinture&nbsp;! La Bretagne s’est toujours montrée en avance dans l’action, comme un village d’irréductibles Gaulois entouré par les Romains! Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels&nbsp;! C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour&nbsp;! Qui consomme réellement plus&nbsp;?</p><p class=\"text-right font-semibold italic mt-6\">André, fidèle lecteur</p></div>",
+      "images": [
+        "media/serie-12/q35.png"
+      ],
+      "question": "Quelle est la réaction dont ce lecteur fait part ?",
+      "options": {
+        "A": "Il aimerait que sa région soit plus combative et engagée face aux problèmes locaux.",
+        "B": "Il réclame de nouvelles dispositions tarifaires pour que les factures soient moins élevées.",
+        "C": "Il s'indigne en estimant que les reproches faits aux consommateurs sont injustifiés.",
+        "D": "Il trouve inquiétantes les conséquences de la mauvaise gestion des sources d'énergie"
+      },
+      "correct": "C",
+      "explanation": "Le lecteur dénonce le fait qu’on accuse les particuliers alors que, selon lui, les industriels ne font aucun effort et ne subissent aucune restriction. Il exprime donc une indignation face à des reproches jugés injustes envers les consommateurs. La bonne réponse est C.",
+      "justificationQuotes": [
+        "Ce qui est agaçant, c’est que, pendant qu’ils jettent la pierre aux particuliers, les médias ne dénoncent pas l’absence d’efforts des milieux industriels !",
+        "C’est même écœurant de le constater, ils ne subissent aucune restriction à ce jour !"
+      ],
+      "source": {
+        "questionId": 21174,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7c902b6d4fb9514cc3d95c3dd00b7dbe986b5acf85290a9f0fd7e1c02bf294fe.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge. Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec\nl’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture. Jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient pour quelques minutes, adolescent.",
+      "textHtml": "<div class=\"grid grid-cols-2 gap-12 leading-relaxed\"><div class=\"text-left\" style=\"padding-right: 1rem;\"><p>Ceux qui l’ont vu cet été aux Francofolies n’en sont pas revenus. Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge. Les ritournelles des années 1970 l’avaient propulsé à son époque sur le devant de la scène, avec</p></div><div class=\"text-left\" style=\"padding-left: 1rem;\"><p>l’image d’un artiste terriblement proche de la jeunesse d’alors. Puis sa brillante carrière d’écrivain l’avait convaincu de se consacrer à l’écriture. Jusqu’à ce que l’inspiration musicale revienne. Preuve en est son nouvel album. Une ode à la vie, à l’amour, aux femmes. Les atmosphères sont délicieuses. Au fil des ballades, on redevient pour quelques minutes, adolescent.</p></div></div>",
+      "images": [
+        "media/serie-12/q36.png"
+      ],
+      "question": "Pourquoi Joseph Many a-t-il tardé à revenir sur scène ?",
+      "options": {
+        "A": "Il se sentait trop vieux pour les tournées.",
+        "B": "Il voulait fuir son image d’idole des jeunes.",
+        "C": "Le public préférait l’écrivain au chanteur.",
+        "D": "Ses chansons étaient passées de mode."
+      },
+      "correct": "A",
+      "explanation": "Le texte dit qu’« il lui a fallu du temps pour se convaincre que monter sur scène […] était encore de son âge ». Cela signifie qu’il hésitait parce qu’il se sentait trop âgé pour revenir sur scène. L’option A correspond donc au texte.",
+      "justificationQuotes": [
+        "Trente ans après ses débuts, le chanteur Joseph Many a subjugué l’assistance il lui a fallu du temps pour se convaincre que monter sur scène pour y pousser la chansonnette était encore de son âge."
+      ],
+      "source": {
+        "questionId": 21175,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/10b480c9c6d8338f1aab055578cba47250655a3364d8df2200fcfe7322fad538.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "La bioéthique fait l’objet d’une polémique qui confronte deux écoles.\nPour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques.\nPour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-6\" style=\"text-align: justify;\">La bioéthique fait l’objet d’une polémique qui confronte deux écoles.</p><p class=\"mb-3\" style=\"text-align: justify;\">Pour la première, composée de chercheurs et de rationalistes, le progrès scientifique ne saurait être limité. La recherche entraînera l’éradication des maladies génétiques et permettra même de les prévoir. On en viendra à un eugénisme contrôlé qui améliorera l’espèce humaine et les dépenses de santé publique seront allégées. La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques.</p><p style=\"text-align: justify;\">Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie.</p></div>",
+      "images": [
+        "media/serie-12/q37.png"
+      ],
+      "question": "Sur quoi portent les réserves des partisans de la seconde école ?",
+      "options": {
+        "A": "Le coût social élevé de prise en charge des maladies génétiques.",
+        "B": "Le développement de traitements curatifs de pathologies génétiques.",
+        "C": "Le mode de financement de la recherche génétique fondamentale.",
+        "D": "Les dérives induites par l’amélioration du patrimoine génétique."
+      },
+      "correct": "D",
+      "explanation": "La seconde école craint « la pratique d’un eugénisme scientifique » : sélection des embryons et élargissement des critères à des exigences non pathologiques. Ses réserves portent donc sur les dérives liées à l’amélioration du patrimoine génétique.",
+      "justificationQuotes": [
+        "La seconde école, des philosophes ou des ecclésiastiques, affirme ses craintes en ce qui concerne la pratique d’un eugénisme scientifique : il permettra la sélection efficace des embryons et ouvrira de plus en plus largement ses critères de choix à des exigences non pathologiques.",
+        "Pour eux, il est impossible de déterminer les tares inconciliables avec l’humain, puisque certains individus en ont fait l’origine même de leur génie."
+      ],
+      "source": {
+        "questionId": 21176,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/87cabaf9ffa6d2fb5590c3da846d765b7ee2c394565f50b8df8fc01a44563fa2.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Les tagueurs (1) pourront en prendre de la graine. Ils n’ont rien inventé. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice du Centre d’étude des peintures murales gallo-romaines, en apporte une preuve éclatante en explorant les tags (2) d’il y a... deux mille ans. Ces témoignages fragiles constituent, selon l’auteur, un matériau archéologique d’autant plus exceptionnel qu’ils sont « tout ce qui nous reste de l’humeur de l’écriture et du langage quotidien, des petites gens pour la plupart, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers les documents officiels qui nous sont parvenus. »\n(1) Tagueur : personne qui dessine des tags, graffiteur.\n(2) Tag : signature codée formant un dessin d’intention décorative sur une surface(mur, voiture de métro...) ; graffiti.",
+      "textHtml": "<div class=\"text-left\"><p class=\"mb-4\" style=\"text-align: justify;\"><span style=\"float: left; font-family: Georgia, 'Times New Roman', serif; font-size: 5rem; line-height: 0.72; font-weight: bold; padding-right: 0.4rem;\">L</span><span>es tagueurs (1) pourront en prendre de la graine. Ils n’ont rien inventé. Universelle, l’envie de laisser une trace de son passage ou d’apostropher l’autre à travers les siècles. Alix Barbet, fondatrice du Centre d’étude des peintures murales gallo-romaines, en apporte une preuve éclatante en explorant les tags (2) d’il y a... deux mille ans. Ces témoignages fragiles constituent, selon l’auteur, un matériau archéologique d’autant plus exceptionnel qu’ils sont «&nbsp;tout ce qui nous reste de l’humeur de l’écriture et du langage quotidien, des petites gens pour la plupart, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers les documents officiels qui nous sont parvenus.&nbsp;»</span></p><div style=\"border-top: 3px solid #000; margin: 1.5rem 0;\"></div><div class=\"text-left font-light space-y-2 pl-8\"><p>(1) Tagueur&nbsp;: personne qui dessine des tags, graffiteur.</p><p>(2) Tag&nbsp;: signature codée formant un dessin d’intention décorative sur une surface(mur, voiture de métro...) ; graffiti.</p></div></div>",
+      "images": [
+        "media/serie-12/q38.png"
+      ],
+      "question": "Que dit cet article ?",
+      "options": {
+        "A": "La pratique de la peinture murale a pris naissance à l’ère gallo-romaine.",
+        "B": "Les archéologues refusent de reconnaître la valeur des graffitis gallo-romains.",
+        "C": "Les tagueurs d’aujourd’hui se sont inspirés des œuvres gallo-romaines.",
+        "D": "L’expression picturale populaire existait durant l’époque gallo-romaine."
+      },
+      "correct": "D",
+      "explanation": "Le texte explique que l’envie de laisser une trace existait déjà il y a deux mille ans et que ces graffitis gallo-romains témoignent de l’écriture et du langage quotidien « des petites gens ». Cela montre qu’une forme d’expression populaire sur les murs existait à l’époque gallo-romaine. Les autres options extrapolent ou déforment le texte.",
+      "justificationQuotes": [
+        "Alix Barbet, fondatrice du Centre d’étude des peintures murales gallo-romaines, en apporte une preuve éclatante en explorant les tags (2) d’il y a... deux mille ans.",
+        "Ces témoignages fragiles constituent, selon l’auteur, un matériau archéologique d’autant plus exceptionnel qu’ils sont « tout ce qui nous reste de l’humeur de l’écriture et du langage quotidien, des petites gens pour la plupart, et qui contrebalance la vision que l’on pourrait avoir de la culture gallo-romaine dans les provinces à travers les documents officiels qui nous sont parvenus. »"
+      ],
+      "source": {
+        "questionId": 21177,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a3b0ee15d656b8e8f54dfbc01f7393c97cf8b7994d491d92fa4dfd30ff7a0c00.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Depuis l’adolescence, je fréquente assidûment les dictionnaires.\nChaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages.\nJ’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela.\nC’est le self-service de la pensée !\nJean-Claude Siméon, éditeur.",
+      "textHtml": "<div class=\"text-left\">\n  <p class=\"font-normal mb-6\" style=\"text-align: justify;\">Depuis l’adolescence, je fréquente assidûment les dictionnaires.</p>\n  <p class=\"mb-3\" style=\"text-align: justify;\">Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages.</p>\n  <p class=\"mb-3\" style=\"text-align: justify;\">J’en possède une centaine et chacun est une bibliothèque à lui seul. Tous sont autant de béquilles de ma culture. Par exemple, quand vous cherchez le mot juste, rien de tel qu’un dictionnaire des synonymes ! On ouvre un dictionnaire pour se renseigner sur une question précise comme on lirait la notice d’un produit pharmaceutique destiné à soigner ceci ou cela.</p>\n  <p class=\"mb-6\" style=\"text-align: justify;\">C’est le self-service de la pensée !</p>\n  <p class=\"italic\" style=\"text-align: justify;\">Jean-Claude Siméon, éditeur.</p>\n</div>",
+      "images": [
+        "media/serie-12/q39.png"
+      ],
+      "question": "Pourquoi Jean-Claude Siméon aime-t-il les dictionnaires ?",
+      "options": {
+        "A": "Pour découvrir de nouvelles références",
+        "B": "Pour posséder une bibliothèque fournie",
+        "C": "Pour s’évader vers des horizons lointains",
+        "D": "Pour trouver des remèdes à ses maux"
+      },
+      "correct": "A",
+      "explanation": "Le texte dit que les dictionnaires « ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages ». Cela correspond à l’idée de découvrir de nouvelles références. Les autres options déforment le sens du texte.",
+      "justificationQuotes": [
+        "Chaque fois que je bute sur un mot, que je suis dans le flou culturel, ils m’apportent la réponse et ouvrent de nouveaux horizons à ma curiosité en me renvoyant souvent à d’autres ouvrages."
+      ],
+      "source": {
+        "questionId": 21178,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/efb70062629af3937869174e79b8e8f0a6ad7551c60b10b17fffe12d1f841a51.png"
+      }
+    }
+  ]
+}

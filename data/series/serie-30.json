@@ -1,0 +1,958 @@
+{
+  "id": "serie-30",
+  "number": 30,
+  "title": "Série 30",
+  "sourceSlug": "comprehension-ecrite-test-30",
+  "sourceSeriesId": 677,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:40:01.661Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "« La bibliothèque ferme ses portes\nà 19 h 00.\nMerci de quitter la salle de lecture\navant 18 h 50. »",
+      "textHtml": "<div class=\"space-y-8 text-left font-normal\"><p>«&nbsp;La bibliothèque ferme ses portes</p><p>à <span class=\"font-semibold\">19 h 00.</span></p><p>Merci de quitter la salle de lecture</p><p>avant <span class=\"font-semibold\">18 h 50.</span>&nbsp;»</p></div>",
+      "images": [],
+      "question": "Quelle information est communiquée au public ?",
+      "options": {
+        "A": "Un événement.",
+        "B": "Un horaire.",
+        "C": "Un plan.",
+        "D": "Une adresse."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte indique l'heure de fermeture de la bibliothèque et l'heure à laquelle il faut partir. Il communique donc un horaire.",
+      "justificationQuotes": [
+        "« La bibliothèque ferme ses portes",
+        "à 19 h 00.",
+        "Merci de quitter la salle de lecture",
+        "avant 18 h 50. »"
+      ],
+      "source": {
+        "questionId": 22544,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ef71ee9eed5ff5bcf74922420832fd85457114905ab136685dc08541c40fab85.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Mado\nBON DE COMMANDE\nArticle\nQuantité\nPrix unitaire\nen euro\nMontant\nen euro\nRobe 100% bio\n1\n65\n65\nJupe enfant\n1\n23\n23\nMontant total des articles\n88",
+      "textHtml": "<div class=\"text-center mb-4\">\n  <p class=\"font-bold mb-2\">Mado</p>\n  <p class=\"font-normal mb-4\">BON DE COMMANDE</p>\n</div>\n<table class=\"w-full border-collapse\" style=\"border:2px solid #000\">\n  <thead>\n    <tr>\n      <th style=\"border:2px solid #000\" class=\" font-bold text-center py-3 px-2\">Article</th>\n      <th style=\"border:2px solid #000\" class=\" font-bold text-center py-3 px-2\">Quantité</th>\n      <th style=\"border:2px solid #000\" class=\" font-bold text-center py-3 px-2\">\n        <div class=\"flex flex-col items-center\">\n          <span>Prix unitaire</span>\n          <span class=\"font-light\">en euro</span>\n        </div>\n      </th>\n      <th style=\"border:2px solid #000\" class=\" font-bold text-center py-3 px-2\">\n        <div class=\"flex flex-col items-center\">\n          <span>Montant</span>\n          <span class=\"font-light\">en euro</span>\n        </div>\n      </th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-left py-3 px-4\">Robe 100% bio</td>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-center py-3 px-2\">1</td>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-center py-3 px-2\">65</td>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-center py-3 px-2\">65</td>\n    </tr>\n    <tr>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-left py-3 px-4\">Jupe enfant</td>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-center py-3 px-2\">1</td>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-center py-3 px-2\">23</td>\n      <td style=\"border:2px solid #000\" class=\" font-semibold text-center py-3 px-2\">23</td>\n    </tr>\n    <tr>\n      <td style=\"border:2px solid #000\" class=\" py-4 px-2\">&nbsp;</td>\n      <td style=\"border:2px solid #000\" class=\" py-4 px-2\">&nbsp;</td>\n      <td style=\"border:2px solid #000\" class=\" py-4 px-2\">&nbsp;</td>\n      <td style=\"border:2px solid #000\" class=\" py-4 px-2\">&nbsp;</td>\n    </tr>\n    <tr>\n      <td colspan=\"3\" style=\"border:2px solid #000\" class=\" font-bold text-center py-4 px-2\">Montant total des articles</td>\n      <td style=\"border:2px solid #000\" class=\" font-bold text-center py-4 px-2\">88</td>\n    </tr>\n  </tbody>\n</table>",
+      "images": [],
+      "question": "Qu'est -ce que le client achète ?",
+      "options": {
+        "A": "Des aliments.",
+        "B": "Des livres.",
+        "C": "Des meubles.",
+        "D": "Des vêtements."
+      },
+      "correct": "D",
+      "explanation": "Explication : Les articles commandés sont une robe et une jupe, ce sont donc des vêtements.",
+      "justificationQuotes": [
+        "Robe 100% bio",
+        "Jupe enfant"
+      ],
+      "source": {
+        "questionId": 22545,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9427003b93f5ab22e5bfba5f0e91842f5eb2d1afe6a91ed72212e48177bf462f.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "",
+      "textHtml": "<div><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/menu-blackboard-q3-serie30-kAiPwfWdmklkcGWtyX3wuFgNRS9FW7.png\" alt=\"Menu Restaurant La bonne fourchette\" class=\"w-full\"></div>",
+      "images": [],
+      "question": "Combien coûte la formule avec boisson ?",
+      "options": {
+        "A": "9 euros.",
+        "B": "12,50 euros.",
+        "C": "16 euros.",
+        "D": "20 euros."
+      },
+      "correct": "C",
+      "explanation": "Justification très courte : La seule formule qui inclut une boisson est la Formule Déjeuner , car elle comprend ½ eau minérale et café . Son prix est 16 € . Mot-clé / idée clé : Boisson comprise = Formule Déjeuner (16 €).",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22546,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0d94d259f2742f9314eb689d28508e9764c6f0d533753741d726e87a26d34c64.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Salut Lisa,\nJe n’ai pas oublié ma promesse de l’été dernier. Tu peux venir passer quelques jours de vacances chez moi, à Paris, au mois d’août. Donne-moi vite une réponse.\nJe t’embrasse, ton amie Caroline.\nP.S. : appelle-moi sur mon portable.",
+      "textHtml": "<div class=\"space-y-8 text-left\"><p class=\"font-bold\">Salut Lisa,</p><p style=\"text-align: justify;\">Je n’ai pas oublié ma promesse de l’été dernier. Tu peux venir passer quelques jours de vacances chez moi, à Paris, au mois d’août. Donne-moi vite une réponse.</p><p>Je t’embrasse, ton amie Caroline.</p><p class=\"font-bold\">P.S.&nbsp;: appelle-moi sur mon portable.</p></div>",
+      "images": [],
+      "question": "Que doit faire Lisa pour prévenir Caroline de son arrivée ?",
+      "options": {
+        "A": "Elle doit lui écrire une lettre.",
+        "B": "Elle doit lui écrire une carte.",
+        "C": "Elle doit lui téléphoner.",
+        "D": "Elle doit lui envoyer un message."
+      },
+      "correct": "C",
+      "explanation": "Le post-scriptum (P.S.) indique explicitement à Lisa de passer un appel téléphonique (\"appelle-moi\").",
+      "justificationQuotes": [
+        "P.S. : appelle-moi sur mon portable."
+      ],
+      "source": {
+        "questionId": 22547,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/250bb273b02f8463f1183fbd022d85fadede4fdc66354a205ff7b0a4f9fb7095.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Salon gastronomique le 17 mars.\nVenez à la rencontre des agriculteurs, producteurs et chefs de votre région !\nVous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !\nParticipez au concours de la meilleure recette !",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold text-center mb-6\">Salon gastronomique le 17 mars.</p><p class=\"mb-4\" style=\"text-align: justify;\">Venez à la rencontre des agriculteurs, producteurs et chefs de votre région&nbsp;!</p><p class=\"mb-4\" style=\"text-align: justify;\">Vous pourrez discuter avec eux et goûter leurs délicieux produits&nbsp;: pommes, fromages, beurre, miel, etc.&nbsp;!</p><p class=\"font-bold\">Participez au concours de la meilleure recette&nbsp;!</p></div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on peut faire dans ce salon ?",
+      "options": {
+        "A": "Découvrir la nourriture locale.",
+        "B": "Gagner un repas traditionnel.",
+        "C": "Prendre un cours de cuisine.",
+        "D": "Visiter une ferme française."
+      },
+      "correct": "A",
+      "explanation": "Explication : L'objectif annoncé est de rencontrer les producteurs de la région et de goûter leurs produits, ce qui correspond à découvrir la nourriture locale.",
+      "justificationQuotes": [
+        "Venez à la rencontre des agriculteurs, producteurs et chefs de votre région !",
+        "Vous pourrez discuter avec eux et goûter leurs délicieux produits : pommes, fromages, beurre, miel, etc. !"
+      ],
+      "source": {
+        "questionId": 22548,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bfd614fd1229c33d99ec3bf1f82d9cfcaf895648d31908490a37e61d0abd33ec.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "Nouveau !\nLe Centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire (garde d’enfants, cours de langue…).",
+      "textHtml": "<div class=\"text-left space-y-6\"><p class=\"font-bold\">Nouveau&nbsp;!</p><p style=\"text-align: justify;\">Le Centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire <span class=\"font-bold\">(garde d’enfants,</span> <span class=\"font-bold\">cours de langue…)</span>.</p></div>",
+      "images": [],
+      "question": "À qui ce service est-il utile ?",
+      "options": {
+        "A": "Au personnel.",
+        "B": "Aux étudiants.",
+        "C": "Aux parents.",
+        "D": "Aux professeurs."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le texte définit clairement le public cible du service : \" des élèves \". Dans ce contexte, le mot \"élèves\" est synonyme d' étudiants (personnes suivant un cursus scolaire ou universitaire). Le service est conçu pour les aider à trouver un \"travail temporaire\". Il n'est pas destiné au personnel, aux parents ou aux professeurs, mais bien spécifiquement aux étudiants .",
+      "justificationQuotes": [
+        "Le Centre culturel met à la disposition de ses élèves un service de petites annonces pour trouver un travail temporaire (garde d’enfants, cours de langue…)."
+      ],
+      "source": {
+        "questionId": 22549,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ea393fd002ab4f64595b670d0266bc8a589d2ccc3106fa1c723aa329948d102c.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "CHERS CLIENTS DU CAMPING DES COUZIGUETTES,\nLa météo annonce des pluies et des vents très forts dans la nuit de samedi à dimanche.\nLa mairie conseille aux campeurs de passer la nuit dans le gymnase de la ville.\nPour plus d'informations, prenez contact avec nous au 03 45 85 74 38 ou venez nous voir à l'accueil.",
+      "textHtml": "<div class=\"text-left space-y-6\"><p class=\"font-bold text-center\">CHERS CLIENTS DU CAMPING DES COUZIGUETTES,</p><p style=\"text-align: justify;\">La météo annonce des pluies et des vents très forts dans la nuit de samedi à dimanche.</p><p style=\"text-align: justify;\">La mairie conseille aux campeurs de passer la nuit dans le gymnase de la ville.</p><p style=\"text-align: justify;\">Pour plus d'informations, prenez contact avec nous au <span style=\"white-space:nowrap\">03 45 85 74 38</span> ou venez nous voir à l'accueil.</p></div>",
+      "images": [],
+      "question": "Qu’est-ce que les campeurs doivent faire ?",
+      "options": {
+        "A": "Appeler pour réserver une place.",
+        "B": "Dormir dans un lieu protégé.",
+        "C": "Participer à une rencontre.",
+        "D": "Régler leur facture avant de partir."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Face à une alerte météorologique (pluies, vents forts) qui rend le camping dangereux, la mairie émet une recommandation de sécurité : quitter les tentes ou les camping-cars pour se réfugier dans un bâtiment solide, le gymnase. L'action demandée aux campeurs n'est pas de réserver (A), de participer à une activité (C) ou de régler une facture (D), mais bien de se mettre en sécurité en dormant dans un lieu protégé .",
+      "justificationQuotes": [
+        "La mairie conseille aux campeurs de passer la nuit dans le gymnase de la ville."
+      ],
+      "source": {
+        "questionId": 22550,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1ff8f29883f944ce327eac22b04726fb3edc7d231cf6c2fad7bf1bc37086abc3.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "La France est le pays d’Europe où il y a le plus d’animaux par habitant.\nChien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.",
+      "textHtml": "<div class=\"space-y-10 text-left\"><p class=\"font-bold\" style=\"text-align: justify;\">La France est le pays d’Europe où il y a le plus d’animaux par habitant.</p><p class=\"font-normal\" style=\"text-align: justify;\">Chien, chat, poisson, cheval ou même serpent, les Français adorent s’occuper d’eux, les nourrir, les sortir et vivre à leurs côtés.</p></div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les Français et les animaux ?",
+      "options": {
+        "A": "Ils aiment en voir dans la nature.",
+        "B": "Ils les regardent à la télévision.",
+        "C": "Ils sont nombreux à en avoir.",
+        "D": "Ils vont les voir dans les zoos."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : L'affirmation principale est un record statistique : la France a le plus grand nombre d' animaux domestiques par habitant en Europe. Cela signifie directement qu'une proportion très élevée de foyers français possède un animal de compagnie. Le texte ne parle pas de regarder des animaux à la télévision (B) ou dans des zoos (D), ni spécifiquement de les aimer \"dans la nature\" (A). Il souligne le fait que les Français sont nombreux à en avoir .",
+      "justificationQuotes": [
+        "La France est le pays d’Europe où il y a le plus d’animaux par habitant."
+      ],
+      "source": {
+        "questionId": 22551,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e2a15e6a85ace0a784c9619e0e3cc18c5e8d373bce7c8330a2fdd42c04dd963d.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Vous avez une expérience dans l’éducation ?\nVous avez du temps libre, et\nvous avez envie d’aider des\nélèves en difficulté ?\nOffrez vos services de soutien\nscolaire dans notre association\nde quartier !\nÉcrivez-nous\nà\navotreservice@amandarine.fr",
+      "textHtml": "<div class=\"grid grid-cols-[1fr_1.1fr] gap-8 items-start\"><div><img alt=\"\" class=\"w-full\" /></div><div class=\"pt-1\"><p class=\"font-bold mb-8\">Vous avez une expérience dans l’éducation&nbsp;?</p><p class=\"mb-6\">Vous avez du temps libre, et</p><p class=\"mb-6\">vous avez envie d’aider des</p><p class=\"mb-6\">élèves en difficulté&nbsp;?</p><p class=\"mb-6\">Offrez vos services de soutien</p><p class=\"mb-6\">scolaire dans notre association</p><p class=\"mb-8\">de quartier&nbsp;!</p><div class=\"flex justify-between items-start mb-8\"><p>Écrivez-nous</p><p>à</p></div><p class=\"font-bold\">avotreservice@amandarine.fr</p></div></div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De donner des cours.",
+        "B": "De garder des enfants.",
+        "C": "De rencontrer des voisins.",
+        "D": "De suivre des formations."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : Le texte est une annonce recrutant des bénévoles. L'expression clé est \"Offrez vos [compétences] scolaire\". Cela signifie \"proposez vos compétences dans le domaine scolaire\". L'objectif est donc de fournir un soutien scolaire, ce qui équivaut à donner des cours (ou du soutien) bénévolement à des élèves du quartier. Il ne s'agit pas de garde d'enfants (B), de rencontres entre voisins (C) ou de suivre une formation (D).",
+      "justificationQuotes": [
+        "Offrez vos services de soutien scolaire dans notre association de quartier !"
+      ],
+      "source": {
+        "questionId": 22552,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1767195026821-oaw0vh.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "Rendez-vous samedi pour un repas de quartier\ndevant notre immeuble.\nApportez vos chaises (il y aura des tables sur place), à\nboire et un plat salé ou sucré.\nMireille et Pierre (3e étage à gauche) organisent\nl’événement et peuvent répondre à vos questions.",
+      "textHtml": "<div class=\"space-y-6\">\n  <p class=\"font-bold text-left\">Rendez-vous samedi pour un repas de quartier</p>\n  <p class=\"font-bold text-left\">devant notre immeuble.</p>\n  <p class=\"font-normal text-left\">Apportez vos chaises (il y aura des tables sur place), à</p>\n  <p class=\"font-normal text-left\">boire et un plat salé ou sucré.</p>\n  <p class=\"font-normal text-left\">Mireille et Pierre (3e étage à gauche) organisent</p>\n  <p class=\"font-normal text-left\">l’événement et peuvent répondre à vos questions.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qui est organisé ?",
+      "options": {
+        "A": "Un atelier de cuisine.",
+        "B": "Un déménagement.",
+        "C": "Une fête entre voisins.",
+        "D": "Une visite d’appartement."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : Les indices sont multiples et convergents : Le lieu : \"devant notre immeuble\" évoque un espace commun pour les résidents. L'action : \"Apportez... un plat salé ou sucré\" est le principe typique d'un repas partagé, souvent appelé \"auberge espagnole\". Les organisateurs : \"Mireille et Pierre (3ème étage)\" sont clairement des voisins. L'ensemble décrit une convivialité de voisinage, une fête entre voisins . Ce n'est ni un atelier de cuisine structuré (A), ni un déménagement (B), ni une visite d'appartement (D).",
+      "justificationQuotes": [
+        "Rendez-vous samedi pour un repas de quartier devant notre immeuble."
+      ],
+      "source": {
+        "questionId": 22553,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9a48ca15ed47f9b521219d3b427aafaed6c878eb92858e2898fb7d0379b2f0c6.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE,\nDONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE DES BICYCLETTES !\nAVEC DIX MILLIONS DE BOUTEILLES, ON PEUT FAIRE 1 BICYCLETTE !\nRENSEIGNEZ-VOUS SUR LE SITE INTERNET DE VOTRE MAIRIE !",
+      "textHtml": "<div class=\"text-center font-semibold space-y-12\"><p>NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE,</p><p>DONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE DES BICYCLETTES&nbsp;!</p><p>AVEC DIX MILLIONS DE BOUTEILLES, ON PEUT FAIRE 1 BICYCLETTE&nbsp;!</p><p>RENSEIGNEZ-VOUS SUR LE SITE INTERNET DE VOTRE MAIRIE&nbsp;!</p></div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "De changer les poubelles.",
+        "B": "De collecter du plastique.",
+        "C": "De gagner une bicyclette.",
+        "D": "De travailler pour la mairie."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le message est un appel à l'action civique. Il demande aux habitants de ne pas jeter leurs bouteilles plastique à la poubelle classique, mais de les \"donner à la ville\". Cette action de remise groupée et organisée d'une matière spécifique (le plastique) à une autorité (la mairie) pour qu'elle en fasse \"quelque chose\" (probablement du recyclage) est la définition même d'une collecte . L'annonce ne parle pas de changer les poubelles (A), de gagner un vélo (C) ou de recruter du personnel (D).",
+      "justificationQuotes": [
+        "NE JETEZ PLUS VOS BOUTEILLES EN PLASTIQUE À LA POUBELLE,",
+        "DONNEZ-LES À VOTRE VILLE ET ELLE VA EN FAIRE DES BICYCLETTES !"
+      ],
+      "source": {
+        "questionId": 22554,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/4ede5716fbd4be80160bace784e2ab83b84d6de60cf23ba238bcc5410fee636f.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Du 30 décembre au 15 janvier, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à -50 %. Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants de 6 à 15 ans.",
+      "textHtml": "<div class=\"border border-black px-6 py-6\"><p class=\"text-left\" style=\"text-align: justify;\">Du <span class=\"font-bold\">30 décembre</span> au <span class=\"font-bold\">15 janvier</span>, dans les magasins Jouons à tous les âges, les produits des rayons vélos et jeux vidéo sont à <span class=\"font-bold\">-50&nbsp;%</span>. Pour chaque achat, <span class=\"font-bold\">2 euros</span> seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants de <span class=\"font-bold\">6 à 15 ans</span>.</p></div>",
+      "images": [],
+      "question": "Qu’est-ce que cette publicité annonce ?",
+      "options": {
+        "A": "De l’aide pour une association.",
+        "B": "De nouveaux rayons jouets.",
+        "C": "Un concours de jeux vidéo.",
+        "D": "Une remise de 2 euros par article."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : L'annonce a deux aspects : une promotion (-50%) et une action caritative. La question porte sur ce que \"cette publicité propose\". Si la promotion est un attrait, l'élément distinctif et mis en avant est le don : \"Pour chaque achat, 2 euros seront [donnés] à une association\". L'objectif sous-jacent de la communication est de valoriser cet aspect solidaire. Ainsi, au-delà de la vente, la publicité propose aux clients de participer à une action d'aide pour une association via leurs achats.",
+      "justificationQuotes": [
+        "Pour chaque achat, 2 euros seront donnés à Apprendre mieux à l’école, une association qui s’occupe d’enfants de 6 à 15 ans."
+      ],
+      "source": {
+        "questionId": 22555,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6e1f6eaa2674ffc4321856cad8125bd6c976391dc9db50adfa307b5d3feeec0d.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Notre entreprise vous propose une formule simple : rendez-vous sur notre site Internet où nous évaluons la valeur de votre téléphone portable.\nSi l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste et, en échange, vous recevez la somme correspondante.\n50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. Ceux qui fonctionnent bien sont remis sur le marché, en France et ailleurs. La preuve qu’une deuxième vie est possible.",
+      "textHtml": "<div class=\"border border-black px-6 py-6\"><div class=\"text-left space-y-6\"><p style=\"text-align: justify;\">Notre entreprise vous propose une formule simple&nbsp;: rendez-vous sur notre site Internet où nous évaluons la valeur de votre téléphone portable.</p><p style=\"text-align: justify;\">Si l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste et, en échange, vous recevez la somme correspondante.</p><p style=\"text-align: justify;\">50 000 téléphones ont ainsi été repris au prix moyen de 58 euros. Ceux qui fonctionnent bien sont remis sur le marché, en France et ailleurs. La preuve qu’une deuxième vie est possible.</p></div></div>",
+      "images": [],
+      "question": "Que fait cette entreprise avec les téléphones portables ?",
+      "options": {
+        "A": "Elle compare leurs caractéristiques.",
+        "B": "Elle les donne à des associations.",
+        "C": "Elle les remet aux normes.",
+        "D": "Elle les revend d’occasion."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Le processus décrit est le suivant : l'entreprise rachète les vieux téléphones (\"repris\"), les reconditionne si nécessaire, puis les \"remet sur le marché\". Donner une \"deuxième vie\" à un produit électronique en le remettant sur le marché signifie qu'il est revendu en tant qu'article d'occasion . L'entreprise n'est pas présentée comme faisant des dons (B) ou une simple comparaison (A), mais bien comme un acteur de l'économie circulaire via la revente.",
+      "justificationQuotes": [
+        "Ceux qui fonctionnent bien sont remis sur le marché, en France et ailleurs."
+      ],
+      "source": {
+        "questionId": 22556,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1ad0ed0e57a61bcd209dc8a6fb0f6778d9096bf470cd86a587a1c3de2461270e.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "À L’OCCASION DE NOËL, L’ASSOCIATION TOUS SOLIDAIRES ORGANISE UN GRAND MARCHÉ LE 23 DÉCEMBRE.\nVous y trouverez des idées cadeaux : biscuits, chocolat, jouets et plein d’autres articles.\nRendez-vous de 12 h à 19 h devant l’école de Musique de Rouen.\nVENEZ NOMBREUX !",
+      "textHtml": "<div class=\"text-center space-y-4\"><p class=\"font-bold\">À L’OCCASION DE NOËL, L’ASSOCIATION TOUS SOLIDAIRES ORGANISE UN GRAND MARCHÉ LE 23 DÉCEMBRE.</p><p class=\"font-normal\">Vous y trouverez des idées cadeaux&nbsp;: biscuits, chocolat, jouets et plein d’autres articles.</p><p class=\"font-normal\">Rendez-vous de 12 h à 19 h devant l’école de Musique de Rouen.</p><p class=\"font-bold\">VENEZ NOMBREUX&nbsp;!</p></div>",
+      "images": [],
+      "question": "Qu’est-ce que cette association propose ?",
+      "options": {
+        "A": "D’aider à réaliser une fête.",
+        "B": "D’assister à un concert.",
+        "C": "De participer à un goûter.",
+        "D": "De venir faire des achats."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : L'annonce est une invitation publique (\"VENEZ NOMBREUX\") à un \"marché\" où l'on trouvera des \"idées cadeaux\" et des \"articles\". Le but explicite pour les visiteurs est de venir pour faire des achats (de cadeaux de Noël en l'occurrence). L'association organise l'événement, mais elle n'appelle pas à aider à l'organiser (A), ni à assister à un concert (B) ou un goûter (C).",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22557,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/21e426a62799fec955c21dbc475e0f81e4ee871dc49248809622d8c3d36e4170.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Le profil du colocataire a évolué. En France, les actifs sont désormais plus nombreux que les étudiants à opter pour ce type d’habitat, selon une récente étude du site Appartager.com, premier site de colocation dans le monde. Leur part atteint 46 %, dépassant celle des étudiants (40 %). Les raisons d’un tel succès ? « Pour beaucoup de salariés, la colocation est devenue un véritable mode de vie, qui séduit de plus en plus, tout en restant une alternative moins onéreuse que de vivre dans un logement seul et d’en payer le loyer, surtout en temps de crise », précise l’étude.\nD’après bfmbusiness.bfmtv.com",
+      "textHtml": "<div class=\"space-y-4\"><div class=\"border-t-2 border-b-2 border-black py-6\"><p class=\"text-left\" style=\"text-align: justify;\">Le profil du colocataire a évolué. En France, les actifs sont désormais plus nombreux que les étudiants à opter pour ce type d’habitat, selon une récente étude du site <span style=\"color:#0ea5e9;text-decoration:underline\">Appartager.com</span>, premier site de colocation dans le monde. Leur part atteint 46&nbsp;%, dépassant celle des étudiants (40&nbsp;%). Les raisons d’un tel succès&nbsp;? «&nbsp;Pour beaucoup de salariés, la colocation est devenue un véritable mode de vie, qui séduit de plus en plus, tout en restant une alternative moins onéreuse que de vivre dans un logement seul et d’en payer le loyer, surtout en temps de crise&nbsp;», précise l’étude.</p></div><p class=\"text-right font-semibold\">D’après <span style=\"color:#0ea5e9;text-decoration:underline\">bfmbusiness.bfmtv.com</span></p></div>",
+      "images": [],
+      "question": "Qu’explique cet article ?",
+      "options": {
+        "A": "Les étudiants préfèrent habiter seuls.",
+        "B": "Les loyers ont augmenté avec la crise.",
+        "C": "Les salariés sont attirés par la colocation.",
+        "D": "Les sites d’habitat partagé se multiplient."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : L'article présente une évolution statistique : autrefois réservée aux étudiants, la colocation est désormais adoptée par une autre catégorie socio-professionnelle. Le chiffre de 46% (supérieur à celui des étudiants) prouve que les salariés sont de plus en plus nombreux et donc attirés par ce mode de vie . Le texte va à l'encontre des autres options : il dit que les salariés ne préfèrent pas habiter seuls (A), et si la crise est évoquée, elle n'est pas le sujet central (B). La multiplication des sites (D) est une conséquence, pas l'explication principale du texte.",
+      "justificationQuotes": [
+        "En France, les actifs sont désormais plus nombreux que les étudiants à opter pour ce type d’habitat, selon une récente étude du site Appartager.com, premier site de colocation dans le monde.",
+        "« Pour beaucoup de salariés, la colocation est devenue un véritable mode de vie, qui séduit de plus en plus, tout en restant une alternative moins onéreuse que de vivre dans un logement seul et d’en payer le loyer, surtout en temps de crise », précise l’étude."
+      ],
+      "source": {
+        "questionId": 22558,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/81c954a77d286af57a2814e706fb4d6bd31585fcf7dd48045ae149dc3880c874.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Cher Monsieur Argon,\nNous vous rappelons que la réunion des parents d’élèves se tiendra vendredi prochain. Elle sera suivie d’entretiens individuels entre parents et professeurs, qui permettront de faire le point sur la progression de votre enfant. La rencontre avec les professeurs est obligatoire avant les vacances d’hiver.\nNous vous remercions de nous confirmer votre présence en remplissant le formulaire ci-joint.\nS’il ne vous est pas possible de vous déplacer ce vendredi, merci d’y préciser vos disponibilités afin de fixer un autre rendez-vous.\nCordialement,\nL’équipe pédagogique",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p class=\"font-bold\">Cher Monsieur Argon,</p><p style=\"text-align: justify;\">Nous vous rappelons que la réunion des parents d’élèves se tiendra vendredi prochain. Elle sera suivie d’entretiens individuels entre parents et professeurs, qui permettront de faire le point sur la progression de votre enfant. La rencontre avec les professeurs est obligatoire avant les vacances d’hiver.</p><p style=\"text-align: justify;\">Nous vous remercions de nous confirmer votre présence en remplissant le formulaire ci-joint.</p><p style=\"text-align: justify;\">S’il ne vous est pas possible de vous déplacer ce vendredi, merci d’y préciser vos disponibilités afin de fixer un autre rendez-vous.</p><p class=\"font-bold\">Cordialement,</p><p class=\"font-bold text-right\">L’équipe pédagogique</p></div>",
+      "images": [],
+      "question": "Pourquoi l’équipe pédagogique envoie-t-elle ce courrier à Monsieur Argon ?",
+      "options": {
+        "A": "Pour lui annoncer un changement d’emploi du temps.",
+        "B": "Pour lui confirmer l’expédition d’un courrier.",
+        "C": "Pour lui rappeler l’importance d’une entrevue.",
+        "D": "Pour lui signaler les absences répétées de son enfant."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : Le courrier a un double objectif : Rappeler la tenue de la réunion et des entretiens. Souligner le caractère obligatoire de ces entretiens (\"est obligatoire\"). Il ne s'agit pas d'annoncer un changement (A), de confirmer l'envoi d'un document (B) ou de signaler des absences (D). Le but premier est de s'assurer de la présence du parent en lui rappelant l'importance de cette entrevue obligatoire pour faire le point sur la progression de son enfant.",
+      "justificationQuotes": [
+        "La rencontre avec les professeurs est obligatoire avant les vacances d’hiver."
+      ],
+      "source": {
+        "questionId": 22559,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3ea282ca85d2ec3dd81f531704b2c3c92d8168aa8d29efaf8b7acbbd7ff61294.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence rompt avec l'image de cité endormie que donne son labyrinthe de ruelles colorées. L'activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l'énergie créative de sa population cosmopolite. En plus d'un patrimoine important, la ville accueille l'élite de la danse contemporaine, 70 000 étudiants fréquentent les trois universités de la ville et des centaines d'entreprises occupent le pôle d'activité. Ce dynamisme n'a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.",
+      "textHtml": "<div class=\"text-left font-semibold leading-relaxed\"><p style=\"text-align: justify;\">Avec une histoire de plus de deux millénaires et une économie prospère, Aix-en-Provence rompt avec l'image de cité endormie que donne son labyrinthe de ruelles colorées. L'activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l'énergie créative de sa population cosmopolite. En plus d'un patrimoine important, la ville accueille l'élite de la danse contemporaine, 70 000 étudiants fréquentent les trois universités de la ville et des centaines d'entreprises occupent le pôle d'activité. Ce dynamisme n'a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix.</p></div>",
+      "images": [],
+      "question": "Selon ce texte, quelle est la particularité d’Aix-en-Provence ?",
+      "options": {
+        "A": "Elle abrite une vie animée.",
+        "B": "Elle perpétue des traditions.",
+        "C": "Elle se préserve du tourisme.",
+        "D": "Elle tente d'imiter sa voisine."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : Le texte cherche à casser l'image de \"cité [endormie]\" pour lui substituer celle d'une ville vivante et dynamique. Les mots-clés \"rythme\", \"énergie créative\", \"dynamisme\" et la présence massive d'étudiants et d'entreprises décrivent une ville qui abrite une vie animée , tant culturelle qu'économique et étudiante. Il n'est pas question de préserver du tourisme (C) ou d'imiter Marseille (D).",
+      "justificationQuotes": [
+        "L'activité des commerçants, galeristes, aubergistes et autres passants offre un rythme singulier aux journées provençales, démontrant l'énergie créative de sa population cosmopolite.",
+        "Ce dynamisme n'a rien à envier à Marseille, située à quelques kilomètres, et promet des heures heureuses à Aix."
+      ],
+      "source": {
+        "questionId": 22560,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/916fb9ecf1e43c80ff1dd5afc6c59170e6e73f8254bbef46307f85af38e21ed0.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.\nPourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés.",
+      "textHtml": "<div class=\"space-y-6 font-bold text-left\"><p style=\"text-align: justify;\">Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter, comme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.</p><p style=\"text-align: justify;\">Pourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour. Et l’industrie cinématographique hésite à investir dans du «&nbsp;neuf&nbsp;», alors elle se tourne vers les valeurs sûres des succès passés.</p></div>",
+      "images": [],
+      "question": "Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?",
+      "options": {
+        "A": "Les producteurs évitent de prendre des risques.",
+        "B": "Les réalisateurs sont à la recherche d'idées neuves.",
+        "C": "Les scénaristes font preuve d'une imagination limitée.",
+        "D": "Les spectateurs privilégient les créations classiques."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : Le constat du journaliste est que l'industrie privilégie les reprises, les suites et les adaptations (les \"valeurs sûres\") au détriment des concepts originaux. Ce comportement est motivé par une logique économique de réduction du risque : il est plus sûr de financer un projet dont le public est déjà acquis. Le texte ne dit pas que les réalisateurs cherchent des idées neuves (B, c'est le contraire) ni que les scénaristes manquent d'imagination (C, le problème est le choix des financeurs). Il pointe du doigt la frilosité des décideurs financiers (les producteurs ) qui évitent de prendre des risques .",
+      "justificationQuotes": [
+        "Et l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés."
+      ],
+      "source": {
+        "questionId": 22561,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bda4f3423e1a7bde011c5eb6264eff1821510d7d69b4bddb3a914ad6f42cbfb0.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue. Mais la polémique demeure sur sa nécessité.\n« Quand il y aura un but dans un stade, les gens devront attendre », s’inquiète un ancien défenseur de première ligue.\nPour lui, « on oublie l'essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts ».\nGénéralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or « actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant ».\nD’après : capital.fr",
+      "textHtml": "<div class=\"flex justify-center mb-6\"><img src=\"https://6a3byigp8gunl01c.public.blob.vercel-storage.com/images/arbitre-q19-serie30-nobg-cOisP1XE2tYWlpTToVRNjtnvcyDxXF.png\" alt=\"arbitre\" style=\"width: 140px; height: auto;\"></div><div class=\"space-y-4 text-left font-normal\"><p style=\"text-align: justify;\">La Ligue de Football Professionnel vient d’annoncer que l’assistance vidéo sera prochainement introduite en première ligue. Mais la polémique demeure sur sa nécessité.</p><p style=\"text-align: justify;\">«&nbsp;Quand il y aura un but dans un stade, les gens devront attendre&nbsp;», s’inquiète un ancien défenseur de première ligue.</p><p style=\"text-align: justify;\">Pour lui, «&nbsp;on oublie l'essence même du football, qui est la joie, la folie. On ne va même plus profiter des buts&nbsp;».</p><p style=\"text-align: justify;\">Généralement, un arrêt de jeu ne doit pas dépasser 30 secondes, or «&nbsp;actuellement on est souvent à 50 secondes parce que le système n’est pas encore tout à fait performant&nbsp;».</p><p class=\"text-right font-semibold mt-6\">D’après&nbsp;: <span style=\"color:#0ea5e9;text-decoration:underline\">capital.fr</span></p></div>",
+      "images": [],
+      "question": "Quelle est la conséquence de l’assistance vidéo pour le football ?",
+      "options": {
+        "A": "Un manque d’intérêt du grand public.",
+        "B": "Un risque de déconcentration des joueurs.",
+        "C": "Une moindre crédibilité des arbitres.",
+        "D": "Une perte de spontanéité des matchs."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : L'argument central des détracteurs du VAR, tel que présenté dans le texte, est que cette technologie, en introduisant des arrêts longs et des vérifications, tue la spontanéité du jeu. L'émotion immédiate d'un but est retardée et potentiellement annulée, ce qui change la nature même du spectacle. La critique ne porte pas sur l'intérêt du public (A), la concentration des joueurs (B) ou la crédibilité des arbitres (C), mais bien sur l'altération de la fluidité et de l'émotion spontanée du sport.",
+      "justificationQuotes": [
+        "« Quand il y aura un but dans un stade, les gens devront attendre », s’inquiète un ancien défenseur de première ligue.",
+        "Pour lui, « on oublie l'essence même du football, qui est la joie, la folie."
+      ],
+      "source": {
+        "questionId": 22562,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/83f8ec82dc12f1ac3c4751448bf1e161327960218e763bc131cae0479f397f54.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "L’anglais est arrivé, au vingtième siècle, à la première place du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.\nPourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.",
+      "textHtml": "<div class=\"space-y-6 font-semibold text-left\"><p style=\"text-align: justify;\">L’anglais est arrivé, au vingtième siècle, à la première place du palmarès des langues internationales. Près de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.</p><p style=\"text-align: justify;\">Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir. Les raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.</p></div>",
+      "images": [],
+      "question": "Que dit-on de la langue anglaise dans cet article ?",
+      "options": {
+        "A": "Elle doit devenir la langue de l’administration publique.",
+        "B": "Elle peut perdre son statut de langue dominante.",
+        "C": "Elle restera la langue privilégiée dans le commerce.",
+        "D": "Elle va provoquer la disparition de langues minoritaires."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le texte adopte une perspective nuancée. Il reconnaît la position dominante actuelle de l'anglais, mais introduit l'idée de \"limites\" à cette domination. Il évoque explicitement la \"progression d'autres langues\" due à l'émergence de nouvelles puissances économiques. Cela laisse entendre que la position hégémonique de l'anglais n'est pas éternelle et qu' elle pourrait, à l'avenir, perdre de son statut absolument dominant au profit d'un paysage linguistique plus multipolaire.",
+      "justificationQuotes": [
+        "Pourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir."
+      ],
+      "source": {
+        "questionId": 22563,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1b641bfcb659d2faa2b1c97b073d0c5cfad061f0b934402133eab9853ef65f87.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est « le retour à la terre ». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
+      "textHtml": "<div><p class=\"text-center font-bold mb-6\">LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.</p><div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Cette dénomination date des années 70&nbsp;: c’est «&nbsp;le retour à la terre&nbsp;». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.</p></div></div>",
+      "images": [],
+      "question": "Que veulent les néo-ruraux ?",
+      "options": {
+        "A": "Accéder à la propriété privée",
+        "B": "Avoir un mode de vie économique",
+        "C": "Participer à la vie associative",
+        "D": "Tenter une nouvelle aventure"
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Le texte définit la néo-ruralité non pas principalement par une motivation économique, mais comme un choix de vie, une \"réponse\" à un désir de changement. Les expressions comme \"mode de vie\" et l'idée de quitter la ville pour la campagne évoquent un projet de vie, une nouvelle aventure personnelle et familiale. Si l'aspect économique peut en faire partie, il n'est pas mis en avant comme la raison principale, contrairement à l'envie de changer d'existence.",
+      "justificationQuotes": [
+        "Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration."
+      ],
+      "source": {
+        "questionId": 22564,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/695f3906d9e8b6f20cea81ab606c2c38bbcd919c7ec23bfa3c9202eaf912ab6a.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal.\nAujourd’hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes.\nOn veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l’appétit.\nIl s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal. En fait, on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange.",
+      "textHtml": "<div class=\"font-semibold text-left space-y-8 leading-relaxed\"><p style=\"text-align: justify;\">Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal.</p><p style=\"text-align: justify;\">Aujourd’hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes.</p><p style=\"text-align: justify;\">On veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l’appétit.</p><p style=\"text-align: justify;\">Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal. En fait, on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange.</p></div>",
+      "images": [],
+      "question": "Quel est le paradoxe évoqué à propos des consommateurs ?",
+      "options": {
+        "A": "Acheter les meilleurs produits et dépenser le moins possible.",
+        "B": "Avoir la garantie de la qualité du produit.",
+        "C": "Être amateur de viande et militer pour le bien-être animal.",
+        "D": "Privilégier les aliments bio et avoir du mal à s’en procurer."
+      },
+      "correct": "B",
+      "explanation": "Pourquoi ?\r\nLe paradoxe est exprimé clairement dans la dernière phrase du texte :\r\n\r\n« On ne veut pas savoir ce que l'on mange, bien qu'en même temps, on veuille être sûr de ce que l'on mange. »\r\n\r\nC'est là le paradoxe : le consommateur veut ignorer l'origine de ce qu'il mange (ne pas penser à l'animal), mais veut quand même en garantir la qualité et la sécurité. Ces deux exigences sont contradictoires.",
+      "justificationQuotes": [
+        "En fait, on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange."
+      ],
+      "source": {
+        "questionId": 22565,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/065693bee6c72030de87cb8e6b9d8d9acfe9d9cb87c3a9eed7634d2366391b9e.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Le « Moustique urbain », c’est son nom, qui hibernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.\nLà où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter.\nCe qui donne des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.\nIl ne nous reste plus qu’à courir acheter du répulsif !",
+      "textHtml": "<div class=\"space-y-6 text-left leading-relaxed\"><p style=\"text-align: justify;\">Le «&nbsp;<span class=\"font-bold\">Moustique urbain</span>&nbsp;», c’est son nom, qui hibernait depuis octobre, s’est réveillé plus tôt. Et une fois d’attaque, les mâles sont immédiatement allés féconder les femelles, qui se sont mises à pondre frénétiquement.</p><p style=\"text-align: justify;\">Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter.</p><p style=\"text-align: justify;\">Ce qui donne des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains.</p><p class=\"font-bold\" style=\"text-align: justify;\">Il ne nous reste plus qu’à courir acheter du répulsif&nbsp;!</p></div>",
+      "images": [],
+      "question": "Pourquoi les moustiques sont-ils plus gros que d’habitude ?",
+      "options": {
+        "A": "Parce qu’il y a eu des pluies importantes.",
+        "B": "Parce que les femelles ont moins pondu.",
+        "C": "Parce que les larves ont beaucoup mangé.",
+        "D": "Parce qu’ils ont hiberné plus longtemps."
+      },
+      "correct": "C",
+      "explanation": "Justification courte : Le texte dit clairement que les larves se nourrissent fortement grâce aux matières organiques dans les eaux stagnantes, et que plus il fait chaud, plus elles profitent . Elles mangent donc beaucoup, ce qui donne des moustiques taille XXL .",
+      "justificationQuotes": [
+        "Là où l’on ne rit plus, c’est quand on sait que les larves se nourrissent de matières organiques contenues dans les eaux stagnantes usées qui leur servent de nurseries et que, plus il fait chaud, plus il y a de quoi profiter.",
+        "Ce qui donne des moustiques de taille XXL qui, sans que les scientifiques sachent pourquoi, délaissent les oiseaux pour s’attaquer de préférence aux humains."
+      ],
+      "source": {
+        "questionId": 22566,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/ce80b3bb9b231336314d76b91f30f02925c0fb6e88ceba166f1a44f236fedec4.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "Les économistes ne sont pas tous d’accord sur les effets du vieillissement de la population sur la consommation. Certains annoncent une chute possible, dans les années à venir, de la consommation des baby-boomers (la génération de ceux qui sont nés dans les années 50 et 60).\nCette réflexion s’appuie sur le fait que les baby-boomers n’ont pas assez épargné pour leur retraite. Par ailleurs, des baisses significatives des pensions de retraite sont probables d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.\nS’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation pour se constituer une épargne pour leurs vieux jours.",
+      "textHtml": "<div class=\"space-y-6 font-semibold text-left leading-relaxed\"><p style=\"text-align: justify;\">Les économistes ne sont pas tous d’accord sur les effets du vieillissement de la population sur la consommation. Certains annoncent une chute possible, dans les années à venir, de la consommation des baby-boomers (la génération de ceux qui sont nés dans les années 50 et 60).</p><p style=\"text-align: justify;\">Cette réflexion s’appuie sur le fait que les baby-boomers n’ont pas assez épargné pour leur retraite. Par ailleurs, des baisses significatives des pensions de retraite sont probables d’ici quelques années puisque les pays industrialisés sont en train de réformer leurs systèmes de retraite.</p><p style=\"text-align: justify;\">S’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation pour se constituer une épargne pour leurs vieux jours.</p></div>",
+      "images": [],
+      "question": "Qu’explique l’auteur sur les baby-boomers ?",
+      "options": {
+        "A": "Ils font preuve de solidarité économique avec les autres générations.",
+        "B": "Ils sont à l’origine d’une part significative de l’épargne des banques.",
+        "C": "La réforme des retraites influencera leurs comportements.",
+        "D": "Leur pouvoir d’achat est garanti dans les pays industrialisés."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : L'auteur avance une hypothèse sur le comportement futur des baby-boomers. Le facteur clé qui pourrait les amener à réduire leur consommation (et à épargner) est la prise de conscience des conséquences des réformes des retraites sur leur niveau de vie futur. Le texte établit un lien de cause à effet direct : la réforme (cause) va influencer leur comportement économique (effet). C'est le cœur de l'argumentation.",
+      "justificationQuotes": [
+        "S’ils prennent conscience de l’ampleur des effets de ces réformes sur leur futur niveau de vie, les baby-boomers pourraient limiter leur consommation pour se constituer une épargne pour leurs vieux jours."
+      ],
+      "source": {
+        "questionId": 22567,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2b1fe312fea8c605b182c2ecae61f131ffebab98bd490048243c70aa006e359f.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne.\nIls en sont ressortis dimanche, épuisés, mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.",
+      "textHtml": "<div class=\"font-semibold text-left leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\"><span style=\"font-weight: normal;\">Avec la technologie actuelle, il faut six à neuf mois pour un vol de la Terre à Mars. Pour connaître les effets de l’isolement spatial de longue durée, six volontaires ont joué les astronautes dans un dôme de 90 m<sup>2</sup> installé sur un volcan à Hawaï et qui faisait office de base martienne.</span></p>\n  <p style=\"text-align: justify;\"><span style=\"font-weight: normal;\">Ils en sont ressortis dimanche, épuisés, mais heureux de respirer l’air frais et de converser avec d’autres humains. Pendant un an, ils sont restés ensemble en milieu fermé (avec quelques rares sorties en combinaison spatiale), ont mangé une nourriture déshydratée et effectué des expériences pour améliorer les systèmes autonomes.</span></p>\n</div>",
+      "images": [],
+      "question": "À quoi ont participé ces six personnes ?",
+      "options": {
+        "A": "À un vol interstellaire vers une planète lointaine.",
+        "B": "À une expérience d’autosuffisance alimentaire.",
+        "C": "À une exploration de cratères de volcans.",
+        "D": "À une simulation de mission spatiale."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Tous les éléments du texte convergent vers une simulation : Objectif : Étudier les effets d'un long voyage vers Mars (isolement, confinement). Méthode : Faire \"jouer\" à des volontaires le rôle d'astronautes. Lieu : Un habitat conçu pour simuler une base spatiale, bien que situé sur Terre (Hawaii). L'expérience n'était pas un vrai vol (A), ni principalement une étude d'autosuffisance alimentaire (B) ou une simple exploration volcanique (C). C'était une simulation de mission spatiale dans des conditions aussi réalistes que possible.",
+      "justificationQuotes": [
+        "Pour connaître les effets de l’isolement spatial de longue durée, six volontaires ont joué les astronautes dans un dôme de 90 m2 installé sur un volcan à Hawaï et qui faisait office de base martienne."
+      ],
+      "source": {
+        "questionId": 22568,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b2dacb044d97671e3f9594d2e60fd4a12b953c31d12d414ef81b173cc30367ff.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans l’ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages.\n« En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.\nSeul inconvénient, le résultat est nettement moins esthétique.\n« Au début, c’était mal compris car les gens pensaient que c’était sale, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».",
+      "textHtml": "<div class=\"space-y-6 text-left\"><p style=\"text-align: justify;\"><span class=\"font-bold\">Dans l’ensemble des espaces verts de la ville de Toulouse,</span> les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages.</p><p style=\"text-align: justify;\">«&nbsp;En coupant l’herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu’une fois par an, c’est bon pour l’écosystème et ça permet l’intégration de nouvelles espèces&nbsp;», explique la conseillère municipale en charge des espaces verts.</p><p style=\"text-align: justify;\">Seul inconvénient, le résultat est nettement moins esthétique.</p><p style=\"text-align: justify;\"><span class=\"font-bold\">«&nbsp;Au début, c’était mal compris car les gens pensaient que c’était sale, reconnaît l’élue. Mais aujourd’hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers&nbsp;».</span></p></div>",
+      "images": [],
+      "question": "Pourquoi les gens écrivaient-ils à la conseillère municipale à propos des espaces verts ?",
+      "options": {
+        "A": "Pour demander une diminution des frais.",
+        "B": "Pour dénoncer le manque d'entretien.",
+        "C": "Pour exiger plus de variété de plantes.",
+        "D": "Pour réclamer l'ouverture d'autres parcs."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le texte explique explicitement la réaction initiale des habitants. En voyant l'herbe haute et les prairies sauvages, ils ont mal interprété cette démarche écologique (réduction des tontes pour favoriser la biodiversité) comme étant un manque d'entretien de la part des services municipaux. C'est pour cette raison qu'ils écrivaient à la mairie : pour se plaindre de ce qu'ils percevaient comme de la négligence.",
+      "justificationQuotes": [
+        "« Au début, c’était mal compris car les gens pensaient que c’était sale, reconnaît l’élue."
+      ],
+      "source": {
+        "questionId": 22569,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2f4b993b672ce71389ce11a3818f866b64486f3619452a8533cb5c3f31f36a7b.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "C’est vrai qu’une forme d’intensité a marqué ma filmographie. Je suis assez épuisée par le fait de jouer des drames. Cela traverse le corps, le champ émotionnel, ça abîme. C’est pour ça que j’essaie de ne pas faire plus d’un ou deux films par an. Cette intensité est projetée sur moi, mais moi, j’aime aussi l’oisiveté, parfois la futilité et, avant tout, que ce soit vivant. J’aime ce qui est fou. Il y a une idée trop sage de ce que doit être une actrice qui circule et qui rend les actrices moins libres dans leur jeu que les acteurs.",
+      "textHtml": "<div class=\"text-left font-semibold leading-relaxed\"><p style=\"text-align: justify;\">C’est vrai qu’une forme d’intensité a marqué ma filmographie. Je suis assez épuisée par le fait de jouer des drames. Cela traverse le corps, le champ émotionnel, ça abîme. C’est pour ça que j’essaie de ne pas faire plus d’un ou deux films par an. Cette intensité est projetée sur moi, mais moi, j’aime aussi l’oisiveté, parfois la futilité et, avant tout, que ce soit vivant. J’aime ce qui est fou. Il y a une idée trop sage de ce que doit être une actrice qui circule et qui rend les actrices moins libres dans leur jeu que les acteurs.</p></div>",
+      "images": [],
+      "question": "Qu’est-ce qui est difficile pour cette comédienne ?",
+      "options": {
+        "A": "Choisir les bons scénarios.",
+        "B": "Interpréter certains rôles.",
+        "C": "Obéir aux directives du réalisateur.",
+        "D": "Respecter les textes au mot près."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : L'acteur ou l'actrice (le \"cet acteur\" de la question) parle de la difficulté psychologique et émotionnelle liée au métier de comédien . Plus précisément, il/elle évoque l'épuisement qui découle de l'interprétation de rôles dramatiques et intenses (\"jouer des drames\"). La difficulté n'est pas dans le choix des scénarios (A) ou l'obéissance au réalisateur (C), mais dans le coût émotionnel personnel de l'interprétation de certains rôles exigeants.",
+      "justificationQuotes": [
+        "Je suis assez épuisée par le fait de jouer des drames.",
+        "Cela traverse le corps, le champ émotionnel, ça abîme."
+      ],
+      "source": {
+        "questionId": 22570,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6d11c8593a9fd85462799e34af41d6c6e5ab0d70ce55be560580593478079405.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Initié dans les années 1960, la bataille contre les mauvaises herbes n’a jamais cessé. Depuis, les sols, en plus d’être labourés à outrance, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines…\nClaude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.",
+      "textHtml": "<div class=\"space-y-6 font-bold text-left\"><p style=\"text-align: justify;\">Initié dans les années 1960, la bataille contre les mauvaises herbes n’a jamais cessé. Depuis, les sols, en plus d’être labourés à outrance, sont aspergés de pesticides qui se propagent sur les terres et dans les eaux voisines…</p><p style=\"text-align: justify;\">Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre. Présente sur la couche supérieure de la terre, elle est composée de microbes, d’insectes et de champignons et elle fournit des nutriments qui sont essentiels pour les sols.</p></div>",
+      "images": [],
+      "question": "Quel est l’objectif de Claude Bourguignon ?",
+      "options": {
+        "A": "Démontrer les dégâts des méthodes de culture intensive.",
+        "B": "Prouver l'efficacité des insectes contre les parasites.",
+        "C": "Recommander des procédés de gestion durable de l'eau.",
+        "D": "Vulgariser des techniques de rendement des terres."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : L'objectif de Claude Bourguignon est clairement militant et pédagogique. Son action consiste à \"convaincre\" les agriculteurs d'un fait précis : les pratiques agricoles intensives (labour profond, pesticides) sont néfastes car elles détruisent la vie biologique des sols, essentielle à leur fertilité. Son but n'est pas de promouvoir des techniques de rendement (D, c'est le contraire) ni de gérer l'eau (C), mais bien de démontrer les dégâts de l'agriculture intensive pour inciter à un changement de pratiques.",
+      "justificationQuotes": [
+        "Claude Bourguignon, ingénieur agricole, milite depuis plus de vingt ans pour tenter de convaincre les agriculteurs que le labourage intensif et les pesticides causent la perte de la matière organique terrestre."
+      ],
+      "source": {
+        "questionId": 22571,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3aac833f38b0def28461b946ed247252089e9a961b5bc9c5a5947c734e6d91d5.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Les gens empilaient les objets dans les chariots de métal, avec frénésie.\nIls avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient.\nComment l’auraient-ils su ? Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies.\nLa nourriture n’était plus que des formes, et des couleurs rouge, blanche, verte, orange, les yeux avaient faim de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.",
+      "textHtml": "<div class=\"space-y-6 font-semibold text-left leading-relaxed\"><p style=\"text-align: justify;\">Les gens empilaient les objets dans les chariots de métal, avec frénésie.</p><p style=\"text-align: justify;\">Ils avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente. Les femmes tendaient les mains vers les étals. On aurait dit que les gens ne savaient plus ce qu’ils faisaient.</p><p style=\"text-align: justify;\">Comment l’auraient-ils su&nbsp;? Ce n’étaient pas eux qui saisissaient la marchandise. C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies.</p><p style=\"text-align: justify;\">La nourriture n’était plus que des formes, et des couleurs rouge, blanche, verte, orange, les yeux avaient faim de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.</p></div>",
+      "images": [],
+      "question": "Dans cet extrait, qu’apprend-on sur les acheteurs ?",
+      "options": {
+        "A": "Ils donnent l’impression de vénérer les produits.",
+        "B": "Ils ont l’air éblouis par le gigantisme des magasins.",
+        "C": "Ils paraissent manipulés par une force supérieure",
+        "D": "Ils semblent perdus dans le labyrinthe des rayons"
+      },
+      "correct": "C",
+      "explanation": "Le passage dit clairement : “On aurait dit que les gens ne savaient plus ce qu’ils faisaient .” “La marchandise se collait d’elle-même à leurs mains.” “Elle entrait directement dans les caddies.” Cette description montre que les acheteurs agissent sans contrôle , comme guidés par une force extérieure . Ça correspond exactement à C : Ils paraissent manipulés par une force supérieure.",
+      "justificationQuotes": [
+        "Ce n’étaient pas eux qui saisissaient la marchandise.",
+        "C’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies."
+      ],
+      "source": {
+        "questionId": 22572,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/01fbb5866667bb9d8685a28b032bc3183e205ea4dd175972516e2254fa5e588f.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.\nDes spécialistes ont voulu le vérifier par une petite expérience : ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari.\nQue les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.",
+      "textHtml": "<div class=\"space-y-6 text-left leading-relaxed\"><p class=\"font-bold\" style=\"text-align: justify;\">Depuis plus de deux siècles, les violons fabriqués par le célèbre artisan Antonio Stradivari sont réputés pour la supériorité de leur sonorité.</p><p class=\"font-normal\" style=\"text-align: justify;\">Des spécialistes ont voulu le vérifier par une petite expérience&nbsp;: ils ont demandé à des participants de fermer les yeux et d’écouter des musiciens jouer sur des violons, trois étaient modernes et trois avaient été fabriqués par Stradivari.</p><p class=\"font-normal\" style=\"text-align: justify;\">Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers.</p></div>",
+      "images": [],
+      "question": "À quelle conclusion aboutit cette expérience ?",
+      "options": {
+        "A": "Ce sont les violons récents qui sont les plus estimés.",
+        "B": "Il est difficile de maîtriser les violons anciens.",
+        "C": "La qualité des violons évolue avec le temps.",
+        "D": "Voir le violon modifie l’appréciation de l’auditeur."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : L'expérience est conçue pour éliminer le préjugé visuel (la marque, l'ancienneté). Le résultat est sans appel : en aveugle, la préférence des participants (experts ou non) va aux violons modernes. La conclusion qui en découle est que, objectivement (en termes de sonorité perçue), les violons récents sont préférés , et donc peut-être plus estimables, contrairement au mythe entourant les Stradivarius. Le texte ne parle pas de la difficulté de jouer des anciens (B) ni de l'évolution de la qualité (C).",
+      "justificationQuotes": [
+        "Que les participants aient ou non une expérience dans le domaine musical, tous ont préféré la sonorité des premiers."
+      ],
+      "source": {
+        "questionId": 22573,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/597d824e369a2e377a3c19bb94ee725d4a59c1e42b77c259dbc30dbd5bd08108.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Milléniaux (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.\nL’heure n’est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcentrer les managers… Un Millénial accepte qu’on lui explique le sens du travail, mais pas la manière de le faire. Face à ces collaborateurs qui font rimer le bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\"><p style=\"text-align: justify;\">Là où leurs prédécesseurs rêvaient d’un contrat à durée indéterminée, les Milléniaux (génération née entre 1980 et 2000) sont en quête d’expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l’obsolescence de leurs compétences et de leur diplôme, d’où leur sentiment de n’avoir rien à perdre.</p><p style=\"text-align: justify;\">L’heure n’est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcentrer les managers… Un Millénial accepte qu’on lui explique le sens du travail, mais pas la manière de le faire. Face à ces collaborateurs qui font rimer le bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.</p></div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les Milléniaux dans le monde du travail ?",
+      "options": {
+        "A": "Ils bouleversent les rapports d’autorité.",
+        "B": "Ils évitent les postes à responsabilité.",
+        "C": "Ils sont moins motivés que leurs ainés",
+        "D": "Ils tiennent à la stabilité de l’emploi."
+      },
+      "correct": "A",
+      "explanation": "Explication détaillée : Le texte décrit une nouvelle génération qui remet en cause le modèle hiérarchique traditionnel (\"le syndrome de la hiérarchie pyramidale\"). Les Milléniaux acceptent les objectifs (\"quoi faire\") mais revendiquent de l'autonomie sur les méthodes (\"pas la manière\"). Ils valorisent la confiance et la flexibilité plutôt qu'un rapport d'autorité vertical. Ils bouleversent donc les rapports d'autorité classiques en entreprise. Ils ne cherchent pas à éviter les responsabilités (B) et sont décrits comme motivés (C).",
+      "justificationQuotes": [
+        "L’heure n’est plus à la relation de subordination, mais à la coopération.",
+        "Un Millénial accepte qu’on lui explique le sens du travail, mais pas la manière de le faire.",
+        "Face à ces collaborateurs qui font rimer le bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale."
+      ],
+      "source": {
+        "questionId": 22574,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e90e911277be5b44e15b42bf44e463fe929c25580e23fff61450b343fdae45f3.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Depuis un an, l'association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d'une pièce inédite. Pour cela, l'association a convié une auteure professionnelle à venir en résidence pour l'écrire. Elle a recueilli le témoignage d'une trentaine d'habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L'enjeu pour cette association est que les spectateurs s'approprient la pièce : quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.",
+      "textHtml": "<div class=\"text-left leading-relaxed\"><p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">D</span>epuis un an, l'association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d'une pièce inédite. Pour cela, l'association a convié une auteure professionnelle à venir en résidence pour l'écrire. Elle a recueilli le témoignage d'une trentaine d'habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première. L'enjeu pour cette association est que les spectateurs s'approprient la pièce&nbsp;: quand il y a un phénomène d'identification, la parole se libère lors de la rencontre qui suit la représentation. Ce phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.</p></div>",
+      "images": [],
+      "question": "Quel objectif poursuit cette association avec ce projet ?",
+      "options": {
+        "A": "Encourager le dialogue avec le public.",
+        "B": "Former des acteurs en banlieue.",
+        "C": "Réaliser une œuvre à plusieurs mains.",
+        "D": "Sensibiliser à l’égalité des sexes."
+      },
+      "correct": "A",
+      "explanation": "Justification courte : Le texte insiste sur la rencontre , l’échange , l’identification , et le fait que « la parole se libère » après la représentation. → Objectif principal : créer du dialogue entre spectateurs et comédiens .",
+      "justificationQuotes": [],
+      "source": {
+        "questionId": 22575,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5bd882d656046d3bc518e0a34ec0c3389f44cd7134c064f6895410d78770478f.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "C’est un étonnant phénomène, appelé couronne de timidité : le feuillage de certains arbres n’entre jamais en contact avec celui des autres, créant entre les feuilles des chemins de lumière. Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, comme si les arbres laissaient volontairement une barrière polie d’une trentaine de centimètres pour éviter d’entrer en contact. Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettrait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. Une même espèce d’arbres s’entendrait donc pour créer un environnement propice à la survie du groupe dans son ensemble.",
+      "textHtml": "<p class=\"text-left font-normal leading-relaxed space-y-0\" style=\"text-align: justify;\">C’est un étonnant phénomène, appelé couronne de timidité : le feuillage de certains arbres n’entre jamais en contact avec celui des autres, créant entre les feuilles des chemins de lumière. Dans certaines forêts, en observant les cimes des arbres, un labyrinthe de lumière se dessine entre les feuillages, comme si les arbres laissaient volontairement une barrière polie d’une trentaine de centimètres pour éviter d’entrer en contact. Cet espace laisserait filtrer la lumière, essentielle à la photosynthèse et à la survie des sous-bois, et permettrait également d’éviter des contagions, qu’il s’agisse de maladies ou d’insectes non volants. Une même espèce d’arbres s’entendrait donc pour créer un environnement propice à la survie du groupe dans son ensemble.</p>",
+      "images": [],
+      "question": "Que constate l’auteur du texte à propos des arbres ?",
+      "options": {
+        "A": "Ils sont aptes à coloniser un territoire vierge.",
+        "B": "Ils sont capables de communiquer entre eux.",
+        "C": "Ils sont en compétition pour leur croissance.",
+        "D": "Ils sont susceptibles de ressentir des émotions."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le phénomène décrit, la \"couronne timide\", est présenté comme une stratégie collective et intelligente. Le texte utilise des termes comme \"volontairement\", \"pour éviter\", et surtout \"les arbres s'entendaient donc pour créer\", qui attribuent une intentionnalité et une coordination. Cette description va au-delà d'une simple compétition pour la lumière (C) et suggère fortement une forme de communication et d'entente entre les arbres pour le bien-être du groupe.",
+      "justificationQuotes": [
+        "Une même espèce d’arbres s’entendrait donc pour créer un environnement propice à la survie du groupe dans son ensemble."
+      ],
+      "source": {
+        "questionId": 22576,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d1e2b1c2543627e8bc53c5c6698fd2a047a8a58db752935e04c4fbcce3d638b6.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "SUR LE CHEMIN DE LA BIO-CONSTRUCTION\nDepuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat.\nEn conséquence, les projets de logement 100% écologiques deviennent l’obsession de tous les cabinets d’architectes : construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold italic mb-6\">SUR LE CHEMIN DE LA BIO-CONSTRUCTION</p><p class=\"mb-4\" style=\"text-align: justify;\">Depuis quelque temps, la conscience écologique s’est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu’ils veulent comme habitat.</p><p style=\"text-align: justify;\">En conséquence, les projets de logement 100% écologiques deviennent l’obsession de tous les cabinets d’architectes&nbsp;: construction basse consommation, rénovation énergétique, maison passive... Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D’autant plus que, selon un grand nombre de spécialistes, la construction</p></div>",
+      "images": [],
+      "question": "Selon l’auteur, quel est le défi de la bioconstruction ?",
+      "options": {
+        "A": "Convaincre la clientèle ciblée.",
+        "B": "Former les spécialistes du secteur.",
+        "C": "Rentabiliser les projets à venir.",
+        "D": "Restaurer d'anciens bâtiments."
+      },
+      "correct": "B",
+      "explanation": "Explication détaillée : Le texte décrit une évolution du marché : la demande des clients pour la bio-construction augmente et les standards techniques évoluent. La conséquence logique, exposée à la fin du texte, est un besoin d' adaptation et d'élargissement des compétences (\"élargir les domaines de compétence notamment au sein des entreprises\"). Pour répondre à cette demande, le besoin principal identifié est donc de former les spécialistes du secteur (architectes, artisans, etc.) à ces nouvelles techniques et normes.",
+      "justificationQuotes": [
+        "Il s’agit maintenant d’adapter l’offre du marché et d’élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction."
+      ],
+      "source": {
+        "questionId": 22577,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/020f6a6544a786311a84cdee087ea049d9216db6dbd67add1f62e2accf1611d2.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "Que pensent les Français de la mobilité territoriale ?\nSi la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non. Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.",
+      "textHtml": "<div class=\"text-left\"><p class=\"font-bold mb-4\" style=\"text-align: justify;\">Que pensent les Français de la mobilité territoriale ?</p><div><p class=\"mb-3\" style=\"text-align: justify;\"><span class=\"font-bold\">S</span>i la mobilité n’est ni bonne, ni mauvaise en soi, elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non. Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies.</p></div></div>",
+      "images": [],
+      "question": "Quand une mobilité territoriale est-elle bien vécue ?",
+      "options": {
+        "A": "Si c’est une occasion d’élargir son réseau social.",
+        "B": "Si c’est une opportunité de changer de mode de vie.",
+        "C": "Si c’est une possibilité de trouver un emploi.",
+        "D": "Si c’est le fruit d’une décision personnelle."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Le texte établit une distinction fondamentale dans la perception d'une mobilité (déménagement, changement de lieu de travail) : son caractère choisi ou subi . Il est explicitement dit que lorsqu'elles sont \"recherchées\" et \"choisies\", elles sont perçues positivement (épanouissement). La condition pour qu'une mobilité territoriale soit bien vécue est donc qu'elle soit le fruit d'une décision personnelle . Les autres options (A, B, C) peuvent être des conséquences ou des motivations, mais la condition sine qua non selon le texte est le caractère choisi.",
+      "justificationQuotes": [
+        "elle peut être perçue de manière radicalement différente en fonction des circonstances dans lesquelles elle se réalise et surtout du fait d’être choisie ou non.",
+        "Des mobilités personnelles, professionnelles et spatiales, voulues et recherchées, peuvent être un facteur d’épanouissement individuel et professionnel pour certains groupes favorisés, alors qu’elles peuvent être un facteur de précarité pour les groupes défavorisés, notamment si elles sont subies."
+      ],
+      "source": {
+        "questionId": 22578,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/598eba481db5d09a4d9688eb9753e57703d742f0f346ca9f1b749866b010e5eb.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Les champs de mise en œuvre des robots sont légion : production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots? Voilà qui est encore loin de la réalité. Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. Surtout, elle a bouleversé le fonctionnement de l’entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Les champs de mise en œuvre des robots sont légion&nbsp;: production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythifiées. Un univers professionnel où tout serait régi par des robots? Voilà qui est encore loin de la réalité. Si l’automatisation a fait disparaître des emplois, elle en a aussi créé d’autres. Surtout, elle a bouleversé le fonctionnement de l’entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.</p></div>",
+      "images": [],
+      "question": "Quelle est la conséquence de la robotisation dans le monde professionnel ?",
+      "options": {
+        "A": "Elle a accru la compétitivité industrielle.",
+        "B": "Elle a amélioré les conditions de travail.",
+        "C": "Elle a enrayé la hausse du chômage.",
+        "D": "Elle a modifié l’organisation du travail."
+      },
+      "correct": "D",
+      "explanation": "Explication détaillée : Le texte liste plusieurs conséquences de la robotisation, mais celle qui est développée comme une transformation majeure est son impact sur la structure et les responsabilités au sein de l'entreprise. La phrase clé est : \"elle a bouleversé l'organisation de l'entreprise \". Cela signifie que les rôles, les processus et la répartition des tâches entre humains et machines ont été profondément reconfigurés. C'est la définition même d'une modification de l'organisation du travail .",
+      "justificationQuotes": [
+        "Surtout, elle a bouleversé le fonctionnement de l’entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes."
+      ],
+      "source": {
+        "questionId": 22579,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/44fb978414f7fcf3ac254a0aa414acb149711d469f15906ff60f2e0d6b95dbce.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du « roman national » français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l'un des épisodes les plus célèbres du «&nbsp;roman national&nbsp;» français. Du XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits. À l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.</p></div>",
+      "images": [],
+      "question": "Selon l’article, que fait Dominique Barthélemy ?",
+      "options": {
+        "A": "Il analyse l’établissement d’une dynastie royale.",
+        "B": "Il explique l’origine d’une légende médiévale.",
+        "C": "Il explore la construction identitaire des Français.",
+        "D": "Il renforce le mythe de la bataille de Bouvines."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : La critique décrit une histoire qui commence comme une tragédie avec des personnages \"abîmés\" par la vie, mais qui évolue vers une fin positive, une \"rédemption\" et un \"bonheur inattendu\". Ce parcours qui mène des personnages d'un état de souffrance à un état de libération et de salut est bien celui d'une émancipation au cours du récit . L'alternance comique/drame (A) ou une atmosphère inquiétante (B) ne sont pas les idées forces de ce résumé.",
+      "justificationQuotes": [
+        "Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes."
+      ],
+      "source": {
+        "questionId": 22580,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/97c5ec6d6b100e5e210f8a431e3b22b2890a23be5b778d86440d44422c25b5b9.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.",
+      "textHtml": "<div class=\"text-left font-normal\"><p style=\"text-align: justify;\">Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre&nbsp;: rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues... Sauf qu'entre le jeune pompier Roméo et l'infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu'on décrit trop peu. Il y a chez eux une envie de dire, d'avouer ce qui fut trop longtemps caché. Ainsi l'histoire se fait-elle peu à peu libération et rédemption. Avec un art direct et familier de conteuse, l'auteure offre à ses personnages un espoir, un bonheur encore possible.</p></div>",
+      "images": [],
+      "question": "D'après la critique, quel est l'atout principal du roman d'Agnès Ledig ?",
+      "options": {
+        "A": "L’alternance entre le comique et le drame.",
+        "B": "L’atmosphère énigmatique et inquiétante.",
+        "C": "La présentation de particularités régionales.",
+        "D": "L’émancipation des héros au cours du récit."
+      },
+      "correct": "D",
+      "explanation": "Justification : La critique insiste sur le fait que l’histoire est un chemin de libération et rédemption pour les personnages, avec envie de dire, d'avouer ce qui fut trop longtemps caché. L’auteure leur offre un espoir, un bonheur encore possible. Cela montre leur progression personnelle, leur émancipation. Mot-clé / idée clé : libération, rédemption, espoir. Pourquoi les autres réponses sont fausses : A. L’alternance entre le comique et le drame : aucun passage ne fait référence à une tonalité comique. Il est question de tragédie, de pudeur et d’émotions profondes. B. L’atmosphère énigmatique et inquiétante : au contraire, l’atmosphère est décrite comme intime, provinciale, familière, pas du tout inquiétante. C. La présentation de particularités régionales : la mention de “France provinciale” est secondaire, ce n’est pas le cœur du propos ni l’atout principal du roman.",
+      "justificationQuotes": [
+        "Ainsi l'histoire se fait-elle peu à peu libération et rédemption."
+      ],
+      "source": {
+        "questionId": 22581,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7175aa763010b15b5847c4a90bd5117b03ee64b69a6ad7e1117a11d378a41854.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "L’expression « management des savoirs » peut paraître paradoxale. Tout d’abord, les savoirs, comparativement aux ressources matérielles, semblent moins contrôlables parce que plus évanescents. Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir ? Ensuite, le management évoque des règles et procédés organisationnels alors que les savoirs sont plutôt en position de force et, en tout état de cause, refuseraient d’être dirigés et contraints dans des règles standard. Pourtant, il est de plus en plus communément admis que les savoirs doivent être gérés comme les ressources matérielles : c’est même là que réside désormais la clé de compétitivité des entreprises.",
+      "textHtml": "<div class=\"text-left font-normal leading-relaxed space-y-6\">\n  <p style=\"text-align: justify;\">L’expression « management des savoirs » peut paraître paradoxale. Tout d’abord, les savoirs, comparativement aux ressources matérielles, semblent moins contrôlables parce que plus évanescents. Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir ? Ensuite, le management évoque des règles et procédés organisationnels alors que les savoirs sont plutôt en position de force et, en tout état de cause, refuseraient d’être dirigés et contraints dans des règles standard. Pourtant, il est de plus en plus communément admis que les savoirs doivent être gérés comme les ressources matérielles : c’est même là que réside désormais la clé de compétitivité des entreprises.</p>\n</div>",
+      "images": [],
+      "question": "Quelle est la particularité de l’expression « management des savoirs » ?",
+      "options": {
+        "A": "Elle évoque la facilité de contrôle des savoirs comparativement aux ressources matérielles.",
+        "B": "Elle suggère que les savoirs peuvent être facilement dirigés et contraints dans des règles standard.",
+        "C": "Elle souligne la complexité de gérer une chose aussi insaisissable que le savoir tout en reconnaissant son importance pour la compétitivité des entreprises.",
+        "D": "Elle affirme que les savoirs sont moins importants pour la compétitivité des entreprises que les ressources matérielles."
+      },
+      "correct": "C",
+      "explanation": "Explication détaillée : Le texte explique précisément en quoi consiste le paradoxe : 1ère partie du paradoxe : Les savoirs sont par nature immatériels, volatils, \"insaisissables\", et donc difficiles à \"manager\" (contrôler, standardiser) comme on le ferait avec des ressources physiques. 2ème partie du paradoxe : Malgré cette nature insaisissable, il est crucial pour les entreprises de les gérer, car ils sont devenus un atif stratégique central pour la compétitivité. La bonne réponse (C) capture parfaitement ces deux aspects contradictoires mais coexistants. Les autres options ne reprennent qu'une partie du paradoxe ou le déforment.",
+      "justificationQuotes": [
+        "Comment en effet parvenir à gérer une chose aussi insaisissable que le savoir ?",
+        "Pourtant, il est de plus en plus communément admis que les savoirs doivent être gérés comme les ressources matérielles : c’est même là que réside désormais la clé de compétitivité des entreprises."
+      ],
+      "source": {
+        "questionId": 22582,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1bd613135a35e696e6027dc45ecf55488310adcfb22c659b0b42dd909fa00581.png"
+      }
+    }
+  ]
+}

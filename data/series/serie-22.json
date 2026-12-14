@@ -1,0 +1,974 @@
+{
+  "id": "serie-22",
+  "number": 22,
+  "title": "Série 22",
+  "sourceSlug": "comprehension-ecrite-test-22",
+  "sourceSeriesId": 657,
+  "durationMinutes": 60,
+  "totalPoints": 699,
+  "scrapedAt": "2026-12-14T07:39:18.329Z",
+  "questions": [
+    {
+      "number": 1,
+      "level": "A1",
+      "points": 3,
+      "text": "L’Association des étudiants de\nl’École des sciences et techniques\nVOUS INVITE À LA SOIRÉE\nDE FIN D’ANNÉE.\nSamedi 15 décembre à partir de 20h.\nVENEZ NOMBREUX !",
+      "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-normal\">L’Association des étudiants de</p>\n  <p class=\"font-normal\">l’École des sciences et techniques</p>\n  <p class=\"font-bold\">VOUS INVITE À LA SOIRÉE</p>\n  <p class=\"font-bold\">DE FIN D’ANNÉE.</p>\n  <p class=\"font-normal\">Samedi 15 décembre à partir de 20h.</p>\n  <p class=\"font-bold\">VENEZ NOMBREUX&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que les étudiants organisent ?",
+      "options": {
+        "A": "Un anniversaire.",
+        "B": "Un concert.",
+        "C": "Une exposition.",
+        "D": "Une fête."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte est une invitation. Le mot-clé \"FÊTE\" est écrit en majuscules dans le titre \"FÊTE DE FIN D'ANNÉE\". Aucune mention n'est faite d'un anniversaire, d'un concert ou d'une exposition. La réponse est donc directement donnée dans l'intitulé de l'événement.",
+      "justificationQuotes": [
+        "VOUS INVITE À LA SOIRÉE",
+        "DE FIN D’ANNÉE."
+      ],
+      "source": {
+        "questionId": 21764,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/3ecf2a7433de900f3c5dcba97f3b7597c88e79d6f3f96206cf515495ba8df2e2.png"
+      }
+    },
+    {
+      "number": 2,
+      "level": "A1",
+      "points": 3,
+      "text": "Logement, études ou téléphone portable, tout coûte cher pour les jeunes à l’université. Alors 80% des parents aident leurs enfants. Le père d’Hamza, 18 ans, calcule combien ça lui coûtera : environ 8 % de son salaire.",
+      "textHtml": "<div class=\"text-left\">\n  <p style=\"text-align: justify;\">Logement, études ou téléphone portable, tout coûte cher pour les jeunes à l’université. Alors 80% des parents aident leurs enfants. Le père d’Hamza, 18 ans, calcule combien ça lui coûtera&nbsp;: environ 8&nbsp;% de son salaire.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cet article dit sur les jeunes ?",
+      "options": {
+        "A": "Ils ont besoin de l’aide de leur famille.",
+        "B": "Ils travaillent pour payer leur logement.",
+        "C": "Ils veulent finir leurs études rapidement.",
+        "D": "Ils vont à l’université dans une autre ville."
+      },
+      "correct": "A",
+      "explanation": "Explication : La phrase clé est \"80% des jeunes... ont besoin de l'aide de leur famille\" . Le texte parle du coût de la vie, mais la réponse spécifique à la question est que les jeunes ont besoin d'une aide financière de leur famille. Il n'est pas dit qu'ils travaillent eux-mêmes ni qu'ils veulent finir leurs études rapidement.",
+      "justificationQuotes": [
+        "Alors 80% des parents aident leurs enfants."
+      ],
+      "source": {
+        "questionId": 21765,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/254fd6801ac4286a166c98b06194dcf5431815c299d7c0557d5fe51f368dd833.png"
+      }
+    },
+    {
+      "number": 3,
+      "level": "A1",
+      "points": 3,
+      "text": "VOUS AUSSI, VOUS SOUHAITEZ DONNER DE\nVOTRE TEMPS À DES HOMMES ET DES\nFEMMES DANS LE BESOIN ?\nL’association « Les Restos du Cœur » de Nice vous propose de participer à la préparation des déjeuners du lundi au samedi, le matin.\nAppelez-nous au 08 44 25 68 79 87",
+      "textHtml": "<div class=\"text-center space-y-6\">\n  <div class=\"space-y-2\">\n    <p class=\"font-bold\">VOUS AUSSI, VOUS SOUHAITEZ DONNER DE</p>\n    <p class=\"font-bold\">VOTRE TEMPS À DES HOMMES ET DES</p>\n    <p class=\"font-bold\">FEMMES DANS LE BESOIN&nbsp;?</p>\n  </div>\n  <p class=\"font-normal\">L’association «&nbsp;Les Restos du Cœur&nbsp;» de Nice vous propose de participer à la préparation des déjeuners du lundi au samedi, le matin.</p>\n  <p class=\"font-normal\">Appelez-nous au <span style=\"white-space:nowrap\">08 44 25 68 79 87</span></p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "D’aider à faire des repas.",
+        "B": "De caner de profession.",
+        "C": "De servir dans une cantine.",
+        "D": "De soigner des habitants."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le verbe clé est \"participer à la préparation des déjeuners\" . \"Préparer des déjeuners\" signifie \"faire des repas\". Les autres options (changer de métier, servir, soigner) ne correspondent pas à l'action décrite.",
+      "justificationQuotes": [
+        "L’association « Les Restos du Cœur » de Nice vous propose de participer à la préparation des déjeuners du lundi au samedi, le matin."
+      ],
+      "source": {
+        "questionId": 21766,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e10d36ba19803dda67c34a1b3a558bf7962e38a84ef5f75acf17204c40d847d5.png"
+      }
+    },
+    {
+      "number": 4,
+      "level": "A1",
+      "points": 3,
+      "text": "Camille,\nJe ne peux pas te retrouver au concert ce soir, désolé.\nMes enfants sont malades et je dois rester avec eux.\nViens déjeuner à la maison dimanche. Je pars bientôt en voyage, j’aimerais te voir avant mon départ.\nBises,\nDriss",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <p class=\"font-bold\">Camille,</p>\n  <p>Je ne peux pas te retrouver au concert ce soir, désolé.</p>\n  <p>Mes enfants sont malades et je dois rester avec eux.</p>\n  <p>Viens déjeuner à la maison dimanche. Je pars bientôt en voyage, j’aimerais te voir avant mon départ.</p>\n  <p>Bises,</p>\n  <p class=\"font-bold\">Driss</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce que Driss propose à son amie ?",
+      "options": {
+        "A": "D’aller à un concert.",
+        "B": "D’organiser un voyage.",
+        "C": "De déjeuner chez lui.",
+        "D": "De garder ses enfants."
+      },
+      "correct": "C",
+      "explanation": "Explication : Driss commence par annuler la sortie au concert. Il propose ensuite une alternative : \"déjeuner à la maison dimanche\" . \"À la maison\" signifie \"chez lui\".",
+      "justificationQuotes": [
+        "Viens déjeuner à la maison dimanche."
+      ],
+      "source": {
+        "questionId": 21767,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/459a74b98981c1e08fa5c94702d9423b1e39807d58d3bbd0613c8edd3fbcf9e3.png"
+      }
+    },
+    {
+      "number": 5,
+      "level": "A2",
+      "points": 9,
+      "text": "Résidence Bellevue\nRue de l’Océan 25013 Mer Sur l’Isle\nFacture N°13\nEntreprise Jolifleur Bruxelles\nDésignation\nQuantité\nPrix\nNuit\n+ petit-déj\n3\n250,00 euros\nParking sécurisé\ngratuit",
+      "textHtml": "<div class=\"space-y-6\">\n  <div class=\"space-y-1\">\n    <p class=\"font-bold\">Résidence Bellevue</p>\n    <p class=\"font-bold\">Rue de l’Océan 25013 Mer Sur l’Isle</p>\n  </div>\n  <div class=\"flex justify-end\">\n    <div class=\"text-right space-y-1\">\n      <p>Facture N°13</p>\n      <p class=\"font-bold\">Entreprise Jolifleur Bruxelles</p>\n    </div>\n  </div>\n  <div class=\"space-y-4\">\n    <div class=\"grid grid-cols-3 border-b border-black pb-2\">\n      <p class=\"text-left\">Désignation</p>\n      <p class=\"text-center\">Quantité</p>\n      <p class=\"text-right\">Prix</p>\n    </div>\n    <div class=\"grid grid-cols-3 items-start\">\n      <div>\n        <p class=\"font-bold\">Nuit</p>\n        <p>+ petit-déj</p>\n      </div>\n      <p class=\"text-center font-bold\">3</p>\n      <p class=\"text-right\">250,00 euros</p>\n    </div>\n    <div class=\"grid grid-cols-3 border-t border-black pt-4 items-start\">\n      <p>Parking sécurisé</p>\n      <p></p>\n      <p class=\"text-right\">gratuit</p>\n    </div>\n  </div>\n</div>",
+      "images": [],
+      "question": "Que doit payer l'entreprise Jolifleur ?",
+      "options": {
+        "A": "Un repas au restaurant.",
+        "B": "Un séjour à l’hôtel.",
+        "C": "Une commande de matériel.",
+        "D": "Une location de voiture."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le document est un bon pour une \"Nuit\" avec \"petit-déjeuner\" dans une \"Résidence\" . Ces mots sont typiques du domaine de l'hôtellerie. Ce n'est pas un simple repas (A), ni du matériel (C), ni une voiture (D).",
+      "justificationQuotes": [
+        "Facture N°13",
+        "+ petit-déj"
+      ],
+      "source": {
+        "questionId": 21768,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/5ad471b9befce93a62c29816391715bc919da458dcc31aa827d7863acb775840.png"
+      }
+    },
+    {
+      "number": 6,
+      "level": "A2",
+      "points": 9,
+      "text": "De : cannelle@lilo.com\nA : Elke@mail.com\nSalut Elke,\nC’est bientôt la fête de nos 20 ans de mariage ! Beaucoup d’invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée ? Quand ils seront couchés, nous pourrons danser tous ensemble !\nMerci, bisous.\nCannelle.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p>De : <span style=\"color:#0ea5e9;text-decoration:underline\">cannelle@lilo.com</span></p>\n  <p>A : <span style=\"color:#0ea5e9;text-decoration:underline\">Elke@mail.com</span></p>\n  <div class=\"pt-2 space-y-4\">\n    <p>Salut Elke,</p>\n    <p style=\"text-align: justify;\">C’est bientôt la fête de nos 20 ans de mariage&nbsp;! Beaucoup d’invités viendront avec leurs enfants. Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée&nbsp;? Quand ils seront couchés, nous pourrons danser tous ensemble&nbsp;!</p>\n    <p>Merci, bisous.</p>\n    <p>Cannelle.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Que demande Cannelle à son amie ?",
+      "options": {
+        "A": "D'écrire aux invités.",
+        "B": "D'organiser la fête.",
+        "C": "De garder des enfants.",
+        "D": "De préparer des danses."
+      },
+      "correct": "C",
+      "explanation": "Explication : La demande est explicite : \"pourquoi ne pas garder des enfants en journée ?\" . \"Garder des enfants\" est une expression qui signifie s'occuper d'eux.",
+      "justificationQuotes": [
+        "Beaucoup d’invités viendront avec leurs enfants.",
+        "Comme tu adores les petits, pourrais-tu t’occuper d’eux en journée ?"
+      ],
+      "source": {
+        "questionId": 21769,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e1a1593a180d2e15f360a88442cd638a4f85758813fc7b8b58b3e6eff97d6fae.png"
+      }
+    },
+    {
+      "number": 7,
+      "level": "A2",
+      "points": 9,
+      "text": "Adèle,\nN’oublie pas l’anniversaire de Raphael ! On pourrait partir vers 19h et aller ensemble chez lui : où est-ce qu’on se retrouve ? Si tu ne peux pas venir finalement, appelle-moi !\nBonne journée,\nCamille",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p>Adèle,</p>\n  <p>N’oublie pas l’anniversaire de Raphael&nbsp;! On pourrait partir vers 19h et aller ensemble chez lui&nbsp;: où est-ce qu’on se retrouve&nbsp;? Si tu ne peux pas venir finalement, appelle-moi&nbsp;!</p>\n  <p>Bonne journée,</p>\n  <p>Camille</p>\n</div>",
+      "images": [],
+      "question": "Pourquoi est- ce que Camille écrit ce message ?",
+      "options": {
+        "A": "Pour acheter un cadeau avec elle.",
+        "B": "Pour annuler sa venue à une fête.",
+        "C": "Pour décider d’un rendez-vous.",
+        "D": "Pour inviter son amie à dîner."
+      },
+      "correct": "C",
+      "explanation": "Justification très courte Camille écrit pour organiser le rendez-vous : heure (19h), lieu de rencontre, trajet ensemble. Elle demande aussi d’appeler seulement si Adèle ne peut pas venir → donc ce n’est pas une annulation.",
+      "justificationQuotes": [
+        "On pourrait partir vers 19h et aller ensemble chez lui : où est-ce qu’on se retrouve ?"
+      ],
+      "source": {
+        "questionId": 21770,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d3e330de1fd3d7913a77f1bf04528a482a6f20ccb6ebb0584995e20dafb6bc81.png"
+      }
+    },
+    {
+      "number": 8,
+      "level": "A2",
+      "points": 9,
+      "text": "Madame Chanmont,\nVous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie !\nPrenez contact par courriel avec notre service clientèle pour avoir toutes les informations.\nLe service commercial.",
+      "textHtml": "<div class=\"space-y-6 text-left\">\n  <p class=\"font-normal\">Madame Chanmont,</p>\n  <p class=\"font-normal\" style=\"text-align: justify;\">Vous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie&nbsp;!</p>\n  <p class=\"font-normal\" style=\"text-align: justify;\">Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations.</p>\n  <p class=\"font-normal text-right\">Le service commercial.</p>\n</div>",
+      "images": [],
+      "question": "Que doit faire madame Chanmont ?",
+      "options": {
+        "A": "Écrire un message.",
+        "B": "Prendre un billet d’avion.",
+        "C": "Réserver un hôtel.",
+        "D": "S’inscrire à un jeu."
+      },
+      "correct": "A",
+      "explanation": "Explication : L'instruction donnée au gagnant est de \"Prendre contact par courriel\" . Un courriel est un email, c'est-à-dire \"écrire un message\". L'agence s'occupera ensuite des billets et de l'hôtel.",
+      "justificationQuotes": [
+        "Prenez contact par courriel avec notre service clientèle pour avoir toutes les informations."
+      ],
+      "source": {
+        "questionId": 21771,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/d36e13ab1e7989f61382a7dd949ad3b4d8cff9fc31482f77f89c5af0141ddfed.png"
+      }
+    },
+    {
+      "number": 9,
+      "level": "A2",
+      "points": 9,
+      "text": "Studio Céline\nL’école de danse « Studio Céline » ouvre ses portes au public le 16 septembre.\nC’est GRATUIT : venez essayer nos cours toute la journée.\nAu programme : salsa, tango, danse moderne et un goûter (boissons et gâteaux) !",
+      "textHtml": "<div class=\"space-y-6\">\n  <h1 class=\"font-bold text-left\">Studio Céline</h1>\n  <p class=\"text-left\" style=\"text-align: justify;\">L’école de danse «&nbsp;Studio Céline&nbsp;» ouvre ses portes au public le 16 septembre.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\"><span class=\"font-bold\">C’est GRATUIT</span>&nbsp;: venez essayer nos cours toute la journée.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Au programme&nbsp;: salsa, tango, danse moderne et un goûter (boissons et gâteaux)&nbsp;!</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette école de danse propose ?",
+      "options": {
+        "A": "De participer à un concours.",
+        "B": "De s’inscrire à un stage.",
+        "C": "De tester des activités.",
+        "D": "De voir un spectacle."
+      },
+      "correct": "C",
+      "explanation": "Explication : L'idée principale est \"venez essayer \". Il s'agit d'une journée de découverte et d'initiation pour tester les activités (danse moderne) proposées par l'école, et non de s'inscrire, de concourir ou d'assister à un spectacle.",
+      "justificationQuotes": [
+        "C’est GRATUIT : venez essayer nos cours toute la journée.",
+        "Au programme : salsa, tango, danse moderne et un goûter (boissons et gâteaux) !"
+      ],
+      "source": {
+        "questionId": 21772,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/b55f7f9fe6b4d4398e4eb46b384151c643212962c8af79f002dc957414c0043b.png"
+      }
+    },
+    {
+      "number": 10,
+      "level": "A2",
+      "points": 9,
+      "text": "La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ».\nDe jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules.\nLes gagnants présenteront leur projet aux habitants\nqui choisiront le plus intéressant.",
+      "textHtml": "<div class=\"flex gap-6 items-start\"><div class=\"flex-1\"><p class=\"mb-6\" style=\"text-align: justify;\">La commune de Saint-Brieuc participe au concours Europan sur le thème « De la gare à la mer ».</p><p class=\"mb-6\" style=\"text-align: justify;\">De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules.</p><p class=\"mb-6\" style=\"text-align: justify;\">Les gagnants présenteront leur projet aux habitants</p><p style=\"text-align: justify;\">qui choisiront le plus intéressant.</p></div></div>",
+      "images": [],
+      "question": "Quel est le but du concours Europan ?",
+      "options": {
+        "A": "Dessiner des bâtiments publics originaux.",
+        "B": "Donner le goût du voyage aux habitants.",
+        "C": "Inventer une ville facile à vivre pour tous.",
+        "D": "Prévoir de nouveaux moyens de transport."
+      },
+      "correct": "C",
+      "explanation": "Explication : Le concours ne vise pas seulement des bâtiments, mais l'aménagement de l'espace public pour mieux le partager (piétons, etc.). L'objectif global est de repenser la ville pour améliorer la vie de ses habitants, la rendre \"facile à vivre\".",
+      "justificationQuotes": [
+        "De jeunes architectes ont imaginé la ville de demain, avec de nouveaux espaces publics, un meilleur partage de l’espace entre piétons, vélos et véhicules."
+      ],
+      "source": {
+        "questionId": 21773,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/35827d0423444a65c8570f8e650f383ecf9d8c55c5e836951024e100d1c52e8f.png"
+      }
+    },
+    {
+      "number": 11,
+      "level": "B1",
+      "points": 15,
+      "text": "VOS ENFANTS AIMENT MARCHER, COURIR OU\nNAGER ? NOTRE CENTRE D’ÉTÉ POUR LES 7-17\nANS EST FAIT POUR EUX !\nTarifs à la journée, à la semaine ou au mois. Prix réduits pour les habitants de Paris. Allez sur notre site Soleilpourtous.fr pour plus d’informations.",
+      "textHtml": "<div class=\"text-center space-y-6\">\n  <div class=\"space-y-2\">\n    <p class=\"font-bold\">VOS ENFANTS AIMENT MARCHER, COURIR OU</p>\n    <p class=\"font-bold\">NAGER&nbsp;? NOTRE CENTRE D’ÉTÉ POUR LES 7-17</p>\n    <p class=\"font-bold\">ANS EST FAIT POUR EUX&nbsp;!</p>\n  </div>\n  <p class=\"font-normal\">Tarifs à la journée, à la semaine ou au mois. Prix réduits pour les habitants de Paris. Allez sur notre site <span style=\"color:#0ea5e9;text-decoration:underline\">Soleilpourtous.fr</span> pour plus d’informations.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce que cette annonce propose ?",
+      "options": {
+        "A": "Des informations sur les sports.",
+        "B": "Des activités pour l'été.",
+        "C": "Des promotions pour les enfants.",
+        "D": "Des visites de Paris."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'annonce concerne un \"centre d'été\" (summer camp) qui propose des activités (marche, natation) avec des tarifs pour la journée ou la semaine. C'est bien la proposition d'activités estivales.",
+      "justificationQuotes": [
+        "NOTRE CENTRE D’ÉTÉ POUR LES 7-17",
+        "ANS EST FAIT POUR EUX !"
+      ],
+      "source": {
+        "questionId": 21774,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/9f3f1dd22ce0d004cba0cbe1af96e3de06d8c50a2c1a35dd3aeb4838b0b9f34d.png"
+      }
+    },
+    {
+      "number": 12,
+      "level": "B1",
+      "points": 15,
+      "text": "Le « ski lent » privilégie le plaisir.\nLe plaisir du ski, ce n’est plus seulement la vitesse et la performance. Certains skieurs cherchent avant tout à prendre leur temps, à vivre une nouvelle expérience : le ski lent répond à ces souhaits. Ainsi des stations proposent des zones tranquilles, où la vitesse est interdite. On descend sans se presser, on soigne son style, sans nécessairement être débutant. Une discipline qui séduit et qui demande peu d’entraînement.",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold text-left\">Le «&nbsp;ski lent&nbsp;» privilégie le plaisir.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Le plaisir du ski, ce n’est plus seulement la vitesse et la performance. Certains skieurs cherchent avant tout à prendre leur temps, à vivre une nouvelle expérience&nbsp;: le ski lent répond à ces souhaits. Ainsi des stations proposent des zones tranquilles, où la vitesse est interdite. On descend sans se presser, on soigne son style, sans nécessairement être débutant. Une discipline qui séduit et qui demande peu d’entraînement.</p>\n</div>",
+      "images": [],
+      "question": "Que propose-t-on aux skieurs dans ce texte ?",
+      "options": {
+        "A": "D’améliorer leur niveau de compétence.",
+        "B": "De pratiquer leur sport différemment.",
+        "C": "De se préparer à des compétitions.",
+        "D": "De tester un autre type de matériel."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte décrit une nouvelle façon de skier, opposée au ski traditionnel de performance : prendre son temps, dans des zones sans vitesse. Il s'agit donc de pratiquer le même sport (le ski) mais différemment .",
+      "justificationQuotes": [
+        "Le plaisir du ski, ce n’est plus seulement la vitesse et la performance.",
+        "Certains skieurs cherchent avant tout à prendre leur temps, à vivre une nouvelle expérience : le ski lent répond à ces souhaits."
+      ],
+      "source": {
+        "questionId": 21775,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6af5c61088957dde281826147b70495f64966b2bfb7380f0d250d4a4f0fe0521.png"
+      }
+    },
+    {
+      "number": 13,
+      "level": "B1",
+      "points": 15,
+      "text": "Monsieur,\nTitulaire d’une licence en informatique de l’université d’Alger, je souhaiterais poursuivre un cursus à Paris XII dans le cadre d’un master 1 d’informatique.\nIntégrer votre université devrait me permettre d’atteindre le niveau d’expertise que je souhaite acquérir dans un métier qui est pour moi une vraie passion.\nVous trouverez, ci-joint, mon dossier de candidature complet.\nEn espérant que ma candidature saura retenir votre attention, je vous prie de croire, Monsieur, à l’expression de mes salutations distinguées.\nSélim Néri",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p class=\"font-bold\">Monsieur,</p>\n  <p style=\"text-align: justify;\">Titulaire d’une licence en informatique de l’université d’Alger, je souhaiterais poursuivre un cursus à Paris XII dans le cadre d’un master 1 d’informatique.</p>\n  <p style=\"text-align: justify;\">Intégrer votre université devrait me permettre d’atteindre le niveau d’expertise que je souhaite acquérir dans un métier qui est pour moi une vraie passion.</p>\n  <p style=\"text-align: justify;\">Vous trouverez, ci-joint, mon dossier de candidature complet.</p>\n  <p style=\"text-align: justify;\">En espérant que ma candidature saura retenir votre attention, je vous prie de croire, Monsieur, à l’expression de mes salutations distinguées.</p>\n  <p class=\"font-bold text-right mt-6\">Sélim Néri</p>\n</div>",
+      "images": [],
+      "question": "Qui est Sélim Néri ?",
+      "options": {
+        "A": "Un candidat à des études supérieures",
+        "B": "Un étudiant en quête d’un stage.",
+        "C": "Un informaticien en recherche d’emploi.",
+        "D": "Un lycéen en demande d’orientation."
+      },
+      "correct": "A",
+      "explanation": "Explication : Il a déjà une licence (bac+3) et veut \"poursuivre un cursus\" (continue ses études) dans une université. Il envoie un \"dossier de candidature\" pour être admis. C'est un candidat à un master ou un diplôme supérieur.",
+      "justificationQuotes": [
+        "Titulaire d’une licence en informatique de l’université d’Alger, je souhaiterais poursuivre un cursus à Paris XII dans le cadre d’un master 1 d’informatique.",
+        "Vous trouverez, ci-joint, mon dossier de candidature complet."
+      ],
+      "source": {
+        "questionId": 21776,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/bf2de20943bb37d125788fb7ace33c3db2529c254e25224b1aebf88dc240a40b.png"
+      }
+    },
+    {
+      "number": 14,
+      "level": "B1",
+      "points": 15,
+      "text": "Un projet surprenant : José, 13 ans, a gagné le prix du climat l’an dernier. Il a imaginé une banque écologique dans son pays. Si, chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton…), on lui donne une monnaie qu’il peut échanger contre de l’argent réel.",
+      "textHtml": "<div class=\"space-y-6 text-left font-normal\"><p style=\"text-align: justify;\">Un projet surprenant : José, 13 ans, a gagné le p<span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">rix du climat l’an dernier. Il a imaginé une&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">banque écologique dans son pays. Si, chaque&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">mois, un enfant ramasse une certaine quantité&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">de déchets (plastique, carton…), on lui donne&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">une monnaie qu’il peut échanger contre de&nbsp;</span><span style=\"font-family: var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;\">l’argent réel.</span></p></div>",
+      "images": [],
+      "question": "De quoi parle cet article ?",
+      "options": {
+        "A": "D'une banque pour les mineurs",
+        "B": "D'une idée nouvelle de recyclage",
+        "C": "Des enfants qui doivent travailler",
+        "D": "Du problème créé par les déchets"
+      },
+      "correct": "B",
+      "explanation": "Explication : Le cœur du sujet est le système de récompense (monnaie échangeable) pour inciter au ramassage des déchets . C'est un concept innovant qui lie recyclage et motivation financière. Ce n'est pas une banque classique (A) ni du travail forcé (C).",
+      "justificationQuotes": [
+        "Il a imaginé une banque écologique dans son pays.",
+        "Si, chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton…), on lui donne une monnaie qu’il peut échanger contre de l’argent réel."
+      ],
+      "source": {
+        "questionId": 21777,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e108d1301c8bb0fb58ac5fd661bd95044b21f7fdae2df7cc311c211e340cec37.png"
+      }
+    },
+    {
+      "number": 15,
+      "level": "B1",
+      "points": 15,
+      "text": "Les Français partent moins longtemps, mais plus souvent en vacances qu’il y a 20 ans.\nAvec la réduction du temps de travail, qui est aujourd’hui de trente-cinq heures par semaine, les Français ont des week-ends plus longs. Ils peuvent multiplier les courts séjours et cela, tout au long de l’année. Ainsi, l’activité n’est plus limitée aux saisons d’hiver et d’été : pour les professions du tourisme comme, par exemple, les animateurs de clubs de vacances, il y a maintenant du travail de janvier à décembre.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p style=\"text-align: justify;\">Les Français partent moins longtemps, mais plus souvent en vacances qu’il y a 20 ans.</p>\n  <p style=\"text-align: justify;\"><span style=\"float: left; font-size: 4.5rem; line-height: 0.8; font-weight: bold; padding-right: 0.5rem;\">A</span>vec la réduction du temps de travail, qui est aujourd’hui de trente-cinq heures par semaine, les Français ont des week-ends plus longs. Ils peuvent multiplier les courts séjours et cela, tout au long de l’année. Ainsi, l’activité n’est plus limitée aux saisons d’hiver et d’été&nbsp;: pour les professions du tourisme comme, par exemple, les animateurs de clubs de vacances, il y a maintenant du travail de janvier à décembre.</p>\n</div>",
+      "images": [],
+      "question": "Qu’apprend-on sur les métiers du tourisme en France ?",
+      "options": {
+        "A": "Ils s’exercent sans interruption dans l’année.",
+        "B": "Ils sont en difficulté à cause des trente-cinq heures.",
+        "C": "Ils sont inadaptés aux besoins des vacances.",
+        "D": "Ils sont saisonniers et occupés par des étudiants."
+      },
+      "correct": "A",
+      "explanation": "Explication : La conclusion du texte est claire : l'activité n'est \"plus limitée aux saisons\" et il y a du travail \"de janvier à décembre\" . Cela signifie que ces métiers ne sont plus interrompus l'hiver ; ils sont actifs en continu.",
+      "justificationQuotes": [
+        "Ainsi, l’activité n’est plus limitée aux saisons d’hiver et d’été : pour les professions du tourisme comme, par exemple, les animateurs de clubs de vacances, il y a maintenant du travail de janvier à décembre."
+      ],
+      "source": {
+        "questionId": 21778,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/f187e33b15c16bf94de780cd48229510c91a83b88c349feaff8833ebb4f7afb6.png"
+      }
+    },
+    {
+      "number": 16,
+      "level": "B1",
+      "points": 15,
+      "text": "Les titres de transport (ticket, carte, etc.) en carton seront bientôt remplacés par une carte magnétique. Les voyageurs la paieront 2 euros et la rechargeront aux guichets et aux machines automatiques des gares. La carte sera valable dans le métro, les bus et les tramways.",
+      "textHtml": "<div class=\"text-left font-normal\">\n  <p style=\"text-align: justify;\">Les titres de transport (ticket, carte, etc.) en carton seront bientôt remplacés par une carte magnétique. Les voyageurs la paieront 2 euros et la rechargeront aux guichets et aux machines automatiques des gares. La carte sera valable dans le métro, les bus et les tramways.</p>\n</div>",
+      "images": [],
+      "question": "Qu'est-ce qu'on apprend sur les titres de transport ?",
+      "options": {
+        "A": "Ils servent pour un seul trajet.",
+        "B": "Les gens les jettent dans la rue.",
+        "C": "Leur prix va encore augmenter.",
+        "D": "On va arrêter de les vendre."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte annonce un changement : les anciens titres (tickets, carnets) \"seront remplacés\" par une nouvelle carte. Si l'ancien système est remplacé, cela signifie qu'on va cesser de vendre les anciens titres.",
+      "justificationQuotes": [
+        "Les titres de transport (ticket, carte, etc.) en carton seront bientôt remplacés par une carte magnétique."
+      ],
+      "source": {
+        "questionId": 21779,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/6183f28ba8881e1b83f9ac950c0fd77223a8e51df23b1bfc2493625ee9dd8e65.png"
+      }
+    },
+    {
+      "number": 17,
+      "level": "B1",
+      "points": 15,
+      "text": "Félicitations !\nVous avez gagné une carte cadeau de 50 €.\nVous pouvez l’utiliser pour acheter tous nos produits de beauté.\nAttention, vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne.\nSi vous la perdez, vous n’êtes pas remboursé.",
+      "textHtml": "<div class=\"text-center space-y-4\">\n  <p class=\"font-bold\">Félicitations&nbsp;!</p>\n  <p>Vous avez gagné une carte cadeau de 50&nbsp;€.</p>\n  <p>Vous pouvez l’utiliser pour acheter tous nos produits de beauté.</p>\n  <p>Attention, vous ne pouvez pas l’échanger contre de l’argent ou la donner à une autre personne.</p>\n  <p>Si vous la perdez, vous n’êtes pas remboursé.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qu’on peut faire avec cette carte ?",
+      "options": {
+        "A": "Avoir des réductions sur certains articles.",
+        "B": "Faire des courses dans un magasin.",
+        "C": "Offrir une surprise pour un anniversaire.",
+        "D": "Retirer de l’argent à un distributeur."
+      },
+      "correct": "B",
+      "explanation": "Explication : La carte permet d' \"acheter des produits de beauté\" dans un magasin spécifique. C'est une forme de \"courses\". On précise qu'on ne peut pas la donner (C) ni retirer de l'argent (D). Les réductions (A) ne sont pas mentionnées.",
+      "justificationQuotes": [
+        "Vous pouvez l’utiliser pour acheter tous nos produits de beauté."
+      ],
+      "source": {
+        "questionId": 21780,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8aa8a338e5e2332aa6471bab972ac6ebe744051e97fcce580724bbe3d6a2d12f.png"
+      }
+    },
+    {
+      "number": 18,
+      "level": "B1",
+      "points": 15,
+      "text": "Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans. Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veillent à l’épanouissement global de leurs enfants. Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif.\nC’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Le sport arrive largement en tête des nombreuses activités extrascolaires proposées aux 12-16 ans. Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de «&nbsp;bons parents&nbsp;» qui veillent à l’épanouissement global de leurs enfants. Ils leur permettent ainsi de se divertir, de se dépenser, et de s’initier à un sport individuel ou collectif.</p>\n  <p style=\"text-align: justify;\">C’est également l’occasion pour les enfants de découvrir et d’accepter leurs propres limites.</p>\n</div>",
+      "images": [],
+      "question": "Qu’est-ce qui incite les parents à inscrire leurs enfants à des activités sportives ?",
+      "options": {
+        "A": "La pression de la société.",
+        "B": "La réputation des clubs.",
+        "C": "Les bienfaits pour la santé.",
+        "D": "Les envies des adolescents."
+      },
+      "correct": "A",
+      "explanation": "Explication : La raison principale donnée est \"une obligation sociale\" . Les parents le font pour répondre à une attente de la société et pour paraître comme de \"bons parents\", ce qui relève de la pression sociale.",
+      "justificationQuotes": [
+        "Les parents se font une obligation sociale d’inscrire leurs enfants à ces activités et de montrer aux autres qu’ils sont de « bons parents » qui veillent à l’épanouissement global de leurs enfants."
+      ],
+      "source": {
+        "questionId": 21781,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a45eccc4eb3fdb1c11903d72dc303397ac5a8a92cb53f127fe4377b1efee9604.png"
+      }
+    },
+    {
+      "number": 19,
+      "level": "B1",
+      "points": 15,
+      "text": "PÉDAGOGIE\nTwitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte :\n« J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.\nLes activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas, car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix. »",
+      "textHtml": "<div class=\"space-y-4\">\n  <p class=\"font-bold text-left\">PÉDAGOGIE</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Twitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe. Un instituteur raconte&nbsp;:</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">«&nbsp;J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.</p>\n  <p class=\"text-left\" style=\"text-align: justify;\">Les activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l’écriture&nbsp;? Les enfants n’y songent même pas, car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables. Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix.&nbsp;»</p>\n</div>",
+      "images": [],
+      "question": "D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?",
+      "options": {
+        "A": "Ils apprennent à se servir correctement des réseaux sociaux.",
+        "B": "Ils communiquent plus facilement avec l'instituteur.",
+        "C": "Ils comprennent mieux l'intérêt des apprentissages proposés.",
+        "D": "Ils sont plus attentifs après un moment de détente."
+      },
+      "correct": "C",
+      "explanation": "Explication : L'outil donne un sens concret aux apprentissages (comme l'orthographe) en les utilisant pour communiquer et argumenter dans un cadre réel. Ils ne voient plus le travail scolaire comme \"artificiel\".",
+      "justificationQuotes": [
+        "Grâce à Twitter, je peux approfondir les notions de façon concrète.",
+        "Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas, car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables.",
+        "Ils n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix."
+      ],
+      "source": {
+        "questionId": 21782,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/67801f82b055b2500e105e7d93ee0229e46cc30590708d92e3f313202a21cd8d.png"
+      }
+    },
+    {
+      "number": 20,
+      "level": "B2",
+      "points": 21,
+      "text": "Dora Bruder, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques.\nUn jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-soir :\n« On recherche une jeune fille, Dora Bruder, 15 ans, 1m55, visage ovale, yeux gris marron, manteau sport gris.\nAdresse toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris. »\nModiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p style=\"text-align: justify;\"><span class=\"font-bold\">Dora Bruder</span>, publié en 1997, est considéré comme l’un des meilleurs romans de Patrick Modiano. L’écrivain aime fouiller l’histoire de la capitale et fréquente de nombreuses bibliothèques.</p>\n  <p style=\"text-align: justify;\">Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-soir&nbsp;:</p>\n  <div class=\"pl-6 space-y-3\">\n    <p style=\"text-align: justify;\">«&nbsp;On recherche une jeune fille, Dora Bruder, 15 ans, 1m55, visage ovale, yeux gris marron, manteau sport gris.</p>\n    <p style=\"text-align: justify;\">Adresse toute indication à M. et Mme Bruder, 41, boulevard Ornano, Paris.&nbsp;»</p>\n  </div>\n  <p style=\"text-align: justify;\">Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement.</p>\n</div>",
+      "images": [],
+      "question": "Que fait le journaliste dans cet extrait ?",
+      "options": {
+        "A": "Il cite un extrait d’une œuvre de Modiano",
+        "B": "Il explique l’idée de départ d’un livre de Modiano",
+        "C": "Il présente le métier de Modiano à ses débuts",
+        "D": "Il raconte la rencontre entre Modiano et sa femme"
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte retrace comment une annonce dans un journal a servi de point de départ (\"idée de départ\") au livre \"Dora Bruder\" de Modiano et à sa quête pour résoudre ce mystère.",
+      "justificationQuotes": [
+        "Un jour, il tombe sur une annonce parue le 31 décembre 1941 dans Paris-soir :",
+        "Modiano va alors s’attacher à lever le mystère de cette disparition en entraînant le lecteur dans les rues du 18e arrondissement."
+      ],
+      "source": {
+        "questionId": 21783,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/8f1016802b8477c6b984405918fb17786331a2dcb16b6d03a7ee38449780f0b2.png"
+      }
+    },
+    {
+      "number": 21,
+      "level": "B2",
+      "points": 21,
+      "text": "Envie de faire le clown ?\nPendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins : hippocampes, phoques, manchots, poissons-clowns…",
+      "textHtml": "<div class=\"text-left space-y-4\">\n  <h1 class=\"font-bold\">Envie de faire le clown&nbsp;?</h1>\n  <p style=\"text-align: justify;\">Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins&nbsp;: hippocampes, phoques, manchots, poissons-clowns…</p>\n</div>",
+      "images": [],
+      "question": "Quelle activité proposera- t- on aux enfants pendant les vacances de Pâques ?",
+      "options": {
+        "A": "Un spectacle de cirque.",
+        "B": "Une activité de maquillage.",
+        "C": "Une rencontre avec un clown.",
+        "D": "Une sortie au zoo."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'indice clé est \"sur les joues des enfants\" . On dessine/maquille des animaux sur leurs joues. C'est donc une activité de maquillage pour enfants, et non une sortie ou un spectacle.",
+      "justificationQuotes": [
+        "Pendant les vacances de Pâques, l’équipe d’animateurs du centre de loisirs dessinera chaque jour sur les joues des enfants des animaux marins : hippocampes, phoques, manchots, poissons-clowns…"
+      ],
+      "source": {
+        "questionId": 21784,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/95162aaa2bbbc6688c78445eb32ac88c7a2f7cfe6ffe7997d424ee6f99a424b6.png"
+      }
+    },
+    {
+      "number": 22,
+      "level": "B2",
+      "points": 21,
+      "text": "Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal.\nAujourd’hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes.\nOn veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l’appétit. Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal. En fait, on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\">\n  <p style=\"text-align: justify;\">Les consommateurs du passé acceptaient de manger de la viande en se souvenant que derrière il y avait un animal.</p>\n  <p style=\"text-align: justify;\">Aujourd’hui, on achète du poisson, mais on ne veut pas voir les yeux et les arêtes.</p>\n  <p style=\"text-align: justify;\">On veut un bifteck anonyme. Si l’on nous dit que derrière le steak il y avait une génisse de 18 mois, ça nous coupe l’appétit. Il s’agit de la consommation d’une viande qui n’a plus aucune référence à l’animal. En fait, on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange.</p>\n</div>",
+      "images": [],
+      "question": "Quel est le paradoxe évoqué à propos des consommateurs ?",
+      "options": {
+        "A": "Acheter les meilleurs produits et dépenser le moins possible.",
+        "B": "Avoir la garantie de la qualité du produit.",
+        "C": "Être amateur de viande et militer pour le bien-être animal.",
+        "D": "Privilégier les aliments bio et avoir du mal à s’en procurer."
+      },
+      "correct": "B",
+      "explanation": "Pourquoi ?\r\nLe paradoxe est exprimé clairement dans la dernière phrase du texte :\r\n\r\n« On ne veut pas savoir ce que l'on mange, bien qu'en même temps, on veuille être sûr de ce que l'on mange. »\r\n\r\nC'est là le paradoxe : le consommateur veut ignorer l'origine de ce qu'il mange (ne pas penser à l'animal), mais veut quand même en garantir la qualité et la sécurité. Ces deux exigences sont contradictoires.",
+      "justificationQuotes": [
+        "En fait, on ne veut pas savoir ce que l’on mange, bien qu’en même temps, on veuille être sûr de ce que l’on mange."
+      ],
+      "source": {
+        "questionId": 21785,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/501e63e90cfe84b95e0e8f62a7061a8bd38fc8ecad84cdd38dc7cb222e800e77.png"
+      }
+    },
+    {
+      "number": 23,
+      "level": "B2",
+      "points": 21,
+      "text": "Nous vous rappelons que la présence d’élèves de moins de seize ans en milieu professionnel est autorisée, dès lors qu’ils restent sous l’autorité de l’établissement d’enseignement scolaire ou de l’école. Tous les stages ou les périodes de formation en milieu professionnel ne peuvent s’adresser qu’à des élèves qui suivent un enseignement alterné ou un enseignement professionnel. Les stages ne peuvent être proposés qu’à des élèves âgés de quatorze ans au moins, comme le précise l’article 8 du décret n° 96-465 du 29 mai 1996 relatif à l’organisation de la formation au collège.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Nous vous rappelons que la présence d’élèves de moins de seize ans en milieu professionnel est autorisée, dès lors qu’ils restent sous l’autorité de l’établissement d’enseignement scolaire ou de l’école. Tous les stages ou les périodes de formation en milieu professionnel ne peuvent s’adresser qu’à des élèves qui suivent un enseignement alterné ou un enseignement professionnel. Les stages ne peuvent être proposés qu’à des élèves âgés de quatorze ans au moins, comme le précise l’article 8 du décret n° 96-465 du 29 mai 1996 relatif à l’organisation de la formation au collège.</p>\n</div>",
+      "images": [],
+      "question": "Quel est l'objectif de cet article adressé aux enseignants ?",
+      "options": {
+        "A": "Définir les conditions d’accueil des élèves en milieu professionnel.",
+        "B": "Expliquer le déroulement des stages en entreprise pour les élèves.",
+        "C": "Informer des mesures de sécurité des élèves lors de visites d’entreprises.",
+        "D": "Lister les différents types de stages professionnels destinés aux élèves."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte énumère les règles (âge, accompagnement, interdiction de travail) qui encadrent la présence des jeunes en entreprise. Son but est donc de définir les conditions de cet accueil.",
+      "justificationQuotes": [
+        "Nous vous rappelons que la présence d’élèves de moins de seize ans en milieu professionnel est autorisée, dès lors qu’ils restent sous l’autorité de l’établissement d’enseignement scolaire ou de l’école.",
+        "Tous les stages ou les périodes de formation en milieu professionnel ne peuvent s’adresser qu’à des élèves qui suivent un enseignement alterné ou un enseignement professionnel.",
+        "Les stages ne peuvent être proposés qu’à des élèves âgés de quatorze ans au moins, comme le précise l’article 8 du décret n° 96-465 du 29 mai 1996 relatif à l’organisation de la formation au collège."
+      ],
+      "source": {
+        "questionId": 21786,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/63094ec134435aa51585d1176bd89ff52d3d4c4b709b3f0cd7f0959d8683d2d9.png"
+      }
+    },
+    {
+      "number": 24,
+      "level": "B2",
+      "points": 21,
+      "text": "On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\">\n  <p style=\"text-align: justify;\">On réserve trop facilement le covoiturage aux étudiants sans un sou. Les clichés sont tenaces. Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses. L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière.</p>\n</div>",
+      "images": [],
+      "question": "Quel développement connaît le covoiturage ?",
+      "options": {
+        "A": "Il devient la solution idéale des voyages organisés à la dernière minute.",
+        "B": "Il est accessible à un nombre croissant d’utilisateurs grâce à internet.",
+        "C": "Il occupe une place grandissante dans les petites annonces des journaux.",
+        "D": "Il s’impose comme le moyen de déplacement à la mode chez les jeunes."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte souligne que les nouvelles technologies (applications, sites web) ont démocratisé le covoiturage, le rendant simple et accessible au grand public (un nombre croissant d'utilisateurs).",
+      "justificationQuotes": [
+        "Pourtant, le temps de la petite annonce papier accrochée près de la machine à café est bel et bien terminé, les nouveaux moyens de communication ont changé les choses.",
+        "L’organisation d’un trajet entre plusieurs personnes qui se rendent dans la même direction est devenue si simple et si efficace avec les sites spécialisés que le covoiturage est en train d’élargir son public et de gagner son statut de mode de transport à part entière."
+      ],
+      "source": {
+        "questionId": 21787,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/84896fdf9a0fe92acc5bfe1e8a88781336e82353074e2534aeceb0dfa1e36ffc.png"
+      }
+    },
+    {
+      "number": 25,
+      "level": "B2",
+      "points": 21,
+      "text": "➜\nCOMMUNIQUÉ DE PRESSE\nAvec l'appui technique et financier du gouvernement français, le ministère du Tourisme brésilien va doter le pays d'une école de référence en matière de formation hôtelière et touristique : l'École hôtelière nationale.\nLe projet, financé pour une durée de 5 ans, implique la construction, l'équipement et l'appui au développement des activités de formation de l'école. Cette dernière pourra accueillir, à terme, 500 étudiants aux niveaux techniciens de base et d'encadrement et développera de la formation continue à l'attention des actifs du secteur.\nL'inauguration est prévue pour la fin de cette année.",
+      "textHtml": "<div class=\"space-y-6\">\n  <div class=\"flex items-center gap-4\">\n    <span class=\"font-bold\">➜</span>\n    <h2 class=\"font-bold uppercase\">COMMUNIQUÉ DE PRESSE</h2>\n  </div>\n  <div class=\"space-y-4 font-normal text-left\">\n    <p style=\"text-align: justify;\">Avec l'appui technique et financier du gouvernement français, le ministère du Tourisme brésilien va doter le pays d'une école de référence en matière de formation hôtelière et touristique&nbsp;: l'École hôtelière nationale.</p>\n    <p style=\"text-align: justify;\">Le projet, financé pour une durée de 5 ans, implique la construction, l'équipement et l'appui au développement des activités de formation de l'école. Cette dernière pourra accueillir, à terme, 500 étudiants aux niveaux techniciens de base et d'encadrement et développera de la formation continue à l'attention des actifs du secteur.</p>\n    <p class=\"font-bold\">L'inauguration est prévue pour la fin de cette année.</p>\n  </div>\n</div>",
+      "images": [],
+      "question": "Quel est l'objectif de ce projet ?",
+      "options": {
+        "A": "Assurer une formation dans le secteur hôtelier.",
+        "B": "Diversifier l’offre hôtelière au Brésil.",
+        "C": "Former des professeurs dans le domaine hôtelier.",
+        "D": "Promouvoir le développement du tourisme brésilien."
+      },
+      "correct": "A",
+      "explanation": "Explication : L'action principale est la création d'une \"école de formation\" . Son objectif direct est donc de former des techniciens (A). Promouvoir le tourisme (D) est une conséquence plus large, mais l'action concrète est la formation.",
+      "justificationQuotes": [
+        "Avec l'appui technique et financier du gouvernement français, le ministère du Tourisme brésilien va doter le pays d'une école de référence en matière de formation hôtelière et touristique : l'École hôtelière nationale.",
+        "Cette dernière pourra accueillir, à terme, 500 étudiants aux niveaux techniciens de base et d'encadrement et développera de la formation continue à l'attention des actifs du secteur."
+      ],
+      "source": {
+        "questionId": 21788,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/63483dc8d5abe01fcc5c943308676b8af16d164579d98aafc7cdba0761fce227.png"
+      }
+    },
+    {
+      "number": 26,
+      "level": "B2",
+      "points": 21,
+      "text": "Ma conviction est que l’économie collaborative, l’économie du partage, s’installe durablement. Elle repose sur la mise en réseau grâce au numérique et sur la quête de valeurs morales et culturelles. La crise économique en est un accélérateur, car ces pratiques permettent de consommer mieux pour moins cher ou de générer des revenus complémentaires. L’usage de ces services augmente à grande vitesse. Ainsi, 80% des 18-25 ans préféreraient vivre sans voiture que sans smartphone. Car la voiture, aujourd’hui, est dans le smartphone via le covoiturage, l’autopartage, la location entre particuliers ! L’accès à un bien devient plus pratique que sa possession. La question de demain sera : « Serez-vous assez intelligent pour ne pas posséder ? ».",
+      "textHtml": "<p class=\"text-left font-normal\" style=\"text-align: justify;\">Ma conviction est que l’économie collaborative, l’économie du partage, s’installe durablement. Elle repose sur la mise en réseau grâce au numérique et sur la quête de valeurs morales et culturelles. La crise économique en est un accélérateur, car ces pratiques permettent de consommer mieux pour moins cher ou de générer des revenus complémentaires. L’usage de ces services augmente à grande vitesse. Ainsi, 80% des 18-25 ans préféreraient vivre sans voiture que sans smartphone. Car la voiture, aujourd’hui, est dans le smartphone via le covoiturage, l’autopartage, la location entre particuliers&nbsp;! L’accès à un bien devient plus pratique que sa possession. La question de demain sera&nbsp;: «&nbsp;Serez-vous assez intelligent pour ne pas posséder&nbsp;?&nbsp;».</p>",
+      "images": [],
+      "question": "Que constate Benjamin Tincq ?",
+      "options": {
+        "A": "L’essor de nouveaux modes de consommation.",
+        "B": "La stagnation de la dépendance au numérique.",
+        "C": "Le développement des voitures ultraconnectées.",
+        "D": "Le recul des difficultés économiques des ménages."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte décrit la montée en puissance (\"essor\") de l'économie collaborative, qui est un nouveau mode de consommation basé sur le partage et l'accès plutôt que la possession.",
+      "justificationQuotes": [
+        "Ma conviction est que l’économie collaborative, l’économie du partage, s’installe durablement.",
+        "L’usage de ces services augmente à grande vitesse.",
+        "L’accès à un bien devient plus pratique que sa possession."
+      ],
+      "source": {
+        "questionId": 21789,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/0dc42a7b4966e8ad3e737bd984941106f3292508643b508ffb19e7b0a6385cdc.png"
+      }
+    },
+    {
+      "number": 27,
+      "level": "B2",
+      "points": 21,
+      "text": "Faire du bénévolat à l’étranger est souvent sujet à controverse : missions peu claires ou non conformes à des principes éthiques, prix exorbitants, flou artistique et manque de transparence concernant la destination de l’argent récolté... Certaines agences spécialisées dans le domaine profitent de la tendance du tourisme solidaire pour s’enrichir ! D’autres, au contraire, affichent clairement leurs exigences et leurs engagements. C’est le cas de « Travailler à l’étranger », basée au Royaume-Uni et qui envoie des voyageurs volontaires à travers le monde depuis 1997. Ils s’assurent du suivi des stagiaires, visitent toutes les structures et créent de vrais liens avec leurs partenaires.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\">\n  <p style=\"text-align: justify;\">Faire du bénévolat à l’étranger est souvent sujet à controverse : missions peu claires ou non conformes à des principes éthiques, prix exorbitants, flou artistique et manque de transparence concernant la destination de l’argent récolté... Certaines agences spécialisées dans le domaine profitent de la tendance du tourisme solidaire pour s’enrichir ! D’autres, au contraire, affichent clairement leurs exigences et leurs engagements. C’est le cas de « Travailler à l’étranger », basée au Royaume-Uni et qui envoie des voyageurs volontaires à travers le monde depuis 1997. Ils s’assurent du suivi des stagiaires, visitent toutes les structures et créent de vrais liens avec leurs partenaires.</p>\n</div>",
+      "images": [],
+      "question": "Quel est le rôle de l’agence \" Travailler à l’étranger \" ?",
+      "options": {
+        "A": "Faire découvrir des destinations authentiques.",
+        "B": "Organiser des séjours à vocation humanitaire.",
+        "C": "Recruter des salariés a l’international.",
+        "D": "Reverser ses bénéfices à des associations."
+      },
+      "correct": "B",
+      "explanation": "Explication : Le texte parle de \"bénévolat\", de \"volontaires\" et de \"missions\". L'agence organise donc des séjours dont la vocation principale est le bénévolat ou l'humanitaire.",
+      "justificationQuotes": [
+        "C’est le cas de « Travailler à l’étranger », basée au Royaume-Uni et qui envoie des voyageurs volontaires à travers le monde depuis 1997."
+      ],
+      "source": {
+        "questionId": 21790,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/67be5c8828d45574559ead0c864f331239288793f7f4605a1e57f90a0000aded.png"
+      }
+    },
+    {
+      "number": 28,
+      "level": "B2",
+      "points": 21,
+      "text": "Dans la nuit de samedi à dimanche, il faudra retarder ses montres : à 3 heures, il sera en fait 2 heures. Ce changement est conçu pour économiser de l’énergie en profitant des périodes de jour plus longues l’été. Selon un sondage, les Français seraient majoritairement contre cette pratique. Ils mettent en avant un impact négatif sur « le sommeil, l’alimentation ou l’humeur ».\nCependant, un rapport du Sénat de l’année dernière assurait que le monde médical restait partagé sur l’existence de troubles imputables à l’heure d’été, mais que de nombreux pharmaciens faisaient état d’une augmentation de leurs ventes de médicaments au moment du changement d’heure, encore qu’aucune étude scientifique ne puisse l’attribuer à ce seul facteur.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal leading-relaxed\"><p style=\"text-align: justify;\">Dans la nuit de samedi à dimanche, il faudra retarder ses montres : à 3 heures, il sera en fait 2 heures. Ce changement est conçu pour économiser de l’énergie en profitant des périodes de jour plus longues l’été. Selon un sondage, les Français seraient majoritairement contre cette pratique. Ils mettent en avant un impact négatif sur « le sommeil, l’alimentation ou l’humeur ».</p><p style=\"text-align: justify;\">Cependant, un rapport du Sénat de l’année dernière assurait que le monde médical restait partagé sur l’existence de troubles imputables à l’heure d’été, mais que de nombreux pharmaciens faisaient état d’une augmentation de leurs ventes de médicaments au moment du changement d’heure, encore qu’aucune étude scientifique ne puisse l’attribuer à ce seul facteur.</p></div>",
+      "images": [],
+      "question": "Qu’apprend-on sur le passage à l'heure d'hiver ?",
+      "options": {
+        "A": "Il est difficile d'en évaluer l’impact sur la santé.",
+        "B": "Il permet la consommation de médicaments.",
+        "C": "Le sénat a toujours refusé de voter une loi sur le sujet.",
+        "D": "Les Français sont encore attachés à cette tradition."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le texte indique que le rapport est \"partagé\" et que les médecins ne peuvent pas attribuer clairement les troubles au changement d'heure. Cela montre que l'impact sur la santé est difficile à évaluer avec certitude .",
+      "justificationQuotes": [
+        "Cependant, un rapport du Sénat de l’année dernière assurait que le monde médical restait partagé sur l’existence de troubles imputables à l’heure d’été, mais que de nombreux pharmaciens faisaient état d’une augmentation de leurs ventes de médicaments au moment du changement d’heure, encore qu’aucune étude scientifique ne puisse l’attribuer à ce seul facteur."
+      ],
+      "source": {
+        "questionId": 21791,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/e0f826ae8faa47a104afa77e81cdd4b0d8617b89188fcbb3472083ca516a7f4b.png"
+      }
+    },
+    {
+      "number": 29,
+      "level": "B2",
+      "points": 21,
+      "text": "Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires. C’est une manière pour certains aussi de faire des économies. Par ailleurs, cette pratique pose une autre question : celle du statut de la personne filmée à son insu. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?",
+      "textHtml": "<div class=\"space-y-3 text-left leading-relaxed\"><p style=\"text-align: justify;\"><span class=\"font-normal\">Durant les investigations journalistiques, le recours à la caméra cachée est de plus en plus fréquent. Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires. C’est une manière pour certains aussi de faire des économies. Par ailleurs, cette pratique pose une autre question : celle du statut de la personne filmée à son insu. La filmer en caméra cachée, n’est-ce pas supposer qu’elle a quelque chose à se reprocher avant d’avoir commencé à parler ?</span></p></div>",
+      "images": [],
+      "question": "D'après ce texte, pourquoi les journalistes utilisent-ils des caméras cachées ?",
+      "options": {
+        "A": "Pour améliorer la qualité des documentaires.",
+        "B": "Pour dissimuler la pauvreté des contenus.",
+        "C": "Pour moderniser leurs méthodes de travail.",
+        "D": "Pour saper les gens visés par les enquêtes"
+      },
+      "correct": "B",
+      "explanation": "Justification très courte Le texte dit que la caméra cachée sert souvent de cache-misère , pour compenser l’absence d’informations et remplir le vide dans les reportages. ➡️ Donc elle sert à dissimuler un contenu pauvre .",
+      "justificationQuotes": [
+        "Mais souvent, son utilisation n’est aussi qu’un cache-misère, un moyen de compenser l’absence d’informations dans les reportages, de remplir le vide par des scènes un peu spectaculaires."
+      ],
+      "source": {
+        "questionId": 21792,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/84e9aade4d15073ab914b864dd075c657840fe9926d1bc01dd548faa7a5457cc.png"
+      }
+    },
+    {
+      "number": 30,
+      "level": "C1",
+      "points": 26,
+      "text": "Nouvelle arrestation de pilleurs\nAprès l’arrestation de pilleurs en France, l’UNESCO lance un cri d’alarme pour la protection du patrimoine sous-marin. Au total, selon l’UNESCO, ce serait plus de trois millions d’épaves non explorées qui seraient menacées par les exactions des chasseurs de trésors. Le patrimoine subaquatique est de plus en plus menacé du fait des progrès techniques qui permettent aux chasseurs de trésors de sortir des objets protégés depuis des siècles par les eaux.",
+      "textHtml": "<div class=\"space-y-6\">\n  <h1 class=\"font-bold text-left\">Nouvelle arrestation de pilleurs</h1>\n  <p class=\"text-left\" style=\"text-align: justify;\">Après l’arrestation de pilleurs en France, l’UNESCO lance un cri d’alarme pour la protection du patrimoine sous-marin. Au total, selon l’UNESCO, ce serait plus de trois millions d’épaves non explorées qui seraient menacées par les exactions des chasseurs de trésors. Le patrimoine subaquatique est de plus en plus menacé du fait des progrès techniques qui permettent aux chasseurs de trésors de sortir des objets protégés depuis des siècles par les eaux.</p>\n</div>",
+      "images": [],
+      "question": "Que dit ce texte ?",
+      "options": {
+        "A": "La faune aquatique est en danger.",
+        "B": "La technologie facilite le pillage des mers.",
+        "C": "Le nombre de voleurs dépaves augmente.",
+        "D": "Les bateaux en détresse sont laissés à leur sort."
+      },
+      "correct": "B",
+      "explanation": "Explication : La relation de cause à effet est claire : les \"progrès techniques\" (la technologie) sont ce qui permet la menace (le pillage). La technologie facilite donc le pillage.",
+      "justificationQuotes": [
+        "Le patrimoine subaquatique est de plus en plus menacé du fait des progrès techniques qui permettent aux chasseurs de trésors de sortir des objets protégés depuis des siècles par les eaux."
+      ],
+      "source": {
+        "questionId": 21793,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/2b4c94fe71f30b02e5711ac7f2488fe84a20a81b6a80406fc2fa8425c670922c.png"
+      }
+    },
+    {
+      "number": 31,
+      "level": "C1",
+      "points": 26,
+      "text": "Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.\nMais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression.\nRituel de l’été, la petite somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-elle pas y contribuer ?",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Les chutes d’attention et le relâchement musculaire signalent un besoin des plus naturels : dormir. Interrompre sa journée pour ce moment réparateur, c’est compenser les nuits trop courtes et éviter que ce manque de sommeil ne grignote la santé physique et mentale.</p>\n  <p style=\"text-align: justify;\">Mais pourquoi ce remède ancestral est-il à ce point sous-estimé ? En fait, la sieste n’est pas tant incomprise que redoutée. En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression.</p>\n  <p style=\"text-align: justify;\">Rituel de l’été, la petite somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-elle pas y contribuer ?</p>\n</div>",
+      "images": [],
+      "question": "Que suggère l’auteur au sujet de la sieste ?",
+      "options": {
+        "A": "Elle devrait être réservée aux périodes de congés.",
+        "B": "Elle est préconisée par la médecine.",
+        "C": "Elle peine à se répandre en milieu professionnel.",
+        "D": "Elle serait néfaste pour le rendement."
+      },
+      "correct": "C",
+      "explanation": "Explication : L'auteur dit que la sieste est \"redoutée\" car on priorise la \"productivité\". Il suggère donc qu'elle est mal acceptée dans le monde du travail, malgré ses bienfaits potentiels.",
+      "justificationQuotes": [
+        "En effet, travailler exige de répondre à des impératifs extérieurs parfois au détriment des besoins intérieurs ou physiologiques et faire la sieste devient une transgression.",
+        "Rituel de l’été, la petite somme reste inacceptable au travail où le maître mot est la productivité et pourtant, en aidant à rétablir l’équilibre physique, ne pourrait-elle pas y contribuer ?"
+      ],
+      "source": {
+        "questionId": 21794,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/432188db6b6f0d8c264bed026bffe10a502fbb527b0efb42a53c303e4c28732f.png"
+      }
+    },
+    {
+      "number": 32,
+      "level": "C1",
+      "points": 26,
+      "text": "Théâtre\nJoël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu’elles connaissent avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme. Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social : il fait simplement appel à notre sensibilité.",
+      "textHtml": "<div class=\"mb-4\"><p class=\"font-bold mb-4\" style=\"text-align: justify;\">Théâtre</p><p class=\"font-normal leading-relaxed\" style=\"text-align: justify;\">Joël Pommerat nous offre un très court spectacle dont à la fois la pureté formelle et le sens nous ont conquis. Le matériau en est constitué par une série de rencontres auxquelles lui-même et son équipe assistèrent, entre des travailleurs sociaux et des femmes d’origine simple, vivant en cité, et en proie à des problèmes familiaux. De ces confidences relatives aux tensions qu’elles connaissent avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme. Son regard sur la détresse humaine est d’une bienveillance et d’une tendresse infinies. Il ne nous livre aucun message moral et à peine un message social : il fait simplement appel à notre sensibilité.</p></div>",
+      "images": [],
+      "question": "Dans quel objectif Joël Pommerat a-t-il créé son spectacle ?",
+      "options": {
+        "A": "Aider les femmes à se battre pour améliorer leur situation familiale.",
+        "B": "Amener les spectateurs à s’émouvoir d’un quotidien douloureux.",
+        "C": "Démontrer que la condition de la femme dans les cités est désastreuse.",
+        "D": "Informer des difficultés que peuvent rencontrer les enfants des cités."
+      },
+      "correct": "B",
+      "explanation": "Explication : L'objectif de l'auteur, selon le texte, n'est pas de donner un message politique ou informatif, mais de \"faire appel à notre sensibilité\" , c'est-à-dire de provoquer l'émotion du public face à des situations de vie difficiles.",
+      "justificationQuotes": [
+        "De ces confidences relatives aux tensions qu’elles connaissent avec leurs enfants, Pommerat a tiré une suite de brèves séquences qui composent une tragédie intense de la souffrance familiale, et particulièrement de la souffrance de la femme.",
+        "Il ne nous livre aucun message moral et à peine un message social : il fait simplement appel à notre sensibilité."
+      ],
+      "source": {
+        "questionId": 21795,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/98c96a35c1df9c271156c86d1e6d5fc1e2e3678a58baa8ec2f6f624157735800.png"
+      }
+    },
+    {
+      "number": 33,
+      "level": "C1",
+      "points": 26,
+      "text": "Il est important d’alimenter l’imagination des enfants. Dans cette perspective, les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action. Alimenter l’imagination des enfants, c’est leur ménager des moments d’ennui où ils auront à se remplir de leur inspiration.",
+      "textHtml": "<div class=\"space-y-4 text-left\">\n  <p style=\"text-align: justify;\">Il est important d’alimenter l’imagination des enfants. Dans cette perspective, les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives. Il importe également de tenir compte du caractère de chaque enfant. Certains sont entreprenants, d’autres plus contemplatifs. Cela ne signifie pas qu’ils ont un monde intérieur moins riche, mais que leur créativité s’exprime davantage dans la rêverie que dans l’action. Alimenter l’imagination des enfants, c’est leur ménager des moments d’ennui où ils auront à se remplir de leur inspiration.</p>\n</div>",
+      "images": [],
+      "question": "Selon cet article, que faut-il faire pour stimuler l’imagination des enfants ?",
+      "options": {
+        "A": "Leur donner le goût de l'observation.",
+        "B": "Leur permettre d'inventer des activités.",
+        "C": "Leur procurer des jeux éducatifs.",
+        "D": "Leur proposer des énigmes à résoudre."
+      },
+      "correct": "B",
+      "explanation": "Explication : La clé est de donner à l'enfant des jouets simples (\"moins finis\") qu'il peut \"transformer\" . Cela lui permet d' \"inventer\" ses propres jeux et activités, et ainsi de stimuler son imagination.",
+      "justificationQuotes": [
+        "Dans cette perspective, les matériaux les moins finis sont plus intéressants que les jouets sophistiqués, car ils laissent à l’enfant l’espace nécessaire pour tenter de les transformer et pour développer ses capacités créatives.",
+        "Alimenter l’imagination des enfants, c’est leur ménager des moments d’ennui où ils auront à se remplir de leur inspiration."
+      ],
+      "source": {
+        "questionId": 21796,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/1aa8b0be9139434a30604c89631ba2cb6c4994aa893a6e71839e47aa1d9b5862.png"
+      }
+    },
+    {
+      "number": 34,
+      "level": "C1",
+      "points": 26,
+      "text": "De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettrait d’aider les bébés touchés par des troubles.\nAu-delà, l’ambition est de découvrir les racines de l’intelligence humaine : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.\nPendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits. En effet, comprendre le développement normal du cerveau permettrait d’aider les bébés touchés par des troubles.</p>\n  <p style=\"text-align: justify;\">Au-delà, l’ambition est de découvrir les racines de l’intelligence humaine&nbsp;: pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.</p>\n  <p style=\"text-align: justify;\">Pendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale. Une idée finalement battue en brèche&nbsp;: le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux. Et pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.</p>\n</div>",
+      "images": [],
+      "question": "Qu'apprend-on sur le cerveau humain ?",
+      "options": {
+        "A": "Sa structure est identique chez l’homme et l’animal.",
+        "B": "Sa taille influe sur les compétences cognitives.",
+        "C": "Son développement est ralenti les premiers mois.",
+        "D": "Son fonctionnement est encore mystérieux."
+      },
+      "correct": "D",
+      "explanation": "Explication : Le texte explique qu'une ancienne idée (la taille du cerveau détermine l'intelligence) est fausse. Le fait que les bébés, avec un petit cerveau, apprennent très vite, montre que nous ne comprenons pas parfaitement son fonctionnement , qui reste en partie un mystère .",
+      "justificationQuotes": [
+        "De plus en plus de scientifiques s’intéressent au fonctionnement du cerveau des tout-petits.",
+        "En effet, comprendre le développement normal du cerveau permettrait d’aider les bébés touchés par des troubles."
+      ],
+      "source": {
+        "questionId": 21797,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/922fe45931bb91a758b30ba7824044f274ec40ce2e00134a1d5484e51cc6c130.png"
+      }
+    },
+    {
+      "number": 35,
+      "level": "C1",
+      "points": 26,
+      "text": "L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière.\nTout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer. Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">L’homme est de noir vêtu. Son crâne, nu, joue avec la lumière.</p>\n  <p style=\"text-align: justify;\">Tout est dit, tout est là, dans ce jeu d’ombre et de clarté qui fait d’un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer. Cet architecte éclairé n’érige rien, il convie cette émotion, suscite une apparition pour sa dernière création, l’œil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d’une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages.</p>\n</div>",
+      "images": [],
+      "question": "Quelle particularité de Jean Nouvel est louée dans cet article ?",
+      "options": {
+        "A": "Sa technique puise dans divers mouvements artistiques.",
+        "B": "Ses œuvres se fondent dans leur environnement.",
+        "C": "Son inspiration provient de ses nombreuses lectures.",
+        "D": "Son savoir-faire met en valeur des procédés connus."
+      },
+      "correct": "B",
+      "explanation": "Explication : Les expressions \"au cœur des villes sans les dénaturer\", \"suscite une apparition\" et \"s’ouvrir aux nuages\" évoquent une architecture qui ne s'impose pas brutalement mais qui s'intègre et dialogue avec son environnement naturel et urbain.",
+      "justificationQuotes": [
+        "Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cœur de pierre et bâtit sans dénaturer.",
+        "Le dôme repose sur quatre piliers pour gagner en légèreté et s’allier au paysage, trait d’union avec les nuages."
+      ],
+      "source": {
+        "questionId": 21798,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a18b49228d62864f293258c3a1970654df3b164e0de727156395d59a00e359c4.png"
+      }
+    },
+    {
+      "number": 36,
+      "level": "C2",
+      "points": 33,
+      "text": "Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés : vous trouveriez cela pour le moins troublant, voire inacceptable. C’est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale. Travail de groupe, réseaux sociaux, « open space » : l’économie moderne exige d’interagir, faisant de l’aisance en public un avantage non négligeable dans le milieu professionnel. Les cultures d’entreprises qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l’identité des introvertis dont les capacités ne sont pas suffisamment sollicitées.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés&nbsp;: vous trouveriez cela pour le moins troublant, voire inacceptable. C’est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale. Travail de groupe, réseaux sociaux, «&nbsp;open space&nbsp;»&nbsp;: l’économie moderne exige d’interagir, faisant de l’aisance en public un avantage non négligeable dans le milieu professionnel. Les cultures d’entreprises qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l’identité des introvertis dont les capacités ne sont pas suffisamment sollicitées.</p>\n</div>",
+      "images": [],
+      "question": "Que dénonce l’auteur de cet article ?",
+      "options": {
+        "A": "La primauté de l'apparence sur les compétences.",
+        "B": "Le corporatisme poussé de certaines sociétés.",
+        "C": "Le manque de formation aux nouvelles technologies.",
+        "D": "Les principes actuels d'organisation du travail."
+      },
+      "correct": "D",
+      "explanation": "Justification très courte Le texte dénonce des espaces de travail inadaptés aux introvertis, la valorisation excessive de l’échange constant, et une organisation du travail qui pénalise une partie des salariés . ➡️ L’auteur critique la manière actuelle d’organiser le travail .",
+      "justificationQuotes": [
+        "Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés : vous trouveriez cela pour le moins troublant, voire inacceptable.",
+        "Les cultures d’entreprises qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l’identité des introvertis dont les capacités ne sont pas suffisamment sollicitées."
+      ],
+      "source": {
+        "questionId": 21799,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/7813f70834190fbe9cbacef9fed045a6cf2b0b11480d36ff80009fdcd708c8a4.png"
+      }
+    },
+    {
+      "number": 37,
+      "level": "C2",
+      "points": 33,
+      "text": "Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des « super-plantes » avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.\nD’après Fruits et abeilles",
+      "textHtml": "<div class=\"text-left font-normal space-y-4\">\n  <p style=\"text-align: justify;\">Suite à un accident chimique sur un site minier, les pouvoirs publics ont décidé d’obliger les sociétés minières à financer des programmes de recherche et à replanter les surfaces exploitées. Et de fait, les compagnies minières jouent très bien le jeu. Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs. Il se trouve qu’un scientifique, Anthony Van der Hent, a prouvé que des «&nbsp;super-plantes&nbsp;» avaient la faculté d’extraire du sol des métaux économiquement exploitables. C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels.</p>\n  <p class=\"text-right italic\">D’après Fruits et abeilles</p>\n</div>",
+      "images": [],
+      "question": "Sur quel point porte le scepticisme du journaliste ?",
+      "options": {
+        "A": "La capacité des plantes à nettoyer les sols.",
+        "B": "La rentabilité d’un nouveau système d’extraction.",
+        "C": "Le résultat des recherches de M. Van der Hent.",
+        "D": "Les préoccupations écologistes des industriels."
+      },
+      "correct": "D",
+      "explanation": "Justification très courte Le journaliste dit qu'il serait naïf de croire que les dirigeants sont soudain devenus philanthropes . Il montre que leur motivation réelle est l'intérêt financier , pas l'écologie. ➡️ Le scepticisme porte donc sur les prétendues préoccupations écologiques des industriels . ✔ Idée clé Les industriels agissent par intérêt économique, pas par écologie.",
+      "justificationQuotes": [
+        "Comme il serait bien naïf de penser que leurs dirigeants soient tout à coup devenus philanthropes, il faut chercher la raison de cet intérêt ailleurs.",
+        "C’est donc la possibilité d’allier la régénération de sites industriels à des assurances de gains financiers supplémentaires qui motive tant les industriels."
+      ],
+      "source": {
+        "questionId": 21800,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/a8d85255ed66ada5d52bb6c9de3a67ceea622207aa4b66372264220a44617cc9.png"
+      }
+    },
+    {
+      "number": 38,
+      "level": "C2",
+      "points": 33,
+      "text": "Une entreprise japonaise a présenté une étude sur une gigantesque structure d’habitation immergée. Futuriste ? Oui, car certaines technologies restent à mettre au point. Mais la recherche a été poussée assez loin et d’après ses concepteurs, une telle cité de la mer pourrait devenir envisageable à partir de 2030. Une vaste sphère de 500 mètres de diamètre abriterait des appartements, des hôtels, des bureaux et des laboratoires pour 4000 personnes. Le projet ne consiste pas en un espace aménagé en surface. Il s’agit au contraire d’exploiter le potentiel de l’océan profond et d’assurer la pérennité de l’espèce humaine. L’océan est une source d’énergie, d’eau douce et de nourriture. C’est aussi un très bon endroit pour retraiter notre production de dioxyde de carbone.",
+      "textHtml": "<div class=\"space-y-4 text-left font-normal\">\n  <p style=\"text-align: justify;\">Une entreprise japonaise a présenté une étude sur une gigantesque structure d’habitation immergée. Futuriste&nbsp;? Oui, car certaines technologies restent à mettre au point. Mais la recherche a été poussée assez loin et d’après ses concepteurs, une telle cité de la mer pourrait devenir envisageable à partir de 2030. Une vaste sphère de 500 mètres de diamètre abriterait des appartements, des hôtels, des bureaux et des laboratoires pour 4000 personnes. Le projet ne consiste pas en un espace aménagé en surface. Il s’agit au contraire d’exploiter le potentiel de l’océan profond et d’assurer la pérennité de l’espèce humaine. L’océan est une source d’énergie, d’eau douce et de nourriture. C’est aussi un très bon endroit pour retraiter notre production de dioxyde de carbone.</p>\n</div>",
+      "images": [],
+      "question": "Quel est l’objectif de ce projet ?",
+      "options": {
+        "A": "Concevoir des lieux de vie alternatifs.",
+        "B": "Étudier de nouvelles technologies.",
+        "C": "Proposer des activités futuristes.",
+        "D": "Protéger des espaces marins menacés."
+      },
+      "correct": "A",
+      "explanation": "Explication : Le projet vise à créer une \"structure d'habitation\" sous l'eau avec des appartements, dans le but à long terme d'assurer la survie de l'humanité. L'objectif principal est donc de concevoir un nouveau type d'habitat pour l'homme.",
+      "justificationQuotes": [
+        "Une vaste sphère de 500 mètres de diamètre abriterait des appartements, des hôtels, des bureaux et des laboratoires pour 4000 personnes.",
+        "Le projet ne consiste pas en un espace aménagé en surface."
+      ],
+      "source": {
+        "questionId": 21801,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/74ceb353c324b6cd1f6ad56a704a9cb8ecabd858642e6dc1e18965cf006b215a.png"
+      }
+    },
+    {
+      "number": 39,
+      "level": "C2",
+      "points": 33,
+      "text": "Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss en 1934. Dans ses travaux, il montre que le corps est le résultat d’une construction sociale, un matériau dans lequel s’impriment les marques d’une culture donnée dans une société donnée.\nIl n’existerait pas de manière « naturelle » de se développer, de bouger, de se comporter pour le corps humain. La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d’une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps.",
+      "textHtml": "<div class=\"space-y-4 font-normal text-left\">\n  <p style=\"text-align: justify;\">Selon la conception de Descartes, le corps est perçu comme séparé de l’esprit à éduquer. Cette idée selon laquelle le corps ne serait que naturel et biologique a été déconstruite par le sociologue Marcel Mauss en 1934. Dans ses travaux, il montre que le corps est le résultat d’une construction sociale, un matériau dans lequel s’impriment les marques d’une culture donnée dans une société donnée.</p>\n  <p style=\"text-align: justify;\">Il n’existerait pas de manière «&nbsp;naturelle&nbsp;» de se développer, de bouger, de se comporter pour le corps humain. La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d’une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps.</p>\n</div>",
+      "images": [],
+      "question": "Qu'ont montré les travaux de Marcel Mauss sur la façon de se mouvoir ?",
+      "options": {
+        "A": "Elle représenterait l'influence de l'inconscient.",
+        "B": "Elle résulterait de l'observation de normes.",
+        "C": "Elle serait issue du patrimoine génétique.",
+        "D": "Elle résulterait la part de l’acquis dû au groupe."
+      },
+      "correct": "D",
+      "explanation": "Pourquoi ?\r\nLe texte explique que Mauss démontre que le corps est une construction sociale : les façons de bouger (marcher, nager) ne sont pas naturelles ou biologiques, mais apprises au sein d'un groupe social et culturel.\r\nLa clé est cette phrase du texte : « le reflet d'une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps » — c'est donc quelque chose d'acquis collectivement (par le groupe/la société), et non inné.",
+      "justificationQuotes": [
+        "Dans ses travaux, il montre que le corps est le résultat d’une construction sociale, un matériau dans lequel s’impriment les marques d’une culture donnée dans une société donnée.",
+        "La marche ou la nage, qui paraissent ordinaires ou allant de soi, sont en réalité le reflet d’une éducation qui institue les manières dont les êtres humains apprennent à se servir de leur corps."
+      ],
+      "source": {
+        "questionId": 21802,
+        "imageUrl": "https://qrcmv2rhibwpawwn.public.blob.vercel-storage.com/images/cc3c54445c9d4a2fcd496ac19fd111f0954982f2d77481d7e05bf051a69c7bec.png"
+      }
+    }
+  ]
+}
