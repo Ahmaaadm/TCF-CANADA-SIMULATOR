@@ -1,0 +1,23 @@
+{
+  "name": "tcf-questions",
+  "version": "1.0.0",
+  "description": "Rebuild of the TCF Canada Compréhension écrite practice with instant feedback",
+  "scripts": {
+    "login": "tsx scraper/login.ts",
+    "investigate": "tsx scraper/investigate.ts",
+    "list-series": "tsx scraper/list-series.ts",
+    "scrape": "tsx scraper/scrape-series.ts",
+    "validate": "tsx scraper/validate.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "playwright": "^1.66.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
