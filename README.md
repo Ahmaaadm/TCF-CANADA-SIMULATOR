@@ -70,8 +70,26 @@ npm run test:e2e       # Playwright, against the production build (run `npm run 
 - Scores: TCF bands A1 100–199 … C2 600–699, plus the NCLC equivalence for compréhension écrite
   (`src/lib/scoring.ts`).
 
-### Deploying
+### Building and hosting (free)
 
-Pages and pictures are static: the deployed app needs `data/series` and `data/media` at **build** time only
-(both are in git). Deployment target and access control are still to be decided
-(see Phase 7).
+`npm run build` (in `app/`) produces a **static site** in `app/out/` (~16 MB: 48 HTML pages, JS, CSS,
+53 pictures). No server or database is needed: any static host can serve it. Check it locally with
+`npx serve out`.
+
+**Cloudflare Pages** (free, unlimited bandwidth, commercial use allowed):
+
+1. Push the repo to GitHub.
+2. Cloudflare dashboard → Workers & Pages → Create → Pages → *Connect to Git* → pick the repo.
+3. Build settings:
+   - Framework preset: **None**
+   - Root directory: **`app`**
+   - Build command: **`npm run build`**
+   - Build output directory: **`out`**
+   - Environment variable: **`NODE_VERSION` = `22`**
+4. Deploy. Every push to `main` redeploys automatically. Add a custom domain (e.g.
+   `practice.formation-tcfcanada.com`) under *Custom domains*.
+
+Other free hosts work the same way (root `app`, build `npm run build`, output `out`): Netlify, or GitHub
+Pages via a workflow. Vercel's free Hobby plan is for non-commercial use only.
+
+The site is public: anyone with the link can use it. Progress is stored in each visitor's browser.
